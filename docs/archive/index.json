@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-11-28T21:10:14.689551+09:00",
+  "updated_at": "2026-11-29T02:07:03.844448+09:00",
   "archives": [
+    {
+      "id": "2026-11-29_02-06",
+      "date": "2026-11-29",
+      "time": "02:06",
+      "label": "2026-11-29 02:06",
+      "generated_at": "2026-11-29T02:06:45.225949+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "플랫폼",
+        "분석",
+        "콘텐츠"
+      ],
+      "integrated_titles": [
+        "GS 동해 AI데이터센터 첫삽...메가프로젝트 첫 GW급 착공",
+        "라방 보는 4050…라이브커머스 큰손 됐다",
+        "MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory",
+        "“우리 김대리는 누구보다 앞장설 줄 알았는데”…20대 직장인들의 은밀한 반란, 표적은 ‘AI’",
+        "인젠트, 에이전틱 AI 도입 해법 제시…기존 시스템 연계 강화"
+      ],
+      "path_json": "archive/2026-11-29/02-06.json",
+      "path_md": "archive/2026-11-29/02-06.md"
+    },
     {
       "id": "2026-11-28_21-09",
       "date": "2026-11-28",
