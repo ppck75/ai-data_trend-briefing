@@ -1,0 +1,372 @@
+{
+  "briefing_date": "2026-11-29",
+  "generated_at": "2026-11-29T21:22:30.677368+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 199,
+    "tech_blog": 0,
+    "ai_data": 1
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "c7e857921a3929ff28b0ed281ff4b8ba0cca944d1d7810fc6d438a22cc2cd417",
+        "title": "아시아 최대 AI센터 동해에 뜬다 … GS 120조 투자 승부수",
+        "source": "매일경제 기업",
+        "group": "news",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/business/12221119",
+        "published_at": "2026-11-29T17:23:02+09:00",
+        "summary": "정부가 '대한민국 대도약 3대 메가프로젝트'를 발표한 지 약 5개월 만에 GS그룹이 아시아 최대 규모의 '동해 인공지능(AI) 데이터센터' 착공에 돌입했다. 목표하는 총 규모는 2..",
+        "category_score": 98,
+        "score_reason": "국가 단위 AI 인프라 프로젝트의 가시화 및 대규모 민간 투자가 결합된 핵심 산업 뉴스로, 향후 클라우드 및 AI 생태계의 허브 역할을 할 중요한 신호임.",
+        "keywords": [
+          "AI",
+          "데이터센터",
+          "인프라"
+        ],
+        "planning_insight": "AI 인프라 경쟁력을 중심으로 한 국가 전략과 기업의 대규모 투자 흐름을 연계한 대기획 콘텐츠 구성 가능"
+      },
+      {
+        "rank": 2,
+        "id": "c65caca86dbbf849a0c4739175ef578b6a2f6829fe97a620f95fea545cc6a700",
+        "title": "AI에 일자리 뺏길라…직원 10명 중 3명 \"AI 도입 방해\"",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261128215748",
+        "published_at": "2026-11-29T12:30:17+09:00",
+        "summary": "[지디넷코리아]기업들이 생산성을 높이기 위해 인공지능(AI) 도입에 속도를 내고 있지만 정작 이를 사용하는 직원들이 걸림돌이 되는 경우도 적지 않은 것으로 나타났다. AI를 잘 활용할수록 오히려 자신의 일자리가 위태로워질 수 있다는 불안감에서다.29일 업계에 따르면 글로벌 시장조사업체 가트너는 최근 보고서를 통해 직원들이 기업의 AI 도입을 의도적으로 방해하는 'AI 사보타주(AI Sabotage)'가 새로운 경영 위험 요소로 떠오르고 있다고 진단했다.가트너가 인용한 기업용 AI 솔루션 업체 라이터 설문조사에 따르면 직원 29%는 소속 기업 AI 도입을 방해한 경험이 있다고 답했다. Z세대 직원은 그 비율이 절반에 육박했다.직원들이 AI 도입을 방해하는 방식도 다양하다. 겉으로는 회사의 AI 도입에 찬성하면서 뒤에서는 기존 업무 방식을 고수하는 것이 대표적이다. AI 활용에 따른 이점을 혼자 누리려는 심리나 기술에 대한 윤리적 우려도 이러한 행동의 배경으로 꼽혔다.회사 도구 대신…",
+        "category_score": 95,
+        "score_reason": "AI 도입의 기술적 과제에서 인간의 심리적·조직적 저항(AI 사보타주)으로 이슈가 확장됨. 기업 AI 전환 과정에서 필수적으로 다뤄야 할 경영 전략 트렌드임.",
+        "keywords": [
+          "AI",
+          "조직관리",
+          "기업문화"
+        ],
+        "planning_insight": "기술 도입을 넘어선 '조직 변화 관리'와 'AI 리터러시'를 다루는 B2B 콘텐츠 수요 급증 예상"
+      },
+      {
+        "rank": 3,
+        "id": "5d508f68b5a5847a8961db848154042681f2cee323b1c1019feac8f8f962dcf9",
+        "title": "라방 보는 4050…라이브커머스 큰손 됐다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261126193320",
+        "published_at": "2026-11-28T08:00:03+09:00",
+        "summary": "[지디넷코리아]상품을 사기 위해 라이브커머스 방송을 켰던 4050세대가 이제는 좋아하는 진행자의 방송을 챙겨보고 소통하는 재미에 지갑을 열고 있다. 실시간으로 상품 정보를 확인하는 편리함에 콘텐츠를 즐기는 재미까지 더해지면서 라이브커머스의 주요 소비층으로 자리 잡고 있다.이커머스 플랫폼과 홈쇼핑 기업들도 중장년층 고객을 확보하기 위해 상품 판매 중심의 방송에서 벗어나 토크형 콘텐츠와 진행자 팬덤을 활용한 모바일 라이브 방송을 확대하고 있다.커머스 크리에이터 플랫폼 그립이 최근 발표한 '2026 라이브커머스 트렌드 리포트'에 따르면 올해 1~9월 라이브 방송 시청자 중 40대가 31.0%로 가장 많았으며 50대가 29.4%로 뒤를 이었다.구매 비중 역시 40대가 43.9%, 50대가 19.8%로 전체의 63.7%를 차지했다. 60대 이상 구매 고객 비중도 5.5%로 전년 동기 대비 2배 이상 늘었다.라이브커머스는 상품을 직접 시연하고 실시간으로 질문에 답한다는 점에서 기존 온라인 쇼…",
+        "category_score": 92,
+        "score_reason": "커머스 소비 패턴의 변화(4050 세대의 라이브 커머스 팬덤화)를 정확히 짚어냄. 단순 판매를 넘어 토크형 콘텐츠로의 진화는 이커머스 전략의 핵심 변화임.",
+        "keywords": [
+          "커머스",
+          "라이브커머스",
+          "소비자행동"
+        ],
+        "planning_insight": "중장년층 타깃의 디지털 전환 전략 및 팬덤 기반 마케팅 콘텐츠의 성공 사례 분석"
+      },
+      {
+        "rank": 4,
+        "id": "1b62067ed9f98e8bc901ebd2c42b62301fdfe01b63b223457f527a6c6ba22c33",
+        "title": "KT, 사장이지 AI 마케팅·매출 분석 기능 강화",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261129102434",
+        "published_at": "2026-11-29T10:33:21+09:00",
+        "summary": "[지디넷코리아]KT가 소상공인 플랫폼 사장이지에 AI 마케팅 서비스를 추가하고 매출 분석 기능을 고도화했다.KT는 사장이지에 AI 마케팅 서비스 소상공인 마케팅 AI(소마AI)를 출시했다고 29일 밝혔다.사장이지는 매장 운영에 필요한 다양한 서비스를 하나의 앱에서 제공하는 소상공인 전용 플랫폼이다. 소마AI는 전문 지식이나 별도 인력 없이도 매장 홍보를 할 수 있도록 KT가 AI 전문기업 커넥트브릭과 협력해 개발한 서비스다.매장 정보와 날씨 등을 분석해 맞춤형 마케팅을 제안하며, AI와 대화하는 방식으로 홍보 문구와 이미지를 제작할 수 있다. 완성된 콘텐츠는 인스타그램, 하이오더 등에 동시 발행할 수 있으며, 캠페인 이후 매출 변화도 확인할 수 있다.기존 사업성장리포트를 매출리포트로 개편하는 등 경영 지원 기능도 강화했다. AI 기반 마케팅부터 매출 분석까지 지원 범위를 확대했다.매출 정보를 연동하지 않아도 등록된 매장 정보를 바탕으로 주변 상권과 동종 업종의 매출 현황, 고객 구…",
+        "category_score": 90,
+        "score_reason": "플랫폼이 소상공인을 위한 AI 마케팅 에이전트로 진화하는 사례. 기술이 실질적인 생산성 향상 도구로 어떻게 안착하는지 보여주는 구체적인 시장 신호임.",
+        "keywords": [
+          "플랫폼",
+          "AI",
+          "소상공인"
+        ],
+        "planning_insight": "AI 에이전트의 대중화 모델로서, 소상공인 대상 SaaS 서비스가 어떻게 고객 경험을 혁신하는지 시리즈물 기획"
+      },
+      {
+        "rank": 5,
+        "id": "860fc7efbc59501d05ffe32162696fc370c9605e24a563c34ce0090ccf8160f8",
+        "title": "\"100개 기업 묶어 100조로\" … SK, K-AI 얼라이언스 밋업",
+        "source": "매일경제 기업",
+        "group": "news",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/business/12221121",
+        "published_at": "2026-11-29T17:23:04+09:00",
+        "summary": "SK가 국내외 인공지능(AI) 기업 연합체인 'K-AI 얼라이언스'를 회원사 100개, 기업가치 100조원 규모의 생태계로 키우겠다고 29일 밝혔다. SK AI위원회는 지난 27일..",
+        "category_score": 88,
+        "score_reason": "개별 기업의 활동을 넘어 '얼라이언스' 형태의 생태계 구축 전략을 보여줌. 국내 AI 산업이 파편화 단계에서 연합 단계로 진화하고 있음을 시사함.",
+        "keywords": [
+          "AI",
+          "생태계",
+          "협업"
+        ],
+        "planning_insight": "국내 AI 생태계의 로드맵과 유망주들을 조명하는 인더스트리 리포트 형식의 콘텐츠 최적화"
+      }
+    ],
+    "tech_blog": [],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "118dff371c4140a21c417632c6779f566b7e0d0f38fac4663fda91cc444f70e8",
+        "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/video-trainium3",
+        "published_at": "2026-11-27T09:00:00+09:00",
+        "summary": "",
+        "category_score": 92,
+        "score_reason": "영상 생성 AI 모델(LTX-2.5)의 하드웨어 최적화 사례로, 멀티모달 콘텐츠 자동화 및 제작 파이프라인 구축에 직결되는 핵심 기술 변화임.",
+        "keywords": [
+          "멀티모달",
+          "비디오 생성",
+          "AI 인프라",
+          "LTX-2.5"
+        ],
+        "planning_insight": "고비용의 비디오 생성 작업을 최적화된 하드웨어(Trainium) 환경에서 구현하여 콘텐츠 제작의 효율성과 확장성을 확보할 수 있는 기술적 토대를 이해해야 함."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "c65caca86dbbf849a0c4739175ef578b6a2f6829fe97a620f95fea545cc6a700",
+      "title": "AI에 일자리 뺏길라…직원 10명 중 3명 \"AI 도입 방해\"",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261128215748",
+      "published_at": "2026-11-29T12:30:17+09:00",
+      "summary": "[지디넷코리아]기업들이 생산성을 높이기 위해 인공지능(AI) 도입에 속도를 내고 있지만 정작 이를 사용하는 직원들이 걸림돌이 되는 경우도 적지 않은 것으로 나타났다. AI를 잘 활용할수록 오히려 자신의 일자리가 위태로워질 수 있다는 불안감에서다.29일 업계에 따르면 글로벌 시장조사업체 가트너는 최근 보고서를 통해 직원들이 기업의 AI 도입을 의도적으로 방해하는 'AI 사보타주(AI Sabotage)'가 새로운 경영 위험 요소로 떠오르고 있다고 진단했다.가트너가 인용한 기업용 AI 솔루션 업체 라이터 설문조사에 따르면 직원 29%는 소속 기업 AI 도입을 방해한 경험이 있다고 답했다. Z세대 직원은 그 비율이 절반에 육박했다.직원들이 AI 도입을 방해하는 방식도 다양하다. 겉으로는 회사의 AI 도입에 찬성하면서 뒤에서는 기존 업무 방식을 고수하는 것이 대표적이다. AI 활용에 따른 이점을 혼자 누리려는 심리나 기술에 대한 윤리적 우려도 이러한 행동의 배경으로 꼽혔다.회사 도구 대신…",
+      "category_score": 95,
+      "score_reason": "AI 도입의 기술적 과제에서 인간의 심리적·조직적 저항(AI 사보타주)으로 이슈가 확장됨. 기업 AI 전환 과정에서 필수적으로 다뤄야 할 경영 전략 트렌드임.",
+      "keywords": [
+        "AI 사보타주",
+        "조직문화",
+        "AI 리터러시"
+      ],
+      "planning_insight": "AI 리터러시 교육, 조직 문화 변화 관리, 사내 AI 정책 가이드라인 수립을 위한 내부 커뮤니케이션 콘텐츠로 활용 가능",
+      "integrated_score": 96,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "기업 내 AI 도입의 걸림돌이 된 'AI 사보타주' 현상과 조직적 대응 전략의 필요성",
+      "importance_reason": "기술 도입 단계에서 인간의 심리적 저항으로 이슈가 이동하고 있음을 보여주는 중요한 경영 리스크 신호임"
+    },
+    {
+      "rank": 2,
+      "id": "1b62067ed9f98e8bc901ebd2c42b62301fdfe01b63b223457f527a6c6ba22c33",
+      "title": "KT, 사장이지 AI 마케팅·매출 분석 기능 강화",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261129102434",
+      "published_at": "2026-11-29T10:33:21+09:00",
+      "summary": "[지디넷코리아]KT가 소상공인 플랫폼 사장이지에 AI 마케팅 서비스를 추가하고 매출 분석 기능을 고도화했다.KT는 사장이지에 AI 마케팅 서비스 소상공인 마케팅 AI(소마AI)를 출시했다고 29일 밝혔다.사장이지는 매장 운영에 필요한 다양한 서비스를 하나의 앱에서 제공하는 소상공인 전용 플랫폼이다. 소마AI는 전문 지식이나 별도 인력 없이도 매장 홍보를 할 수 있도록 KT가 AI 전문기업 커넥트브릭과 협력해 개발한 서비스다.매장 정보와 날씨 등을 분석해 맞춤형 마케팅을 제안하며, AI와 대화하는 방식으로 홍보 문구와 이미지를 제작할 수 있다. 완성된 콘텐츠는 인스타그램, 하이오더 등에 동시 발행할 수 있으며, 캠페인 이후 매출 변화도 확인할 수 있다.기존 사업성장리포트를 매출리포트로 개편하는 등 경영 지원 기능도 강화했다. AI 기반 마케팅부터 매출 분석까지 지원 범위를 확대했다.매출 정보를 연동하지 않아도 등록된 매장 정보를 바탕으로 주변 상권과 동종 업종의 매출 현황, 고객 구…",
+      "category_score": 90,
+      "score_reason": "플랫폼이 소상공인을 위한 AI 마케팅 에이전트로 진화하는 사례. 기술이 실질적인 생산성 향상 도구로 어떻게 안착하는지 보여주는 구체적인 시장 신호임.",
+      "keywords": [
+        "소상공인 AI",
+        "마케팅 자동화",
+        "AI 에이전트"
+      ],
+      "planning_insight": "소상공인을 위한 'AI 활용 워크북', 자동화 툴 튜토리얼 등 콘텐츠 제작 시 플랫폼 UI/UX 및 데이터 분석 기능 활용 가이드로 확장",
+      "integrated_score": 94,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "소상공인 전용 플랫폼의 AI 마케팅 에이전트 도입으로 인한 실무 자동화의 대중화",
+      "importance_reason": "AI 기술이 전문가 영역을 넘어 일반 소상공인의 실무 프로세스에 깊숙이 침투하는 구체적인 실용화 사례임"
+    },
+    {
+      "rank": 3,
+      "id": "118dff371c4140a21c417632c6779f566b7e0d0f38fac4663fda91cc444f70e8",
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "source": "Hugging Face Blog",
+      "group": "ai_data",
+      "category": "open_source_ai",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "published_at": "2026-11-27T09:00:00+09:00",
+      "summary": "",
+      "category_score": 92,
+      "score_reason": "영상 생성 AI 모델(LTX-2.5)의 하드웨어 최적화 사례로, 멀티모달 콘텐츠 자동화 및 제작 파이프라인 구축에 직결되는 핵심 기술 변화임.",
+      "keywords": [
+        "멀티모달",
+        "비디오 생성",
+        "콘텐츠 자동화"
+      ],
+      "planning_insight": "숏폼 제작 생산성 혁신 방안, 생성형 AI를 활용한 제작 워크플로우 효율화 리포트의 기술적 베이스로 활용",
+      "integrated_score": 92,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 25,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성",
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "비디오 생성 AI 모델 LTX-2.5의 하드웨어 최적화로 확인하는 효율적 콘텐츠 제작 파이프라인의 미래",
+      "importance_reason": "비디오 생성 AI가 실험적 단계를 지나 하드웨어 최적화를 통한 상용화 단계로 진입하고 있음을 시사함"
+    },
+    {
+      "rank": 4,
+      "id": "5d508f68b5a5847a8961db848154042681f2cee323b1c1019feac8f8f962dcf9",
+      "title": "라방 보는 4050…라이브커머스 큰손 됐다",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261126193320",
+      "published_at": "2026-11-28T08:00:03+09:00",
+      "summary": "[지디넷코리아]상품을 사기 위해 라이브커머스 방송을 켰던 4050세대가 이제는 좋아하는 진행자의 방송을 챙겨보고 소통하는 재미에 지갑을 열고 있다. 실시간으로 상품 정보를 확인하는 편리함에 콘텐츠를 즐기는 재미까지 더해지면서 라이브커머스의 주요 소비층으로 자리 잡고 있다.이커머스 플랫폼과 홈쇼핑 기업들도 중장년층 고객을 확보하기 위해 상품 판매 중심의 방송에서 벗어나 토크형 콘텐츠와 진행자 팬덤을 활용한 모바일 라이브 방송을 확대하고 있다.커머스 크리에이터 플랫폼 그립이 최근 발표한 '2026 라이브커머스 트렌드 리포트'에 따르면 올해 1~9월 라이브 방송 시청자 중 40대가 31.0%로 가장 많았으며 50대가 29.4%로 뒤를 이었다.구매 비중 역시 40대가 43.9%, 50대가 19.8%로 전체의 63.7%를 차지했다. 60대 이상 구매 고객 비중도 5.5%로 전년 동기 대비 2배 이상 늘었다.라이브커머스는 상품을 직접 시연하고 실시간으로 질문에 답한다는 점에서 기존 온라인 쇼…",
+      "category_score": 92,
+      "score_reason": "커머스 소비 패턴의 변화(4050 세대의 라이브 커머스 팬덤화)를 정확히 짚어냄. 단순 판매를 넘어 토크형 콘텐츠로의 진화는 이커머스 전략의 핵심 변화임.",
+      "keywords": [
+        "라이브커머스",
+        "4050 소비",
+        "팬덤 커머스"
+      ],
+      "planning_insight": "중장년층 팬덤 기반 커머스 캠페인 기획, 디지털 소통을 선호하는 타겟을 위한 맞춤형 인터랙티브 콘텐츠 기획 가능",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 20,
+        "market_consumer_impact": 25
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "디지털 소외층으로 여겨졌던 4050 세대의 라이브커머스 주류층 등극과 팬덤 기반의 소비 패턴 변화",
+      "importance_reason": "핵심 타겟의 미디어 소비 및 구매 방식의 구조적 변화를 보여주며 마케팅 전략 재수립이 필요한 시점임"
+    },
+    {
+      "rank": 5,
+      "id": "c7e857921a3929ff28b0ed281ff4b8ba0cca944d1d7810fc6d438a22cc2cd417",
+      "title": "아시아 최대 AI센터 동해에 뜬다 … GS 120조 투자 승부수",
+      "source": "매일경제 기업",
+      "group": "news",
+      "category": "business",
+      "url": "https://www.mk.co.kr/news/business/12221119",
+      "published_at": "2026-11-29T17:23:02+09:00",
+      "summary": "정부가 '대한민국 대도약 3대 메가프로젝트'를 발표한 지 약 5개월 만에 GS그룹이 아시아 최대 규모의 '동해 인공지능(AI) 데이터센터' 착공에 돌입했다. 목표하는 총 규모는 2..",
+      "category_score": 98,
+      "score_reason": "국가 단위 AI 인프라 프로젝트의 가시화 및 대규모 민간 투자가 결합된 핵심 산업 뉴스로, 향후 클라우드 및 AI 생태계의 허브 역할을 할 중요한 신호임.",
+      "keywords": [
+        "AI 인프라",
+        "데이터센터",
+        "국가 전략"
+      ],
+      "planning_insight": "대한민국 AI 생태계 성장에 따른 산업 전망 리포트, 인프라 투자 규모가 미치는 관련 산업 파급 효과 분석 콘텐츠 가능",
+      "integrated_score": 89,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 22,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "정부 프로젝트와 연계된 기업들의 대규모 AI 인프라 투자 가속화",
+      "importance_reason": "AI 서비스 경쟁의 전제 조건인 인프라 확보가 국가 단위의 메가 프로젝트로 체계화되고 있음"
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 69,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "BBC Technology",
+        "Hugging Face Blog",
+        "NYT Technology",
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 23,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 21,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "분석",
+      "count": 14,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "콘텐츠",
+      "count": 10,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "AI 기술이 단순한 소프트웨어를 넘어 기업의 조직 문화(사보타주 대응)와 실무 운영(소상공인 플랫폼) 깊숙이 파고드는 전환기에 도달했습니다.",
+    "콘텐츠 제작 방식은 고비용의 비디오 생성 AI 모델이 최적화를 통해 효율화되고 있으며, 이 과정에서의 기술적 변화가 핵심 동력입니다.",
+    "소비자 측면에서는 4050 세대가 라이브커머스의 주력으로 부상함에 따라 플랫폼과 콘텐츠 전략의 중심이 '팬덤'과 '소통'으로 이동하고 있습니다."
+  ],
+  "method": "gemini",
+  "fallback_used": true,
+  "gemini_call_count": 3,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "fallback",
+    "ai_data": "gemini"
+  }
+}

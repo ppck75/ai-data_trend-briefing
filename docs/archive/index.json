@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-11-29T12:10:52.245317+09:00",
+  "updated_at": "2026-11-29T21:22:41.865672+09:00",
   "archives": [
+    {
+      "id": "2026-11-29_21-22",
+      "date": "2026-11-29",
+      "time": "21:22",
+      "label": "2026-11-29 21:22",
+      "generated_at": "2026-11-29T21:22:30.677368+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": true,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "플랫폼",
+        "분석",
+        "콘텐츠"
+      ],
+      "integrated_titles": [
+        "AI에 일자리 뺏길라…직원 10명 중 3명 \"AI 도입 방해\"",
+        "KT, 사장이지 AI 마케팅·매출 분석 기능 강화",
+        "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+        "라방 보는 4050…라이브커머스 큰손 됐다",
+        "아시아 최대 AI센터 동해에 뜬다 … GS 120조 투자 승부수"
+      ],
+      "path_json": "archive/2026-11-29/21-22.json",
+      "path_md": "archive/2026-11-29/21-22.md"
+    },
     {
       "id": "2026-11-29_12-35",
       "date": "2026-11-29",
