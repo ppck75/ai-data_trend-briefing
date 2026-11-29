@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-11-29T21:22:41.865672+09:00",
+  "updated_at": "2026-11-30T02:06:27.493860+09:00",
   "archives": [
+    {
+      "id": "2026-11-30_02-06",
+      "date": "2026-11-30",
+      "time": "02:06",
+      "label": "2026-11-30 02:06",
+      "generated_at": "2026-11-30T02:06:24.790285+09:00",
+      "source_total": 200,
+      "method": "fallback",
+      "fallback_used": true,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "플랫폼",
+        "분석",
+        "콘텐츠"
+      ],
+      "integrated_titles": [
+        "[ZD브리핑] SK하이닉스·엔비디아 미래는",
+        "KT, 사장이지 AI 마케팅·매출 분석 기능 강화",
+        "‘좋아요’ 경쟁 대신 취향 기록…네이버 ‘씽스북’ 100만 다운로드",
+        "물류센터 신축 부담 커지자…IT·자동화 기술로 눈 돌리는 물류기업",
+        "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
+      ],
+      "path_json": "archive/2026-11-30/02-06.json",
+      "path_md": "archive/2026-11-30/02-06.md"
+    },
     {
       "id": "2026-11-29_21-22",
       "date": "2026-11-29",
