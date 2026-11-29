@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-11-29T02:07:03.844448+09:00",
+  "updated_at": "2026-11-29T12:10:52.245317+09:00",
   "archives": [
+    {
+      "id": "2026-11-29_12-35",
+      "date": "2026-11-29",
+      "time": "12:35",
+      "label": "2026-11-29 12:35",
+      "generated_at": "2026-11-29T12:09:59.851074+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": true,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "플랫폼",
+        "분석",
+        "콘텐츠"
+      ],
+      "integrated_titles": [
+        "KT, 사장이지 AI 마케팅·매출 분석 기능 강화",
+        "GS 동해 AI데이터센터 첫삽...메가프로젝트 첫 GW급 착공",
+        "인력 판 다시 짜는 글로벌 IT…어떤 직무에 힘 싣나",
+        "라방 보는 4050…라이브커머스 큰손 됐다",
+        "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
+      ],
+      "path_json": "archive/2026-11-29/12-35.json",
+      "path_md": "archive/2026-11-29/12-35.md"
+    },
     {
       "id": "2026-11-29_02-06",
       "date": "2026-11-29",
