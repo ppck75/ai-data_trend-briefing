@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-11-30T23:13:38.431032+09:00",
+  "updated_at": "2026-12-01T06:37:29.577195+09:00",
   "archives": [
+    {
+      "id": "2026-12-01_07-35",
+      "date": "2026-12-01",
+      "time": "07:35",
+      "label": "2026-12-01 07:35",
+      "generated_at": "2026-12-01T06:37:03.432872+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "플랫폼",
+        "데이터",
+        "분석",
+        "콘텐츠"
+      ],
+      "integrated_titles": [
+        "쿠팡, ‘AI 에이전트’ 무단 접속 금지…‘피클’ 의식했나",
+        "당근의 웹 사용자 행동 로그 수집: KarrotAnalytics Web SDK 개발기",
+        "AI에 일자리 뺏길라…직원 10명 중 3명 \"AI 도입 방해\"",
+        "Keeping the Agent Out of the Hot Loop: Self-Healing DFT Workflows Across HPC Centers",
+        "Large Language Model Failures from Hallucination to Homogenization Are Different Facets of Miscalibration"
+      ],
+      "path_json": "archive/2026-12-01/07-35.json",
+      "path_md": "archive/2026-12-01/07-35.md"
+    },
     {
       "id": "2026-11-30_23-12",
       "date": "2026-11-30",
