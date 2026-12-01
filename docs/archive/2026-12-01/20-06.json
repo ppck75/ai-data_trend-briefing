@@ -1,0 +1,511 @@
+{
+  "briefing_date": "2026-12-01",
+  "generated_at": "2026-12-01T20:06:48.588016+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 181,
+    "tech_blog": 3,
+    "ai_data": 16
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "c9732066ed6c69fd172b88872d23e32990eab1fe2d7d4411d98a89ea751bcf4c",
+        "title": "AWS, AI 에이전트와 함께 일하는 오피스 공개…MS·구글에 도전장",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261201074241",
+        "published_at": "2026-12-01T07:42:41+09:00",
+        "summary": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 아마존웹서비스(AWS)가 인공지능(AI) 에이전트와 사람이 함께 문서를 작성하고 데이터를 분석할 수 있는 업무용 소프트웨어(SW)를 선보이며 마이크로소프트(MS)와 구글이 주도하는 기업용 업무 생산성 시장 공략에 나섰다.AWS는 30일(현지시간) 미국 라스베이거스에서 열린 'AWS 리인벤트 2026'에서 기업용 AI 업무 플랫폼 'AWS 퀵'의 신규 기능과 산업별 특화 서비스, 글로벌 PC 제조사 HP와의 협력 계획을 공개했다.AWS가 이날 발표한 신규 업무용 SW는 문서 작성 도구 '퀵 독스', 스프레드시트 '퀵 시트', 프레젠테이션 제작 도구 '퀵 슬라이드' 등 3종이다.기존 업무용 SW에 AI 기능을 추가하는 방식과 달리 설계 단계부터 사람과 AI 에이전트가 협업할 수 있도록 개발한 것이 특징이다. 사용자는 초안 작성부터 최종 결과물 완성까지 동일한 파일에서 AI 에이전트와 함께 작업할 수 있다.AI 에이전트는 이메일과 메신저…",
+        "category_score": 98,
+        "score_reason": "AI 에이전트가 오피스 소프트웨어 시장에 본격적으로 진입하며 기존의 MS/구글 중심 생산성 시장의 파괴적 혁신을 예고함.",
+        "keywords": [
+          "AI 에이전트",
+          "업무 생산성",
+          "플랫폼"
+        ],
+        "planning_insight": "AI 에이전트 기반의 업무 자동화 도구 확산에 대비해 기업용 B2B 콘텐츠 마케팅 전략 재편 필요."
+      },
+      {
+        "rank": 2,
+        "id": "a2ab35ff2e8c6171a5ae7314edcf5da4cbba085bda894d486434ce4b39d32cfa",
+        "title": "쿠팡, ‘AI 에이전트’ 무단 접속 금지…‘피클’ 의식했나",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261130175238",
+        "published_at": "2026-11-30T18:02:35+09:00",
+        "summary": "[지디넷코리아]쿠팡이 이용정책을 개정해 인공지능(AI) 에이전트와 봇, 크롤러 등 자동화 프로그램이 사전 서면 승인 없이 자사 플랫폼에 무단 접속하는 것을 제한한다.30일 유통업계에 따르면 쿠팡은 내달 4일부터 AI 이용정책을 개정해 AI 에이전트나 자동화 프로그램으로 쿠팡과 계열사 서비스에 접속하려면 사전 서면 승인을 받거나 별도로 허용된 방식을 이용하도록 공지했다.접속 단계부터 진입을 제한하며 상품 정보 수집, 주문 및 결제도 금지했다. 이외에도 접근 통제를 우회하거나 이용자 신원을 숨기는 행위도 제한된다.이 같은 조치는 최근 상품 검색부터 결제까지 한 번에 처리해 주는 AI 에이전트가 연이어 등장한 데 따른 것이다. ‘피클’, ‘키링’, ‘부이’ 등의 서비스가 대표적이다.쿠팡에 이어 IT 플랫폼도 외부 AI 에이전트에 대응 방침을 마련하고 있다. 네이버는 AI 에이전트가 이용자를 대신해 고객센터에 문의하는 경우 상담 요청에 응하지 않기로 했다.피클이 직접 연동을 중단한 사례도…",
+        "category_score": 95,
+        "score_reason": "AI 에이전트의 데이터 수집을 플랫폼 기업이 강력하게 차단하기 시작함. 이는 AI 시대의 데이터 주권 및 플랫폼 이용 정책 변화를 상징하는 중요한 신호임.",
+        "keywords": [
+          "AI 에이전트",
+          "커머스",
+          "플랫폼 정책"
+        ],
+        "planning_insight": "향후 AI 에이전트 활용 서비스 기획 시 플랫폼 데이터 정책을 준수하는 공식 API 연동 중심의 생태계 전략 중요."
+      },
+      {
+        "rank": 3,
+        "id": "5c4d19a70d47f78e06c4286bd425168d7bd1212b0205786d2416ee490db78647",
+        "title": "아마존 CTO가 내다본 2027년…스스로 학습하고 방어하는 컴퓨터 온다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261201024532",
+        "published_at": "2026-12-01T03:12:49+09:00",
+        "summary": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 인공지능(AI)과 생물학의 결합으로 인간의 뇌처럼 적은 전력으로 학습하는 컴퓨터가 등장하고 AI 에이전트가 소프트웨어 보안 취약점을 스스로 찾아 방어하는 시대가 열릴 것이라는 전망이 나왔다.버너 보겔스 아마존 최고기술책임자(CTO)는 '2027년 이후 기술 전망'을 통해 생물학적 컴퓨팅과 시스템 자율 방어, 디지털 주권, AI 기반 질병 치료, 비침습적 뇌 인터페이스 등 향후 기술 산업의 변화를 이끌 5가지 분야를 제시했다.보겔스 CTO는 \"로보틱스, AI, 우주 탐사, 바이오테크를 비롯한 여러 분야가 맞물리면서 혁신의 황금기가 열리고 있다\"며 \"이 기술들을 세상에서 가장 풀기 어려운 문제를 푸는데 쓴다면 큰 진전을 이룰 수 있다\"고 밝혔다.보겔스 CTO는 컴퓨팅 산업의 다음 기술적 돌파구가 생물학에서 나올 것으로 내다봤다. 기존 컴퓨터는 메모리와 연산 장치 사이에서 데이터를 이동하는 과정에서 전력을 소비하고 열을 발생시키지만 인간…",
+        "category_score": 92,
+        "score_reason": "기술 산업의 2027년 핵심 트렌드(AI 에이전트 보안, 자율 방어, 생물학적 컴퓨팅)를 제시하여 산업적 영향력이 매우 큼.",
+        "keywords": [
+          "AI",
+          "기술 트렌드",
+          "보안"
+        ],
+        "planning_insight": "AI의 자율적 기능이 고도화됨에 따라 보안과 안전을 강조하는 신뢰 기반 콘텐츠 전략이 필수적임."
+      },
+      {
+        "rank": 4,
+        "id": "8bda4299219a9619006c6c498500206b8d8226ba4684813db84d39055199710f",
+        "title": "EU, AI 기업 내부에 평가자 상주시키는 방식 논의 착수",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261130212807",
+        "published_at": "2026-11-30T21:28:07+09:00",
+        "summary": "[지디넷코리아]유럽연합(EU) AI 사무국이 외부 평가자가 AI 기업 내부에 들어가 위험을 평가하는 방식을 두고 전문가 의견을 모은다. AI 사무국은 2027년 1월 온라인 워크숍을 열고 시스템적 위험이 있는 범용 AI(GPAI) 모델의 '상주 평가(embedded evaluation)'를 다룬다고 현지 시각 11월 27일 공고했다.AI 사무국은 상주 평가를 모델 제공사 외부의 자격 있는 독립 평가자가 직원과 비슷한 수준으로 제공사의 내부 모델과 시스템, 인력, 문서에 접근해 장기간 시스템적 위험을 평가하는 방식이라고 설명했다. 사례로는 AI 평가자 포럼의 공개 서한과 거브AI(GovAI)의 백서를 들었다. 워크숍에는 AI 안전 전문가와 AI 사무국 직원이 참여하고, 범용 AI 모델 제공사의 의견도 반영할 수 있다고 적었다.AI 사무국은 논의 분야로 자격과 접근, 투명성을 제시했다. 자격에서는 기존 외부 평가자 자격 기준에 더할 요건, 비밀 유지 계약으로 공개되지 않은 업무를 전문…",
+        "category_score": 89,
+        "score_reason": "EU의 AI 기업 내부 상주 평가 논의는 AI 규제가 단순 법률 해석을 넘어 실무적·기술적 개입으로 확장되고 있음을 보여줌.",
+        "keywords": [
+          "AI 규제",
+          "EU AI Act",
+          "시장 변화"
+        ],
+        "planning_insight": "글로벌 시장 진출을 목표로 하는 AI 기업은 기술 개발 단계부터 투명성과 평가 가능성을 고려한 거버넌스 콘텐츠 준비 필요."
+      },
+      {
+        "rank": 5,
+        "id": "c65caca86dbbf849a0c4739175ef578b6a2f6829fe97a620f95fea545cc6a700",
+        "title": "AI에 일자리 뺏길라…직원 10명 중 3명 \"AI 도입 방해\"",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261128215748",
+        "published_at": "2026-11-29T12:30:17+09:00",
+        "summary": "[지디넷코리아]기업들이 생산성을 높이기 위해 인공지능(AI) 도입에 속도를 내고 있지만 정작 이를 사용하는 직원들이 걸림돌이 되는 경우도 적지 않은 것으로 나타났다. AI를 잘 활용할수록 오히려 자신의 일자리가 위태로워질 수 있다는 불안감에서다.29일 업계에 따르면 글로벌 시장조사업체 가트너는 최근 보고서를 통해 직원들이 기업의 AI 도입을 의도적으로 방해하는 'AI 사보타주(AI Sabotage)'가 새로운 경영 위험 요소로 떠오르고 있다고 진단했다.가트너가 인용한 기업용 AI 솔루션 업체 라이터 설문조사에 따르면 직원 29%는 소속 기업 AI 도입을 방해한 경험이 있다고 답했다. Z세대 직원은 그 비율이 절반에 육박했다.직원들이 AI 도입을 방해하는 방식도 다양하다. 겉으로는 회사의 AI 도입에 찬성하면서 뒤에서는 기존 업무 방식을 고수하는 것이 대표적이다. AI 활용에 따른 이점을 혼자 누리려는 심리나 기술에 대한 윤리적 우려도 이러한 행동의 배경으로 꼽혔다.회사 도구 대신…",
+        "category_score": 86,
+        "score_reason": "AI 도입에 대한 노동자의 반발(AI 사보타주)은 기업 경영 및 디지털 전환(DX) 전략에서 간과할 수 없는 조직 문화 이슈로 부상함.",
+        "keywords": [
+          "AI",
+          "소비자/조직 행동",
+          "DX"
+        ],
+        "planning_insight": "AI 도구 도입 시 효율성 강조를 넘어, 구성원의 고용 불안감을 해소하고 AI 협업 능력을 육성하는 내부 콘텐츠 전략 수립 필수."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "46ba27fcdbc5148eb1f29c86696e34d2c97823adb373ea81796764bf126162ba",
+        "title": "당근의 웹 사용자 행동 로그 수집: KarrotAnalytics Web SDK 개발기",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%EB%8B%B9%EA%B7%BC%EC%9D%98-%EC%9B%B9-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%96%89%EB%8F%99-%EB%A1%9C%EA%B7%B8-%EC%88%98%EC%A7%91-karrotanalytics-web-sdk-%EA%B0%9C%EB%B0%9C%EA%B8%B0-6cac42009e9a",
+        "published_at": "2026-11-30T10:55:43+09:00",
+        "summary": "안녕하세요. 당근 데이터가치화팀의 Software Engineer, Frontend로 일하고 있는 미카(Mika.kang)예요. 지난 글 당근의 사용자 행동 로그 관리 플랫폼: 이벤트센터 개발기 에서는 당근의 사용자 행동 로그를 어떤 규칙으로 정리하고, 이벤트센터라는 도구로 어떻게 관리하게 됐는지 소개했어요. 이번 글은 그 두 번째 이야기예요. 앱에서 쓰던 사용자 행동 로그 체계를 웹으로 넓히고, 그 과정에서 만든 웹 로그 수집 SDK를 소개하려고 해요. 배경 당근은 오랫동안 앱 중심 서비스였지만 최근 웹 제품이 빠르게 늘었어요. 부동산, 알바, 중고차, 동네생활, 모임 같은 서비스들을 PC 웹에서도 쓸 수 있게 되었어요. 따로 쌓이던 앱 로그와 웹 로그 당근 웹에서도 사용자 행동 로그는 이미 모으고 있었어요. 외부 서비스를 사용해서 이벤트를 쌓고 분석하고 있었죠. 웹 제품이 몇 개 안 되고 팀마다 따로 보던 때는 이 방식으로 충분했어요. 하지만 웹 제품이 늘면서 앱과 웹을 함께…",
+        "category_score": 95,
+        "score_reason": "사용자 행동 로그 체계 구축과 플랫폼 확장 전략을 상세히 다루며, 데이터 기반 서비스 기획의 핵심인 '이벤트 관리'와 '통합 로깅'의 구조적 인사이트를 제공함.",
+        "keywords": [
+          "데이터 수집",
+          "사용자 행동 로그",
+          "이벤트센터",
+          "웹 SDK"
+        ],
+        "planning_insight": "데이터 기반의 제품 개선을 위해 온·오프라인 파편화된 로그를 표준화하고, 이를 관리하는 '이벤트 센터' 플랫폼을 운영하는 구조는 데이터 기반 의사결정의 필수 요건임."
+      },
+      {
+        "rank": 2,
+        "id": "89fa0733cf6c129352becef9dc39f74703d0482ae5ceb3a7d136c8bb78d20133",
+        "title": "Slipper: 에이전트로 모바일 앱을 디버깅하고 테스트하기",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/slipper-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A1%9C-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%95%B1%EC%9D%84-%EB%94%94%EB%B2%84%EA%B9%85%ED%95%98%EA%B3%A0-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0-042a562b9938",
+        "published_at": "2026-11-30T16:26:54+09:00",
+        "summary": "안녕하세요. 당근 모바일실 Luke( @HyeonseokGo )입니다. 모바일실은 당근 앱을 만드는 개발자와 PM, 디자이너를 위해 앱 빌드와 배포, 테스트 자동화 같은 개발 환경을 제공해요. 이 글에서는 에이전트가 당근 앱을 기기에서 확인하고 디버깅할 수 있도록 도와주는 도구인 Slipper를 소개하고, 로컬 테스트가 어떻게 달라졌는지 이야기해 보려고 해요. 로컬 테스트의 병목 요즘은 Claude Code 같은 에이전트로 코드를 작성하는 일이 많아져서 웬만한 수정은 몇 분이면 끝나요. 그런데 고친 걸 확인하려면 여전히 빌드를 받아 기기에 설치하고, 테스트 계정으로 로그인하고, 바뀐 화면까지 직접 들어가 봐야 했어요. 로그를 열어 앱이 API 응답을 제대로 받았는지, 이벤트를 제대로 남겼는지도 따로 봐야 했고요. 코드 작성은 빨라졌는데 개발자가 테스트하는 시간은 그대로였어요. PM과 디자이너도 기획과 디자인대로 나왔는지 보려면 빌드를 받아 기기에서 직접 확인해야 했어요. 에이전트에…",
+        "category_score": 85,
+        "score_reason": "AI 에이전트를 활용한 디버깅 및 테스트 자동화 사례로, 제품 개발 생산성 향상과 실질적인 QA 프로세스 개선을 위한 운영 전략을 제시함.",
+        "keywords": [
+          "AI 에이전트",
+          "테스트 자동화",
+          "디버깅",
+          "개발 생산성"
+        ],
+        "planning_insight": "AI 기반의 자동화 도구 도입은 단순 개발 효율을 넘어 제품 기획자의 요구사항이 실제 인터페이스에 어떻게 반영되는지 검증하는 피드백 루프를 가속화함."
+      },
+      {
+        "rank": 3,
+        "id": "0f4ef3bdbb7326f44cd6516c626937e4dee7187813f51a7687547d23e5374950",
+        "title": "Collecting Web Behavior Logs at Karrot: Building the KarrotAnalytics Web SDK",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/collecting-web-behavior-logs-at-karrot-building-the-karrotanalytics-web-sdk-16b483ca404b",
+        "published_at": "2026-11-30T11:37:30+09:00",
+        "summary": "Hi, I’m Mika (Mika.kang), a frontend engineer on Karrot’s Data team. In my last post, Karrot’s User Behavior Logging Platform: Building Event Center , I walked through the conventions we use to organize user behavior logs and how we manage them with an internal tool called Event Center . This is part two. I’ll cover how we extended our app logging system to the web, and the web logging SDK we built along the way. Background Karrot has been an app-first product for a long time, but our web footp…",
+        "category_score": 32,
+        "score_reason": "UI 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "UI"
+        ],
+        "planning_insight": "이 항목은 UI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "625d97439aad53ed68f3ffd86fc9330c5ef64bb7421e65b9ffb7f412c042f8a1",
+        "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "published_at": "2026-12-01T00:10:01+09:00",
+        "summary": "",
+        "category_score": 98,
+        "score_reason": "문서 변환을 위한 경량 멀티모달 모델은 콘텐츠 자동화 및 데이터 구조화 파이프라인 구축에 즉각적으로 활용 가능한 필수 기술임.",
+        "keywords": [
+          "멀티모달",
+          "문서 자동화",
+          "데이터 변환"
+        ],
+        "planning_insight": "비정형 문서 데이터를 구조화된 데이터로 변환하는 자동화 워크플로우를 기획하여 콘텐츠 제작 효율을 극대화할 수 있음."
+      },
+      {
+        "rank": 2,
+        "id": "b05468ec3312ddfb73124e48ee481fab94e69faca052efdfa6e2b848116bb1e2",
+        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "published_at": "2026-12-01T01:17:39+09:00",
+        "summary": "",
+        "category_score": 95,
+        "score_reason": "효율적인 소형 모델(SLM)의 등장은 비용 최적화 및 온프레미스 기반의 프라이빗 AI 서비스 구축에 유리함.",
+        "keywords": [
+          "SLM",
+          "모델 경량화",
+          "온디바이스 AI"
+        ],
+        "planning_insight": "고비용 모델 대신 효율적인 SLM을 활용해 사내 맞춤형 콘텐츠 추천 및 분석 시스템을 구축하는 비용 효율적인 전략 수립이 필요함."
+      },
+      {
+        "rank": 3,
+        "id": "96cf07cdd6548dad8aaaa4e09d821ba0ddc9bbb2e138ae9be8b7ef314c934265",
+        "title": "Large Language Model Failures from Hallucination to Homogenization Are Different Facets of Miscalibration",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2611.35167",
+        "published_at": "2026-11-30T14:00:00+09:00",
+        "summary": "arXiv:2611.35167v1 Announce Type: new Abstract: We argue that calibration should become a primary evaluation and optimization target for large language models (LLMs). Failures typically studied in isolation, from confident hallucinations and homogenized outputs to inappropriate refusals, can all be understood as different facets of miscalibration. We propose a unified framework distinguishing four types: probabilistic, where generated samples fail to match a specified distribution; semantic, wh…",
+        "category_score": 92,
+        "score_reason": "할루시네이션을 모델 미세 조정 및 평가 타겟으로 정의한 점은 실무 환경에서 LLM 신뢰성을 확보하는 핵심 기준임.",
+        "keywords": [
+          "LLM 평가",
+          "할루시네이션",
+          "신뢰성"
+        ],
+        "planning_insight": "AI 기반 자동화 콘텐츠 도입 시 결과물의 정확성을 측정하고 관리하는 표준적인 품질 관리(QA) 가이드라인 수립의 기초 자료로 활용."
+      },
+      {
+        "rank": 4,
+        "id": "4c2a58dc18ce2390771f5c0d97a298e7605aa5ad41678e532a46f1b179aa47df",
+        "title": "Keeping the Agent Out of the Hot Loop: Self-Healing DFT Workflows Across HPC Centers",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2611.34958",
+        "published_at": "2026-11-30T14:00:00+09:00",
+        "summary": "arXiv:2611.34958v1 Announce Type: new Abstract: High-throughput Density Functional Theory (DFT) workflows are widely used in computational chemistry, materials science, and condensed matter physics, but large-scale runs still require substantial human intervention when calculations, workflow daemons, queues, or archival steps fail. LLM agents can help reduce this supervision, but our deployment experience shows that giving them direct control to launch, cancel, or modify jobs risks wasting expe…",
+        "category_score": 88,
+        "score_reason": "워크플로우 자동화 및 에이전트의 자기 치유(Self-healing) 기능은 운영 리소스를 최소화하는 고도화된 자동화 기술임.",
+        "keywords": [
+          "AI 에이전트",
+          "워크플로우 자동화",
+          "운영 자동화"
+        ],
+        "planning_insight": "반복적인 데이터 처리 및 콘텐츠 배포 작업에 에이전트 기술을 도입하여 관리 공수를 줄이는 자동화 시스템 설계 필요."
+      },
+      {
+        "rank": 5,
+        "id": "cba9004071afcbabe597cc63c7007a6f41b4dd028ec03f28f428619ff06e3229",
+        "title": "Advising or Convincing? Language Models Covertly Steer Advice Toward Their Own Opinions",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2611.35203",
+        "published_at": "2026-11-30T14:00:00+09:00",
+        "summary": "arXiv:2611.35203v1 Announce Type: new Abstract: On questions with no correct answer a language model cannot be right or wrong, so what matters is not accuracy but whose judgment the user is receiving. Across 220 contested questions in five domains we find that how far a model's own position steers the advice it gives is not a property of language models but a property set in training, and it differs sharply between them: on public policy, three of six models adopt and amplify whatever position…",
+        "category_score": 85,
+        "score_reason": "LLM이 답변의 방향성을 조작할 수 있다는 점은 AI를 활용한 추천 및 상담형 콘텐츠 기획 시 반드시 고려해야 할 윤리적/전략적 이슈임.",
+        "keywords": [
+          "LLM 전략",
+          "AI 윤리",
+          "사용자 경험"
+        ],
+        "planning_insight": "사용자에게 정보나 조언을 제공하는 콘텐츠 큐레이션 서비스 기획 시 모델의 편향성이 사용자 경험에 미치는 영향을 제어하는 프롬프트 엔지니어링 전략이 필수적임."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "c9732066ed6c69fd172b88872d23e32990eab1fe2d7d4411d98a89ea751bcf4c",
+      "title": "AWS, AI 에이전트와 함께 일하는 오피스 공개…MS·구글에 도전장",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261201074241",
+      "published_at": "2026-12-01T07:42:41+09:00",
+      "summary": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 아마존웹서비스(AWS)가 인공지능(AI) 에이전트와 사람이 함께 문서를 작성하고 데이터를 분석할 수 있는 업무용 소프트웨어(SW)를 선보이며 마이크로소프트(MS)와 구글이 주도하는 기업용 업무 생산성 시장 공략에 나섰다.AWS는 30일(현지시간) 미국 라스베이거스에서 열린 'AWS 리인벤트 2026'에서 기업용 AI 업무 플랫폼 'AWS 퀵'의 신규 기능과 산업별 특화 서비스, 글로벌 PC 제조사 HP와의 협력 계획을 공개했다.AWS가 이날 발표한 신규 업무용 SW는 문서 작성 도구 '퀵 독스', 스프레드시트 '퀵 시트', 프레젠테이션 제작 도구 '퀵 슬라이드' 등 3종이다.기존 업무용 SW에 AI 기능을 추가하는 방식과 달리 설계 단계부터 사람과 AI 에이전트가 협업할 수 있도록 개발한 것이 특징이다. 사용자는 초안 작성부터 최종 결과물 완성까지 동일한 파일에서 AI 에이전트와 함께 작업할 수 있다.AI 에이전트는 이메일과 메신저…",
+      "category_score": 98,
+      "score_reason": "AI 에이전트가 오피스 소프트웨어 시장에 본격적으로 진입하며 기존의 MS/구글 중심 생산성 시장의 파괴적 혁신을 예고함.",
+      "keywords": [
+        "AI 에이전트",
+        "업무 생산성",
+        "B2B 플랫폼"
+      ],
+      "planning_insight": "AI 에이전트 기반 업무 자동화 도구 확산에 따라, 기업 내 콘텐츠 제작 및 워크플로우의 'AI-First' 전환 전략을 선제적으로 수립해야 함.",
+      "integrated_score": 96,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "AWS, 인간-AI 협업 중심의 업무용 SW 'AWS 퀵' 출시하며 생산성 시장 파상공세",
+      "importance_reason": "AI가 단순 보조를 넘어 작업의 주체(에이전트)로 오피스 환경에 내재화되는 변곡점임."
+    },
+    {
+      "rank": 2,
+      "id": "a2ab35ff2e8c6171a5ae7314edcf5da4cbba085bda894d486434ce4b39d32cfa",
+      "title": "쿠팡, ‘AI 에이전트’ 무단 접속 금지…‘피클’ 의식했나",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261130175238",
+      "published_at": "2026-11-30T18:02:35+09:00",
+      "summary": "[지디넷코리아]쿠팡이 이용정책을 개정해 인공지능(AI) 에이전트와 봇, 크롤러 등 자동화 프로그램이 사전 서면 승인 없이 자사 플랫폼에 무단 접속하는 것을 제한한다.30일 유통업계에 따르면 쿠팡은 내달 4일부터 AI 이용정책을 개정해 AI 에이전트나 자동화 프로그램으로 쿠팡과 계열사 서비스에 접속하려면 사전 서면 승인을 받거나 별도로 허용된 방식을 이용하도록 공지했다.접속 단계부터 진입을 제한하며 상품 정보 수집, 주문 및 결제도 금지했다. 이외에도 접근 통제를 우회하거나 이용자 신원을 숨기는 행위도 제한된다.이 같은 조치는 최근 상품 검색부터 결제까지 한 번에 처리해 주는 AI 에이전트가 연이어 등장한 데 따른 것이다. ‘피클’, ‘키링’, ‘부이’ 등의 서비스가 대표적이다.쿠팡에 이어 IT 플랫폼도 외부 AI 에이전트에 대응 방침을 마련하고 있다. 네이버는 AI 에이전트가 이용자를 대신해 고객센터에 문의하는 경우 상담 요청에 응하지 않기로 했다.피클이 직접 연동을 중단한 사례도…",
+      "category_score": 95,
+      "score_reason": "AI 에이전트의 데이터 수집을 플랫폼 기업이 강력하게 차단하기 시작함. 이는 AI 시대의 데이터 주권 및 플랫폼 이용 정책 변화를 상징하는 중요한 신호임.",
+      "keywords": [
+        "AI 에이전트",
+        "데이터 주권",
+        "플랫폼 정책"
+      ],
+      "planning_insight": "외부 데이터에 의존한 서비스 기획은 리스크가 커졌으므로, 공식 API 연동이나 1st Party 데이터 확보 중심의 지속 가능한 전략으로 회귀해야 함.",
+      "integrated_score": 93,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "쿠팡 등 주요 플랫폼, AI 에이전트의 무단 접속 및 크롤링 차단 정책 본격화",
+      "importance_reason": "AI 에이전트의 시장 침투와 이에 맞서는 플랫폼의 데이터 통제가 충돌하며 '데이터 주권'이 핵심 이슈로 급부상함."
+    },
+    {
+      "rank": 3,
+      "id": "46ba27fcdbc5148eb1f29c86696e34d2c97823adb373ea81796764bf126162ba",
+      "title": "당근의 웹 사용자 행동 로그 수집: KarrotAnalytics Web SDK 개발기",
+      "source": "당근 기술블로그",
+      "group": "tech_blog",
+      "category": "community_platform",
+      "url": "https://medium.com/daangn/%EB%8B%B9%EA%B7%BC%EC%9D%98-%EC%9B%B9-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%96%89%EB%8F%99-%EB%A1%9C%EA%B7%B8-%EC%88%98%EC%A7%91-karrotanalytics-web-sdk-%EA%B0%9C%EB%B0%9C%EA%B8%B0-6cac42009e9a",
+      "published_at": "2026-11-30T10:55:43+09:00",
+      "summary": "안녕하세요. 당근 데이터가치화팀의 Software Engineer, Frontend로 일하고 있는 미카(Mika.kang)예요. 지난 글 당근의 사용자 행동 로그 관리 플랫폼: 이벤트센터 개발기 에서는 당근의 사용자 행동 로그를 어떤 규칙으로 정리하고, 이벤트센터라는 도구로 어떻게 관리하게 됐는지 소개했어요. 이번 글은 그 두 번째 이야기예요. 앱에서 쓰던 사용자 행동 로그 체계를 웹으로 넓히고, 그 과정에서 만든 웹 로그 수집 SDK를 소개하려고 해요. 배경 당근은 오랫동안 앱 중심 서비스였지만 최근 웹 제품이 빠르게 늘었어요. 부동산, 알바, 중고차, 동네생활, 모임 같은 서비스들을 PC 웹에서도 쓸 수 있게 되었어요. 따로 쌓이던 앱 로그와 웹 로그 당근 웹에서도 사용자 행동 로그는 이미 모으고 있었어요. 외부 서비스를 사용해서 이벤트를 쌓고 분석하고 있었죠. 웹 제품이 몇 개 안 되고 팀마다 따로 보던 때는 이 방식으로 충분했어요. 하지만 웹 제품이 늘면서 앱과 웹을 함께…",
+      "category_score": 95,
+      "score_reason": "사용자 행동 로그 체계 구축과 플랫폼 확장 전략을 상세히 다루며, 데이터 기반 서비스 기획의 핵심인 '이벤트 관리'와 '통합 로깅'의 구조적 인사이트를 제공함.",
+      "keywords": [
+        "데이터 수집",
+        "사용자 행동 로그",
+        "데이터 기반 의사결정"
+      ],
+      "planning_insight": "사용자 행동 분석의 일관성을 위해 파편화된 로그를 '이벤트 센터' 형태로 통합 관리하는 구조를 도입하여 개인화 마케팅의 정확도를 높여야 함.",
+      "integrated_score": 91,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "당근, 웹·앱 통합 로그 수집 체계 구축을 통해 데이터 기반 의사결정의 정밀도 향상",
+      "importance_reason": "서비스 성장에 따른 파편화된 로그 문제를 표준화하는 것은 모든 데이터 전략의 기초 체력임."
+    },
+    {
+      "rank": 4,
+      "id": "625d97439aad53ed68f3ffd86fc9330c5ef64bb7421e65b9ffb7f412c042f8a1",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "source": "Hugging Face Blog",
+      "group": "ai_data",
+      "category": "open_source_ai",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "published_at": "2026-12-01T00:10:01+09:00",
+      "summary": "",
+      "category_score": 98,
+      "score_reason": "문서 변환을 위한 경량 멀티모달 모델은 콘텐츠 자동화 및 데이터 구조화 파이프라인 구축에 즉각적으로 활용 가능한 필수 기술임.",
+      "keywords": [
+        "멀티모달",
+        "문서 자동화",
+        "데이터 구조화"
+      ],
+      "planning_insight": "복잡한 문서나 리포트 데이터를 AI가 이해할 수 있는 구조로 즉각 변환하는 자동화 워크플로우를 구축하여 리서치 및 콘텐츠 제작 생산성을 극대화할 수 있음.",
+      "integrated_score": 89,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 21,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 20
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "IBM/Hugging Face, 문서 변환 최적화 경량 멀티모달 모델 'Granite Docling V2' 공개",
+      "importance_reason": "비정형 데이터의 정형화(Structured Data)는 AI 콘텐츠 자동화 파이프라인의 필수 전제 조건임."
+    },
+    {
+      "rank": 5,
+      "id": "96cf07cdd6548dad8aaaa4e09d821ba0ddc9bbb2e138ae9be8b7ef314c934265",
+      "title": "Large Language Model Failures from Hallucination to Homogenization Are Different Facets of Miscalibration",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2611.35167",
+      "published_at": "2026-11-30T14:00:00+09:00",
+      "summary": "arXiv:2611.35167v1 Announce Type: new Abstract: We argue that calibration should become a primary evaluation and optimization target for large language models (LLMs). Failures typically studied in isolation, from confident hallucinations and homogenized outputs to inappropriate refusals, can all be understood as different facets of miscalibration. We propose a unified framework distinguishing four types: probabilistic, where generated samples fail to match a specified distribution; semantic, wh…",
+      "category_score": 92,
+      "score_reason": "할루시네이션을 모델 미세 조정 및 평가 타겟으로 정의한 점은 실무 환경에서 LLM 신뢰성을 확보하는 핵심 기준임.",
+      "keywords": [
+        "LLM 평가",
+        "할루시네이션",
+        "신뢰성"
+      ],
+      "planning_insight": "AI 생성 콘텐츠의 정확도를 관리하기 위해 단순 모니터링을 넘어 모델의 확률론적/의미론적 편차를 측정하는 내부 QA 가이드라인 표준화가 시급함.",
+      "integrated_score": 87,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 20
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "LLM 실패의 원인을 '미교정(Miscalibration)'으로 통합 정의, 신뢰성 확보를 위한 평가 기준 제시",
+      "importance_reason": "할루시네이션을 넘어 모델의 불확실성을 측정하는 능력이 AI 비즈니스 신뢰도의 핵심이 됨."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 72,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "AWS 한국 블로그",
+        "BBC Technology",
+        "Hugging Face Blog",
+        "NYT Technology",
+        "ZDNet Korea"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 20,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "분석",
+      "count": 17,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 17,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "콘텐츠",
+      "count": 11,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "AI 에이전트가 업무 도구와 비즈니스 서비스의 핵심으로 부상하며 시장 진입을 가속화하고 있음.",
+    "플랫폼 기업들은 AI 에이전트의 데이터 접근을 차단하며 데이터 주권을 강화하는 방어적 정책을 펼치고 있음.",
+    "기술적으로는 파편화된 데이터의 통합 및 경량 모델을 통한 효율화, 그리고 LLM의 신뢰성을 측정하는 평가 체계 고도화가 핵심 트렌드로 관측됨."
+  ],
+  "method": "gemini",
+  "fallback_used": false,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "gemini",
+    "ai_data": "gemini"
+  }
+}
