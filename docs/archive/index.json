@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-02T15:03:37.794059+09:00",
+  "updated_at": "2026-12-03T02:44:59.970142+09:00",
   "archives": [
+    {
+      "id": "2026-12-03_02-44",
+      "date": "2026-12-03",
+      "time": "02:44",
+      "label": "2026-12-03 02:44",
+      "generated_at": "2026-12-03T02:44:58.646287+09:00",
+      "source_total": 200,
+      "method": "fallback",
+      "fallback_used": true,
+      "top_keywords": [
+        "AI",
+        "model",
+        "UI",
+        "플랫폼",
+        "데이터"
+      ],
+      "integrated_titles": [
+        "상품 발굴부터 라이브커머스 판매까지…롯데홈쇼핑, 대학생 유통 인재 육성",
+        "Keeping the Agent Out of the Hot Loop: Self-Healing DFT Workflows Across HPC Centers",
+        "쿠팡, ‘AI 에이전트’ 무단 접속 금지…‘피클’ 의식했나",
+        "AI가 모바일망 트래픽 구조 바꾼다...업링크 비중 70%",
+        "티쓰리큐 EDPP, ‘2026 대한민국 SW기술대상’ 대상 수상"
+      ],
+      "path_json": "archive/2026-12-03/02-44.json",
+      "path_md": "archive/2026-12-03/02-44.md"
+    },
     {
       "id": "2026-12-02_15-02",
       "date": "2026-12-02",
