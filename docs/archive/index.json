@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-03T02:44:59.970142+09:00",
+  "updated_at": "2026-12-03T11:55:26.626092+09:00",
   "archives": [
+    {
+      "id": "2026-12-03_12-35",
+      "date": "2026-12-03",
+      "time": "12:35",
+      "label": "2026-12-03 12:35",
+      "generated_at": "2026-12-03T11:54:56.027906+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "model",
+        "UI",
+        "플랫폼",
+        "데이터"
+      ],
+      "integrated_titles": [
+        "쿠팡, ‘AI 에이전트’ 무단 접속 금지…‘피클’ 의식했나",
+        "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+        "AWS, AI 에이전트와 함께 일하는 오피스 공개…MS·구글에 도전장",
+        "Collecting Web Behavior Logs at Karrot: Building the KarrotAnalytics Web SDK",
+        "AI가 모바일망 트래픽 구조 바꾼다...업링크 비중 70%"
+      ],
+      "path_json": "archive/2026-12-03/12-35.json",
+      "path_md": "archive/2026-12-03/12-35.md"
+    },
     {
       "id": "2026-12-03_02-44",
       "date": "2026-12-03",
