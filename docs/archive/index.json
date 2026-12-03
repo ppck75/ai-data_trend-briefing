@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-03T11:55:26.626092+09:00",
+  "updated_at": "2026-12-03T19:34:35.916849+09:00",
   "archives": [
+    {
+      "id": "2026-12-03_19-33",
+      "date": "2026-12-03",
+      "time": "19:33",
+      "label": "2026-12-03 19:33",
+      "generated_at": "2026-12-03T19:33:18.324474+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": true,
+      "top_keywords": [
+        "AI",
+        "model",
+        "데이터",
+        "플랫폼",
+        "UI"
+      ],
+      "integrated_titles": [
+        "AWS, 더 야심 찬 에이전트를 위한 기반 구축",
+        "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+        "쿠팡, ‘AI 에이전트’ 무단 접속 금지…‘피클’ 의식했나",
+        "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
+        "AI가 모바일망 트래픽 구조 바꾼다...업링크 비중 70%"
+      ],
+      "path_json": "archive/2026-12-03/19-33.json",
+      "path_md": "archive/2026-12-03/19-33.md"
+    },
     {
       "id": "2026-12-03_12-35",
       "date": "2026-12-03",
