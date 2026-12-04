@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-04T13:41:56.635242+09:00",
+  "updated_at": "2026-12-04T20:11:43.462044+09:00",
   "archives": [
+    {
+      "id": "2026-12-04_20-11",
+      "date": "2026-12-04",
+      "time": "20:11",
+      "label": "2026-12-04 20:11",
+      "generated_at": "2026-12-04T20:11:23.405973+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "model",
+        "플랫폼",
+        "콘텐츠",
+        "데이터"
+      ],
+      "integrated_titles": [
+        "AWS, 더 야심 찬 에이전트를 위한 기반 구축",
+        "[기고] 정상 작동하는 AI 에이전트가 더 위험할 수 있다",
+        "청소·설거지 모션 데이터, AI시대 새 먹거리",
+        "그냥 넘기던 약관, 제대로 이해하게 만들 수 있을까?",
+        "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
+      ],
+      "path_json": "archive/2026-12-04/20-11.json",
+      "path_md": "archive/2026-12-04/20-11.md"
+    },
     {
       "id": "2026-12-04_12-35",
       "date": "2026-12-04",

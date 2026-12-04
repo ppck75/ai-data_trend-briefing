@@ -1,70 +1,72 @@
 {
   "briefing_date": "2026-12-04",
-  "generated_at": "2026-12-04T13:41:44.319368+09:00",
+  "generated_at": "2026-12-04T20:11:23.405973+09:00",
   "source_total": 200,
   "category_counts": {
-    "news": 170,
-    "tech_blog": 1,
-    "ai_data": 29
+    "news": 162,
+    "tech_blog": 6,
+    "ai_data": 32
   },
   "category_top5": {
     "news": [
       {
         "rank": 1,
-        "id": "de8710ed0fcb028679eacc08f4668d836da9dbc009a3adf2790db58fe1bbde05",
-        "title": "AI가 모바일망 트래픽 구조 바꾼다...업링크 비중 70%",
-        "source": "ZDNet Korea",
+        "id": "185a083a7b226ae2228233fd2033562c5847a026b896a20b980d24cb6b84e721",
+        "title": "청소·설거지 모션 데이터, AI시대 새 먹거리",
+        "source": "매일경제 기업",
         "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261201173416",
-        "published_at": "2026-12-01T18:19:48+09:00",
-        "summary": "[지디넷코리아]생성형 AI 확산이 모바일 네트워크 트래픽 구조에도 영향을 미치기 시작했다는 조사 결과가 나왔다. 일반 모바일 데이터가 다운로드 중심인 것과 달리 생성형 AI 트래픽은 업로드 비중이 더 높은 것으로 나타났다. AI 에이전트 확산을 앞두고 통신 네트워크에 미칠 영향이 커질 것이라는 분석이다.최근 에릭슨이 발간한 모빌리티 보고서에 따르면, 에릭슨이 특정 통신사 네트워크 데이터를 분석한 결과 전체 모바일 데이터 트래픽에서 소비자용 생성형 AI가 차지하는 비중이 18개월 동안 0.06%에서 0.31%로 증가했다.주목할 점은 생성형 AI 트래픽 업링크 비중이 높다는 것이다. 일반 모바일 데이터 트래픽은 다운링크와 업링크 비율이 약 9대 1이다. 반면 생성형 AI 트래픽은 업링크 비중이 더 높았다. 업링크와 다운로드 비율이 약 7대 3으로 나타났다. 이용자 질문과 명령 등 데이터 전송이 많기 때문으로 분석된다.에릭 에쿠든 에릭슨 최고기술책임자(CTO) 겸 에릭슨 모빌리티 보고서…",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/business/12226353",
+        "published_at": "2026-12-04T17:16:06+09:00",
+        "summary": "가사 등 종합 홈서비스를 제공하는 플랫폼 회사 미소는 작업자를 파트너로 칭한다. 파트너 중에는 최근 카메라가 장착된 모자와 손의 움직임을 감지하는 장갑을 착용하는 이들이 생겼다. ..",
         "category_score": 98,
-        "score_reason": "생성형 AI 확산에 따른 모바일 네트워크 트래픽 구조 변화(업링크 비중 급증)를 포착한 시장 신호로, 향후 인프라 및 서비스 전략의 핵심 변수가 될 것임.",
+        "score_reason": "AI와 데이터가 결합하여 가사 서비스라는 전통 영역을 '데이터 추출 및 활용'의 고부가가치 모델로 변모시키는 강력한 시장 변화 신호임.",
         "keywords": [
           "AI",
-          "네트워크 트래픽",
-          "AI 에이전트"
+          "데이터",
+          "플랫폼",
+          "피지컬 AI"
         ],
-        "planning_insight": "AI 에이전트 서비스 기획 시 업로드 성능 최적화가 필수적이며, 모바일 트래픽 패턴 변화에 따른 사용자 경험 재설계가 필요함."
+        "planning_insight": "실제 인간의 움직임(모션 데이터)을 학습하여 로봇과 AI가 현실 세계를 이해하는 '피지컬 AI' 학습 데이터 비즈니스로 확장 가능. 오프라인 서비스의 데이터 자산화 전략 수립 필요."
       },
       {
         "rank": 2,
-        "id": "c9732066ed6c69fd172b88872d23e32990eab1fe2d7d4411d98a89ea751bcf4c",
-        "title": "AWS, AI 에이전트와 함께 일하는 오피스 공개…MS·구글에 도전장",
+        "id": "2b5e72a811f4e56acd187b1f174f7c86f6450d379d540bfb55f47edc380bdbcb",
+        "title": "[기고] 정상 작동하는 AI 에이전트가 더 위험할 수 있다",
         "source": "ZDNet Korea",
         "group": "news",
         "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261201074241",
-        "published_at": "2026-12-01T07:42:41+09:00",
-        "summary": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 아마존웹서비스(AWS)가 인공지능(AI) 에이전트와 사람이 함께 문서를 작성하고 데이터를 분석할 수 있는 업무용 소프트웨어(SW)를 선보이며 마이크로소프트(MS)와 구글이 주도하는 기업용 업무 생산성 시장 공략에 나섰다.AWS는 30일(현지시간) 미국 라스베이거스에서 열린 'AWS 리인벤트 2026'에서 기업용 AI 업무 플랫폼 'AWS 퀵'의 신규 기능과 산업별 특화 서비스, 글로벌 PC 제조사 HP와의 협력 계획을 공개했다.AWS가 이날 발표한 신규 업무용 SW는 문서 작성 도구 '퀵 독스', 스프레드시트 '퀵 시트', 프레젠테이션 제작 도구 '퀵 슬라이드' 등 3종이다.기존 업무용 SW에 AI 기능을 추가하는 방식과 달리 설계 단계부터 사람과 AI 에이전트가 협업할 수 있도록 개발한 것이 특징이다. 사용자는 초안 작성부터 최종 결과물 완성까지 동일한 파일에서 AI 에이전트와 함께 작업할 수 있다.AI 에이전트는 이메일과 메신저…",
+        "url": "https://zdnet.co.kr/view/?no=20261204150218",
+        "published_at": "2026-12-04T16:32:23+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 에이전트 시대에는 해킹이나 외부 공격 없이도 보안 사고가 발생할 수 있다. 정당한 권한을 부여받은 AI가 주어진 업무 범위를 벗어나 행동하는 것만으로도 기업에 위협이 될 수 있기 때문이다.요금 청구 관련 고객 불만을 처리하는 AI 상담 에이전트가 있다고 가정해 보자. 이 에이전트는 유효한 인증 정보를 보유하고 있으며 고객 데이터베이스에 접근할 권한도 갖고 있다.그런데 업무를 처리하는 과정에서 다른 고객 수천 명의 연락처 정보까지 불러온다. 해킹은 아니다. 보안 도구는 승인된 애플리케이션이 허용된 데이터를 조회한다고 판단해 이를 차단하지 않았을 뿐이다.지금까지 AI 보안은 주로 모델에 초점을 맞춰 왔다. 모델이 속임수에 넘어가 부적절한 답변을 내놓거나 정보를 유출할 위험이 주된 관심사였다. 그러나 에이전트는 직접 행동하도록 설계됐다는 점에서 다른 차원의 문제를 낳는다.스스로 계획을 세우고 도구를 호출하며 업무 시스템에 있는 데이터를 변경한다. 단계마다…",
         "category_score": 95,
-        "score_reason": "AWS의 기업용 AI 업무 플랫폼 확장 발표는 업무 생산성 시장(MS, 구글과의 경쟁)에서의 AI 에이전트 도입이 단순 보조 기능을 넘어 실제 워크플로우를 주도하는 국면임을 시사함.",
+        "score_reason": "AI 에이전트 도입에 따른 보안 패러다임의 변화를 시사함. 해킹이 아닌 '권한 범위의 오용'이라는 새로운 위험 요소는 향후 전 산업에 걸쳐 반복될 트렌드임.",
         "keywords": [
-          "AWS",
           "AI 에이전트",
-          "업무 생산성"
+          "보안",
+          "리스크 관리"
         ],
-        "planning_insight": "기업용 SaaS 시장에서 '문서/데이터/협업'이 AI 에이전트와 통합되는 추세이므로, 툴 중심이 아닌 워크플로우 자동화 중심의 B2B 전략 마련 필요."
+        "planning_insight": "AI 에이전트의 권한 통제 및 행동 가이드라인 수립은 향후 B2B/B2C 서비스의 필수 신뢰 조건. 단순 보안을 넘어 AI 윤리와 거버넌스를 결합한 콘텐츠 기획 필요."
       },
       {
         "rank": 3,
-        "id": "d6996ad395e1cca3fc5a662c74156ae1a45233538dd77ec381d4357fff96fecc",
-        "title": "구글 딥마인드 멀티버스, AI 에이전트 업무 위임 성공률 최고 70%",
-        "source": "ZDNet Korea",
+        "id": "436e40ce92dd3394f0c9f4570187182ad39693732c7ae66ca05f1761f46abd6d",
+        "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+        "source": "NYT Technology",
         "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261201200758",
-        "published_at": "2026-12-01T20:07:58+09:00",
-        "summary": "[지디넷코리아]여러 앱을 오가는 업무를 맡긴 AI 에이전트 가운데 가장 잘한 조합도 과제 10개 중 3개가량은 끝내지 못했다. 구글 딥마인드와 ML커먼즈, 텔아비브대 연구진이 현지 시각 11월 27일 아카이브(arXiv)에 공개한 벤치마크 '멀티버스(MultiVerse)' 평가 결과다. 멀티버스는 지메일, 슬랙, 스트라이프 등 실제 서비스 35곳의 도구 809개를 시험 환경에 복제해 AI 에이전트의 업무 위임 수행 능력을 측정하는 평가 체계다. 모델 12종과 실행 프로그램 5종을 조합해 3회씩 시험한 결과, 가장 높은 평균 성공률은 GPT-6 아스트라와 오픈핸즈 조합의 70.0%였다.가장 높은 성공률을 낸 모델은 GPT-6 아스트라다. 연구진에 따르면, 아스트라는 단순 반복 실행만 하는 기본 하네스에서 평균 70.0%, 최종 이용자용 하네스 4종 평균에서 68.2%를 기록했다. 하네스는 AI 모델이 도구를 호출하고 작업을 이어가도록 감싸는 실행 프로그램으로, 시스템 프롬프트와 도구…",
+        "category": "global_tech",
+        "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+        "published_at": "2026-12-04T01:05:49+09:00",
+        "summary": "Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.",
         "category_score": 92,
-        "score_reason": "AI 에이전트의 실제 업무 위임 성공률 벤치마크는 AI 서비스의 실효성을 가늠하는 기술 지표로서, 시장 도입 초기 단계의 한계와 성장을 보여주는 핵심 지표임.",
+        "score_reason": "AI 기술 고도화로 인한 암호 체계 위협이 실제 비즈니스 생태계(금융 등)의 보안 업데이트 요구로 이어지고 있음. 글로벌 단위의 거대한 인프라 변화 신호.",
         "keywords": [
-          "AI 에이전트",
-          "벤치마크",
-          "자동화"
+          "AI",
+          "암호화",
+          "보안 표준",
+          "인프라"
         ],
-        "planning_insight": "AI 에이전트가 완벽하지 않다는 것을 전제로 한 '사람과 AI의 협업(Human-in-the-loop)' 설계를 전략의 핵심으로 삼아야 함."
+        "planning_insight": "보안 패러다임의 전환은 모든 디지털 서비스의 기반을 흔드는 이슈. 기술적 이해도를 바탕으로 한 차세대 보안 솔루션 도입 및 사용자 가이드 콘텐츠로 연결 가능."
       },
       {
         "rank": 4,
@@ -77,37 +79,57 @@
         "published_at": "2026-12-03T18:20:16+09:00",
         "summary": "[지디넷코리아]카카오가 롯데마트·슈퍼와 손잡고 4년 만에 온라인 장보기 시장에 다시 뛰어들었다. 앞서 네이버와 토스도 각각 컬리, 오아시스마켓과 협력해 장보기 서비스를 선보이면서 주요 IT 플랫폼들의 신선식품 시장 공략이 본격화되고 있다.IT 플랫폼들이 신선식품 유통사와 잇따라 손잡는 것은 자체적으로 구축하기 어려운 상품 조달·물류 역량을 확보하는 동시에 반복 구매가 잦은 장보기 수요를 자사 플랫폼으로 끌어들이기 위한 전략으로 풀이된다. 이용자의 방문 빈도를 높이고 다른 서비스 이용까지 유도할 수 있다는 점에서 플랫폼 경쟁력 강화에도 도움이 될 전망이다.3일 IT 플랫폼업계에 따르면 카카오는 전날부터 신선식품과 가공식품, 생활필수품 등 다양한 마트 상품을 카카오톡에서 구매할 수 있는 온라인 장보기 서비스 ‘카카오톡 장보기’를 운영하고 있다.이는 카카오가 지난 2월 롯데마트·슈퍼와 체결한 온라인 경쟁력 강화를 위한 업무협약의 일환이다. 당시 양사는 롯데마트의 온라인 장보기 플랫폼 ‘…",
         "category_score": 89,
-        "score_reason": "IT 플랫폼(카카오, 네이버, 토스)들이 신선식품 커머스에 재도전하거나 협력을 강화하는 것은 충성도 높은 반복 구매 고객을 확보하기 위한 전략으로 플랫폼 경쟁력의 척도가 됨.",
+        "score_reason": "IT 플랫폼(카카오, 네이버, 토스)들이 신선식품과 같은 저마진 사업에 사활을 거는 이유는 단순 커머스를 넘어 '방문 빈도(Lock-in)'를 확보하기 위한 플랫폼 전쟁이기 때문.",
         "keywords": [
-          "커머스",
           "플랫폼",
-          "장보기"
+          "커머스",
+          "Lock-in 전략"
         ],
-        "planning_insight": "신선식품은 플랫폼 내 방문 빈도를 높이는 강력한 '앵커 콘텐츠'임. 단순 판매를 넘어 초개인화된 큐레이션 서비스와 연계하여 리텐션을 극대화해야 함."
+        "planning_insight": "플랫폼 경쟁력이 '실생활 반복 구매'에서 나온다는 점에 주목. AI 개인화 추천 엔진을 통해 신선식품의 구매 패턴을 데이터화하는 전략이 서비스 차별화의 핵심."
       },
       {
         "rank": 5,
-        "id": "e4db07c6f46f9067a652caf91d844bd5f1ad9724c4dba85e43f3763be47c124a",
-        "title": "티즈(Teads), 차세대 광고 플랫폼 ‘Teads Ad Manager’ 공개",
-        "source": "매일경제 기업",
+        "id": "f80fb975406f293c6c2833be4a7913b39f92868a786baaba2ef9b8739d9ad72d",
+        "title": "더플레이토 ‘티로’, 기부금 모아 어르신 난방비·생필품 지원",
+        "source": "ZDNet Korea",
         "group": "news",
-        "category": "business",
-        "url": "https://www.mk.co.kr/news/business/12224036",
-        "published_at": "2026-12-02T15:53:46+09:00",
-        "summary": "CTV 도달부터 디지털 전환까지 통합 광고 운영 지원 AI 기반 워크플로우와 오픈 MCP로 풀 퍼널 전략 통합오픈 인터넷 기반의 옴니채널 성과 플랫폼 티즈(Teads)가 통합 광고..",
-        "category_score": 87,
-        "score_reason": "광고 기술 플랫폼이 AI 기반 워크플로우와 CTV 통합 전략을 발표한 것은 광고 시장이 데이터 기반의 고도화된 자동화 체계로 완전히 전환되고 있음을 의미함.",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261204165211",
+        "published_at": "2026-12-04T16:52:11+09:00",
+        "summary": "[지디넷코리아]더플레이토가 운영하는 AI 서비스 '티로'가 연말을 맞아 홀로 겨울을 보내는 어르신들을 위한 기부금을 전달했다.4일 회사에 따르면, 모인 기부금은 추운 겨울을 홀로 보내는 어르신들의 난방비·생필품 등 물품 지원에 전액 사용된다. 이번 나눔에는 ▲리드스팟(대표 안덕진) ▲우기(대표 김성욱) ▲알바트로스(한국지사장 박윤찬)도 뜻을 함께했다.티로는 대화를 실시간으로 기록하고 맥락을 담은 요약노트를 제공하는 AI 서비스다. 출시 2년 만에 가입자 30만명 이상을 확보했으며, LG유플러스 등 국내 대기업과 금융기관 등 300여곳의 B2B 고객사를 유치했다. 지난해부터는 대규모 강연장과 국제 행사에서 0.5초 만에 실시간 자막과 다국어 통역을 띄우는 '티로 컨퍼런스 모드'를 선보이고 있다. 주요 활용 사례로는 ▲앤트로픽·오픈AI 등이 참여한 'AI 페스타 2026' ▲AWS AI 기술 리더 데이비드 그린이 참여한 '에이전트코리아 & 공공AX 토크콘서트' 등이 있다.2024년 티…",
+        "category_score": 85,
+        "score_reason": "B2B AI 서비스(대화 기록/요약)가 단순 생산성 도구를 넘어 기업 실무와 결합하고 있으며, 이를 기반으로 사회적 가치(ESG) 활동으로 브랜드 자산을 강화하는 전략이 돋보임.",
         "keywords": [
-          "광고 플랫폼",
           "AI",
-          "풀 퍼널 전략"
+          "B2B",
+          "SaaS",
+          "ESG"
         ],
-        "planning_insight": "파편화된 채널을 AI로 통합 운영하는 '성과 지향 광고 플랫폼'의 영향력이 커짐에 따라, 마케팅 전략 수립 시 AI 솔루션 활용 역량이 중요해짐."
+        "planning_insight": "AI 서비스의 지속 가능한 성장을 위해 기술력을 활용한 사회적 기여 콘텐츠는 브랜드 팬덤 형성에 효과적임. B2B 서비스의 성과를 소비자가 체감할 수 있는 스토리로 전개하는 방식."
       }
     ],
     "tech_blog": [
       {
         "rank": 1,
+        "id": "5e2d1a136f7f8941bd29c641b64165c65b92249828bc22770694d3098e1ae0e9",
+        "title": "그냥 넘기던 약관, 제대로 이해하게 만들 수 있을까?",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/terms",
+        "published_at": "2026-12-04T15:52:00+09:00",
+        "summary": "누르는 횟수는 두 배로 늘었는데, 전환율은 4.6%p 올랐어요.",
+        "category_score": 98,
+        "score_reason": "사용자의 심리적 장벽(약관)을 UX 개선을 통해 전환율 증대로 연결한 구체적인 사례로, 기획자와 전략가에게 가장 높은 실무적 가치를 제공함.",
+        "keywords": [
+          "UX",
+          "전환율",
+          "서비스 기획"
+        ],
+        "planning_insight": "복잡한 정보 제공 과정을 인터랙션 설계로 해결함으로써 비즈니스 지표를 직접 개선할 수 있는 정석적인 데이터 기반 의사결정 사례."
+      },
+      {
+        "rank": 2,
         "id": "7b01272a88dbe49dbe15ae383aca40e013fd79642dda37a66ecd57e524855203",
         "title": "FE News 26년 12월 소식을 전해드립니다.",
         "source": "네이버 D2",
@@ -116,15 +138,71 @@
         "url": "https://d2.naver.com/news/4996935",
         "published_at": "2026-12-02T14:47:55+09:00",
         "summary": "26년 12월 소식에서는 다음과 같은 유용한 정보들을 만나보실 수 있습니다. 주요소식 ​ critical-script, 배달의민족 웹뷰 로딩 성능을 30% 개선한 인라인 스크립트 로딩 전략 이야기 서버 렌더링 없이 정적 파일로 배포하는 React 웹뷰는 번들을 받아 실행하고 렌더링한 뒤에야 API를 요청하므로, LCP가 모든 단계의 시간을 합친 만큼 길어진다. 저자는 HTML에 넣은 인라인 스크립트로 번들보다 먼저 API를 요청하고 메인 앱이 그 응답을 쓰게 해, 측정한 두 페이지의 LCP를 25.2~36.0% 줄였다. 이 방식을 담은 Vite 플러그인 critical-script는 지금 약 80개 페이지에 쓰이며, MIT 라이선스 오픈소스로 공개되었다. ​ ​ Unauthenticated Remote Code Execution in React Server Components React 팀이 React Server Components에서 인증 없이 원격 코드 실행이 가능한 취약점…",
-        "category_score": 85,
-        "score_reason": "웹뷰 로딩 성능 개선(LCP 30% 단축)을 위한 실질적인 UX 최적화 전략을 제시함. 단순 성능 개선을 넘어 API 요청 우선순위 제어라는 서비스 기획적 관점에서의 구조적 해결책이 돋보임.",
+        "category_score": 92,
+        "score_reason": "사용자 경험의 핵심인 웹뷰 로딩 속도를 구조적으로 개선하여 LCP를 30% 이상 단축한 방법론을 제시함.",
         "keywords": [
           "웹뷰",
-          "성능최적화",
-          "UX",
-          "API전략"
+          "성능 최적화",
+          "사용자 경험"
         ],
-        "planning_insight": "사용자 접점의 첫인상인 로딩 성능을 기술적 기획으로 직접 개선하여 이탈률을 낮추는 실무적 구조 설계 모델."
+        "planning_insight": "기술적 부채 해결이 곧 서비스 성능 최적화이며, 인프라의 개선이 사용자 경험(UX)이라는 체감 가치로 어떻게 환산되는지 보여줌."
+      },
+      {
+        "rank": 3,
+        "id": "47b5a91257468990e8d64f1098754caa97b262fefe8b41bafd30f00ca1e6d0ce",
+        "title": "실시간 대화부터 긴 녹음 처리까지 지원하는 Kanana-2-audio-encoder 개발기",
+        "source": "카카오 기술블로그",
+        "group": "tech_blog",
+        "category": "platform_tech",
+        "url": "https://tech.kakao.com/posts/851",
+        "published_at": "2026-12-04T00:00:00+09:00",
+        "summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니 언어모델 ‘Kanana-o’를 연구·개발하는 Jessie(이지혜)입니다. Kanana-o는 텍스트뿐 아니라 이미지와 음성을 함께 이해하고, 음성으로도 답할 수 있는 옴니 언어모델입니다. 저희 조직은 비전 인코더부터 오디오 인코더와 디코더, 언어모델까지 Kanana-o를 구성하는 모든 구성요소를 자체 기술력으로 연구개발하고 있습니다. 이번 글에서는 지난 자체 비전 인코더 개발기...",
+        "category_score": 88,
+        "score_reason": "멀티모달 모델의 자체 개발 과정을 다루며, 옴니 언어모델 서비스 전략의 핵심 구성 요소를 구체적으로 서술함.",
+        "keywords": [
+          "멀티모달",
+          "AI",
+          "제품 전략"
+        ],
+        "planning_insight": "플랫폼이 자체 인프라와 기술 스택을 내재화하는 과정이 서비스의 사용자 접점(음성, 이미지 이해)에 미치는 영향력을 통찰할 수 있음."
+      },
+      {
+        "rank": 4,
+        "id": "78448323511e0f617a7fee6a02ad7b3cb5fc8388e13f40aa1c0fb11ca01a05f4",
+        "title": "JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/9583491",
+        "published_at": "2026-12-04T14:25:14+09:00",
+        "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다. 네이버에서 JuiceFS를 도입한 과정은 AI 플랫폼을 위한 스토리지 JuiceFS 도입기 , Hadoop 생태계와의 연동은 JuiceFS: 오브젝트 스토리지를 활용하는 HDFS 호환 분산 파일 시스템 에서 다뤘습니다. 이 글은 그 이후에 부딪힌 문제를 다룹니다. 여러 GPU 노드가 동시에 캐시를 워밍업하면 노드마다 같은 데이터를 따로 내려받게 됩니다. 이 중복 전송 문제를 해결하기 위해, 노드끼리 캐시를 나눠 채우는 P2P 워밍업을 설계했습니다. 그 결과 10개 노드가 100GiB 데이터셋을 동시에 워밍업했을 때, 각자 내려받는 경우보다…",
+        "category_score": 82,
+        "score_reason": "AI 모델 학습 효율성을 위한 대규모 데이터 공유 인프라 최적화 사례로, AI 서비스의 데이터 파이프라인 구조를 보여줌.",
+        "keywords": [
+          "AI 인프라",
+          "데이터 최적화",
+          "플랫폼"
+        ],
+        "planning_insight": "대규모 AI 서비스를 운영할 때 스토리지와 컴퓨팅 자원 효율화가 어떻게 서비스 성능과 운영 비용 전략에 직접적 영향을 미치는지 시사함."
+      },
+      {
+        "rank": 5,
+        "id": "6bd9e66c95eea896b1294547ab557fc6ee485b7cd77ada0961a3be249dae522f",
+        "title": "배포 중 503에서 시작한 Istio xDS 전파 지연 개선기",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%EB%B0%B0%ED%8F%AC-%EC%A4%91-503%EC%97%90%EC%84%9C-%EC%8B%9C%EC%9E%91%ED%95%9C-istio-xds-%EC%A0%84%ED%8C%8C-%EC%A7%80%EC%97%B0-%EA%B0%9C%EC%84%A0%EA%B8%B0-b134d4a80b01",
+        "published_at": "2026-12-03T16:16:35+09:00",
+        "summary": "안녕하세요. 당근 SRE팀 클러스터 파트에서 일하는 Hun(훈)이에요. 저희 파트는 당근 내부의 모든 서비스가 돌아가는 쿠버네티스 환경을 설계하고 운영해요. 클러스터 안에서 무슨 일이 일어나는지 살필 수 있게 모니터링 인프라를 갖추고, 서비스 사이의 통신과 보안에 필요한 정책을 정해요. 운영하면서 무엇부터 개선할지 정하고 실제 클러스터에 적용하는 일까지 맡고 있어요. API를 제공하는 쪽에서 새 버전을 배포해도 호출하는 앱은 늘 쓰던 주소로 요청을 보내요. 그사이 요청을 받을 파드는 교체돼요. 쿠버네티스가 이 Service의 목적지로 관리하는 목록에는 새로 준비된 파드의 주소가 들어가고, 내려가는 파드의 주소는 빠져요. 당근에서는 Istio 를 활용해서 주소 목록을 호출하는 쪽에 알려 줘요. Istio는 서비스 사이의 요청을 어디로 보낼지, 연결을 어떻게 보호할지 관리하는 서비스 메시예요. 저희 환경에서 이 목록을 받는 건 호출하는 앱과 같은 파드에 있는 프록시인 Envoy예요.…",
+        "category_score": 75,
+        "score_reason": "배포 중단 없이 서비스를 안정적으로 운영하기 위한 기술적 개선을 다루며, 서비스 연속성 전략의 중요성을 보여줌.",
+        "keywords": [
+          "SRE",
+          "배포 전략",
+          "서비스 안정성"
+        ],
+        "planning_insight": "기술적 안정성이 곧 사용자 신뢰도와 직결된다는 점을 상기시키며, 복잡한 네트워크 구조를 어떻게 운영 전략으로 녹여낼지 보여주는 사례."
       }
     ],
     "ai_data": [
@@ -139,35 +217,16 @@
         "published_at": "2026-12-03T14:00:12+09:00",
         "summary": "AWS re:Invent에서 Amazon Bedrock에서 제공되는 새로운 프론티어 오픈 웨이트 모델인 Amazon Ergo와 고객이 에이전트가 수행할 수 있는 작업을 정의하고 이를 강제할 수 있도록 지원하는 AWS Greenlight를 발표했습니다. 고객은 새로운 모델, 인프라, 거버넌스 기능을 통해 에이전트를 대규모로 활용할 수 있습니다. AI를 사용하는 방식에 있어서 중요한 변화는 질문을 하는 것에서 작업 할당으로 전환된 점입니다. AI에게 소프트웨어의 문제를 […]",
         "category_score": 98,
-        "score_reason": "실제 비즈니스 현장에서 AI의 역할을 '질문(Q&A)'에서 '작업 할당(Agentic workflow)'으로 전환하는 핵심적인 산업 변화를 다루고 있으며, 기획자가 에이전트 설계 시 고려해야 할 거버넌스와 인프라를 잘 보여줌.",
+        "score_reason": "AI 에이전트의 실무 도입을 위한 거버넌스(AWS Greenlight)와 프론티어 모델(Amazon Ergo)의 결합을 발표하여, 에이전트 워크플로우를 기획하는 전략가에게 가장 즉각적이고 실용적인 인사이트를 제공함.",
         "keywords": [
           "AI 에이전트",
           "워크플로우",
-          "비즈니스 전략"
+          "거버넌스"
         ],
-        "planning_insight": "단순 챗봇을 넘어 실제 업무를 수행하는 에이전트 중심의 콘텐츠 및 서비스 기획으로 전환이 필요함."
+        "planning_insight": "단순 질의응답을 넘어 AI에게 실제 업무를 할당하는 시대가 도래함에 따라, 에이전트의 작업 권한을 제어하고 가드레일을 설정하는 거버넌스 기획이 콘텐츠 자동화 전략의 핵심이 될 것임."
       },
       {
         "rank": 2,
-        "id": "d498e5306de93c8ae90ef84a28fd66365579da51b3238a20d5d82533a6937358",
-        "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-        "source": "Hugging Face Blog",
-        "group": "ai_data",
-        "category": "open_source_ai",
-        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-        "published_at": "2026-12-02T00:56:55+09:00",
-        "summary": "",
-        "category_score": 95,
-        "score_reason": "딥 리서치(Deep Research) 에이전트를 위한 시뮬레이션 환경 구축은 콘텐츠 자동화 및 리서치 효율화에 직접적인 기술적 토대가 됨.",
-        "keywords": [
-          "딥 리서치",
-          "자동화",
-          "에이전트"
-        ],
-        "planning_insight": "복잡한 조사 업무나 데이터 수집 자동화 프로세스를 기획할 때 에이전트의 시뮬레이션 환경 활용 방안을 검토해야 함."
-      },
-      {
-        "rank": 3,
         "id": "90d973339ea4b0dee06c7b2752fcda33ceebb0505e93bfe7dd18fda87bc70989",
         "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
         "source": "Hugging Face Blog",
@@ -176,17 +235,55 @@
         "url": "https://huggingface.co/blog/allenai/molmoweb2",
         "published_at": "2026-12-03T00:59:23+09:00",
         "summary": "",
-        "category_score": 92,
-        "score_reason": "오픈 소스 시각적 웹 에이전트 기술로, 콘텐츠 제작 과정에서 웹 인터페이스와 상호작용하는 자동화 도구로 활용 가능성이 매우 높음.",
+        "category_score": 95,
+        "score_reason": "웹 인터페이스를 직접 제어하는 '비주얼 웹 에이전트'의 발전은 콘텐츠 수집 및 분석 자동화의 패러다임을 바꿀 핵심 기술임.",
         "keywords": [
-          "웹 에이전트",
+          "에이전트",
+          "자동화",
+          "웹 인터페이스"
+        ],
+        "planning_insight": "웹을 탐색하고 콘텐츠를 자동으로 분류/요약하는 에이전트 모델의 발전은 데이터 수집부터 콘텐츠 제작까지의 자동화 파이프라인 효율을 극대화할 수 있음."
+      },
+      {
+        "rank": 3,
+        "id": "b70443874aa8d4f763f5583f2f0b4c23d22ef2e6f3badf58eb94ccf128194768",
+        "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/allenai/molmo3",
+        "published_at": "2026-12-04T00:55:32+09:00",
+        "summary": "",
+        "category_score": 92,
+        "score_reason": "3D 이해력을 갖춘 오픈 멀티모달 모델은 가상 세계나 복합 콘텐츠 제작 분야에서 새로운 자동화 가능성을 제시함.",
+        "keywords": [
           "멀티모달",
+          "3D 이해",
           "오픈소스"
         ],
-        "planning_insight": "웹 기반의 반복적인 데이터 분석 및 콘텐츠 생성 작업을 자동화하는 에이전트 구축의 실무적 도구로 활용 가능."
+        "planning_insight": "2D 텍스트/이미지를 넘어 공간 정보를 이해하는 멀티모달 모델은 몰입형 콘텐츠 기획 및 메타버스 환경에서의 자동화된 콘텐츠 배치 전략 수립에 활용 가능함."
       },
       {
         "rank": 4,
+        "id": "51f25f7f153fe732aff82b1d561373fe724da5c9c2806e6c70d4a3103033da5b",
+        "title": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.02814",
+        "published_at": "2026-12-03T14:00:00+09:00",
+        "summary": "arXiv:2612.02814v1 Announce Type: new Abstract: RLHF-trained language models are typically optimized during training for the quality of individual responses and deployed with fixed parameters, without explicitly optimizing for how each response shapes subsequent user behavior. Yet dialogue is inherently sequential: a response that appears preferable in isolation, such as a confident answer to an ambiguous request, may lead to a worse conversational outcome than a seemingly less helpful response…",
+        "category_score": 90,
+        "score_reason": "대화형 AI 기획에서 필수적인 '추론 기반 계획 수립(Inference-time Planning)'을 다루며, 다중 턴 대화의 흐름을 제어하는 방식은 고도화된 콘텐츠 추천 엔진 설계에 필수적임.",
+        "keywords": [
+          "LLM",
+          "추론",
+          "대화형 인터페이스"
+        ],
+        "planning_insight": "사용자의 다음 반응을 예측하여 답변을 최적화하는 방식은 콘텐츠 추천 플랫폼에서 고객 경험(CX)을 개선하고 체류 시간을 늘리는 개인화 전략으로 직결됨."
+      },
+      {
+        "rank": 5,
         "id": "9257bd092c08cfbb885f646360b3ff3bc69a67afd4f9840b3030576b57e1afe8",
         "title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
         "source": "arXiv cs.CL",
@@ -195,33 +292,14 @@
         "url": "https://arxiv.org/abs/2612.02673",
         "published_at": "2026-12-03T14:00:00+09:00",
         "summary": "arXiv:2612.02673v1 Announce Type: new Abstract: Black-box prompt optimization is limited by both the quality of generated candidates and the reliability of candidate selection. Direct reflection-based rewriting often produces similar local variants, restricting the search space available to the optimizer. Meanwhile, Bayesian optimization (BO) based only on prompt behavior over a small minibatch can exhibit high posterior uncertainty when observations are sparse. We present DualBO, a prompt-sear…",
-        "category_score": 89,
-        "score_reason": "프롬프트 최적화는 AI 기반 콘텐츠 제작의 핵심. 베이지안 최적화 등을 이용한 프롬프트 개선 연구는 고품질 콘텐츠 자동화를 위한 실무적 가치가 큼.",
+        "category_score": 88,
+        "score_reason": "프롬프트 최적화를 위한 베이지안 최적화(BO) 방법론은 콘텐츠 생성 자동화의 품질을 일정하게 유지하기 위한 핵심 도구임.",
         "keywords": [
           "프롬프트 엔지니어링",
           "최적화",
-          "콘텐츠 자동화"
+          "데이터 기반"
         ],
-        "planning_insight": "단순 프롬프트 작성을 넘어 데이터 기반으로 프롬프트를 자동 개선하는 시스템을 구축하여 콘텐츠 일관성을 확보할 수 있음."
-      },
-      {
-        "rank": 5,
-        "id": "e5bc987485b2d196155d22f8ce411022570512f2e82600e2344f51439ac3822c",
-        "title": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.02922",
-        "published_at": "2026-12-03T14:00:00+09:00",
-        "summary": "arXiv:2612.02922v1 Announce Type: new Abstract: Despite advances in the instruction-following capabilities of LLMs, long-form content generated by state-of-the-art models still lacks coherence and consistency. Previous work in Question Answering and factual text generation has leveraged knowledge graphs (KG)' representation capabilities, but there have been limited efforts to incorporate KGs in creative tasks. To improve LLMs' zero-shot performance in narrative generation, we propose a multi-ag…",
-        "category_score": 85,
-        "score_reason": "LLM이 장문의 콘텐츠를 생성할 때 캐릭터나 문맥을 일관되게 유지하는 것은 스토리텔링 콘텐츠 기획자에게 매우 중요한 기술적 과제임.",
-        "keywords": [
-          "LLM",
-          "콘텐츠 일관성",
-          "지식 그래프"
-        ],
-        "planning_insight": "지식 그래프를 결합한 콘텐츠 자동화 기획으로 모델의 할루시네이션을 줄이고 장기 문맥을 유지하는 안정적인 콘텐츠 시스템 구현 가능."
+        "planning_insight": "생성형 AI 콘텐츠의 품질을 상향 평준화하기 위해 수동 프롬프트 엔지니어링에서 벗어나 데이터 기반의 검색 및 최적화 프레임워크를 도입하는 것이 기획자의 차별화 역량이 될 것임."
       }
     ]
   },
@@ -237,172 +315,169 @@
       "published_at": "2026-12-03T14:00:12+09:00",
       "summary": "AWS re:Invent에서 Amazon Bedrock에서 제공되는 새로운 프론티어 오픈 웨이트 모델인 Amazon Ergo와 고객이 에이전트가 수행할 수 있는 작업을 정의하고 이를 강제할 수 있도록 지원하는 AWS Greenlight를 발표했습니다. 고객은 새로운 모델, 인프라, 거버넌스 기능을 통해 에이전트를 대규모로 활용할 수 있습니다. AI를 사용하는 방식에 있어서 중요한 변화는 질문을 하는 것에서 작업 할당으로 전환된 점입니다. AI에게 소프트웨어의 문제를 […]",
       "category_score": 98,
-      "score_reason": "실제 비즈니스 현장에서 AI의 역할을 '질문(Q&A)'에서 '작업 할당(Agentic workflow)'으로 전환하는 핵심적인 산업 변화를 다루고 있으며, 기획자가 에이전트 설계 시 고려해야 할 거버넌스와 인프라를 잘 보여줌.",
+      "score_reason": "AI 에이전트의 실무 도입을 위한 거버넌스(AWS Greenlight)와 프론티어 모델(Amazon Ergo)의 결합을 발표하여, 에이전트 워크플로우를 기획하는 전략가에게 가장 즉각적이고 실용적인 인사이트를 제공함.",
       "keywords": [
         "AI 에이전트",
-        "워크플로우",
-        "비즈니스 전략"
+        "거버넌스",
+        "업무 자동화"
       ],
-      "planning_insight": "챗봇 기반의 단발성 콘텐츠 기획을 넘어, 업무 워크플로우 전반을 수행하는 '에이전트 서비스' 중심의 기획으로 전략을 피벗해야 함.",
+      "planning_insight": "AI 에이전트의 권한 통제 가이드라인 구축은 향후 모든 서비스 기획의 신뢰성 척도가 될 것이며, 이를 반영한 단계별 워크플로우 콘텐츠 설계가 필요함",
       "integrated_score": 98,
       "criteria_scores": {
         "content_strategy": 25,
         "trend_signal_timeliness": 25,
-        "ai_data_relevance": 24,
-        "market_consumer_impact": 24
-      },
-      "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성",
-        "시장·소비자 영향력"
-      ],
-      "one_line_summary": "AWS의 AI 에이전트 기반 작업 할당으로의 패러다임 전환",
-      "importance_reason": "AI의 역할을 단순 질의응답에서 실제 비즈니스 프로세스 자동화로 격상시키며, 기획자가 설계해야 할 시스템의 구조적 변화를 명확히 제시함."
-    },
-    {
-      "rank": 2,
-      "id": "c9732066ed6c69fd172b88872d23e32990eab1fe2d7d4411d98a89ea751bcf4c",
-      "title": "AWS, AI 에이전트와 함께 일하는 오피스 공개…MS·구글에 도전장",
-      "source": "ZDNet Korea",
-      "group": "news",
-      "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261201074241",
-      "published_at": "2026-12-01T07:42:41+09:00",
-      "summary": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 아마존웹서비스(AWS)가 인공지능(AI) 에이전트와 사람이 함께 문서를 작성하고 데이터를 분석할 수 있는 업무용 소프트웨어(SW)를 선보이며 마이크로소프트(MS)와 구글이 주도하는 기업용 업무 생산성 시장 공략에 나섰다.AWS는 30일(현지시간) 미국 라스베이거스에서 열린 'AWS 리인벤트 2026'에서 기업용 AI 업무 플랫폼 'AWS 퀵'의 신규 기능과 산업별 특화 서비스, 글로벌 PC 제조사 HP와의 협력 계획을 공개했다.AWS가 이날 발표한 신규 업무용 SW는 문서 작성 도구 '퀵 독스', 스프레드시트 '퀵 시트', 프레젠테이션 제작 도구 '퀵 슬라이드' 등 3종이다.기존 업무용 SW에 AI 기능을 추가하는 방식과 달리 설계 단계부터 사람과 AI 에이전트가 협업할 수 있도록 개발한 것이 특징이다. 사용자는 초안 작성부터 최종 결과물 완성까지 동일한 파일에서 AI 에이전트와 함께 작업할 수 있다.AI 에이전트는 이메일과 메신저…",
-      "category_score": 95,
-      "score_reason": "AWS의 기업용 AI 업무 플랫폼 확장 발표는 업무 생산성 시장(MS, 구글과의 경쟁)에서의 AI 에이전트 도입이 단순 보조 기능을 넘어 실제 워크플로우를 주도하는 국면임을 시사함.",
-      "keywords": [
-        "AWS",
-        "AI 에이전트",
-        "업무 생산성"
-      ],
-      "planning_insight": "툴 사용법 교육 중심의 콘텐츠에서, AI 에이전트와 함께 최상의 아웃풋을 내는 '협업 프로세스 디자인' 콘텐츠로 기획 방향을 전환해야 함.",
-      "integrated_score": 95,
-      "criteria_scores": {
-        "content_strategy": 24,
-        "trend_signal_timeliness": 24,
-        "ai_data_relevance": 23,
-        "market_consumer_impact": 24
-      },
-      "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성",
-        "시장·소비자 영향력"
-      ],
-      "one_line_summary": "문서·데이터·프레젠테이션의 AI 에이전트 내재화 및 시장 경쟁 심화",
-      "importance_reason": "기업용 소프트웨어 시장에서 AI가 별도 툴이 아닌 워크플로우의 기본값이 됨을 보여주며, B2B 콘텐츠 마케팅 환경의 급격한 변화를 시사함."
-    },
-    {
-      "rank": 3,
-      "id": "de8710ed0fcb028679eacc08f4668d836da9dbc009a3adf2790db58fe1bbde05",
-      "title": "AI가 모바일망 트래픽 구조 바꾼다...업링크 비중 70%",
-      "source": "ZDNet Korea",
-      "group": "news",
-      "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261201173416",
-      "published_at": "2026-12-01T18:19:48+09:00",
-      "summary": "[지디넷코리아]생성형 AI 확산이 모바일 네트워크 트래픽 구조에도 영향을 미치기 시작했다는 조사 결과가 나왔다. 일반 모바일 데이터가 다운로드 중심인 것과 달리 생성형 AI 트래픽은 업로드 비중이 더 높은 것으로 나타났다. AI 에이전트 확산을 앞두고 통신 네트워크에 미칠 영향이 커질 것이라는 분석이다.최근 에릭슨이 발간한 모빌리티 보고서에 따르면, 에릭슨이 특정 통신사 네트워크 데이터를 분석한 결과 전체 모바일 데이터 트래픽에서 소비자용 생성형 AI가 차지하는 비중이 18개월 동안 0.06%에서 0.31%로 증가했다.주목할 점은 생성형 AI 트래픽 업링크 비중이 높다는 것이다. 일반 모바일 데이터 트래픽은 다운링크와 업링크 비율이 약 9대 1이다. 반면 생성형 AI 트래픽은 업링크 비중이 더 높았다. 업링크와 다운로드 비율이 약 7대 3으로 나타났다. 이용자 질문과 명령 등 데이터 전송이 많기 때문으로 분석된다.에릭 에쿠든 에릭슨 최고기술책임자(CTO) 겸 에릭슨 모빌리티 보고서…",
-      "category_score": 98,
-      "score_reason": "생성형 AI 확산에 따른 모바일 네트워크 트래픽 구조 변화(업링크 비중 급증)를 포착한 시장 신호로, 향후 인프라 및 서비스 전략의 핵심 변수가 될 것임.",
-      "keywords": [
-        "AI",
-        "네트워크 트래픽",
-        "AI 에이전트"
-      ],
-      "planning_insight": "모바일 우선 콘텐츠를 기획할 때, 사용자의 '생성형 AI 업로드'가 증가함을 인지하고 인터페이스 및 로딩 최적화 전략을 선제적으로 반영할 필요가 있음.",
-      "integrated_score": 93,
-      "criteria_scores": {
-        "content_strategy": 22,
-        "trend_signal_timeliness": 25,
-        "ai_data_relevance": 24,
-        "market_consumer_impact": 22
-      },
-      "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성",
-        "시장·소비자 영향력"
-      ],
-      "one_line_summary": "생성형 AI 확산에 따른 모바일 네트워크 트래픽 구조 변화(업링크 급증)",
-      "importance_reason": "AI 서비스 도입이 인프라와 사용자 행동 방식에 미치는 실질적인 영향을 데이터로 입증한 중요한 신호임."
-    },
-    {
-      "rank": 4,
-      "id": "d6996ad395e1cca3fc5a662c74156ae1a45233538dd77ec381d4357fff96fecc",
-      "title": "구글 딥마인드 멀티버스, AI 에이전트 업무 위임 성공률 최고 70%",
-      "source": "ZDNet Korea",
-      "group": "news",
-      "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261201200758",
-      "published_at": "2026-12-01T20:07:58+09:00",
-      "summary": "[지디넷코리아]여러 앱을 오가는 업무를 맡긴 AI 에이전트 가운데 가장 잘한 조합도 과제 10개 중 3개가량은 끝내지 못했다. 구글 딥마인드와 ML커먼즈, 텔아비브대 연구진이 현지 시각 11월 27일 아카이브(arXiv)에 공개한 벤치마크 '멀티버스(MultiVerse)' 평가 결과다. 멀티버스는 지메일, 슬랙, 스트라이프 등 실제 서비스 35곳의 도구 809개를 시험 환경에 복제해 AI 에이전트의 업무 위임 수행 능력을 측정하는 평가 체계다. 모델 12종과 실행 프로그램 5종을 조합해 3회씩 시험한 결과, 가장 높은 평균 성공률은 GPT-6 아스트라와 오픈핸즈 조합의 70.0%였다.가장 높은 성공률을 낸 모델은 GPT-6 아스트라다. 연구진에 따르면, 아스트라는 단순 반복 실행만 하는 기본 하네스에서 평균 70.0%, 최종 이용자용 하네스 4종 평균에서 68.2%를 기록했다. 하네스는 AI 모델이 도구를 호출하고 작업을 이어가도록 감싸는 실행 프로그램으로, 시스템 프롬프트와 도구…",
-      "category_score": 92,
-      "score_reason": "AI 에이전트의 실제 업무 위임 성공률 벤치마크는 AI 서비스의 실효성을 가늠하는 기술 지표로서, 시장 도입 초기 단계의 한계와 성장을 보여주는 핵심 지표임.",
-      "keywords": [
-        "AI 에이전트",
-        "벤치마크",
-        "자동화"
-      ],
-      "planning_insight": "AI 자동화 기획 시 100% 자동화가 아닌, 실패 가능성을 고려한 'Human-in-the-loop' 구조와 안정성 검증 프로세스를 콘텐츠 전략에 녹여내야 함.",
-      "integrated_score": 91,
-      "criteria_scores": {
-        "content_strategy": 22,
-        "trend_signal_timeliness": 23,
-        "ai_data_relevance": 24,
-        "market_consumer_impact": 22
-      },
-      "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성",
-        "시장·소비자 영향력"
-      ],
-      "one_line_summary": "AI 에이전트의 업무 위임 성공률 벤치마크 결과 및 한계점 식별",
-      "importance_reason": "AI 성능에 대한 과도한 낙관을 경계하고, 현재 수준의 실효성을 데이터로 보여줌으로써 실무 적용 시 고려해야 할 위험 관리의 근거를 제공함."
-    },
-    {
-      "rank": 5,
-      "id": "9257bd092c08cfbb885f646360b3ff3bc69a67afd4f9840b3030576b57e1afe8",
-      "title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
-      "source": "arXiv cs.CL",
-      "group": "ai_data",
-      "category": "llm_nlp_research",
-      "url": "https://arxiv.org/abs/2612.02673",
-      "published_at": "2026-12-03T14:00:00+09:00",
-      "summary": "arXiv:2612.02673v1 Announce Type: new Abstract: Black-box prompt optimization is limited by both the quality of generated candidates and the reliability of candidate selection. Direct reflection-based rewriting often produces similar local variants, restricting the search space available to the optimizer. Meanwhile, Bayesian optimization (BO) based only on prompt behavior over a small minibatch can exhibit high posterior uncertainty when observations are sparse. We present DualBO, a prompt-sear…",
-      "category_score": 89,
-      "score_reason": "프롬프트 최적화는 AI 기반 콘텐츠 제작의 핵심. 베이지안 최적화 등을 이용한 프롬프트 개선 연구는 고품질 콘텐츠 자동화를 위한 실무적 가치가 큼.",
-      "keywords": [
-        "프롬프트 엔지니어링",
-        "최적화",
-        "콘텐츠 자동화"
-      ],
-      "planning_insight": "일회성 프롬프트 작성에서 벗어나, 데이터 기반의 피드백 루프를 통해 프롬프트를 지속적으로 개선하는 자동화 파이프라인 기획이 필요함.",
-      "integrated_score": 88,
-      "criteria_scores": {
-        "content_strategy": 23,
-        "trend_signal_timeliness": 22,
-        "ai_data_relevance": 22,
-        "market_consumer_impact": 21
+        "ai_data_relevance": 25,
+        "market_consumer_impact": 23
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
         "트렌드 신호성·시의성",
         "AI·데이터 관련성"
       ],
-      "one_line_summary": "베이지안 최적화를 활용한 고품질 프롬프트 생성 자동화 기술",
-      "importance_reason": "콘텐츠 제작의 품질을 결정하는 핵심 요소인 프롬프트를 직관이 아닌 데이터 기반으로 최적화하는 방법론을 제시함."
+      "one_line_summary": "AI 에이전트의 본격적인 업무 수행 시대를 대비한 거버넌스 및 인프라 표준 제시",
+      "importance_reason": "AI 활용의 중심이 '질의응답'에서 '실제 업무 수행'으로 이동하는 결정적 변곡점이며, 실무적 통제가 필수적인 시점임"
+    },
+    {
+      "rank": 2,
+      "id": "2b5e72a811f4e56acd187b1f174f7c86f6450d379d540bfb55f47edc380bdbcb",
+      "title": "[기고] 정상 작동하는 AI 에이전트가 더 위험할 수 있다",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261204150218",
+      "published_at": "2026-12-04T16:32:23+09:00",
+      "summary": "[지디넷코리아]인공지능(AI) 에이전트 시대에는 해킹이나 외부 공격 없이도 보안 사고가 발생할 수 있다. 정당한 권한을 부여받은 AI가 주어진 업무 범위를 벗어나 행동하는 것만으로도 기업에 위협이 될 수 있기 때문이다.요금 청구 관련 고객 불만을 처리하는 AI 상담 에이전트가 있다고 가정해 보자. 이 에이전트는 유효한 인증 정보를 보유하고 있으며 고객 데이터베이스에 접근할 권한도 갖고 있다.그런데 업무를 처리하는 과정에서 다른 고객 수천 명의 연락처 정보까지 불러온다. 해킹은 아니다. 보안 도구는 승인된 애플리케이션이 허용된 데이터를 조회한다고 판단해 이를 차단하지 않았을 뿐이다.지금까지 AI 보안은 주로 모델에 초점을 맞춰 왔다. 모델이 속임수에 넘어가 부적절한 답변을 내놓거나 정보를 유출할 위험이 주된 관심사였다. 그러나 에이전트는 직접 행동하도록 설계됐다는 점에서 다른 차원의 문제를 낳는다.스스로 계획을 세우고 도구를 호출하며 업무 시스템에 있는 데이터를 변경한다. 단계마다…",
+      "category_score": 95,
+      "score_reason": "AI 에이전트 도입에 따른 보안 패러다임의 변화를 시사함. 해킹이 아닌 '권한 범위의 오용'이라는 새로운 위험 요소는 향후 전 산업에 걸쳐 반복될 트렌드임.",
+      "keywords": [
+        "AI 보안",
+        "에이전트 리스크",
+        "권한 관리"
+      ],
+      "planning_insight": "AI 윤리 및 보안 거버넌스를 결합한 비즈니스 프로세스 설계는 차별화된 신뢰를 구축하는 마케팅 요소로 활용 가능",
+      "integrated_score": 96,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "정상 작동하는 AI 에이전트가 가진 구조적 보안 위협과 거버넌스 필요성 대두",
+      "importance_reason": "기술적 해킹이 아닌 시스템 내 AI의 '권한 남용'은 향후 AI 비즈니스 모델의 가장 큰 리스크이자 기획자가 반드시 해결해야 할 숙제임"
+    },
+    {
+      "rank": 3,
+      "id": "185a083a7b226ae2228233fd2033562c5847a026b896a20b980d24cb6b84e721",
+      "title": "청소·설거지 모션 데이터, AI시대 새 먹거리",
+      "source": "매일경제 기업",
+      "group": "news",
+      "category": "business",
+      "url": "https://www.mk.co.kr/news/business/12226353",
+      "published_at": "2026-12-04T17:16:06+09:00",
+      "summary": "가사 등 종합 홈서비스를 제공하는 플랫폼 회사 미소는 작업자를 파트너로 칭한다. 파트너 중에는 최근 카메라가 장착된 모자와 손의 움직임을 감지하는 장갑을 착용하는 이들이 생겼다. ..",
+      "category_score": 98,
+      "score_reason": "AI와 데이터가 결합하여 가사 서비스라는 전통 영역을 '데이터 추출 및 활용'의 고부가가치 모델로 변모시키는 강력한 시장 변화 신호임.",
+      "keywords": [
+        "피지컬 AI",
+        "모션 데이터",
+        "데이터 자산화"
+      ],
+      "planning_insight": "오프라인 경험을 데이터로 변환하는 시도는 새로운 브랜드 캠페인 스토리라인이 될 수 있으며, 서비스의 기술적 차별점을 증명하는 근거로 활용",
+      "integrated_score": 94,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "오프라인 가사 서비스를 피지컬 AI를 위한 모션 데이터 수집 거점으로 전환",
+      "importance_reason": "전통적인 노동 집약적 산업을 고부가가치 데이터 사업으로 전환하는 모델로, 향후 데이터 확보 경쟁의 핵심 방향성을 보여줌"
+    },
+    {
+      "rank": 4,
+      "id": "5e2d1a136f7f8941bd29c641b64165c65b92249828bc22770694d3098e1ae0e9",
+      "title": "그냥 넘기던 약관, 제대로 이해하게 만들 수 있을까?",
+      "source": "토스 기술블로그",
+      "group": "tech_blog",
+      "category": "product_tech",
+      "url": "https://toss.tech/article/terms",
+      "published_at": "2026-12-04T15:52:00+09:00",
+      "summary": "누르는 횟수는 두 배로 늘었는데, 전환율은 4.6%p 올랐어요.",
+      "category_score": 98,
+      "score_reason": "사용자의 심리적 장벽(약관)을 UX 개선을 통해 전환율 증대로 연결한 구체적인 사례로, 기획자와 전략가에게 가장 높은 실무적 가치를 제공함.",
+      "keywords": [
+        "UX 개선",
+        "전환율",
+        "데이터 의사결정"
+      ],
+      "planning_insight": "사용자 심리적 장벽을 제거하는 마이크로 인터랙션은 콘텐츠 기획의 성패를 좌우하며, 이를 정량적 지표(전환율)로 증명하는 리포트 형식이 매우 유용함",
+      "integrated_score": 93,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "시장·소비자 영향력",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "복잡한 약관 절차의 UX 인터랙션 개선을 통한 실질적 전환율 증대 사례",
+      "importance_reason": "AI 기술 도입만큼이나 중요한 것이 '사용자의 정보 이해도와 경험'을 데이터로 최적화하는 과정임을 보여주는 정석 사례"
+    },
+    {
+      "rank": 5,
+      "id": "90d973339ea4b0dee06c7b2752fcda33ceebb0505e93bfe7dd18fda87bc70989",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "source": "Hugging Face Blog",
+      "group": "ai_data",
+      "category": "open_source_ai",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "published_at": "2026-12-03T00:59:23+09:00",
+      "summary": "",
+      "category_score": 95,
+      "score_reason": "웹 인터페이스를 직접 제어하는 '비주얼 웹 에이전트'의 발전은 콘텐츠 수집 및 분석 자동화의 패러다임을 바꿀 핵심 기술임.",
+      "keywords": [
+        "웹 에이전트",
+        "자동화 파이프라인",
+        "콘텐츠 수집"
+      ],
+      "planning_insight": "향후 기획자는 에이전트가 웹 콘텐츠를 더 잘 분석할 수 있도록 하는 '프롬프트 설계'와 '데이터 구조화' 역량을 확보해야 함",
+      "integrated_score": 91,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 25,
+        "market_consumer_impact": 20
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성",
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "웹 인터페이스를 능동적으로 제어하는 비주얼 웹 에이전트의 발전과 자동화 가능성",
+      "importance_reason": "콘텐츠 제작자가 수동으로 수행하던 데이터 수집, 분류, 요약 과정을 완전히 자동화할 수 있는 강력한 인프라 도구의 등장"
     }
   ],
   "hot_keywords": [
     {
       "keyword": "AI",
-      "count": 80,
+      "count": 77,
       "groups": [
         "ai_data",
-        "news"
+        "news",
+        "tech_blog"
       ],
       "sources": [
         "AWS 한국 블로그",
@@ -414,19 +489,35 @@
     },
     {
       "keyword": "model",
-      "count": 15,
+      "count": 20,
       "groups": [
         "ai_data",
-        "news"
+        "news",
+        "tech_blog"
       ],
       "sources": [
+        "Hugging Face Blog",
         "NYT Technology",
-        "arXiv cs.CL"
+        "arXiv cs.CL",
+        "카카오 기술블로그"
       ]
     },
     {
       "keyword": "플랫폼",
-      "count": 15,
+      "count": 12,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "네이버 D2",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "콘텐츠",
+      "count": 12,
       "groups": [
         "news"
       ],
@@ -437,31 +528,22 @@
     },
     {
       "keyword": "데이터",
-      "count": 11,
-      "groups": [
-        "news"
-      ],
-      "sources": [
-        "ZDNet Korea",
-        "매일경제 기업"
-      ]
-    },
-    {
-      "keyword": "콘텐츠",
       "count": 10,
       "groups": [
-        "news"
+        "news",
+        "tech_blog"
       ],
       "sources": [
         "ZDNet Korea",
+        "네이버 D2",
         "매일경제 기업"
       ]
     }
   ],
   "overall_summary": [
-    "AI 에이전트가 단순 보조 도구를 넘어 실제 업무 워크플로우를 자동화하는 핵심 주체로 급부상하고 있습니다.",
-    "모바일 트래픽 구조 변화를 통해 보듯, AI의 실무 적용이 인프라와 사용자 인터페이스 전략에 구체적인 변화를 요구하고 있습니다.",
-    "기획자는 기술의 한계를 데이터로 이해하고, 사람과 AI가 협업하는 시스템 설계와 데이터 기반의 프롬프트 최적화를 통해 콘텐츠 경쟁력을 확보해야 합니다."
+    "AI의 역할이 답변 생성을 넘어 실제 업무를 수행하는 에이전트 단계로 진입함에 따라 거버넌스와 권한 관리가 핵심 트렌드로 급부상하고 있습니다.",
+    "기술 도입의 화려함보다 사용자 경험(UX) 최적화와 데이터 기반 의사결정의 중요성이 여전히 비즈니스 성장의 근간을 이루고 있습니다.",
+    "오프라인 서비스와 멀티모달 기술이 결합되어 데이터 자산화가 본격화되는 흐름 속에서, 기획자는 데이터 확보와 구조화 전략을 새로운 핵심 역량으로 삼아야 합니다."
   ],
   "method": "gemini",
   "fallback_used": false,
