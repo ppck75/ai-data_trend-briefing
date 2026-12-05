@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-05T21:26:57.891654+09:00",
+  "updated_at": "2026-12-06T02:25:20.180659+09:00",
   "archives": [
+    {
+      "id": "2026-12-06_02-25",
+      "date": "2026-12-06",
+      "time": "02:25",
+      "label": "2026-12-06 02:25",
+      "generated_at": "2026-12-06T02:25:06.960332+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": true,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "model",
+        "분석",
+        "콘텐츠"
+      ],
+      "integrated_titles": [
+        "AWS, 더 많은 에이전트 작업을 위한 데이터 기반 제공",
+        "그냥 넘기던 약관, 제대로 이해하게 만들 수 있을까?",
+        "인크로스 \"디지털 마케팅, AI가 추천하고 크리에이터가 확신 준다\"",
+        "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "실시간 대화부터 긴 녹음 처리까지 지원하는 Kanana-2-audio-encoder 개발기"
+      ],
+      "path_json": "archive/2026-12-06/02-25.json",
+      "path_md": "archive/2026-12-06/02-25.md"
+    },
     {
       "id": "2026-12-05_21-26",
       "date": "2026-12-05",
