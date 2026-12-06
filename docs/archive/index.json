@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-06T02:25:20.180659+09:00",
+  "updated_at": "2026-12-06T12:24:20.876571+09:00",
   "archives": [
+    {
+      "id": "2026-12-06_12-35",
+      "date": "2026-12-06",
+      "time": "12:35",
+      "label": "2026-12-06 12:35",
+      "generated_at": "2026-12-06T12:24:07.165923+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "플랫폼",
+        "model",
+        "콘텐츠"
+      ],
+      "integrated_titles": [
+        "인크로스 \"디지털 마케팅, AI가 추천하고 크리에이터가 확신 준다\"",
+        "AWS, 더 많은 에이전트 작업을 위한 데이터 기반 제공",
+        "그냥 넘기던 약관, 제대로 이해하게 만들 수 있을까?",
+        "[최경진 未來法道] 피클이 쏘아올린 질문...AI를 무엇으로 믿을까",
+        "Welcome Qwen 4: Cutting-edge intelligence on-device"
+      ],
+      "path_json": "archive/2026-12-06/12-35.json",
+      "path_md": "archive/2026-12-06/12-35.md"
+    },
     {
       "id": "2026-12-06_02-25",
       "date": "2026-12-06",
