@@ -1,6 +1,6 @@
 {
   "briefing_date": "2026-12-06",
-  "generated_at": "2026-12-06T12:24:07.165923+09:00",
+  "generated_at": "2026-12-06T21:23:06.850252+09:00",
   "source_total": 200,
   "category_counts": {
     "news": 182,
@@ -20,13 +20,14 @@
         "published_at": "2026-12-04T18:53:47+09:00",
         "summary": "[지디넷코리아]AI가 상품을 추천하고 크리에이터가 구매 확신을 더하는 디지털 마케팅 흐름이 확산할 것이라는 분석이 나왔다.인크로스는 디지털 마케팅 트렌드 2027 보고서를 발표했다고 4일 밝혔다.보고서는 2027년 디지털 마케팅 시장 주요 흐름으로 인공지능 업무 대행, 콘텐츠 독창성, 크리에이터를 통한 상품 검증, 온오프라인 융합을 꼽았다.AI 업무 대행은 일상적인 업무부터 데이터 분석과 광고 운영까지 인공지능에 맡기는 흐름이다. 소비자도 상품 검색과 추천, 예약 등을 AI에 위임하면서 브랜드 소비자 접점과 구매 과정이 달라질 것으로 예상된다.콘텐츠 독창성도 중요해진다. AI가 만든 저품질 콘텐츠가 늘어날수록 창작자 경험과 고유한 관점이 차별화 요소로 부상할 것이라는 전망이다. 이에 인스타그램은 자체 제작 콘텐츠 노출을 강화하고 있다. 네이버도 창작자의 전문성과 신뢰도를 평가해 우수 창작자를 선정하고 지원한다.소비자가 AI 상품 추천을 크리에이터 콘텐츠로 재확인하는 흐름도 확산하고…",
         "category_score": 98,
-        "score_reason": "AI가 검색/추천을 대행하고 크리에이터가 구매 확신을 주는 마케팅 트렌드 전환을 명확히 제시하며, 2027년 커머스 시장의 핵심 변화를 관통함.",
+        "score_reason": "AI와 크리에이터 중심의 차세대 디지털 마케팅 프레임워크를 제시하며, 향후 2~3년간 지속될 커머스 및 광고 시장의 핵심 변화 신호를 명확히 담고 있음.",
         "keywords": [
           "AI",
           "디지털 마케팅",
-          "커머스"
+          "커머스",
+          "크리에이터"
         ],
-        "planning_insight": "단순한 AI 자동화를 넘어, 브랜드 경험에 '인간적 신뢰(크리에이터)'를 결합하는 하이브리드 전략이 고도화될 것임."
+        "planning_insight": "AI 자동화와 인간 창의성의 결합(Human-in-the-loop)을 중심으로 한 콘텐츠 가치 평가 모델로 전환 필요."
       },
       {
         "rank": 2,
@@ -39,70 +40,71 @@
         "published_at": "2026-12-05T07:57:14+09:00",
         "summary": "[지디넷코리아]정부가 AI 에이전트 산업 혁신을 촉진하고 이용자 보호를 강화하기 위해 협의체 운영에 나선다. 주요 기업과 안전한 기술 연동과 자율협력 방안을 구체화할 계획이다.과학기술정보통신부는 한국인터넷기업협회와 AI 에이전트 기능과 위험성을 논의하는 간담회를 열었다고 4일 밝혔다.이날 서울 대한상공회의소에서 열린 간담회엔 오픈AI, 구글, 피클 등 AI 에이전트 기업과 네이버, 카카오, 배달의민족, 놀유니버스 등 플랫폼 기업, SK텔레콤, KT, LG유플러스 등 통신사, 정보통신정책연구원(KISDI)과 한국인터넷진흥원(KISA) 관계자가 참석했다.최근 이용자를 대신해 상담, 검색, 예약, 구매 등을 수행하는 AI 에이전트가 등장하면서 서비스 혁신에 대한 기대가 커지고 있다.반면 본인 위임 여부 확인, 시스템 안정성, 개인정보 보호, 책임 소재 등 새로운 과제도 제기되고 있다. AI 에이전트가 다양한 서비스를 연결하는 새로운 플랫폼으로 부상하면서 사업자 간 경쟁구도 변화도 예상된…",
         "category_score": 95,
-        "score_reason": "정부와 주요 플랫폼 기업들이 AI 에이전트의 위험성 및 연동 방안을 논의하기 시작했다는 점은 시장 성숙기의 가장 확실한 신호임.",
+        "score_reason": "플랫폼 기업들이 AI 에이전트 도입을 본격화함에 따라 발생하는 산업 생태계적 변화를 정부와 함께 논의하는 중요한 전환점.",
         "keywords": [
           "AI 에이전트",
           "플랫폼",
-          "규제"
+          "거버넌스"
         ],
-        "planning_insight": "AI 에이전트 간 생태계 연동 가이드라인이 플랫폼 전략의 성패를 좌우할 표준이 될 것임."
+        "planning_insight": "플랫폼 인터페이스의 변화(검색에서 수행으로)에 따른 새로운 UX/UI 및 비즈니스 모델 설계가 요구됨."
       },
       {
         "rank": 3,
-        "id": "185a083a7b226ae2228233fd2033562c5847a026b896a20b980d24cb6b84e721",
-        "title": "청소·설거지 모션 데이터, AI시대 새 먹거리",
-        "source": "매일경제 기업",
+        "id": "2b5e72a811f4e56acd187b1f174f7c86f6450d379d540bfb55f47edc380bdbcb",
+        "title": "[기고] 정상 작동하는 AI 에이전트가 더 위험할 수 있다",
+        "source": "ZDNet Korea",
         "group": "news",
-        "category": "business",
-        "url": "https://www.mk.co.kr/news/business/12226353",
-        "published_at": "2026-12-04T17:16:06+09:00",
-        "summary": "가사 등 종합 홈서비스를 제공하는 플랫폼 회사 미소는 작업자를 파트너로 칭한다. 파트너 중에는 최근 카메라가 장착된 모자와 손의 움직임을 감지하는 장갑을 착용하는 이들이 생겼다. ..",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261204150218",
+        "published_at": "2026-12-04T16:32:23+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 에이전트 시대에는 해킹이나 외부 공격 없이도 보안 사고가 발생할 수 있다. 정당한 권한을 부여받은 AI가 주어진 업무 범위를 벗어나 행동하는 것만으로도 기업에 위협이 될 수 있기 때문이다.요금 청구 관련 고객 불만을 처리하는 AI 상담 에이전트가 있다고 가정해 보자. 이 에이전트는 유효한 인증 정보를 보유하고 있으며 고객 데이터베이스에 접근할 권한도 갖고 있다.그런데 업무를 처리하는 과정에서 다른 고객 수천 명의 연락처 정보까지 불러온다. 해킹은 아니다. 보안 도구는 승인된 애플리케이션이 허용된 데이터를 조회한다고 판단해 이를 차단하지 않았을 뿐이다.지금까지 AI 보안은 주로 모델에 초점을 맞춰 왔다. 모델이 속임수에 넘어가 부적절한 답변을 내놓거나 정보를 유출할 위험이 주된 관심사였다. 그러나 에이전트는 직접 행동하도록 설계됐다는 점에서 다른 차원의 문제를 낳는다.스스로 계획을 세우고 도구를 호출하며 업무 시스템에 있는 데이터를 변경한다. 단계마다…",
         "category_score": 92,
-        "score_reason": "가사 노동 서비스(청소/설거지)가 데이터화되어 '피지컬 AI'의 학습 재료로 활용되는 실질적인 비즈니스 모델 변화를 보여줌.",
+        "score_reason": "정상 작동하는 AI 에이전트조차 보안 위협이 될 수 있다는 관점은 향후 AI 비즈니스와 법적 리스크 관리에 필수적인 트렌드.",
         "keywords": [
-          "피지컬 AI",
-          "데이터",
-          "홈서비스"
+          "AI 보안",
+          "AI 에이전트",
+          "리스크 관리"
         ],
-        "planning_insight": "디지털 데이터를 넘어 물리적 행동(모션) 데이터가 AI 시장의 신성장 동력이 되는 현상에 주목해야 함."
+        "planning_insight": "AI 에이전트 보안 정책을 서비스 기획 단계부터 내재화하는 'Security by Design' 전략 수립 필요."
       },
       {
         "rank": 4,
-        "id": "a91148b90e03394b59bf05500bf99697621396b9d01fa12bf0087bdc97f1da21",
-        "title": "[최경진 未來法道] 피클이 쏘아올린 질문...AI를 무엇으로 믿을까",
-        "source": "ZDNet Korea",
+        "id": "0eee6502f4cb3e6b52ba308508056ab08cf2564a25464611b661f40916c9e29f",
+        "title": "AI 활용 기업 44% “청년·신입 채용 줄어들 것”",
+        "source": "매일경제 기업",
         "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261205102539",
-        "published_at": "2026-12-05T10:25:39+09:00",
-        "summary": "[지디넷코리아]출시 한 달 남짓 만에 40만 명이 일을 맡겼다. 식당 예약 전화도, 쇼핑몰 결제도 이제 사람이 직접 하지 않아도 된다. AI 에이전트 '피클' 이야기다. 열풍만큼 반작용도 빨랐다. AI 비서의 전화는 통신 3사와 네이버 고객센터 문턱을 넘지 못하고, 쿠팡의 문도 사전 승인을 받은 에이전트에게만 열리게 된다. 카드업계에서는 대책 회의가 소집됐다. 정부의 첫 반응은 AI 기본법 개정 검토였다. 에이전트라는 말은 지난해부터 흔했지만 그때는 개념에 머물렀다. 법과 제도는 현실의 충격이 오기 전까지 피상적 논의에 그치기 마련인데, 해외에서는 메타의 '뮤즈'가, 국내에서는 피클이 그 충격을 현실로 만들었다.이 인기를 편리함만으로 설명하면 절반만 본 것이다. 더 큰 동인은 사람의 성향 변화다. 윗세대는 사람을 직접 만나 얻는 신뢰를 가장 크게 친다. 반면 디지털 네이티브인 20·30대와 그 아래 AI 네이티브 세대는 사람보다 화면과 AI를 거치는 쪽이 편하다. 전화 통화조차 부…",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/it/12227024",
+        "published_at": "2026-12-06T12:00:00+09:00",
+        "summary": "경총, 100인 이상 기업 395곳 조사 AI 활용 기업 96.2% “업무시간 단축” “5년 내 일하는 방식 변화” 87.5% 신규 채용에 AI 역량 평가 29.3% 반영인공지능(..",
         "category_score": 89,
-        "score_reason": "AI 에이전트의 시장 침투가 실제 플랫폼(네이버, 쿠팡 등)과의 마찰과 제도적 논의로 이어지는 현장감 있는 트렌드 분석.",
+        "score_reason": "기업 내 AI 활용이 일하는 방식의 변화를 넘어 신규 채용 및 고용 구조에 영향을 미치고 있음을 보여주는 소비자/기업 행동 변화 신호.",
         "keywords": [
-          "AI 에이전트",
-          "플랫폼 갈등",
-          "트렌드"
+          "AI 활용",
+          "고용 트렌드",
+          "업무 생산성"
         ],
-        "planning_insight": "에이전트 경쟁은 기술력보다 외부 플랫폼과의 '데이터 접근권' 및 '제휴 장벽' 돌파력이 핵심 경쟁력이 될 것임."
+        "planning_insight": "기업 타겟 콘텐츠 제작 시 AI 숙련도와 활용 역량이 핵심 경쟁력으로 부각되는 변화를 반영해야 함."
       },
       {
         "rank": 5,
-        "id": "7958b78f63ca70f0caafcebdc5347b23d1996348548a65eadb1f38a648122d6e",
-        "title": "머스크 주목 AI로 만든 한국 게임 ‘슬롯바운드’...출시 전 과정 공개 행사 열린다",
+        "id": "956664cd25dfc01171df690dc6658fd713e83cc9733570ffdae12b5c96155155",
+        "title": "AI도 SNS도 싫다…美 Z세대가 다시 꺼내 든 폴더폰",
         "source": "ZDNet Korea",
         "group": "news",
         "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261204162254",
-        "published_at": "2026-12-04T16:22:54+09:00",
-        "summary": "[지디넷코리아]게임 개발 경력이 전혀 없던 1인 개발자가 AI 도구로 만든 게임이 스팀 출시 일주일 만에 20만 장 넘게 팔렸다. 최근 국내외에서 화제가 된 인디게임 '슬롯바운드(Slotbound)' 이야기다.이 게임을 만든 개발자가 기획부터 개발, 출시까지 전 과정을 직접 풀어놓는 행사가 열린다.데브멘토(대표 이병희)는 오는 15일 스페이스쉐어 삼성역센터에서 'AI로 혼자 게임 만들어 성공하기: 슬롯바운드 개발자가 공개하는 1인 개발의 모든 것' 세미나를 개최한다.이번 세미나는 1인 개발자가 AI를 활용해 게임을 어떻게 개발해야 하는지, AI가 코드를 작성해주는 시대가 됐지만 사람이 무엇을 해야 할 것인지 등에 대해 경험을 공유하는 것에 중점을 뒀다.첫 번째 세션은 김환희 서브레벨게임즈 대표(홍익대 게임학부 겸임교수)가 발표한다. 서브레벨게임즈는 개발자 1명과 아티스트 1명이 일하는 스튜디오로, 지금까지 70개가 넘는 HTML5 게임을 출시했고 2026년 미니게임 메이커스 챌린지…",
-        "category_score": 86,
-        "score_reason": "1인 개발자가 AI 도구만으로 상업적 성공을 거두는 모델이 반복되고 있음. 콘텐츠 제작 생산성의 패러다임 변화를 증명함.",
+        "url": "https://zdnet.co.kr/view/?no=20261205142037",
+        "published_at": "2026-12-06T11:20:37+09:00",
+        "summary": "[지디넷코리아]스마트폰 제조사들이 앞다퉈 인공지능(AI) 기능을 강화하는 가운데 미국 Z세대 일부는 오히려 기능을 최소화한 휴대전화로 눈을 돌리고 있다. 어린 시절부터 스마트폰과 소셜미디어(SNS)를 접하며 성장한 이들이 디지털 과몰입과 AI 피로감에서 벗어나기 위해 과거에 사용하던 폴더형 휴대전화를 다시 꺼내 들고 있다.최근 AFP통신에 따르면 미국에서는 전화와 문자메시지 등 기본적인 기능을 중심으로 제공하는 이른바 '덤폰(Dumbphone)'을 사용하는 젊은 소비자들이 주목받고 있다.미국 뉴욕에 거주하는 23세 영화 제작자 찰리 캡은 2000년대 초반에 사용하던 휴대전화와 유사한 폴더폰을 사용한다. 스마트폰 화면을 끊임없이 스크롤하는 습관에서 벗어나기 위해서다.그는 외출할 때 스마트폰 대신 MP3 플레이어와 책을 챙긴다. 목적지까지 가는 길을 수첩에 적어두거나 지나가는 사람에게 길을 묻기도 한다.이 같은 수요를 겨냥한 스타트업도 등장했다. 미국 스타트업 덤닷코(dumb.co)는…",
+        "category_score": 85,
+        "score_reason": "AI 기술 가속화에 대한 반작용으로 나타나는 '디지털 디톡스'와 '덤폰' 선호 현상은 향후 마케팅/콘텐츠 전략에서 무시할 수 없는 세대별 대조 트렌드.",
         "keywords": [
-          "AI",
-          "인디게임",
-          "생산성"
+          "Z세대",
+          "디지털 과몰입",
+          "덤폰",
+          "소비자 행동"
         ],
-        "planning_insight": "콘텐츠 제작의 문턱이 낮아짐에 따라, 이제는 기술보다 기획의 독창성과 커뮤니티 타겟팅이 차별화의 핵심임."
+        "planning_insight": "하이테크 지향과 반대 급부로 발생하는 로우테크(Low-tech) 경험을 타겟팅한 브랜드 캠페인 기회 존재."
       }
     ],
     "tech_blog": [
@@ -116,15 +118,15 @@
         "url": "https://toss.tech/article/terms",
         "published_at": "2026-12-04T15:52:00+09:00",
         "summary": "누르는 횟수는 두 배로 늘었는데, 전환율은 4.6%p 올랐어요.",
-        "category_score": 98,
-        "score_reason": "사용자 경험(UX) 개선을 통해 비즈니스 전환율을 직접적으로 향상시킨 실무 사례로, 서비스 기획 관점에서 매우 높은 가치를 가짐.",
+        "category_score": 95,
+        "score_reason": "사용자 경험(UX) 개선을 위해 약관 프로세스를 재설계하고, 데이터 기반의 전환율 최적화 성과를 명확히 제시함. 서비스 기획자의 의사결정 과정에 즉각적인 참고가 가능한 실무 중심 콘텐츠임.",
         "keywords": [
           "UX",
           "전환율",
-          "데이터분석",
-          "서비스기획"
+          "데이터 분석",
+          "서비스 기획"
         ],
-        "planning_insight": "사용자 행동 패턴을 분석하여 비효율적인 인터페이스를 개선하고, 단순한 기능 구현이 아닌 비즈니스 지표(전환율)에 미치는 영향력을 입증하는 것이 콘텐츠 전략의 핵심임."
+        "planning_insight": "복잡한 법적 절차도 인터랙션 설계를 최적화하면 사용자의 신뢰와 전환 효율을 동시에 확보할 수 있음을 입증함."
       },
       {
         "rank": 2,
@@ -136,15 +138,15 @@
         "url": "https://tech.kakao.com/posts/851",
         "published_at": "2026-12-04T00:00:00+09:00",
         "summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니 언어모델 ‘Kanana-o’를 연구·개발하는 Jessie(이지혜)입니다. Kanana-o는 텍스트뿐 아니라 이미지와 음성을 함께 이해하고, 음성으로도 답할 수 있는 옴니 언어모델입니다. 저희 조직은 비전 인코더부터 오디오 인코더와 디코더, 언어모델까지 Kanana-o를 구성하는 모든 구성요소를 자체 기술력으로 연구개발하고 있습니다. 이번 글에서는 지난 자체 비전 인코더 개발기...",
-        "category_score": 92,
-        "score_reason": "자체 멀티모달 모델 개발을 통한 제품 경쟁력 확보 사례로, 플랫폼이 기술적 자산을 서비스 기능으로 어떻게 내재화하는지 보여줌.",
+        "category_score": 88,
+        "score_reason": "멀티모달 모델(Kanana-o)을 통한 사용자 경험 확장을 기술적 관점에서 조명함. 플랫폼 단위의 제품 전략과 자체 기술 내재화 과정을 보여주어 AI 서비스 기획의 로드맵 수립에 유용함.",
         "keywords": [
           "멀티모달",
-          "AI모델",
-          "제품전략",
-          "플랫폼"
+          "AI 모델",
+          "제품 전략",
+          "인터페이스"
         ],
-        "planning_insight": "AI 기술을 독립된 기능이 아닌 사용자 경험(음성/텍스트/이미지)과 결합하여 서비스 고도화에 적용하는 구조적 접근이 필요함."
+        "planning_insight": "단순 기능을 넘어, 음성/이미지/텍스트를 아우르는 옴니 경험을 제공하기 위한 기술적 모듈화 및 아키텍처 구성의 중요성을 제시함."
       },
       {
         "rank": 3,
@@ -156,15 +158,15 @@
         "url": "https://d2.naver.com/helloworld/9583491",
         "published_at": "2026-12-04T14:25:14+09:00",
         "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다. 네이버에서 JuiceFS를 도입한 과정은 AI 플랫폼을 위한 스토리지 JuiceFS 도입기 , Hadoop 생태계와의 연동은 JuiceFS: 오브젝트 스토리지를 활용하는 HDFS 호환 분산 파일 시스템 에서 다뤘습니다. 이 글은 그 이후에 부딪힌 문제를 다룹니다. 여러 GPU 노드가 동시에 캐시를 워밍업하면 노드마다 같은 데이터를 따로 내려받게 됩니다. 이 중복 전송 문제를 해결하기 위해, 노드끼리 캐시를 나눠 채우는 P2P 워밍업을 설계했습니다. 그 결과 10개 노드가 100GiB 데이터셋을 동시에 워밍업했을 때, 각자 내려받는 경우보다…",
-        "category_score": 85,
-        "score_reason": "AI 인프라 최적화를 통해 운영 효율을 높인 사례로, 데이터 처리 성능이 서비스의 질적 향상에 기여하는 관점을 제시함.",
+        "category_score": 75,
+        "score_reason": "대규모 데이터 처리를 위한 인프라 최적화 사례임. AI 서비스 운영의 핵심인 데이터 파이프라인 가속화 관점에서 기획적 인사이트를 제공하지만, 기술적 난도가 높은 인프라 영역에 집중됨.",
         "keywords": [
           "AI",
+          "데이터 파이프라인",
           "인프라",
-          "데이터최적화",
-          "플랫폼"
+          "성능 최적화"
         ],
-        "planning_insight": "대규모 AI 서비스를 운영할 때 데이터 입출력(I/O) 최적화가 전체 시스템의 지연 시간을 줄이고 서비스 가용성을 높이는 결정적 요소임을 이해해야 함."
+        "planning_insight": "AI 서비스의 품질은 데이터 처리 속도와 자원 효율화에서 결정되며, 인프라의 유연한 설계가 곧 서비스 확장성의 근간이 됨."
       }
     ],
     "ai_data": [
@@ -179,13 +181,13 @@
         "published_at": "2026-12-04T17:18:46+09:00",
         "summary": "데이터베이스, 분석 및 비즈니스 컨텍스트의 새로운 AWS 혁신 덕분에 에이전트는 머신 속도로 애플리케이션을 구축 및 실행하고, 데이터를 빠르고 경제적으로 쿼리하고, 비즈니스 운영 방식을 이해할 수 있습니다. 에이전트는 데이터를 기반으로 합니다. 생산에서 결과를 제공하는 기업은 올바른 데이터와 이를 따라갈 수 있는 인프라에 의존합니다. 하지만 데이터가 있는 대부분의 시스템은 사람을 위해 설계되었습니다. 에이전트는 사람과 다른 방식으로 데이터를 […]",
         "category_score": 98,
-        "score_reason": "AI 에이전트의 핵심인 '데이터 활용'과 '비즈니스 워크플로우 자동화'에 직접적인 기술 및 전략 방향을 제시함.",
+        "score_reason": "AI 에이전트의 핵심인 '데이터 활용'과 '비즈니스 자동화' 인프라 변화를 다루고 있어 기획자가 실무에 즉시 적용 가능한 전략적 기술 변화임.",
         "keywords": [
           "AI 에이전트",
           "데이터 인프라",
-          "워크플로우 자동화"
+          "비즈니스 자동화"
         ],
-        "planning_insight": "에이전트 중심의 콘텐츠 자동화 및 비즈니스 데이터 연동을 위한 데이터 아키텍처 설계가 필수적임."
+        "planning_insight": "에이전트 중심의 콘텐츠 운영을 위해 데이터베이스와 분석 파이프라인을 어떻게 AI 친화적으로 재구조화할지 고민해야 함."
       },
       {
         "rank": 2,
@@ -198,13 +200,13 @@
         "published_at": "2026-12-04T09:00:00+09:00",
         "summary": "",
         "category_score": 95,
-        "score_reason": "온디바이스 AI 모델의 발전은 콘텐츠의 실시간 생성 및 개인화 추천을 저지연 환경에서 구현 가능하게 함.",
+        "score_reason": "온디바이스 AI의 진화는 콘텐츠 생성과 추천의 개인화 및 지연 시간 단축에 결정적인 영향을 미치는 최신 모델 트렌드임.",
         "keywords": [
-          "Qwen 4",
           "온디바이스 AI",
+          "Qwen 4",
           "생성형 AI"
         ],
-        "planning_insight": "클라우드 의존도를 낮추고 사용자 개인화 데이터를 즉각 반영하는 콘텐츠 서비스 기획이 가능해짐."
+        "planning_insight": "클라우드 의존도를 낮추고 모바일 환경에서 즉각적인 콘텐츠 경험을 제공하는 에이전트 기획이 가능해짐."
       },
       {
         "rank": 3,
@@ -217,35 +219,16 @@
         "published_at": "2026-12-04T00:55:32+09:00",
         "summary": "",
         "category_score": 92,
-        "score_reason": "3D 이해력을 갖춘 멀티모달 모델은 가상 공간 콘텐츠 및 몰입형 데이터 분석 콘텐츠 생산에 혁신을 가져옴.",
+        "score_reason": "멀티모달 AI의 3D 이해 및 접지(Grounding) 기술은 가상 공간과 결합된 콘텐츠 제작 및 증강 현실 콘텐츠 기획에 핵심적임.",
         "keywords": [
           "멀티모달",
           "3D 이해",
-          "오픈소스 AI"
+          "오픈소스"
         ],
-        "planning_insight": "텍스트와 이미지 중심의 콘텐츠에서 벗어나 공간적 맥락을 고려한 자동화 콘텐츠 제작 전략 수립이 필요함."
+        "planning_insight": "평면적 콘텐츠를 넘어 공간 정보를 이해하는 AI를 활용한 몰입형 콘텐츠 전략 수립의 단초가 됨."
       },
       {
         "rank": 4,
-        "id": "0ac61ba7f523fbd3c4d1c9d30f572f8b269113b45b84381bddec960a629b4e06",
-        "title": "QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.04768",
-        "published_at": "2026-12-04T14:00:00+09:00",
-        "summary": "arXiv:2612.04768v1 Announce Type: new Abstract: Large language model (LLM)-based agents increasingly rely on external tools to solve complex tasks, making accurate tool retrieval from large-scale repositories essential. Existing retrieval methods, however, face two key limitations: the semantic mismatch between user queries and tool documents, and the failure to exploit structural dependencies among tools. We introduce QS-Graph, a training-free framework that addresses both limitations. Query-S…",
-        "category_score": 88,
-        "score_reason": "AI 에이전트가 외부 도구를 효율적으로 호출하는 기술은 콘텐츠 추천 및 자동화 시스템의 고도화와 직결됨.",
-        "keywords": [
-          "AI 에이전트",
-          "도구 호출",
-          "RAG"
-        ],
-        "planning_insight": "에이전트가 외부 데이터를 정교하게 활용하도록 돕는 도구 인덱싱 기술은 고품질 자동화 콘텐츠 생성의 핵심."
-      },
-      {
-        "rank": 5,
         "id": "42fb9d8ec630f534f10e3c01c7377bf9056e25eedf96e6d51fbfe5dc7c85aaa5",
         "title": "DataSmith: Synthesizing Multilingual Instruction-Tuning Data with the Help of External Tools",
         "source": "arXiv cs.CL",
@@ -254,14 +237,33 @@
         "url": "https://arxiv.org/abs/2612.04691",
         "published_at": "2026-12-04T14:00:00+09:00",
         "summary": "arXiv:2612.04691v1 Announce Type: new Abstract: Synthetic data generation is a common approach for obtaining supervised finetuning (SFT) data for multilingual language models (LMs). It typically involves prompting a teacher LM to generate data across a variety of topics and user instructions. However, this approach depends entirely on the teacher's own knowledge, which is sparse or unreliable for less-resourced languages, leading to low-quality data and underperforming student models. We introd…",
-        "category_score": 85,
-        "score_reason": "외부 툴을 활용한 다국어 데이터 합성 기법은 글로벌 콘텐츠 생성 및 로컬라이제이션 비용을 대폭 절감함.",
+        "category_score": 89,
+        "score_reason": "외부 도구를 결합한 다국어 데이터 합성 기법은 콘텐츠 자동화 파이프라인에서 고품질 데이터 확보를 위한 필수 기획 요소임.",
         "keywords": [
           "합성 데이터",
-          "데이터 생성",
-          "다국어"
+          "다국어 생성",
+          "자동화 파이프라인"
         ],
-        "planning_insight": "데이터 품질 보증이 중요한 자동화 시스템에서 도구 기반의 합성 데이터 생성을 통해 언어 장벽 없는 콘텐츠 전략 구현 가능."
+        "planning_insight": "글로벌 콘텐츠 로컬라이징 과정을 AI 도구와 연결하여 확장성 있는 자동화 전략을 구축할 수 있음."
+      },
+      {
+        "rank": 5,
+        "id": "0ac61ba7f523fbd3c4d1c9d30f572f8b269113b45b84381bddec960a629b4e06",
+        "title": "QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.04768",
+        "published_at": "2026-12-04T14:00:00+09:00",
+        "summary": "arXiv:2612.04768v1 Announce Type: new Abstract: Large language model (LLM)-based agents increasingly rely on external tools to solve complex tasks, making accurate tool retrieval from large-scale repositories essential. Existing retrieval methods, however, face two key limitations: the semantic mismatch between user queries and tool documents, and the failure to exploit structural dependencies among tools. We introduce QS-Graph, a training-free framework that addresses both limitations. Query-S…",
+        "category_score": 85,
+        "score_reason": "AI 에이전트가 외부 도구를 정확히 호출하게 하는 Retrieval 기술은 콘텐츠 플랫폼 내의 기능 수행 정확도를 높이는 필수 기술임.",
+        "keywords": [
+          "에이전트",
+          "도구 검색",
+          "RAG"
+        ],
+        "planning_insight": "콘텐츠 추천 엔진이나 에이전트 기반 서비스에서 사용자 질의와 도구 간의 의미적 격차를 해결하는 시스템 설계 역량 강화 필요."
       }
     ]
   },
@@ -277,19 +279,18 @@
       "published_at": "2026-12-04T18:53:47+09:00",
       "summary": "[지디넷코리아]AI가 상품을 추천하고 크리에이터가 구매 확신을 더하는 디지털 마케팅 흐름이 확산할 것이라는 분석이 나왔다.인크로스는 디지털 마케팅 트렌드 2027 보고서를 발표했다고 4일 밝혔다.보고서는 2027년 디지털 마케팅 시장 주요 흐름으로 인공지능 업무 대행, 콘텐츠 독창성, 크리에이터를 통한 상품 검증, 온오프라인 융합을 꼽았다.AI 업무 대행은 일상적인 업무부터 데이터 분석과 광고 운영까지 인공지능에 맡기는 흐름이다. 소비자도 상품 검색과 추천, 예약 등을 AI에 위임하면서 브랜드 소비자 접점과 구매 과정이 달라질 것으로 예상된다.콘텐츠 독창성도 중요해진다. AI가 만든 저품질 콘텐츠가 늘어날수록 창작자 경험과 고유한 관점이 차별화 요소로 부상할 것이라는 전망이다. 이에 인스타그램은 자체 제작 콘텐츠 노출을 강화하고 있다. 네이버도 창작자의 전문성과 신뢰도를 평가해 우수 창작자를 선정하고 지원한다.소비자가 AI 상품 추천을 크리에이터 콘텐츠로 재확인하는 흐름도 확산하고…",
       "category_score": 98,
-      "score_reason": "AI가 검색/추천을 대행하고 크리에이터가 구매 확신을 주는 마케팅 트렌드 전환을 명확히 제시하며, 2027년 커머스 시장의 핵심 변화를 관통함.",
+      "score_reason": "AI와 크리에이터 중심의 차세대 디지털 마케팅 프레임워크를 제시하며, 향후 2~3년간 지속될 커머스 및 광고 시장의 핵심 변화 신호를 명확히 담고 있음.",
       "keywords": [
-        "AI",
         "디지털 마케팅",
-        "커머스",
-        "크리에이터"
+        "AI 추천",
+        "크리에이터 이코노미"
       ],
-      "planning_insight": "단순 자동화 콘텐츠를 넘어 브랜드 경험에 인간적 신뢰를 결합하는 고도화된 하이브리드 전략으로 피보팅 필요.",
-      "integrated_score": 96,
+      "planning_insight": "AI 자동화된 콘텐츠 사이에서 인간의 고유한 경험과 전문성을 강조하는 '검증 중심 콘텐츠' 전략을 수립해야 함.",
+      "integrated_score": 98,
       "criteria_scores": {
         "content_strategy": 25,
-        "trend_signal_timeliness": 24,
-        "ai_data_relevance": 23,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
         "market_consumer_impact": 24
       },
       "applied_criteria": [
@@ -298,41 +299,41 @@
         "AI·데이터 관련성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "AI가 검색과 추천을 대행하고 크리에이터가 신뢰를 보증하는 하이브리드 마케팅 트렌드 확산",
-      "importance_reason": "AI 기술의 침투가 마케팅의 본질인 '구매 결정' 과정을 어떻게 근본적으로 재편하고 있는지 보여주는 핵심 신호임."
+      "one_line_summary": "AI 추천과 인간 크리에이터의 검증을 결합한 2027 디지털 마케팅 로드맵",
+      "importance_reason": "AI 기술 도입이 단순 효율화를 넘어 마케팅 가치사슬(추천-확신-구매)의 근본적 변화를 예고함."
     },
     {
       "rank": 2,
-      "id": "5b92e61b5185dca00d0597d2ea9a28e75325a2106d359485eaa330bfbabcd06f",
-      "title": "AWS, 더 많은 에이전트 작업을 위한 데이터 기반 제공",
-      "source": "AWS 한국 블로그",
-      "group": "ai_data",
-      "category": "cloud_data_infra",
-      "url": "https://aws.amazon.com/ko/blogs/korea/aws-helps-agents-do-more-with-your-data/",
-      "published_at": "2026-12-04T17:18:46+09:00",
-      "summary": "데이터베이스, 분석 및 비즈니스 컨텍스트의 새로운 AWS 혁신 덕분에 에이전트는 머신 속도로 애플리케이션을 구축 및 실행하고, 데이터를 빠르고 경제적으로 쿼리하고, 비즈니스 운영 방식을 이해할 수 있습니다. 에이전트는 데이터를 기반으로 합니다. 생산에서 결과를 제공하는 기업은 올바른 데이터와 이를 따라갈 수 있는 인프라에 의존합니다. 하지만 데이터가 있는 대부분의 시스템은 사람을 위해 설계되었습니다. 에이전트는 사람과 다른 방식으로 데이터를 […]",
-      "category_score": 98,
-      "score_reason": "AI 에이전트의 핵심인 '데이터 활용'과 '비즈니스 워크플로우 자동화'에 직접적인 기술 및 전략 방향을 제시함.",
+      "id": "cb025e55afa3a55099e68abc49d646c2c93f781d7d82bd75ea8e819f1c831140",
+      "title": "AI에이전트 시대 열린다...정부·업계, 협력 방안 논의",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261204142058",
+      "published_at": "2026-12-05T07:57:14+09:00",
+      "summary": "[지디넷코리아]정부가 AI 에이전트 산업 혁신을 촉진하고 이용자 보호를 강화하기 위해 협의체 운영에 나선다. 주요 기업과 안전한 기술 연동과 자율협력 방안을 구체화할 계획이다.과학기술정보통신부는 한국인터넷기업협회와 AI 에이전트 기능과 위험성을 논의하는 간담회를 열었다고 4일 밝혔다.이날 서울 대한상공회의소에서 열린 간담회엔 오픈AI, 구글, 피클 등 AI 에이전트 기업과 네이버, 카카오, 배달의민족, 놀유니버스 등 플랫폼 기업, SK텔레콤, KT, LG유플러스 등 통신사, 정보통신정책연구원(KISDI)과 한국인터넷진흥원(KISA) 관계자가 참석했다.최근 이용자를 대신해 상담, 검색, 예약, 구매 등을 수행하는 AI 에이전트가 등장하면서 서비스 혁신에 대한 기대가 커지고 있다.반면 본인 위임 여부 확인, 시스템 안정성, 개인정보 보호, 책임 소재 등 새로운 과제도 제기되고 있다. AI 에이전트가 다양한 서비스를 연결하는 새로운 플랫폼으로 부상하면서 사업자 간 경쟁구도 변화도 예상된…",
+      "category_score": 95,
+      "score_reason": "플랫폼 기업들이 AI 에이전트 도입을 본격화함에 따라 발생하는 산업 생태계적 변화를 정부와 함께 논의하는 중요한 전환점.",
       "keywords": [
         "AI 에이전트",
-        "데이터 인프라",
-        "워크플로우 자동화"
+        "플랫폼 생태계",
+        "거버넌스"
       ],
-      "planning_insight": "에이전트가 데이터를 효율적으로 활용할 수 있도록 콘텐츠 관리 및 데이터 아키텍처의 기계 가독성(Machine-readability)을 높이는 인프라 재설계가 중요함.",
-      "integrated_score": 93,
+      "planning_insight": "AI 에이전트가 플랫폼의 새로운 접점이 됨에 따라 사용자 여정을 재설계하고, 에이전트-플랫폼 간 데이터 상호운용성 대응이 필요함.",
+      "integrated_score": 95,
       "criteria_scores": {
         "content_strategy": 23,
-        "trend_signal_timeliness": 24,
-        "ai_data_relevance": 25,
-        "market_consumer_impact": 21
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
       },
       "applied_criteria": [
-        "콘텐츠 전략 활용성",
         "트렌드 신호성·시의성",
-        "AI·데이터 관련성"
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
       ],
-      "one_line_summary": "에이전트 중심의 비즈니스를 위한 데이터 인프라 혁신과 워크플로우 자동화의 기술적 전환",
-      "importance_reason": "AI 에이전트가 실질적인 비즈니스 도구가 되기 위해 필요한 데이터 환경이 사람 중심에서 에이전트 중심으로 변화하고 있음을 시사."
+      "one_line_summary": "산업 현장의 AI 에이전트 도입 본격화와 그에 따른 플랫폼 환경의 구조적 변화",
+      "importance_reason": "사용자 행동이 '검색'에서 '행동 수행'으로 이동함에 따라 서비스 기획의 인터페이스 설계 방식이 전면 재편될 것임."
     },
     {
       "rank": 3,
@@ -344,101 +345,98 @@
       "url": "https://toss.tech/article/terms",
       "published_at": "2026-12-04T15:52:00+09:00",
       "summary": "누르는 횟수는 두 배로 늘었는데, 전환율은 4.6%p 올랐어요.",
-      "category_score": 98,
-      "score_reason": "사용자 경험(UX) 개선을 통해 비즈니스 전환율을 직접적으로 향상시킨 실무 사례로, 서비스 기획 관점에서 매우 높은 가치를 가짐.",
+      "category_score": 95,
+      "score_reason": "사용자 경험(UX) 개선을 위해 약관 프로세스를 재설계하고, 데이터 기반의 전환율 최적화 성과를 명확히 제시함. 서비스 기획자의 의사결정 과정에 즉각적인 참고가 가능한 실무 중심 콘텐츠임.",
       "keywords": [
-        "UX",
-        "데이터분석",
-        "전환율",
-        "서비스기획"
+        "UX 설계",
+        "데이터 기반 의사결정",
+        "전환율 최적화"
       ],
-      "planning_insight": "사용자의 심리를 읽는 UX 카피라이팅과 데이터 분석의 결합은 모든 콘텐츠 전략가가 가져야 할 필수 역량임.",
-      "integrated_score": 91,
+      "planning_insight": "법적 고지나 정형화된 콘텐츠도 데이터 인터랙션 설계를 최적화하면 사용자의 신뢰와 비즈니스 성과를 동시에 확보할 수 있음.",
+      "integrated_score": 93,
       "criteria_scores": {
         "content_strategy": 25,
         "trend_signal_timeliness": 22,
-        "ai_data_relevance": 22,
-        "market_consumer_impact": 22
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 23
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
         "AI·데이터 관련성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "UX 개선과 데이터 분석을 통한 실질적 비즈니스 지표(전환율) 향상 사례",
-      "importance_reason": "기술 트렌드에 매몰되기 쉬운 환경에서 실제 데이터 기반 의사결정이 비즈니스 성장에 어떤 가치를 주는지 보여주는 교과서적 사례."
+      "one_line_summary": "데이터 분석을 통한 사용자 경험 개선: 복잡한 약관 프로세스의 재설계로 전환율 4.6%p 향상 사례",
+      "importance_reason": "기술적 고도화만큼 중요한 UX의 데이터 기반 최적화 사례로, 기획자의 의사결정 방식에 즉각적인 방법론을 제시함."
     },
     {
       "rank": 4,
-      "id": "a91148b90e03394b59bf05500bf99697621396b9d01fa12bf0087bdc97f1da21",
-      "title": "[최경진 未來法道] 피클이 쏘아올린 질문...AI를 무엇으로 믿을까",
-      "source": "ZDNet Korea",
-      "group": "news",
-      "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261205102539",
-      "published_at": "2026-12-05T10:25:39+09:00",
-      "summary": "[지디넷코리아]출시 한 달 남짓 만에 40만 명이 일을 맡겼다. 식당 예약 전화도, 쇼핑몰 결제도 이제 사람이 직접 하지 않아도 된다. AI 에이전트 '피클' 이야기다. 열풍만큼 반작용도 빨랐다. AI 비서의 전화는 통신 3사와 네이버 고객센터 문턱을 넘지 못하고, 쿠팡의 문도 사전 승인을 받은 에이전트에게만 열리게 된다. 카드업계에서는 대책 회의가 소집됐다. 정부의 첫 반응은 AI 기본법 개정 검토였다. 에이전트라는 말은 지난해부터 흔했지만 그때는 개념에 머물렀다. 법과 제도는 현실의 충격이 오기 전까지 피상적 논의에 그치기 마련인데, 해외에서는 메타의 '뮤즈'가, 국내에서는 피클이 그 충격을 현실로 만들었다.이 인기를 편리함만으로 설명하면 절반만 본 것이다. 더 큰 동인은 사람의 성향 변화다. 윗세대는 사람을 직접 만나 얻는 신뢰를 가장 크게 친다. 반면 디지털 네이티브인 20·30대와 그 아래 AI 네이티브 세대는 사람보다 화면과 AI를 거치는 쪽이 편하다. 전화 통화조차 부…",
-      "category_score": 89,
-      "score_reason": "AI 에이전트의 시장 침투가 실제 플랫폼(네이버, 쿠팡 등)과의 마찰과 제도적 논의로 이어지는 현장감 있는 트렌드 분석.",
+      "id": "5b92e61b5185dca00d0597d2ea9a28e75325a2106d359485eaa330bfbabcd06f",
+      "title": "AWS, 더 많은 에이전트 작업을 위한 데이터 기반 제공",
+      "source": "AWS 한국 블로그",
+      "group": "ai_data",
+      "category": "cloud_data_infra",
+      "url": "https://aws.amazon.com/ko/blogs/korea/aws-helps-agents-do-more-with-your-data/",
+      "published_at": "2026-12-04T17:18:46+09:00",
+      "summary": "데이터베이스, 분석 및 비즈니스 컨텍스트의 새로운 AWS 혁신 덕분에 에이전트는 머신 속도로 애플리케이션을 구축 및 실행하고, 데이터를 빠르고 경제적으로 쿼리하고, 비즈니스 운영 방식을 이해할 수 있습니다. 에이전트는 데이터를 기반으로 합니다. 생산에서 결과를 제공하는 기업은 올바른 데이터와 이를 따라갈 수 있는 인프라에 의존합니다. 하지만 데이터가 있는 대부분의 시스템은 사람을 위해 설계되었습니다. 에이전트는 사람과 다른 방식으로 데이터를 […]",
+      "category_score": 98,
+      "score_reason": "AI 에이전트의 핵심인 '데이터 활용'과 '비즈니스 자동화' 인프라 변화를 다루고 있어 기획자가 실무에 즉시 적용 가능한 전략적 기술 변화임.",
       "keywords": [
-        "AI 에이전트",
-        "플랫폼 갈등",
-        "데이터 접근권"
+        "데이터 인프라",
+        "비즈니스 자동화",
+        "에이전트 인프라"
       ],
-      "planning_insight": "에이전트 서비스 기획 시 기술 구현보다 외부 플랫폼과의 데이터 제휴 및 접근성 확보 전략이 서비스 성패를 결정함.",
-      "integrated_score": 88,
+      "planning_insight": "에이전트가 데이터를 효율적으로 쿼리할 수 있도록 콘텐츠 데이터베이스의 메타데이터 체계와 비즈니스 컨텍스트를 구조화할 필요가 있음.",
+      "integrated_score": 90,
       "criteria_scores": {
         "content_strategy": 22,
-        "trend_signal_timeliness": 24,
-        "ai_data_relevance": 20,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 24,
         "market_consumer_impact": 22
       },
       "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
-        "시장·소비자 영향력"
+        "AI·데이터 관련성",
+        "트렌드 신호성·시의성"
       ],
-      "one_line_summary": "AI 에이전트의 급성장에 따른 기존 플랫폼 간의 데이터 제휴 장벽과 새로운 제도적 갈등 현장",
-      "importance_reason": "AI 에이전트가 파괴적 혁신을 일으키는 과정에서 발생하는 플랫폼 간 폐쇄적 정책과 법적 충돌은 향후 시장 지형도를 바꿀 핵심 변수임."
+      "one_line_summary": "에이전트 중심 애플리케이션을 위한 차세대 데이터베이스 및 분석 인프라 혁신",
+      "importance_reason": "AI 에이전트의 성능은 비즈니스 문맥을 이해하는 데이터 구조에 달려 있으며, 이는 콘텐츠 운영 인프라의 표준을 바꾸고 있음."
     },
     {
       "rank": 5,
-      "id": "a36fc921f2bae658e5adf1b780d912e0df91769f8563a542d47b94677283cf77",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "source": "Hugging Face Blog",
-      "group": "ai_data",
-      "category": "open_source_ai",
-      "url": "https://huggingface.co/blog/qwen4",
-      "published_at": "2026-12-04T09:00:00+09:00",
-      "summary": "",
-      "category_score": 95,
-      "score_reason": "온디바이스 AI 모델의 발전은 콘텐츠의 실시간 생성 및 개인화 추천을 저지연 환경에서 구현 가능하게 함.",
+      "id": "956664cd25dfc01171df690dc6658fd713e83cc9733570ffdae12b5c96155155",
+      "title": "AI도 SNS도 싫다…美 Z세대가 다시 꺼내 든 폴더폰",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261205142037",
+      "published_at": "2026-12-06T11:20:37+09:00",
+      "summary": "[지디넷코리아]스마트폰 제조사들이 앞다퉈 인공지능(AI) 기능을 강화하는 가운데 미국 Z세대 일부는 오히려 기능을 최소화한 휴대전화로 눈을 돌리고 있다. 어린 시절부터 스마트폰과 소셜미디어(SNS)를 접하며 성장한 이들이 디지털 과몰입과 AI 피로감에서 벗어나기 위해 과거에 사용하던 폴더형 휴대전화를 다시 꺼내 들고 있다.최근 AFP통신에 따르면 미국에서는 전화와 문자메시지 등 기본적인 기능을 중심으로 제공하는 이른바 '덤폰(Dumbphone)'을 사용하는 젊은 소비자들이 주목받고 있다.미국 뉴욕에 거주하는 23세 영화 제작자 찰리 캡은 2000년대 초반에 사용하던 휴대전화와 유사한 폴더폰을 사용한다. 스마트폰 화면을 끊임없이 스크롤하는 습관에서 벗어나기 위해서다.그는 외출할 때 스마트폰 대신 MP3 플레이어와 책을 챙긴다. 목적지까지 가는 길을 수첩에 적어두거나 지나가는 사람에게 길을 묻기도 한다.이 같은 수요를 겨냥한 스타트업도 등장했다. 미국 스타트업 덤닷코(dumb.co)는…",
+      "category_score": 85,
+      "score_reason": "AI 기술 가속화에 대한 반작용으로 나타나는 '디지털 디톡스'와 '덤폰' 선호 현상은 향후 마케팅/콘텐츠 전략에서 무시할 수 없는 세대별 대조 트렌드.",
       "keywords": [
-        "온디바이스 AI",
-        "개인화",
-        "지연시간"
+        "디지털 디톡스",
+        "덤폰",
+        "소비자 심리"
       ],
-      "planning_insight": "개인화 정보가 외부로 유출되지 않으면서도 즉각적으로 반응하는 초개인화 콘텐츠 경험 설계를 위한 온디바이스 기술 도입을 고려해야 함.",
-      "integrated_score": 87,
+      "planning_insight": "하이테크 지향 마케팅과 별개로, 정보 피로도를 낮추고 아날로그적 휴식을 제안하는 '로우테크 가치 전달형 콘텐츠' 전략이 시장에서 유효함.",
+      "integrated_score": 88,
       "criteria_scores": {
-        "content_strategy": 20,
-        "trend_signal_timeliness": 22,
-        "ai_data_relevance": 25,
-        "market_consumer_impact": 20
+        "content_strategy": 23,
+        "trend_signal_timeliness": 21,
+        "ai_data_relevance": 21,
+        "market_consumer_impact": 23
       },
       "applied_criteria": [
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성"
+        "콘텐츠 전략 활용성",
+        "시장·소비자 영향력"
       ],
-      "one_line_summary": "온디바이스 AI 모델의 고성능화로 인한 실시간 개인화 및 프라이버시 보호 콘텐츠 환경 구축 가능성",
-      "importance_reason": "클라우드 의존적인 AI에서 온디바이스 AI로의 전환은 개인화 데이터의 즉각적인 활용과 지연 시간 최소화를 가능하게 함."
+      "one_line_summary": "AI 및 과잉 연결에 대한 반작용: Z세대의 '덤폰' 선호로 본 로우테크 경험의 가치",
+      "importance_reason": "기술적 가속화와 함께 나타나는 반대 급부 트렌드는 브랜드 캠페인 전략에서 중요한 페르소나 인사이트를 제공함."
     }
   ],
   "hot_keywords": [
     {
       "keyword": "AI",
-      "count": 78,
+      "count": 81,
       "groups": [
         "ai_data",
         "news",
@@ -454,7 +452,7 @@
     },
     {
       "keyword": "데이터",
-      "count": 20,
+      "count": 22,
       "groups": [
         "ai_data",
         "news",
@@ -462,19 +460,6 @@
       ],
       "sources": [
         "AWS 한국 블로그",
-        "ZDNet Korea",
-        "네이버 D2",
-        "매일경제 기업"
-      ]
-    },
-    {
-      "keyword": "플랫폼",
-      "count": 16,
-      "groups": [
-        "news",
-        "tech_blog"
-      ],
-      "sources": [
         "ZDNet Korea",
         "네이버 D2",
         "매일경제 기업"
@@ -497,21 +482,36 @@
       ]
     },
     {
-      "keyword": "콘텐츠",
-      "count": 14,
+      "keyword": "플랫폼",
+      "count": 12,
       "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "네이버 D2",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "분석",
+      "count": 12,
+      "groups": [
+        "ai_data",
         "news"
       ],
       "sources": [
+        "AWS 한국 블로그",
         "ZDNet Korea",
         "매일경제 기업"
       ]
     }
   ],
   "overall_summary": [
-    "AI 에이전트가 초기 개념 단계를 넘어 비즈니스 시스템의 연동과 법·제도적 갈등을 유발하는 실질적인 시장 침투 단계로 진입했습니다.",
-    "디지털 마케팅은 AI의 효율적 추천과 인간 크리에이터의 신뢰를 결합하는 하이브리드 모델로 진화하고 있으며, 이를 지원하는 데이터 인프라의 중요성이 대두되고 있습니다.",
-    "기술의 복잡성 속에서도 데이터 기반의 UX 개선과 사용자 행동 분석을 통한 실질적 전환율 향상이 여전히 비즈니스의 핵심 경쟁력으로 작용하고 있습니다."
+    "AI는 이제 단순 도구를 넘어 '비즈니스 에이전트'로 진화하며 플랫폼 구조와 마케팅 방식을 전면 개편하고 있습니다.",
+    "기술의 고도화만큼이나 사용자 경험(UX) 데이터 분석을 통한 정교한 프로세스 최적화가 비즈니스 성패를 가르고 있습니다.",
+    "기술 과잉 시대에 AI 피로도가 높아짐에 따라, 이를 보완하는 인간 전문성 결합과 '로우테크 경험'에 대한 역발상 콘텐츠가 주목받고 있습니다."
   ],
   "method": "gemini",
   "fallback_used": false,
