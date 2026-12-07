@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-07T12:44:51.951331+09:00",
+  "updated_at": "2026-12-07T22:59:46.386733+09:00",
   "archives": [
+    {
+      "id": "2026-12-07_22-59",
+      "date": "2026-12-07",
+      "time": "22:59",
+      "label": "2026-12-07 22:59",
+      "generated_at": "2026-12-07T22:59:44.462235+09:00",
+      "source_total": 200,
+      "method": "fallback",
+      "fallback_used": true,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "플랫폼",
+        "브랜드",
+        "model"
+      ],
+      "integrated_titles": [
+        "[ZD브리핑] 델-구글-MS 참석 ACC2026 열린다",
+        "'쇼핑의 계절' 11월...국경 넘나든 할인전에 소비자 지갑 열렸다",
+        "인크로스 \"디지털 마케팅, AI가 추천하고 크리에이터가 확신 준다\"",
+        "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+        "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients"
+      ],
+      "path_json": "archive/2026-12-07/22-59.json",
+      "path_md": "archive/2026-12-07/22-59.md"
+    },
     {
       "id": "2026-12-07_12-35",
       "date": "2026-12-07",

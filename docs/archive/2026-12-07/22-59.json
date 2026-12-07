@@ -1,0 +1,464 @@
+{
+  "briefing_date": "2026-12-07",
+  "generated_at": "2026-12-07T22:59:44.462235+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 188,
+    "tech_blog": 0,
+    "ai_data": 12
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "5dfb3e09df36206184f23d297c4bd98163477497f39388b19fc3cd6532e9e45a",
+        "title": "[ZD브리핑] 델-구글-MS 참석 ACC2026 열린다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261206123836",
+        "published_at": "2026-12-06T12:39:22+09:00",
+        "summary": "[지디넷코리아]지디넷코리아는 IT 업계의 이슈를 미리 체크하는 '이번 주 꼭 챙겨봐야 할 뉴스'를 제공합니다. '꼭 챙길 뉴스'는 정보통신, 소프트웨어(SW), 전자기기, 소재부품, 콘텐츠, 플랫폼, e커머스, 금융, 디지털 헬스케어, 게임, 블록체인, 과학 등의 소식을 담았습니다. 바쁜 현대인들의 월요병을 조금이나마 덜어 줄 '꼭 챙길 뉴스'를 통해 한 주 동안 발생할 IT 이슈를 미리 확인해 보시기 바랍니다. [편집자주]오는 10일 서울 중구 서울신라호텔에서 'AI & 클라우드 컨퍼런스 2026(ACC 2026)'가 개최됩니다. 이날 행사는 기업이 인공지능(AI)과 클라우드 투자를 실제 사업 성과로 연결할 수 있는 실행 전략을 다룹니다.델 테크놀로지스, 구글 클라우드, 센드버드코리아, 한국마이크로소프트 등이 참석해 현장 AI 도입 전략과 사례 소개합니다. 권은태 과학기술정보통신부 인공지능전환지원과장이 AI·클라우드 정책 방향 등을 제시할 예정입니다.젠슨 황 엔비디아 CEO가 1…",
+        "category_score": 59,
+        "score_reason": "AI, 커머스, 플랫폼 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI",
+          "커머스",
+          "플랫폼",
+          "콘텐츠"
+        ],
+        "planning_insight": "이 항목은 AI, 커머스, 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 2,
+        "id": "5b729ca84bb18ba8647e57cf912d49f781933c90a0d9eb227f4ef41ea98294e0",
+        "title": "인크로스 \"디지털 마케팅, AI가 추천하고 크리에이터가 확신 준다\"",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261204183831",
+        "published_at": "2026-12-04T18:53:47+09:00",
+        "summary": "[지디넷코리아]AI가 상품을 추천하고 크리에이터가 구매 확신을 더하는 디지털 마케팅 흐름이 확산할 것이라는 분석이 나왔다.인크로스는 디지털 마케팅 트렌드 2027 보고서를 발표했다고 4일 밝혔다.보고서는 2027년 디지털 마케팅 시장 주요 흐름으로 인공지능 업무 대행, 콘텐츠 독창성, 크리에이터를 통한 상품 검증, 온오프라인 융합을 꼽았다.AI 업무 대행은 일상적인 업무부터 데이터 분석과 광고 운영까지 인공지능에 맡기는 흐름이다. 소비자도 상품 검색과 추천, 예약 등을 AI에 위임하면서 브랜드 소비자 접점과 구매 과정이 달라질 것으로 예상된다.콘텐츠 독창성도 중요해진다. AI가 만든 저품질 콘텐츠가 늘어날수록 창작자 경험과 고유한 관점이 차별화 요소로 부상할 것이라는 전망이다. 이에 인스타그램은 자체 제작 콘텐츠 노출을 강화하고 있다. 네이버도 창작자의 전문성과 신뢰도를 평가해 우수 창작자를 선정하고 지원한다.소비자가 AI 상품 추천을 크리에이터 콘텐츠로 재확인하는 흐름도 확산하고…",
+        "category_score": 57,
+        "score_reason": "AI, 광고, 마케팅 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI",
+          "광고",
+          "마케팅",
+          "소비자",
+          "브랜드"
+        ],
+        "planning_insight": "이 항목은 AI, 광고, 마케팅 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 3,
+        "id": "c7d8949bba4be66c1960ab2e9db4de52e3162bc29b46da1b6e307cf41ce41f74",
+        "title": "로블록스 멀티 로그인 해준다더니…신용카드 정보·암호화폐 지갑 털린다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261205164939",
+        "published_at": "2026-12-05T22:32:22+09:00",
+        "summary": "[지디넷코리아]유튜브에서 로블록스(Roblox) 계정 여럿으로 게임을 동시 실행할 수 있게 해준다는 프로그램 소개 영상을 시청하고 해당 프로그램을 설치했던 이용자들이 신용카드, 암호화폐 지갑, 인공지능(AI) 서비스 로그인 정보 등을 털렸다. 알고 보니 유튜브에서 안내한 프로그램에는 사용자 데이터 등을 몰래 빼내는 정보 탈취형 악성코드 '인포스틸러(Infostealer)'가 숨어 있었다.보안업체 체크포인트 연구진은 최근 이 같은 조사 결과를 공개했다. 조사에 따르면 이들 영상은 334개 채널에 올라왔고 11월23일 기준 조회수는 357만회에 달했다. 시청자의 1%가 해당 영상이 안내하는 프로그램을 설치했을 경우, 해킹 피해 사례가 3만건을 넘을 수 있다는 의미다.연구진이 가장 많이 확인한 유형은 로블록스를 계정 여러 개로 동시에 실행하게 해 준다는 다중 계정 확장 프로그램이다. 그래픽 효과인 '셰이더'를 켜 주거나 게임과 캐릭터 의상을 복사해 준다는 유형도 있었다. 광고한 기능을…",
+        "category_score": 53,
+        "score_reason": "AI, 광고, 유튜브 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI",
+          "광고",
+          "유튜브",
+          "데이터"
+        ],
+        "planning_insight": "이 항목은 AI, 광고, 유튜브 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 4,
+        "id": "9bbb2b09e52544b2845f953b1771743cde1aaad2504b49debe58e150fc6c5d8d",
+        "title": "'쇼핑의 계절' 11월...국경 넘나든 할인전에 소비자 지갑 열렸다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261204161521",
+        "published_at": "2026-12-05T08:30:02+09:00",
+        "summary": "[지디넷코리아]올해 11월도 유통업계에는 하나의 계절처럼 지나갔다. 국내에서는 11번가의 ‘그랜드십일절’과 지마켓의 ‘빅스마일데이’, 신세계그룹의 ‘쓱데이’가 연이어 열렸다. 해외에서는 11.11과 블랙프라이데이가 소비자의 달력을 채웠다. 출발점이 서로 다른 행사들이 같은 시기에 몰리면서, 유통업체들은 소비자가 언제 어느 플랫폼에서 지갑을 열지를 놓고 한 달 내내 경쟁을 벌였다.지난 한 달을 돌아보면 가격이 가장 강력한 유인이었다는 점은 변하지 않았다. 그러나 여러 플랫폼이 같은 시기에 할인과 쿠폰을 쏟아낸 탓에 할인율만으로는 행사 간 차이가 드러나지 않았다. 상품 구색과 배송, 멤버십 혜택은 물론 라이브커머스와 오프라인 체험까지, 경쟁의 무대가 쇼핑 과정 전반으로 넓어진 배경이다.11.11의 출발점은 중국에서 미혼자들이 스스로를 위해 지갑을 열던 비공식 기념일이었다. 2009년 알리바바가 이를 온라인 할인 행사로 바꾼 뒤 참여하는 플랫폼과 브랜드가 꾸준히 늘었고, 행사 기간도 하…",
+        "category_score": 53,
+        "score_reason": "커머스, 플랫폼, 소비자 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "커머스",
+          "플랫폼",
+          "소비자",
+          "브랜드"
+        ],
+        "planning_insight": "이 항목은 커머스, 플랫폼, 소비자 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 5,
+        "id": "0d1258b1782e28a6dd9811cd480588ead8ba96e294f32cce49a1165606d90842",
+        "title": "그리니시스템 전주기 통합 ITAD 플랫폼…자산처분 과정 '한눈에'",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261205175249",
+        "published_at": "2026-12-07T06:00:03+09:00",
+        "summary": "[지디넷코리아]IT자산처분(ITAD) 및 자원순환 전문기업 그리니시스템(대표 최백남)이 IT 자산 폐기 시작부터 재활용, 탄소 감축까지 모든 이력을 한 곳에서 쉽게 관리하는 ITAD 통합 플랫폼 '그리니엑스(Greeny X)'를 7일 처음 공개했다.이 플랫폼은 장비를 처분할 때 따로따로 관리되던 데이터 소거 증빙, 처리 이력, 탄소감축 실적, 자원 회수 내역 등을 하나의 플랫폼에서 발행하고 관리할 수 있다.최백남 대표는 \"최근 가장 주목하는 영역은 AI 데이터센터\"라며 \"최근 수요가 커진 AI 데이터센터 인프라 자산의 전주기 관리까지 사업 영역을 넒혀갈 것\"이라고 말했다.'그리니엑스'는 AI 식별·해체(AX), 탄소·ESG 인증(GX), 순환·핵심광물 회수(CX) 세 모듈로 구성돼 있다. 고객이 장비 처분을 의뢰하면 자산마다 고유 식별번호를 부여한다. 입고·소거·검수·처리 경로 결정·감축량 산정까지의 기록이 자동으로 쌓인다.처리가 끝나면 고객은 자산별 처리 이력이 담긴 디지털 제품…",
+        "category_score": 52,
+        "score_reason": "AI, 플랫폼, 데이터 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI",
+          "플랫폼",
+          "데이터"
+        ],
+        "planning_insight": "이 항목은 AI, 플랫폼, 데이터 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      }
+    ],
+    "tech_blog": [],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "042e42f45c8d8740195f3b6ee767d7cf1e61c41edb64c823937d07d54ea16121",
+        "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.06456",
+        "published_at": "2026-12-07T14:00:00+09:00",
+        "summary": "arXiv:2612.06456v1 Announce Type: new Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdict is not represented, and a verdict is returned even when the evidence is weak or conflicting. We study whether structuring that evidence as a knowledge graph (KG) of atomic facts and explicitly modeling each fact's contribution c…",
+        "category_score": 66,
+        "score_reason": "LLM, RAG, model 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "LLM",
+          "RAG",
+          "model",
+          "retrieval",
+          "reasoning"
+        ],
+        "planning_insight": "이 항목은 LLM, RAG, model 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 2,
+        "id": "dcdb2335302d63cc0a7999aace9faeca540db2fb43b6d315fb3dafccdbb0d4a9",
+        "title": "Embedding Initialization from Pre-trained Language Models: Procrustes-Aligned Embeddings for Improved Training",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.06578",
+        "published_at": "2026-12-07T14:00:00+09:00",
+        "summary": "arXiv:2612.06578v1 Announce Type: new Abstract: Large Language Models (LLMs) have grown in popularity since 2022. During this time, many different model architectures have been explored and many more models have been trained. Training these models comes with significant cost. Existing model parameters contain valuable information that is widely leveraged for fine-tuning existing models, but seldom leveraged for pretraining models with new designs, since fine-tuning typically requires keeping th…",
+        "category_score": 66,
+        "score_reason": "LLM, RAG, embedding 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "LLM",
+          "RAG",
+          "embedding",
+          "model",
+          "fine-tuning"
+        ],
+        "planning_insight": "이 항목은 LLM, RAG, embedding 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 3,
+        "id": "1afa0cfeb6a08659b6f2c1453654bdc32b54f179d7c0b124373975e9308cdedb",
+        "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.06444",
+        "published_at": "2026-12-07T14:00:00+09:00",
+        "summary": "arXiv:2612.06444v1 Announce Type: new Abstract: Large language models can solve multi-step problems with explicit chain-of-thought reasoning, but generating these extra tokens makes inference slow and expensive, especially when an LLM processes many records in a big data analytics pipeline. Continuous latent reasoning skips the text: instead of a token, the model feeds a continuous vector, such as its last hidden state, back as its next input. Without the vocabulary as an anchor, these latent v…",
+        "category_score": 53,
+        "score_reason": "LLM, model, reasoning 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "LLM",
+          "model",
+          "reasoning",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 LLM, model, reasoning 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 4,
+        "id": "eaf50e0e3cb4b0f8af2a2424259bd88f4da53790c4de3a45a49a1672d9b45afe",
+        "title": "Break the Loop with Good Attention: Visual-Attention-Based Probes in GRPO Rewards to Mitigate Repetition Collapse",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.06666",
+        "published_at": "2026-12-07T14:00:00+09:00",
+        "summary": "arXiv:2612.06666v1 Announce Type: new Abstract: Reasoning vision-language models trained with GRPO can fail on hard or out-of-distribution inputs by repeating until they exhaust the generation budget instead of answering. We find this collapse coincides with attention drifting from the image to generated text, and that layer-head attention predicts response correctness. Because this signal is imperfect, direct reward shaping can favor confident misreads. We introduce FT-GRPO, which uses a froze…",
+        "category_score": 50,
+        "score_reason": "model, API, reasoning 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "model",
+          "API",
+          "reasoning",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 model, API, reasoning 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 5,
+        "id": "2666b119a34295d59517888f413809cc921a6e536fb13db65274390ba011b6fe",
+        "title": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.06575",
+        "published_at": "2026-12-07T14:00:00+09:00",
+        "summary": "arXiv:2612.06575v1 Announce Type: new Abstract: Clinical communication training requires learners to recognize and respond to patients' emotional cues. Large language model (LLM)-based virtual patients offer scalable opportunities to practice with different emotional scenarios, but it remains unclear whether they can be steered to express specific emotions at different intensities while preserving the underlying clinical case. We evaluate the efficacy of emotion steering along two primary dimen…",
+        "category_score": 48,
+        "score_reason": "LLM, model, AI 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "LLM",
+          "model",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 LLM, model, AI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "5dfb3e09df36206184f23d297c4bd98163477497f39388b19fc3cd6532e9e45a",
+      "title": "[ZD브리핑] 델-구글-MS 참석 ACC2026 열린다",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "published_at": "2026-12-06T12:39:22+09:00",
+      "summary": "[지디넷코리아]지디넷코리아는 IT 업계의 이슈를 미리 체크하는 '이번 주 꼭 챙겨봐야 할 뉴스'를 제공합니다. '꼭 챙길 뉴스'는 정보통신, 소프트웨어(SW), 전자기기, 소재부품, 콘텐츠, 플랫폼, e커머스, 금융, 디지털 헬스케어, 게임, 블록체인, 과학 등의 소식을 담았습니다. 바쁜 현대인들의 월요병을 조금이나마 덜어 줄 '꼭 챙길 뉴스'를 통해 한 주 동안 발생할 IT 이슈를 미리 확인해 보시기 바랍니다. [편집자주]오는 10일 서울 중구 서울신라호텔에서 'AI & 클라우드 컨퍼런스 2026(ACC 2026)'가 개최됩니다. 이날 행사는 기업이 인공지능(AI)과 클라우드 투자를 실제 사업 성과로 연결할 수 있는 실행 전략을 다룹니다.델 테크놀로지스, 구글 클라우드, 센드버드코리아, 한국마이크로소프트 등이 참석해 현장 AI 도입 전략과 사례 소개합니다. 권은태 과학기술정보통신부 인공지능전환지원과장이 AI·클라우드 정책 방향 등을 제시할 예정입니다.젠슨 황 엔비디아 CEO가 1…",
+      "category_score": 59,
+      "score_reason": "AI, 커머스, 플랫폼 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "AI",
+        "커머스",
+        "플랫폼",
+        "콘텐츠"
+      ],
+      "planning_insight": "이 항목은 AI, 커머스, 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 71,
+      "criteria_scores": {
+        "content_strategy": 18,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 11,
+        "market_consumer_impact": 20
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "[지디넷코리아]지디넷코리아는 IT 업계의 이슈를 미리 체크하는 '이번 주 꼭 챙겨봐야 할 뉴스'를 제공합니다. '꼭 챙길 뉴스'는 정보통신, 소프트웨어(SW), 전자기기, 소재부품, 콘텐츠, 플랫폼, e커머스, 금융…",
+      "importance_reason": "AI, 커머스, 플랫폼 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 2,
+      "id": "9bbb2b09e52544b2845f953b1771743cde1aaad2504b49debe58e150fc6c5d8d",
+      "title": "'쇼핑의 계절' 11월...국경 넘나든 할인전에 소비자 지갑 열렸다",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261204161521",
+      "published_at": "2026-12-05T08:30:02+09:00",
+      "summary": "[지디넷코리아]올해 11월도 유통업계에는 하나의 계절처럼 지나갔다. 국내에서는 11번가의 ‘그랜드십일절’과 지마켓의 ‘빅스마일데이’, 신세계그룹의 ‘쓱데이’가 연이어 열렸다. 해외에서는 11.11과 블랙프라이데이가 소비자의 달력을 채웠다. 출발점이 서로 다른 행사들이 같은 시기에 몰리면서, 유통업체들은 소비자가 언제 어느 플랫폼에서 지갑을 열지를 놓고 한 달 내내 경쟁을 벌였다.지난 한 달을 돌아보면 가격이 가장 강력한 유인이었다는 점은 변하지 않았다. 그러나 여러 플랫폼이 같은 시기에 할인과 쿠폰을 쏟아낸 탓에 할인율만으로는 행사 간 차이가 드러나지 않았다. 상품 구색과 배송, 멤버십 혜택은 물론 라이브커머스와 오프라인 체험까지, 경쟁의 무대가 쇼핑 과정 전반으로 넓어진 배경이다.11.11의 출발점은 중국에서 미혼자들이 스스로를 위해 지갑을 열던 비공식 기념일이었다. 2009년 알리바바가 이를 온라인 할인 행사로 바꾼 뒤 참여하는 플랫폼과 브랜드가 꾸준히 늘었고, 행사 기간도 하…",
+      "category_score": 53,
+      "score_reason": "커머스, 플랫폼, 소비자 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "커머스",
+        "플랫폼",
+        "소비자",
+        "브랜드"
+      ],
+      "planning_insight": "이 항목은 커머스, 플랫폼, 소비자 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 71,
+      "criteria_scores": {
+        "content_strategy": 18,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 7,
+        "market_consumer_impact": 24
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "[지디넷코리아]올해 11월도 유통업계에는 하나의 계절처럼 지나갔다. 국내에서는 11번가의 ‘그랜드십일절’과 지마켓의 ‘빅스마일데이’, 신세계그룹의 ‘쓱데이’가 연이어 열렸다. 해외에서는 11.11과 블랙프라이데이가…",
+      "importance_reason": "커머스, 플랫폼, 소비자 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 3,
+      "id": "5b729ca84bb18ba8647e57cf912d49f781933c90a0d9eb227f4ef41ea98294e0",
+      "title": "인크로스 \"디지털 마케팅, AI가 추천하고 크리에이터가 확신 준다\"",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261204183831",
+      "published_at": "2026-12-04T18:53:47+09:00",
+      "summary": "[지디넷코리아]AI가 상품을 추천하고 크리에이터가 구매 확신을 더하는 디지털 마케팅 흐름이 확산할 것이라는 분석이 나왔다.인크로스는 디지털 마케팅 트렌드 2027 보고서를 발표했다고 4일 밝혔다.보고서는 2027년 디지털 마케팅 시장 주요 흐름으로 인공지능 업무 대행, 콘텐츠 독창성, 크리에이터를 통한 상품 검증, 온오프라인 융합을 꼽았다.AI 업무 대행은 일상적인 업무부터 데이터 분석과 광고 운영까지 인공지능에 맡기는 흐름이다. 소비자도 상품 검색과 추천, 예약 등을 AI에 위임하면서 브랜드 소비자 접점과 구매 과정이 달라질 것으로 예상된다.콘텐츠 독창성도 중요해진다. AI가 만든 저품질 콘텐츠가 늘어날수록 창작자 경험과 고유한 관점이 차별화 요소로 부상할 것이라는 전망이다. 이에 인스타그램은 자체 제작 콘텐츠 노출을 강화하고 있다. 네이버도 창작자의 전문성과 신뢰도를 평가해 우수 창작자를 선정하고 지원한다.소비자가 AI 상품 추천을 크리에이터 콘텐츠로 재확인하는 흐름도 확산하고…",
+      "category_score": 57,
+      "score_reason": "AI, 광고, 마케팅 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "AI",
+        "광고",
+        "마케팅",
+        "소비자",
+        "브랜드"
+      ],
+      "planning_insight": "이 항목은 AI, 광고, 마케팅 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 66,
+      "criteria_scores": {
+        "content_strategy": 18,
+        "trend_signal_timeliness": 17,
+        "ai_data_relevance": 11,
+        "market_consumer_impact": 20
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "[지디넷코리아]AI가 상품을 추천하고 크리에이터가 구매 확신을 더하는 디지털 마케팅 흐름이 확산할 것이라는 분석이 나왔다.인크로스는 디지털 마케팅 트렌드 2027 보고서를 발표했다고 4일 밝혔다.보고서는 2027년…",
+      "importance_reason": "AI, 광고, 마케팅 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 4,
+      "id": "1afa0cfeb6a08659b6f2c1453654bdc32b54f179d7c0b124373975e9308cdedb",
+      "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.06444",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summary": "arXiv:2612.06444v1 Announce Type: new Abstract: Large language models can solve multi-step problems with explicit chain-of-thought reasoning, but generating these extra tokens makes inference slow and expensive, especially when an LLM processes many records in a big data analytics pipeline. Continuous latent reasoning skips the text: instead of a token, the model feeds a continuous vector, such as its last hidden state, back as its next input. Without the vocabulary as an anchor, these latent v…",
+      "category_score": 53,
+      "score_reason": "LLM, model, reasoning 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "LLM",
+        "model",
+        "reasoning",
+        "AI"
+      ],
+      "planning_insight": "이 항목은 LLM, model, reasoning 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 63,
+      "criteria_scores": {
+        "content_strategy": 10,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 20,
+        "market_consumer_impact": 8
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "arXiv:2612.06444v1 Announce Type: new Abstract: Large language models can solve multi-step problems with explicit chain-…",
+      "importance_reason": "LLM, model, reasoning 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 5,
+      "id": "2666b119a34295d59517888f413809cc921a6e536fb13db65274390ba011b6fe",
+      "title": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.06575",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summary": "arXiv:2612.06575v1 Announce Type: new Abstract: Clinical communication training requires learners to recognize and respond to patients' emotional cues. Large language model (LLM)-based virtual patients offer scalable opportunities to practice with different emotional scenarios, but it remains unclear whether they can be steered to express specific emotions at different intensities while preserving the underlying clinical case. We evaluate the efficacy of emotion steering along two primary dimen…",
+      "category_score": 48,
+      "score_reason": "LLM, model, AI 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "LLM",
+        "model",
+        "AI"
+      ],
+      "planning_insight": "이 항목은 LLM, model, AI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 63,
+      "criteria_scores": {
+        "content_strategy": 10,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 20,
+        "market_consumer_impact": 8
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "arXiv:2612.06575v1 Announce Type: new Abstract: Clinical communication training requires learners to recognize and respo…",
+      "importance_reason": "LLM, model, AI 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 75,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "BBC Technology",
+        "Hugging Face Blog",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 19,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 15,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "브랜드",
+      "count": 11,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "model",
+      "count": 10,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "BBC Technology",
+        "Hugging Face Blog",
+        "ZDNet Korea",
+        "arXiv cs.CL"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "오늘 선별된 주요 흐름은 AI, 커머스, 플랫폼, 소비자, 브랜드 키워드를 중심으로 나타났습니다.",
+    "통합 Top 5에는 ai_data, news 그룹의 항목이 반영되었습니다.",
+    "콘텐츠 전략 관점에서는 반복 키워드와 원문을 함께 확인해 후속 리서치 주제로 확장하는 것이 좋습니다."
+  ],
+  "method": "fallback",
+  "fallback_used": true,
+  "gemini_call_count": 2,
+  "category_methods": {
+    "news": "fallback",
+    "tech_blog": "fallback",
+    "ai_data": "fallback"
+  }
+}
