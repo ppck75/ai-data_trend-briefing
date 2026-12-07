@@ -1,0 +1,451 @@
+{
+  "briefing_date": "2026-12-08",
+  "generated_at": "2026-12-08T07:03:22.712722+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 190,
+    "tech_blog": 0,
+    "ai_data": 10
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "cb025e55afa3a55099e68abc49d646c2c93f781d7d82bd75ea8e819f1c831140",
+        "title": "AI에이전트 시대 열린다...정부·업계, 협력 방안 논의",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261204142058",
+        "published_at": "2026-12-05T07:57:14+09:00",
+        "summary": "[지디넷코리아]정부가 AI 에이전트 산업 혁신을 촉진하고 이용자 보호를 강화하기 위해 협의체 운영에 나선다. 주요 기업과 안전한 기술 연동과 자율협력 방안을 구체화할 계획이다.과학기술정보통신부는 한국인터넷기업협회와 AI 에이전트 기능과 위험성을 논의하는 간담회를 열었다고 4일 밝혔다.이날 서울 대한상공회의소에서 열린 간담회엔 오픈AI, 구글, 피클 등 AI 에이전트 기업과 네이버, 카카오, 배달의민족, 놀유니버스 등 플랫폼 기업, SK텔레콤, KT, LG유플러스 등 통신사, 정보통신정책연구원(KISDI)과 한국인터넷진흥원(KISA) 관계자가 참석했다.최근 이용자를 대신해 상담, 검색, 예약, 구매 등을 수행하는 AI 에이전트가 등장하면서 서비스 혁신에 대한 기대가 커지고 있다.반면 본인 위임 여부 확인, 시스템 안정성, 개인정보 보호, 책임 소재 등 새로운 과제도 제기되고 있다. AI 에이전트가 다양한 서비스를 연결하는 새로운 플랫폼으로 부상하면서 사업자 간 경쟁구도 변화도 예상된…",
+        "category_score": 98,
+        "score_reason": "AI 에이전트라는 차세대 기술이 플랫폼 및 산업 전반에 미칠 영향력을 정부가 직접 관여하여 프레임워크를 마련하는 신호탄이며, 기술적 중요도와 시장 파급력이 가장 큼.",
+        "keywords": [
+          "AI 에이전트",
+          "플랫폼",
+          "정부 정책"
+        ],
+        "planning_insight": "AI 에이전트의 확산은 단순 검색을 넘어 '구매/예약/상담'의 자동화를 의미함. 플랫폼 비즈니스 모델이 '중개'에서 '대리 실행'으로 전환되는 시점에 맞춘 사용자 경험 설계 전략이 필요함."
+      },
+      {
+        "rank": 2,
+        "id": "56b81c64a1734b453458390afe4255a66d9547824ecf886baeaf2490c306a81e",
+        "title": "LG전자, 내년 CES서 에이전틱 AI TV·오디오·IT 기기 공개",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261207084625",
+        "published_at": "2026-12-07T10:00:03+09:00",
+        "summary": "[지디넷코리아]LG전자가 세계 최대 가전·정보기술(IT) 전시회 CES 2027 개막에 앞서 에이전틱 인공지능(AI)을 탑재한 차세대 미디어 엔터테인먼트 신제품을 공개한다.LG전자는 내년 1월 4일(현지시간) 미국 라스베이거스 퐁텐블로 호텔에서 단독 행사 '더 프리뷰(The Preview)'를 열고 8일까지 관련 전시를 진행한다고 7일 밝혔다. 이번 행사에서 LG전자는 2027년형 TV 라인업을 비롯해 고성능 오디오 솔루션과 IT 기기 등을 선보인다.2027년형 LG TV의 핵심은 새롭게 적용된 에이전틱 AI다. 에이전틱 AI는 사용자의 의도와 상황적 맥락을 이해하고 필요한 기능을 먼저 예측해 맞춤형 솔루션을 제안한다. 사용자가 일일이 기능을 찾아 실행하지 않아도 사람과 대화하듯 소통하며 상황에 맞는 서비스를 제공받을 수 있다. 자체 보안 시스템인 LG 쉴드(LG Shield)도 탑재해 개인정보 보호 기능을 강화했다.신형 TV 라인업은 OLED(유기발광다이오드) TV와 마이크로 R…",
+        "category_score": 95,
+        "score_reason": "소비자 가전 영역에서 에이전틱 AI를 본격적으로 상용화하는 단계로, 단순 기능이 아닌 상황 맥락 이해를 바탕으로 한 '능동적 AI' 소비 패턴을 주도함.",
+        "keywords": [
+          "에이전틱 AI",
+          "가전",
+          "사용자 경험"
+        ],
+        "planning_insight": "AI가 사용자의 맥락을 먼저 파악하는 'Agentic UI' 시대의 도래. 콘텐츠 역시 정적인 제공이 아니라 상황별 개인화(Context-aware) 큐레이션이 필수적인 시점임."
+      },
+      {
+        "rank": 3,
+        "id": "786c780d90ae3c7a649ec98103fba12b4323ae3f37d3127053d10115f8a51b2b",
+        "title": "[안광섭 AI 진테제] FDE와 SI 차이...'K-FDE'는 성공할까",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261206205628",
+        "published_at": "2026-12-06T20:56:28+09:00",
+        "summary": "[지디넷코리아]요즘 AI 업계에서 가장 각광받는 직군을 하나 꼽으라면 FDE다. 포워드 디플로이드 엔지니어(Forward Deployed Engineer)의 약자로, 고객 현장에 들어가 문제를 직접 해결하는 개발자를 말한다. 마이크로소프트(MS)는 지난 7월 25억 달러를 들여 산업 전문가와 엔지니어 6000명을 고객 현장에 배치하겠다고 발표했다. 앤트로픽은 10월 1억 달러를 들여 2027년 말까지 이런 엔지니어 1만 명을 길러 내겠다고 밝혔다. 한국 정부도 지난 3일 'K-FDE' 2만 명을 2030년까지 육성하는 방안을 내놨다.필자가 FDE 이야기를 꺼내면 가장 많이 듣는 반응은 \"그거 SI 아니냐\"는 것이다. 개발자가 고객사에 들어가 시스템을 만들어 주는 모습만 보면 그렇게 보일 만하다. 한국 기업이 오래 겪어 온 SI(시스템 통합)는 외부 SW업체가 고객사 요구사항을 받아 개발하고, 납품하고, 떠나는 방식이다. FDE가 이름만 바꾼 SI라면 2만 명을 길러도 공장에 남는…",
+        "category_score": 92,
+        "score_reason": "FDE(Forward Deployed Engineer) 인력 육성에 대한 국가적/기업적 움직임은 AI 기술의 '실증 및 현장 적용'이 시장의 핵심 과제가 되었음을 방증함.",
+        "keywords": [
+          "FDE",
+          "AI 실증",
+          "인력 경쟁"
+        ],
+        "planning_insight": "AI 도입이 '이론'에서 '현장 문제 해결' 단계로 이동함. 산업별 특화된 데이터와 워크플로우를 이해하는 실무형 AI 콘텐츠 및 교육 커리큘럼 수요 급증 예상."
+      },
+      {
+        "rank": 4,
+        "id": "956664cd25dfc01171df690dc6658fd713e83cc9733570ffdae12b5c96155155",
+        "title": "AI도 SNS도 싫다…美 Z세대가 다시 꺼내 든 폴더폰",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261205142037",
+        "published_at": "2026-12-06T11:20:37+09:00",
+        "summary": "[지디넷코리아]스마트폰 제조사들이 앞다퉈 인공지능(AI) 기능을 강화하는 가운데 미국 Z세대 일부는 오히려 기능을 최소화한 휴대전화로 눈을 돌리고 있다. 어린 시절부터 스마트폰과 소셜미디어(SNS)를 접하며 성장한 이들이 디지털 과몰입과 AI 피로감에서 벗어나기 위해 과거에 사용하던 폴더형 휴대전화를 다시 꺼내 들고 있다.최근 AFP통신에 따르면 미국에서는 전화와 문자메시지 등 기본적인 기능을 중심으로 제공하는 이른바 '덤폰(Dumbphone)'을 사용하는 젊은 소비자들이 주목받고 있다.미국 뉴욕에 거주하는 23세 영화 제작자 찰리 캡은 2000년대 초반에 사용하던 휴대전화와 유사한 폴더폰을 사용한다. 스마트폰 화면을 끊임없이 스크롤하는 습관에서 벗어나기 위해서다.그는 외출할 때 스마트폰 대신 MP3 플레이어와 책을 챙긴다. 목적지까지 가는 길을 수첩에 적어두거나 지나가는 사람에게 길을 묻기도 한다.이 같은 수요를 겨냥한 스타트업도 등장했다. 미국 스타트업 덤닷코(dumb.co)는…",
+        "category_score": 89,
+        "score_reason": "AI 피로감으로 인한 디지털 디톡스 및 폴더폰 회귀 현상은 기술 가속화에 따른 소비자 행동의 반작용(Counter-trend)으로, 마케팅과 콘텐츠 전략에서 매우 중요한 심리적 단서임.",
+        "keywords": [
+          "Z세대",
+          "AI 피로감",
+          "디지털 디톡스"
+        ],
+        "planning_insight": "고도화된 기술뿐만 아니라 '아날로그적 진정성'을 추구하는 니즈가 공존함. 디지털 소비의 피로감을 해소해줄 수 있는 저자극, 저관여 콘텐츠 전략이 새로운 차별화 요소로 부상."
+      },
+      {
+        "rank": 5,
+        "id": "c7d8949bba4be66c1960ab2e9db4de52e3162bc29b46da1b6e307cf41ce41f74",
+        "title": "로블록스 멀티 로그인 해준다더니…신용카드 정보·암호화폐 지갑 털린다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261205164939",
+        "published_at": "2026-12-05T22:32:22+09:00",
+        "summary": "[지디넷코리아]유튜브에서 로블록스(Roblox) 계정 여럿으로 게임을 동시 실행할 수 있게 해준다는 프로그램 소개 영상을 시청하고 해당 프로그램을 설치했던 이용자들이 신용카드, 암호화폐 지갑, 인공지능(AI) 서비스 로그인 정보 등을 털렸다. 알고 보니 유튜브에서 안내한 프로그램에는 사용자 데이터 등을 몰래 빼내는 정보 탈취형 악성코드 '인포스틸러(Infostealer)'가 숨어 있었다.보안업체 체크포인트 연구진은 최근 이 같은 조사 결과를 공개했다. 조사에 따르면 이들 영상은 334개 채널에 올라왔고 11월23일 기준 조회수는 357만회에 달했다. 시청자의 1%가 해당 영상이 안내하는 프로그램을 설치했을 경우, 해킹 피해 사례가 3만건을 넘을 수 있다는 의미다.연구진이 가장 많이 확인한 유형은 로블록스를 계정 여러 개로 동시에 실행하게 해 준다는 다중 계정 확장 프로그램이다. 그래픽 효과인 '셰이더'를 켜 주거나 게임과 캐릭터 의상을 복사해 준다는 유형도 있었다. 광고한 기능을…",
+        "category_score": 85,
+        "score_reason": "인포스틸러(정보 탈취 악성코드)가 AI 모델과 결합하여 신뢰를 공격하는 양상은 대중적인 플랫폼 이용자들에게 직접적인 보안 트라우마와 변화를 촉발할 가능성이 매우 높음.",
+        "keywords": [
+          "보안",
+          "악성코드",
+          "플랫폼 신뢰도"
+        ],
+        "planning_insight": "AI의 편의성 이면에 숨은 보안 위험성이 수면 위로 드러남. 신뢰 자본이 비즈니스의 핵심 가치가 되며, 안전하고 검증된 AI 활용 가이드를 제공하는 콘텐츠가 사용자 유지에 핵심적인 역할을 할 것임."
+      }
+    ],
+    "tech_blog": [],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "042e42f45c8d8740195f3b6ee767d7cf1e61c41edb64c823937d07d54ea16121",
+        "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.06456",
+        "published_at": "2026-12-07T14:00:00+09:00",
+        "summary": "arXiv:2612.06456v1 Announce Type: new Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdict is not represented, and a verdict is returned even when the evidence is weak or conflicting. We study whether structuring that evidence as a knowledge graph (KG) of atomic facts and explicitly modeling each fact's contribution c…",
+        "category_score": 95,
+        "score_reason": "RAG의 핵심 과제인 '환각 방지'와 '근거의 불확실성 평가'를 다루고 있어 실무 활용도가 매우 높음.",
+        "keywords": [
+          "RAG",
+          "LLM",
+          "Factuality"
+        ],
+        "planning_insight": "신뢰도 높은 AI 콘텐츠 자동화 및 검색 서비스 구축 시, 근거의 강도를 평가하는 로직을 도입하여 콘텐츠의 신뢰도를 관리해야 함."
+      },
+      {
+        "rank": 2,
+        "id": "eaf50e0e3cb4b0f8af2a2424259bd88f4da53790c4de3a45a49a1672d9b45afe",
+        "title": "Break the Loop with Good Attention: Visual-Attention-Based Probes in GRPO Rewards to Mitigate Repetition Collapse",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.06666",
+        "published_at": "2026-12-07T14:00:00+09:00",
+        "summary": "arXiv:2612.06666v1 Announce Type: new Abstract: Reasoning vision-language models trained with GRPO can fail on hard or out-of-distribution inputs by repeating until they exhaust the generation budget instead of answering. We find this collapse coincides with attention drifting from the image to generated text, and that layer-head attention predicts response correctness. Because this signal is imperfect, direct reward shaping can favor confident misreads. We introduce FT-GRPO, which uses a froze…",
+        "category_score": 92,
+        "score_reason": "멀티모달 모델의 반복 출력 현상 해결법을 제시하며, GRPO 학습 기법을 다루어 에이전트 성능 최적화에 기여함.",
+        "keywords": [
+          "멀티모달",
+          "GRPO",
+          "에이전트"
+        ],
+        "planning_insight": "멀티모달 에이전트 기반 콘텐츠 생성 도구 운영 시, 반복 오류를 방지하기 위한 어텐션 제어 기술의 필요성을 확인 가능."
+      },
+      {
+        "rank": 3,
+        "id": "2666b119a34295d59517888f413809cc921a6e536fb13db65274390ba011b6fe",
+        "title": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.06575",
+        "published_at": "2026-12-07T14:00:00+09:00",
+        "summary": "arXiv:2612.06575v1 Announce Type: new Abstract: Clinical communication training requires learners to recognize and respond to patients' emotional cues. Large language model (LLM)-based virtual patients offer scalable opportunities to practice with different emotional scenarios, but it remains unclear whether they can be steered to express specific emotions at different intensities while preserving the underlying clinical case. We evaluate the efficacy of emotion steering along two primary dimen…",
+        "category_score": 88,
+        "score_reason": "LLM을 활용한 감정 제어와 페르소나 설계는 인터랙티브 콘텐츠 기획에 직접적인 가이드를 제공함.",
+        "keywords": [
+          "LLM",
+          "감정제어",
+          "가상환자"
+        ],
+        "planning_insight": "고객 경험 최적화를 위한 챗봇이나 가상 페르소나 콘텐츠 기획 시, 감정 steerability(조정 가능성)를 활용한 사용자 맞춤형 반응 전략 수립이 중요함."
+      },
+      {
+        "rank": 4,
+        "id": "1afa0cfeb6a08659b6f2c1453654bdc32b54f179d7c0b124373975e9308cdedb",
+        "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.06444",
+        "published_at": "2026-12-07T14:00:00+09:00",
+        "summary": "arXiv:2612.06444v1 Announce Type: new Abstract: Large language models can solve multi-step problems with explicit chain-of-thought reasoning, but generating these extra tokens makes inference slow and expensive, especially when an LLM processes many records in a big data analytics pipeline. Continuous latent reasoning skips the text: instead of a token, the model feeds a continuous vector, such as its last hidden state, back as its next input. Without the vocabulary as an anchor, these latent v…",
+        "category_score": 85,
+        "score_reason": "빅데이터 파이프라인에서 비용 효율적인 추론을 위한 기술을 다루어 대규모 자동화 콘텐츠 운영에 핵심적임.",
+        "keywords": [
+          "비용 최적화",
+          "LLM 추론",
+          "자동화"
+        ],
+        "planning_insight": "대량의 콘텐츠 자동 생성 파이프라인 설계 시, 단순 텍스트 체인보다는 연속 잠재 추론(Continuous Latent Reasoning)을 통한 비용 절감 전략 고려 필요."
+      },
+      {
+        "rank": 5,
+        "id": "92ad2ad44e1c7b258a4c30049fd6dae6d78973b9c5cfbfde14c3f8c0b79a65ef",
+        "title": "AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.06464",
+        "published_at": "2026-12-07T14:00:00+09:00",
+        "summary": "arXiv:2612.06464v1 Announce Type: new Abstract: The Grapheme-to-Phoneme (G2P) conversion task, which entails transforming a written text into its corresponding phonemic representation, is integral to enhancing the performance of Text-to-Speech (TTS) and Automatic Speech Recognition (ASR) systems. Despite significant progress in G2P methodologies for high-resource languages, this task remains a considerable challenge for low-resource languages, such as Persian, which possess distinct linguistic…",
+        "category_score": 82,
+        "score_reason": "TTS/ASR 성능 고도화를 위한 자동화 데이터 생성 연구로, 멀티미디어 콘텐츠 제작 파이프라인에 즉각 적용 가능.",
+        "keywords": [
+          "TTS",
+          "ASR",
+          "데이터 자동화"
+        ],
+        "planning_insight": "음성 기반 콘텐츠 제작 자동화 시, 저자원 언어나 환경에서도 고품질 데이터 확보가 가능한 자동화 어노테이션 파이프라인 도입이 효율적임."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "cb025e55afa3a55099e68abc49d646c2c93f781d7d82bd75ea8e819f1c831140",
+      "title": "AI에이전트 시대 열린다...정부·업계, 협력 방안 논의",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261204142058",
+      "published_at": "2026-12-05T07:57:14+09:00",
+      "summary": "[지디넷코리아]정부가 AI 에이전트 산업 혁신을 촉진하고 이용자 보호를 강화하기 위해 협의체 운영에 나선다. 주요 기업과 안전한 기술 연동과 자율협력 방안을 구체화할 계획이다.과학기술정보통신부는 한국인터넷기업협회와 AI 에이전트 기능과 위험성을 논의하는 간담회를 열었다고 4일 밝혔다.이날 서울 대한상공회의소에서 열린 간담회엔 오픈AI, 구글, 피클 등 AI 에이전트 기업과 네이버, 카카오, 배달의민족, 놀유니버스 등 플랫폼 기업, SK텔레콤, KT, LG유플러스 등 통신사, 정보통신정책연구원(KISDI)과 한국인터넷진흥원(KISA) 관계자가 참석했다.최근 이용자를 대신해 상담, 검색, 예약, 구매 등을 수행하는 AI 에이전트가 등장하면서 서비스 혁신에 대한 기대가 커지고 있다.반면 본인 위임 여부 확인, 시스템 안정성, 개인정보 보호, 책임 소재 등 새로운 과제도 제기되고 있다. AI 에이전트가 다양한 서비스를 연결하는 새로운 플랫폼으로 부상하면서 사업자 간 경쟁구도 변화도 예상된…",
+      "category_score": 98,
+      "score_reason": "AI 에이전트라는 차세대 기술이 플랫폼 및 산업 전반에 미칠 영향력을 정부가 직접 관여하여 프레임워크를 마련하는 신호탄이며, 기술적 중요도와 시장 파급력이 가장 큼.",
+      "keywords": [
+        "AI 에이전트",
+        "플랫폼",
+        "비즈니스 모델 전환"
+      ],
+      "planning_insight": "중개형 플랫폼에서 대리 실행형 서비스로의 전환을 준비해야 함. '검색' 이후의 '구매/예약 자동화' 흐름에 맞는 새로운 사용자 경험(UX) 및 인터페이스 전략 필요",
+      "integrated_score": 98,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 24
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "정부와 주요 기업이 AI 에이전트 산업 표준과 안전한 생태계 구축을 위한 협의체 운영 시작",
+      "importance_reason": "AI가 단순 툴을 넘어 사용자의 의사결정을 대리하는 '실행형 플랫폼'으로 진화하며 기존 마케팅 및 비즈니스 판도를 바꿀 핵심 변곡점이기 때문"
+    },
+    {
+      "rank": 2,
+      "id": "56b81c64a1734b453458390afe4255a66d9547824ecf886baeaf2490c306a81e",
+      "title": "LG전자, 내년 CES서 에이전틱 AI TV·오디오·IT 기기 공개",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261207084625",
+      "published_at": "2026-12-07T10:00:03+09:00",
+      "summary": "[지디넷코리아]LG전자가 세계 최대 가전·정보기술(IT) 전시회 CES 2027 개막에 앞서 에이전틱 인공지능(AI)을 탑재한 차세대 미디어 엔터테인먼트 신제품을 공개한다.LG전자는 내년 1월 4일(현지시간) 미국 라스베이거스 퐁텐블로 호텔에서 단독 행사 '더 프리뷰(The Preview)'를 열고 8일까지 관련 전시를 진행한다고 7일 밝혔다. 이번 행사에서 LG전자는 2027년형 TV 라인업을 비롯해 고성능 오디오 솔루션과 IT 기기 등을 선보인다.2027년형 LG TV의 핵심은 새롭게 적용된 에이전틱 AI다. 에이전틱 AI는 사용자의 의도와 상황적 맥락을 이해하고 필요한 기능을 먼저 예측해 맞춤형 솔루션을 제안한다. 사용자가 일일이 기능을 찾아 실행하지 않아도 사람과 대화하듯 소통하며 상황에 맞는 서비스를 제공받을 수 있다. 자체 보안 시스템인 LG 쉴드(LG Shield)도 탑재해 개인정보 보호 기능을 강화했다.신형 TV 라인업은 OLED(유기발광다이오드) TV와 마이크로 R…",
+      "category_score": 95,
+      "score_reason": "소비자 가전 영역에서 에이전틱 AI를 본격적으로 상용화하는 단계로, 단순 기능이 아닌 상황 맥락 이해를 바탕으로 한 '능동적 AI' 소비 패턴을 주도함.",
+      "keywords": [
+        "에이전틱 AI",
+        "사용자 맥락(Context)",
+        "가전"
+      ],
+      "planning_insight": "콘텐츠 역시 사용자의 상황(Context)에 따라 능동적으로 변화하고 맞춤형 정보를 선제적으로 노출하는 '맥락 인식형 큐레이션' 기획이 필수적",
+      "integrated_score": 95,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 24
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "LG전자가 내년 CES에서 상황과 의도를 미리 예측하는 '에이전틱 AI' 탑재 가전 신제품 공개 예정",
+      "importance_reason": "기술의 목적이 단순 기능을 수행하는 것을 넘어, 상황을 이해하고 먼저 제안하는 '능동적 AI'로 이동하고 있음을 보여주는 소비자 가전의 미래"
+    },
+    {
+      "rank": 3,
+      "id": "042e42f45c8d8740195f3b6ee767d7cf1e61c41edb64c823937d07d54ea16121",
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.06456",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "summary": "arXiv:2612.06456v1 Announce Type: new Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdict is not represented, and a verdict is returned even when the evidence is weak or conflicting. We study whether structuring that evidence as a knowledge graph (KG) of atomic facts and explicitly modeling each fact's contribution c…",
+      "category_score": 95,
+      "score_reason": "RAG의 핵심 과제인 '환각 방지'와 '근거의 불확실성 평가'를 다루고 있어 실무 활용도가 매우 높음.",
+      "keywords": [
+        "RAG",
+        "LLM 신뢰성",
+        "지식 그래프"
+      ],
+      "planning_insight": "콘텐츠 자동화 시스템 구축 시, 단순히 정보를 가져오는(RAG) 수준을 넘어 근거의 확실성을 평가하고 신뢰 점수를 부여하는 로직 결합 필요",
+      "integrated_score": 93,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 25,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "LLM의 환각을 줄이기 위해 근거 데이터를 지식 그래프로 구조화하여 신뢰도를 검증하는 새로운 추론 방식 연구",
+      "importance_reason": "AI 콘텐츠 자동화 서비스의 최대 걸림돌인 '환각' 문제를 해결하고 실무적 신뢰도를 확보할 수 있는 핵심 기술적 접근이기 때문"
+    },
+    {
+      "rank": 4,
+      "id": "786c780d90ae3c7a649ec98103fba12b4323ae3f37d3127053d10115f8a51b2b",
+      "title": "[안광섭 AI 진테제] FDE와 SI 차이...'K-FDE'는 성공할까",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261206205628",
+      "published_at": "2026-12-06T20:56:28+09:00",
+      "summary": "[지디넷코리아]요즘 AI 업계에서 가장 각광받는 직군을 하나 꼽으라면 FDE다. 포워드 디플로이드 엔지니어(Forward Deployed Engineer)의 약자로, 고객 현장에 들어가 문제를 직접 해결하는 개발자를 말한다. 마이크로소프트(MS)는 지난 7월 25억 달러를 들여 산업 전문가와 엔지니어 6000명을 고객 현장에 배치하겠다고 발표했다. 앤트로픽은 10월 1억 달러를 들여 2027년 말까지 이런 엔지니어 1만 명을 길러 내겠다고 밝혔다. 한국 정부도 지난 3일 'K-FDE' 2만 명을 2030년까지 육성하는 방안을 내놨다.필자가 FDE 이야기를 꺼내면 가장 많이 듣는 반응은 \"그거 SI 아니냐\"는 것이다. 개발자가 고객사에 들어가 시스템을 만들어 주는 모습만 보면 그렇게 보일 만하다. 한국 기업이 오래 겪어 온 SI(시스템 통합)는 외부 SW업체가 고객사 요구사항을 받아 개발하고, 납품하고, 떠나는 방식이다. FDE가 이름만 바꾼 SI라면 2만 명을 길러도 공장에 남는…",
+      "category_score": 92,
+      "score_reason": "FDE(Forward Deployed Engineer) 인력 육성에 대한 국가적/기업적 움직임은 AI 기술의 '실증 및 현장 적용'이 시장의 핵심 과제가 되었음을 방증함.",
+      "keywords": [
+        "FDE",
+        "AI 실증",
+        "현장 엔지니어링"
+      ],
+      "planning_insight": "범용적인 AI 콘텐츠 제작보다 산업별 특화 데이터와 워크플로우를 깊이 이해한 실무형 전문 콘텐츠 및 교육 커리큘럼으로의 전환 필요",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 22,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "이론 중심의 AI를 넘어 고객 현장에서 문제를 해결하는 FDE(Forward Deployed Engineer) 인력 확보 경쟁 가속화",
+      "importance_reason": "AI의 도입 단계가 기업 내부의 검증(PoC)을 넘어 산업 현장의 실질적인 문제 해결로 진입하고 있다는 시의성 있는 변화"
+    },
+    {
+      "rank": 5,
+      "id": "956664cd25dfc01171df690dc6658fd713e83cc9733570ffdae12b5c96155155",
+      "title": "AI도 SNS도 싫다…美 Z세대가 다시 꺼내 든 폴더폰",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261205142037",
+      "published_at": "2026-12-06T11:20:37+09:00",
+      "summary": "[지디넷코리아]스마트폰 제조사들이 앞다퉈 인공지능(AI) 기능을 강화하는 가운데 미국 Z세대 일부는 오히려 기능을 최소화한 휴대전화로 눈을 돌리고 있다. 어린 시절부터 스마트폰과 소셜미디어(SNS)를 접하며 성장한 이들이 디지털 과몰입과 AI 피로감에서 벗어나기 위해 과거에 사용하던 폴더형 휴대전화를 다시 꺼내 들고 있다.최근 AFP통신에 따르면 미국에서는 전화와 문자메시지 등 기본적인 기능을 중심으로 제공하는 이른바 '덤폰(Dumbphone)'을 사용하는 젊은 소비자들이 주목받고 있다.미국 뉴욕에 거주하는 23세 영화 제작자 찰리 캡은 2000년대 초반에 사용하던 휴대전화와 유사한 폴더폰을 사용한다. 스마트폰 화면을 끊임없이 스크롤하는 습관에서 벗어나기 위해서다.그는 외출할 때 스마트폰 대신 MP3 플레이어와 책을 챙긴다. 목적지까지 가는 길을 수첩에 적어두거나 지나가는 사람에게 길을 묻기도 한다.이 같은 수요를 겨냥한 스타트업도 등장했다. 미국 스타트업 덤닷코(dumb.co)는…",
+      "category_score": 89,
+      "score_reason": "AI 피로감으로 인한 디지털 디톡스 및 폴더폰 회귀 현상은 기술 가속화에 따른 소비자 행동의 반작용(Counter-trend)으로, 마케팅과 콘텐츠 전략에서 매우 중요한 심리적 단서임.",
+      "keywords": [
+        "Z세대",
+        "디지털 디톡스",
+        "AI 피로감"
+      ],
+      "planning_insight": "기술의 편리함만 강조하기보다, 소비자에게 '디지털 휴식'을 제공하거나 아날로그적 진정성을 담은 저자극·저관여 콘텐츠 전략이 경쟁 우위 창출 가능",
+      "integrated_score": 88,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 20,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "디지털 과몰입과 AI 피로감에 지친 미국 Z세대를 중심으로 폴더폰(덤폰) 사용자가 증가하는 반작용 트렌드 발생",
+      "importance_reason": "기술의 가속화가 가져오는 반작용(Counter-trend)을 보여주는 중요한 지표로, 차별화된 브랜드 커뮤니케이션 전략에 반드시 반영해야 함"
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 75,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 14,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 14,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "model",
+      "count": 10,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "BBC Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL"
+      ]
+    },
+    {
+      "keyword": "브랜드",
+      "count": 8,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "AI 기술이 단순 툴을 넘어 '에이전트' 형태의 실행 플랫폼 및 능동적 개인화 서비스로 본격 진화하고 있음.",
+    "기술 도입이 산업 현장의 구체적 문제 해결(FDE)로 이동함에 따라, 실무적 신뢰성을 확보하기 위한 근거 검증 연구가 핵심으로 떠오름.",
+    "급격한 기술 발전으로 인한 사용자 피로도가 '디지털 디톡스' 움직임으로 표출되고 있어, 브랜드 전략 수립 시 아날로그적 진정성과 휴식의 가치가 재발견되고 있음."
+  ],
+  "method": "gemini",
+  "fallback_used": true,
+  "gemini_call_count": 3,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "fallback",
+    "ai_data": "gemini"
+  }
+}

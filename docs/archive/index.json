@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-07T22:59:46.386733+09:00",
+  "updated_at": "2026-12-08T07:03:35.596738+09:00",
   "archives": [
+    {
+      "id": "2026-12-08_07-35",
+      "date": "2026-12-08",
+      "time": "07:35",
+      "label": "2026-12-08 07:35",
+      "generated_at": "2026-12-08T07:03:22.712722+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": true,
+      "top_keywords": [
+        "AI",
+        "플랫폼",
+        "데이터",
+        "model",
+        "브랜드"
+      ],
+      "integrated_titles": [
+        "AI에이전트 시대 열린다...정부·업계, 협력 방안 논의",
+        "LG전자, 내년 CES서 에이전틱 AI TV·오디오·IT 기기 공개",
+        "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+        "[안광섭 AI 진테제] FDE와 SI 차이...'K-FDE'는 성공할까",
+        "AI도 SNS도 싫다…美 Z세대가 다시 꺼내 든 폴더폰"
+      ],
+      "path_json": "archive/2026-12-08/07-35.json",
+      "path_md": "archive/2026-12-08/07-35.md"
+    },
     {
       "id": "2026-12-07_22-59",
       "date": "2026-12-07",
