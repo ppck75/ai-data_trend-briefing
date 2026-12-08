@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-08T23:47:00.335785+09:00",
+  "updated_at": "2026-12-09T05:45:32.270831+09:00",
   "archives": [
+    {
+      "id": "2026-12-09_05-45",
+      "date": "2026-12-09",
+      "time": "05:45",
+      "label": "2026-12-09 05:45",
+      "generated_at": "2026-12-09T05:45:18.810658+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "model",
+        "데이터",
+        "UI",
+        "플랫폼"
+      ],
+      "integrated_titles": [
+        "AI 에이전트 바꿔도 정보 그대로…엔비디아·오픈AI·MS 맞손",
+        "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
+        "금융사 앱을 열지 않는다…687조원 흔드는 'AI발 머니무브'",
+        "계약이 만료되면 다운로드 버튼이 잠긴다",
+        "\"생성형 AI 검색 최적화\" … 이노션, 전담조직 신설"
+      ],
+      "path_json": "archive/2026-12-09/05-45.json",
+      "path_md": "archive/2026-12-09/05-45.md"
+    },
     {
       "id": "2026-12-08_23-46",
       "date": "2026-12-08",
