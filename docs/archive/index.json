@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-08T07:03:35.596738+09:00",
+  "updated_at": "2026-12-08T16:51:10.186317+09:00",
   "archives": [
+    {
+      "id": "2026-12-08_17-35",
+      "date": "2026-12-08",
+      "time": "17:35",
+      "label": "2026-12-08 17:35",
+      "generated_at": "2026-12-08T16:49:59.820896+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": true,
+      "top_keywords": [
+        "AI",
+        "플랫폼",
+        "데이터",
+        "model",
+        "브랜드"
+      ],
+      "integrated_titles": [
+        "계약이 만료되면 다운로드 버튼이 잠긴다",
+        "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+        "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
+        "스캐터엑스, 메가존클라우드와 협력 일본 시장 진출 본격화",
+        "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients"
+      ],
+      "path_json": "archive/2026-12-08/17-35.json",
+      "path_md": "archive/2026-12-08/17-35.md"
+    },
     {
       "id": "2026-12-08_07-35",
       "date": "2026-12-08",
