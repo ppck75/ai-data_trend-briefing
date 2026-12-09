@@ -1,11 +1,11 @@
 {
-  "briefing_date": "2026-12-09",
-  "generated_at": "2026-12-09T16:00:36.138505+09:00",
+  "briefing_date": "2026-12-10",
+  "generated_at": "2026-12-10T02:11:28.583935+09:00",
   "source_total": 200,
   "category_counts": {
-    "news": 175,
+    "news": 185,
     "tech_blog": 3,
-    "ai_data": 22
+    "ai_data": 12
   },
   "category_top5": {
     "news": [
@@ -20,54 +20,17 @@
         "published_at": "2026-12-08T11:10:43+09:00",
         "summary": "[지디넷코리아]인공지능(AI)이 단순 질의응답을 넘어 이용자의 의도를 파악하고 실제 금융거래까지 실행하는 ‘에이전틱 금융(Agentic Finance)’ 시대가 열리고 있다. 관련업계서는 에이전틱 금융은 현재 금융 작동 방식은 물론 산업의 균형까지 송두리째 흔들 수 있다고 내다보고 있다. 에이전틱 금융 시대 도래 전 ▲권한과 위임 ▲은행·빅테크·핀테크 간 주도권 재편 ▲책임과 규제에 관한 내용을 세 편의 기사로 소개한다. [편집자주]은행 앱을 열지 않아도 계좌 이체와 송금, 금융상품 가입과 변경·해지까지 가능해지면서 'AI발 머니무브'에 대한 경계감이 짙어지고 있다. 은행은 아주 저렴한 금리를 제공했던 저원가성 예금 유출로 인한 자금 조달 부담에, 카드사는 가맹점 수수료가 줄어들 것으로 관측된다. 이 때문에 에이전틱 금융사 주도권 전반을 뒤흔들 만한 강력한 변수로 꼽히고 있는 실정이다.해외에서도 같은 흐름이 확인된다. 국제결제은행(BIS) 산하 금융안정연구소(FSI)가 지난 2일…",
         "category_score": 98,
-        "score_reason": "AI가 단순 챗봇을 넘어 금융 거래를 직접 실행하는 '에이전틱 금융'으로의 변화는 소비자 행동과 금융 시장 지형을 바꾸는 거대한 트렌드임.",
+        "score_reason": "단순 정보 검색을 넘어 금융 거래까지 실행하는 '에이전틱 금융'으로의 변화는 은행 앱의 종말과 플랫폼 주도권 이동을 예고하는 강력한 시장 변화 신호임.",
         "keywords": [
           "AI",
-          "에이전틱 금융",
-          "머니무브"
+          "플랫폼",
+          "금융",
+          "에이전틱AI"
         ],
-        "planning_insight": "에이전틱 AI가 가져올 금융 주도권 재편과 플랫폼의 탈(脫)앱 현상에 주목하여, AI 금융 비서의 영향력과 책임 소재에 대한 심층 콘텐츠 기획 필요."
+        "planning_insight": "고객의 금융 의사결정 과정을 대행하는 AI 에이전트 서비스 기획 및 기존 앱 기반 서비스의 채널 전략 재편 필요."
       },
       {
         "rank": 2,
-        "id": "9f618448760b12860ef7da7d91e2a6af1076f7e561eed7372c9d2047c91150b8",
-        "title": "카페24, 쇼핑몰 광고 만드는 '챗GPT 광고' 서비스 출시",
-        "source": "ZDNet Korea",
-        "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261209092536",
-        "published_at": "2026-12-09T09:49:37+09:00",
-        "summary": "[지디넷코리아]카페24는 자사 플랫폼 기반 소비자 대상 직접 판매(D2C) 쇼핑몰에서 챗GPT 광고 캠페인을 직접 만들고 운영할 수 있는 '챗GPT 광고' 서비스를 출시했다고 9일 밝혔다.이번 출시로 자사몰 운영자는 별도의 상품 자료를 준비하지 않고도 생성형 인공지능(AI)을 활용한 마케팅에 나설 수 있게 됐다. ▲상품 데이터 연결 ▲홍보 집행 ▲효과 분석 등을 기존 쇼핑몰 관리 화면에서 처리하는 방식이다.챗GPT는 올해 8월 기준 주간 활성 이용자(WAU)가 12억명 이상이다. 검색어와 피드를 중심으로 홍보물을 보여주는 기존 방식과 달리 이용자와 AI가 나눈 대화 내용을 토대로 적합한 상품이나 서비스를 제시한다.판매자는 관리자 메뉴에서 챗GPT 광고 계정에 접속해 조회 및 관리 권한을 허용하고 연결 대상을 지정하면 된다. 계정이 없다면 카페24나 챗GPT 광고 관리자(Ads Manager)를 통해 신규 개설이 가능하다.연결 이후에는 판매 중인 ▲제품의 이름 ▲판매가 ▲사진 등이…",
-        "category_score": 95,
-        "score_reason": "D2C 쇼핑몰에서 챗GPT를 활용해 직접 광고를 운영하는 사례는 AI가 마케팅 자동화의 핵심 도구로 대중화되고 있음을 보여주는 강력한 신호임.",
-        "keywords": [
-          "AI 마케팅",
-          "커머스",
-          "챗GPT"
-        ],
-        "planning_insight": "소상공인 및 중소 브랜드의 광고 운영 문턱이 낮아짐에 따라 'AI 마케팅 자동화'가 생산성과 매출에 미치는 실질적인 효과 분석 콘텐츠 기획."
-      },
-      {
-        "rank": 3,
-        "id": "7d070562ec720cae434a1ec45cef58326710889349987ed72581eaf933a462ef",
-        "title": "네이버가 구글·오픈AI와의 AI 경쟁서 '창작자'에 주목한 이유",
-        "source": "ZDNet Korea",
-        "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261207170843",
-        "published_at": "2026-12-09T10:00:03+09:00",
-        "summary": "[지디넷코리아]AI가 콘텐츠를 손쉽게 만들어내는 시대, 네이버는 오히려 사람이 만드는 콘텐츠에 돈을 쏟고 있다. 누구나 그럴듯한 글을 빠르게 생산할 수 있게 된 만큼 실제 경험에서 얻은 노하우와 오랜 시간 쌓아온 전문성, 창작자만의 시각이 담긴 콘텐츠가 더 귀해질 것이라는 판단에서다. 네이버는 이를 구글, 오픈AI 등 글로벌 빅테크와의 AI 경쟁에서 차별화할 수 있는 무기로 보고 있다. 양질의 콘텐츠를 생산하는 창작자에게 직접 보상하는 '네이버 메이트'의 베타 운영 기간을 6개월 더 연장하기로 한 것도 이런 이유에서다.지난 6개월간 네이버가 창작자에게 지급한 지원금은 80억7000만원. 운영 기간 연장에 따라 전체 지원금은 150억원에 달할 전망이다. 창작자의 콘텐츠 생산을 독려하는 데 그치지 않고, 이들이 생산한 콘텐츠가 네이버 AI 서비스의 경쟁력을 높이는 선순환 구조를 만들겠다는 구상 또한 계속된다. 그렇다면 네이버가 생각하는 양질의 콘텐츠란 무엇일까. AI로 생산한 콘텐츠가…",
-        "category_score": 92,
-        "score_reason": "AI 생성 콘텐츠의 홍수 속에서 '사람의 전문성'이 담긴 콘텐츠에 투자하는 플랫폼 전략은 생성형 AI 시대의 새로운 콘텐츠 가치 창출 트렌드임.",
-        "keywords": [
-          "AI",
-          "콘텐츠 플랫폼",
-          "창작자 경제"
-        ],
-        "planning_insight": "AI가 대체할 수 없는 '실제 경험 기반 지식'의 가치 재조명 및 플랫폼들이 창작자 생태계를 보호/육성하는 방향성에 대한 고찰 콘텐츠 기획."
-      },
-      {
-        "rank": 4,
         "id": "9d09cda7824ea2dc54ae14bf8285727494a174b81b56d1f90d4d47c0622221c4",
         "title": "AI 에이전트 바꿔도 정보 그대로…엔비디아·오픈AI·MS 맞손",
         "source": "ZDNet Korea",
@@ -76,33 +39,75 @@
         "url": "https://zdnet.co.kr/view/?no=20261208072501",
         "published_at": "2026-12-08T11:10:05+09:00",
         "summary": "[지디넷코리아]엔비디아와 오픈AI, 마이크로소프트(MS)가 서로 다른 인공지능(AI) 에이전트 간 호환성을 확보하기 위해 손을 잡았다. 이용자가 AI 서비스를 바꾸더라도 기존에 축적한 업무 정보와 작업 내역을 활용할 수 있는 환경을 구축한다는 구상이다.7일(현지시간) 블룸버그통신에 따르면 엔비디아와 오픈AI, MS, 노션은 AI 에이전트 간 데이터 공유를 위한 컨소시엄을 구성한다. 서로 다른 AI 에이전트가 데이터와 업무 정보를 주고받도록 신규 표준과 기존 표준에 대한 지원을 확대하기로 했다.4개 기업은 공동 서한을 통해 다른 AI 기업에도 참여를 요청했다. 컨소시엄에 가입하지 않은 기업도 응용프로그램 인터페이스(API)를 활용해 자사 AI 에이전트 호환성을 높일 수 있도록 할 방침이다.이번 협력은 AI 에이전트가 처리하는 업무와 생성하는 데이터가 늘면서 추진됐다. 최근 AI 에이전트는 수일에서 수개월 동안 이용자를 대신해 업무를 수행하며 각종 데이터를 생성하고 저장한다.아이반 자…",
-        "category_score": 90,
-        "score_reason": "AI 에이전트 간 데이터 호환성을 위한 빅테크들의 컨소시엄 구성은 AI 에이전트 생태계의 표준화 및 상호운용성이라는 차세대 핵심 의제를 제시함.",
+        "category_score": 95,
+        "score_reason": "엔비디아, 오픈AI, MS 등 거대 기업들이 AI 에이전트 간 데이터 호환성 표준을 위해 연합한 것은 AI 생태계가 '단일 폐쇄형'에서 '상호운용성 기반 플랫폼'으로 이동하고 있음을 의미함.",
         "keywords": [
-          "AI 에이전트",
-          "데이터 표준",
-          "플랫폼 생태계"
+          "AI",
+          "플랫폼",
+          "에이전트",
+          "표준화"
         ],
-        "planning_insight": "AI 에이전트가 개별 도구를 넘어 하나의 운영체제처럼 통합될 미래를 예측하고, 이에 따른 데이터 주권과 보안 관리의 중요성 담론 형성."
+        "planning_insight": "특정 모델에 종속되지 않는 멀티 에이전트 연동 기술 확보 및 데이터 공유 기반의 서비스 확장 전략 수립."
       },
       {
-        "rank": 5,
-        "id": "44343f37fd73feeff01df096b610052b5af1ba085cefdd6a3d6addbd99ef2379",
-        "title": "내년 해외진출 키워드 … ①AX ②현지화 ③소비재",
+        "rank": 3,
+        "id": "9f618448760b12860ef7da7d91e2a6af1076f7e561eed7372c9d2047c91150b8",
+        "title": "카페24, 쇼핑몰 광고 만드는 '챗GPT 광고' 서비스 출시",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261209092536",
+        "published_at": "2026-12-09T09:49:37+09:00",
+        "summary": "[지디넷코리아]카페24는 자사 플랫폼 기반 소비자 대상 직접 판매(D2C) 쇼핑몰에서 챗GPT 광고 캠페인을 직접 만들고 운영할 수 있는 '챗GPT 광고' 서비스를 출시했다고 9일 밝혔다.이번 출시로 자사몰 운영자는 별도의 상품 자료를 준비하지 않고도 생성형 인공지능(AI)을 활용한 마케팅에 나설 수 있게 됐다. ▲상품 데이터 연결 ▲홍보 집행 ▲효과 분석 등을 기존 쇼핑몰 관리 화면에서 처리하는 방식이다.챗GPT는 올해 8월 기준 주간 활성 이용자(WAU)가 12억명 이상이다. 검색어와 피드를 중심으로 홍보물을 보여주는 기존 방식과 달리 이용자와 AI가 나눈 대화 내용을 토대로 적합한 상품이나 서비스를 제시한다.판매자는 관리자 메뉴에서 챗GPT 광고 계정에 접속해 조회 및 관리 권한을 허용하고 연결 대상을 지정하면 된다. 계정이 없다면 카페24나 챗GPT 광고 관리자(Ads Manager)를 통해 신규 개설이 가능하다.연결 이후에는 판매 중인 ▲제품의 이름 ▲판매가 ▲사진 등이…",
+        "category_score": 92,
+        "score_reason": "D2C 쇼핑몰 운영자가 생성형 AI를 통해 광고 캠페인을 자동 생성·운영하는 서비스는 커머스 마케팅 비용 효율화와 자동화를 이끄는 핵심 트렌드임.",
+        "keywords": [
+          "AI",
+          "커머스",
+          "광고",
+          "자동화"
+        ],
+        "planning_insight": "판매자의 마케팅 진입장벽을 낮추는 AI 광고 툴 도입 확대 및 데이터 기반의 최적화된 상품 홍보 전략 제공."
+      },
+      {
+        "rank": 4,
+        "id": "028c766afd89544abbd9f5692380dbb6a6652192fb29b83cf602e04ce928a6ba",
+        "title": "삼성, AIDC 냉각시장 공략 … 美모덱서스 19조원에 인수",
         "source": "매일경제 기업",
         "group": "news",
         "category": "business",
-        "url": "https://www.mk.co.kr/news/business/12229089",
-        "published_at": "2026-12-08T17:39:14+09:00",
-        "summary": "대한무역투자진흥공사(KOTRA·코트라)가 내년 해외시장 공략 키워드로 '인공지능(AI) 전환(AX)·현지화·K소비재'를 제시했다. 선진국이 공급망을 다시 짜면서 방산·조선 분야에서..",
-        "category_score": 88,
-        "score_reason": "국가 산업 차원에서 AX(AI 전환)를 해외 진출의 핵심 키워드로 선정한 것은 전 산업 영역에 걸친 AI 내재화가 필수 생존 전략이 되었음을 시사함.",
+        "url": "https://www.mk.co.kr/news/business/12230247",
+        "published_at": "2026-12-09T17:42:11+09:00",
+        "summary": "삼성전자가 인공지능(AI) 데이터센터 냉각과 상업용 냉난방공조(HVAC) 전문기업인 미국 모덱서스 솔루션스(이하 모덱서스)를 약 145억달러(약 19조원)에 인수한다. 삼성전자의 ..",
+        "category_score": 89,
+        "score_reason": "삼성전자의 19조 원 규모 냉각 업체 인수 건은 단순 기업 인수를 넘어 AI 데이터센터(AIDC) 인프라 시장이 하드웨어뿐만 아니라 에너지 효율과 냉각 기술 중심으로 재편되는 중대한 시장 신호임.",
         "keywords": [
-          "AX",
-          "해외진출",
-          "기업 전략"
+          "AI",
+          "데이터센터",
+          "AIDC",
+          "인프라"
         ],
-        "planning_insight": "국내 기업들의 AX 도입 사례를 산업별로 분류하고, 성공적인 글로벌 현지화 전략을 위한 AI 활용 모델 제안 콘텐츠 기획."
+        "planning_insight": "AI 인프라 시장 확대에 따른 B2B 솔루션 확장 가능성 및 데이터센터 에너지 효율 관련 비즈니스 기회 탐색."
+      },
+      {
+        "rank": 5,
+        "id": "7d070562ec720cae434a1ec45cef58326710889349987ed72581eaf933a462ef",
+        "title": "네이버가 구글·오픈AI와의 AI 경쟁서 '창작자'에 주목한 이유",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261207170843",
+        "published_at": "2026-12-09T10:00:03+09:00",
+        "summary": "[지디넷코리아]AI가 콘텐츠를 손쉽게 만들어내는 시대, 네이버는 오히려 사람이 만드는 콘텐츠에 돈을 쏟고 있다. 누구나 그럴듯한 글을 빠르게 생산할 수 있게 된 만큼 실제 경험에서 얻은 노하우와 오랜 시간 쌓아온 전문성, 창작자만의 시각이 담긴 콘텐츠가 더 귀해질 것이라는 판단에서다. 네이버는 이를 구글, 오픈AI 등 글로벌 빅테크와의 AI 경쟁에서 차별화할 수 있는 무기로 보고 있다. 양질의 콘텐츠를 생산하는 창작자에게 직접 보상하는 '네이버 메이트'의 베타 운영 기간을 6개월 더 연장하기로 한 것도 이런 이유에서다.지난 6개월간 네이버가 창작자에게 지급한 지원금은 80억7000만원. 운영 기간 연장에 따라 전체 지원금은 150억원에 달할 전망이다. 창작자의 콘텐츠 생산을 독려하는 데 그치지 않고, 이들이 생산한 콘텐츠가 네이버 AI 서비스의 경쟁력을 높이는 선순환 구조를 만들겠다는 구상 또한 계속된다. 그렇다면 네이버가 생각하는 양질의 콘텐츠란 무엇일까. AI로 생산한 콘텐츠가…",
+        "category_score": 88,
+        "score_reason": "AI가 범람하는 시대에 역설적으로 인간 창작자의 경험과 노하우에 보상하는 전략은 플랫폼 경쟁력의 핵심인 '독점적 데이터 확보' 및 '커뮤니티 결속'으로 이어지는 트렌드임.",
+        "keywords": [
+          "플랫폼",
+          "콘텐츠",
+          "AI",
+          "창작자 경제"
+        ],
+        "planning_insight": "AI와 인간 창작자가 공존하는 콘텐츠 플랫폼 모델 구축 및 신뢰성 있는 전문 콘텐츠의 자산화 전략."
       }
     ],
     "tech_blog": [
@@ -117,14 +122,14 @@
         "published_at": "2026-12-08T07:01:01+09:00",
         "summary": "브랜드 에셋의 법적 리스크에 대응하는 MAS(Musinsa Asset Studio) 구축기 (1부: 정책과 UX) 들어가며 안녕하세요. 무신사 Core Product에서 브랜드 에셋 관리 시스템 MAS(Musinsa Asset Studio)를 담당하고 있는 PM 천재화입니다. MAS는 무신사 스탠다드의 마케팅 에셋을 등록하고, 승인하고, 국가별 담당자가 내려받는 과정을 한곳에서 관리하는 시스템입니다. 올해 8월에 한국과 중국 조직을 대상으로 문을 열었습니다. 글로벌 진출 과정에서 마주친 에셋 사용의 법적 리스크와, 이를 줄이기 위해 MAS에 넣은 장치를 이야기해 보려고 합니다. 만료된 모델컷은 어떻게 사고가 되는가 패션 브랜드의 마케팅 에셋에는 유효기간이 있습니다. 모델 초상권이나 촬영물 라이선스는 계약한 기간, 국가, 채널 안에서만 쓸 수 있고, 그 범위를 하루라도 벗어나면 위약금 청구 대상이 됩니다. 이런 대화를 한번 상상해 보세요. 캠페인 준비가 한창인 어느 오후입니다. “이…",
         "category_score": 95,
-        "score_reason": "법적 리스크 관리라는 비즈니스 요구사항을 시스템 아키텍처와 UX로 정교하게 풀어낸 사례로, 운영 효율성과 사용자 경험을 결합한 기획 관점의 깊이가 매우 우수함.",
+        "score_reason": "법적 리스크 관리를 위한 플랫폼(MAS) 구축 사례로, 정책과 UX를 결합하여 비즈니스 효율성을 극대화한 구체적인 사례를 제시함. 기획자 및 전략가에게 실질적인 인사이트를 제공함.",
         "keywords": [
-          "플랫폼 운영",
-          "UX",
+          "플랫폼 구축",
+          "브랜드 에셋",
           "리스크 관리",
-          "상품 기획"
+          "UX"
         ],
-        "planning_insight": "비즈니스 정책(계약 관리)을 사용자 경험(버튼 제어)에 직접적으로 매핑하여 운영 사고를 예방하는 시스템 설계 전략을 제안함."
+        "planning_insight": "서비스 내부 운영 효율화와 법적 컴플라이언스를 시스템적으로 해결하는 방식은 기업용 제품(B2B/Internal) 기획의 핵심 표준이 됨."
       },
       {
         "rank": 2,
@@ -136,15 +141,15 @@
         "url": "https://d2.naver.com/helloworld/3643442",
         "published_at": "2026-12-08T16:18:05+09:00",
         "summary": "2025년부터는 '에이전트', 2026년 들어서는 '하네스(harness)'라는 말을 저와 동료들이 일상에서 아무렇지 않게 쓰고 있습니다. 그런데 대화를 이어 가다 보면 각자 머릿속에 그리는 그림이 다르다는 것을 여러 번 느꼈습니다. 누구는 루프를, 누구는 챗봇을, 누구는 자동화 파이프라인을 떠올렸습니다. 에이전트 아키텍처 스터디를 하면서 가장 자주 부딪힌 것도 결국 용어 문제였습니다. 이 용어들이 어딘가에 공통의 개념으로 정리되어 있는지 찾아봤지만, 제가 찾은 범위에서는 없었습니다. 같은 개념을 업체나 글마다 다르게 부르기도 했습니다. 그래서 정답을 제시하기보다 각 용어가 무엇을 가리키는지 같이 맞춰 보고 싶었습니다. 기준을 한 번 꺼내 놓고 맞춰 두면 이후 논의가 훨씬 수월해질 것 같았습니다. 이 글은 LLM API를 호출해 보았거나 ChatGPT, Claude Code 같은 AI 도구를 써 본 개발자를 위한 글입니다. 에이전트를 직접 만들어 본 경험은 없어도 괜찮고, 에이전트…",
-        "category_score": 88,
-        "score_reason": "최신 AI 에이전트 트렌드를 기술적 용어 정립 차원에서 다루고 있으며, 프로덕트 아키텍처 관점에서 에이전트의 워크플로우와 도구 개념을 정의하고 있어 전략적 참고 가치가 높음.",
+        "category_score": 85,
+        "score_reason": "AI 에이전트 아키텍처에 대한 개념 정의를 통해, 새로운 기술을 서비스에 적용할 때 발생할 수 있는 소통 오류를 줄이고 프레임워크를 정립하는 전략적 시각을 제공함.",
         "keywords": [
           "AI",
-          "에이전트 아키텍처",
-          "제품 전략",
+          "에이전트",
+          "아키텍처",
           "자동화"
         ],
-        "planning_insight": "기술 용어의 내재화를 통해 팀 내부의 커뮤니케이션 비용을 줄이고, 서비스 자동화 파이프라인 설계의 기초를 다지는 조직적 인사이트 제공."
+        "planning_insight": "신기술 적용 시 조직 내 공통 언어를 정립하고 기술을 구조화하는 과정은 성공적인 서비스 확장을 위한 필수적인 기획 전략임."
       },
       {
         "rank": 3,
@@ -178,36 +183,16 @@
         "published_at": "2026-12-08T14:00:00+09:00",
         "summary": "arXiv:2612.08325v1 Announce Type: new Abstract: We present prompt2adapter, a system that turns a task's description and a handful of labeled examples into a LoRA and an activated LoRA on the model an LLM application already serves. Such tasks are usually done by prompting a small model, which decides well only after reasoning at hundreds of tokens (System 2), or by a general decision model, a second model to serve (System 1). An adapter is System 1.5, answering in a few tokens on the served mod…",
         "category_score": 98,
-        "score_reason": "LLM 애플리케이션의 핵심인 LoRA 어댑터를 자동 생성하는 기술로, 콘텐츠 개인화 및 특정 태스크 맞춤형 모델 구축에 즉각적인 활용 가능성을 제시함.",
+        "score_reason": "LLM을 활용한 애플리케이션 최적화(LoRA 전환)를 통해 추론 효율성을 극대화하는 실용적 기술로, 기획자가 AI 서비스의 비용 및 성능을 설계할 때 핵심적인 방법론을 제시함.",
         "keywords": [
           "LLM",
           "LoRA",
-          "자동화",
-          "모델 최적화"
+          "서비스최적화"
         ],
-        "planning_insight": "범용 LLM을 특정 콘텐츠 스타일이나 업무 도메인에 맞게 실시간으로 튜닝하여 서비스 자동화를 고도화하는 데 활용 가능합니다."
+        "planning_insight": "프롬프트 엔지니어링의 한계를 넘어 특정 태스크에 특화된 경량 모델을 즉시 구현함으로써, 운영 비용 절감과 응답 속도 향상을 동시에 달성하는 서비스 설계 가능."
       },
       {
         "rank": 2,
-        "id": "023c7463f4683279911d3897bee61ac00c150286afa565bf27c38eccf964b898",
-        "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-        "source": "Hugging Face Blog",
-        "group": "ai_data",
-        "category": "open_source_ai",
-        "url": "https://huggingface.co/blog/allenai/specter3",
-        "published_at": "2026-12-09T05:06:21+09:00",
-        "summary": "",
-        "category_score": 95,
-        "score_reason": "고성능 임베딩 모델 출시로, 콘텐츠 검색, 추천 시스템, RAG의 정확도를 높이는 필수적인 인프라 기술임.",
-        "keywords": [
-          "RAG",
-          "임베딩",
-          "검색 최적화"
-        ],
-        "planning_insight": "콘텐츠 추천 엔진과 지식 베이스 검색의 정확도를 개선하기 위한 최신 임베딩 모델 도입을 검토해야 합니다."
-      },
-      {
-        "rank": 3,
         "id": "9db598683ff056992787520802a83ddef91875d9b087a328d08056e76da8cae4",
         "title": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
         "source": "arXiv cs.CL",
@@ -216,37 +201,36 @@
         "url": "https://arxiv.org/abs/2612.08326",
         "published_at": "2026-12-08T14:00:00+09:00",
         "summary": "arXiv:2612.08326v1 Announce Type: new Abstract: Conventional language-model inference treats each request as a single answer-generation task, making it difficult to verify individual requirements, localize failures, or repair only the part that failed. We introduce \\emph{Programmatic Inference} (ProgInf), an inference paradigm in which a model compiles a bounded natural-language request into an executable, request-specific program. The model synthesizes the complete program, including any decom…",
-        "category_score": 92,
-        "score_reason": "LLM 요청을 자가 검증 프로그램으로 변환하여 오류를 국소화하는 방법론으로, 신뢰성 있는 AI 콘텐츠 워크플로우 설계에 필수적임.",
+        "category_score": 95,
+        "score_reason": "AI의 결과물을 프로그래밍 코드화하여 검증 가능한 형태로 만드는 'Programmatic Inference' 개념은 신뢰성 있는 자동화 콘텐츠 생산을 위한 필수 요소임.",
         "keywords": [
-          "LLM",
+          "자동화",
           "검증",
-          "워크플로우",
-          "자동화"
+          "AI인프라"
         ],
-        "planning_insight": "AI 자동 생성 콘텐츠의 신뢰성 문제 해결 및 오류 발생 시 전체가 아닌 부분 수정을 가능하게 하여 운영 효율을 극대화합니다."
+        "planning_insight": "LLM 결과의 불안정성을 프로그램 단위로 분절하여 오류를 통제함으로써, 고품질 콘텐츠 자동화 파이프라인의 안정성을 확보하는 전략 수립 가능."
+      },
+      {
+        "rank": 3,
+        "id": "023c7463f4683279911d3897bee61ac00c150286afa565bf27c38eccf964b898",
+        "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/allenai/specter3",
+        "published_at": "2026-12-09T05:06:21+09:00",
+        "summary": "",
+        "category_score": 92,
+        "score_reason": "RAG 시스템의 성능을 결정짓는 임베딩 모델의 최신 변화는 정보 검색 및 콘텐츠 추천 엔진 기획자에게 즉각적인 성능 개선 기회를 제공함.",
+        "keywords": [
+          "임베딩",
+          "RAG",
+          "데이터셋"
+        ],
+        "planning_insight": "특화된 도메인(학술, 특허 등)의 지식 검색 성능을 높이는 고도화된 임베딩 기술을 RAG 엔진에 도입하여 사용자 만족도를 제고할 수 있음."
       },
       {
         "rank": 4,
-        "id": "042e42f45c8d8740195f3b6ee767d7cf1e61c41edb64c823937d07d54ea16121",
-        "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.06456",
-        "published_at": "2026-12-07T14:00:00+09:00",
-        "summary": "arXiv:2612.06456v1 Announce Type: new Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdict is not represented, and a verdict is returned even when the evidence is weak or conflicting. We study whether structuring that evidence as a knowledge graph (KG) of atomic facts and explicitly modeling each fact's contribution c…",
-        "category_score": 89,
-        "score_reason": "RAG 환경에서 할루시네이션을 제어하고 증거 기반의 추론을 강화하는 기법으로, 기업형 콘텐츠 생성의 질적 향상에 기여함.",
-        "keywords": [
-          "RAG",
-          "할루시네이션",
-          "팩트체크"
-        ],
-        "planning_insight": "콘텐츠 작성 시 참조 데이터의 신뢰도를 점수화하고 이를 기반으로 결과물을 생성하여 AI의 허위 답변을 방지하는 전략 수립에 활용합니다."
-      },
-      {
-        "rank": 5,
         "id": "72df85a4f69419b44462da4ae61eb7f59517cb40f5f9c932c7b2bce1217f1591",
         "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
         "source": "arXiv cs.CL",
@@ -255,14 +239,33 @@
         "url": "https://arxiv.org/abs/2612.08318",
         "published_at": "2026-12-08T14:00:00+09:00",
         "summary": "arXiv:2612.08318v1 Announce Type: new Abstract: Skill optimizers use run feedback to refine the instructions and scripts a coding agent loads before a task. Agentic search over edits is expected to outperform a single rewrite. Yet whether this search helps remains unclear, since evaluations start from a reasonable initial skill that hides the edit's contribution. We compare three agentic optimizers (unguided, teacher-guided OPSD, and learned edit selection) with two simple rewriters and an agen…",
-        "category_score": 85,
-        "score_reason": "AI 에이전트의 효율적인 프롬프트/스크립트 최적화 전략을 다룸으로써 실무적인 에이전트 운영 가이드라인을 제공함.",
+        "category_score": 88,
+        "score_reason": "에이전트의 스킬 최적화 효율성에 대한 연구로, 과도한 복잡성보다는 단순한 재작성(Rewriting) 전략이 유효하다는 점은 기획자에게 에이전트 설계 방향을 제시함.",
         "keywords": [
           "에이전트",
-          "최적화",
-          "프롬프트"
+          "워크플로우",
+          "최적화"
         ],
-        "planning_insight": "복잡한 에이전트 튜닝보다는 단순하고 명확한 명령 재작성(Rewriting)이 더 효과적일 수 있다는 점을 통해 에이전트 개발 비용을 최적화할 수 있습니다."
+        "planning_insight": "복잡한 에이전트 프레임워크 구축에 매몰되지 않고, 단계별 단순 리라이팅 전략을 통해 개발 공수를 줄이면서도 높은 효율의 자동화 에이전트를 설계할 수 있음."
+      },
+      {
+        "rank": 5,
+        "id": "e67976785d7be076006d99a4791ab3fd6a398f3331118574723417177215c510",
+        "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.07999",
+        "published_at": "2026-12-08T14:00:00+09:00",
+        "summary": "arXiv:2612.07999v1 Announce Type: new Abstract: Multi-modal image generation models are increasingly evaluated by vision-language model (VLM) judges that score the alignment between a generated image and its conditioning prompt. While recent benchmarks report strong human correlation for such judges, the theoretical status of these estimators has remained opaque: no formal consistency guarantee exists, the empirical advantage of aspect-level decomposition over holistic scoring lacks an explanat…",
+        "category_score": 85,
+        "score_reason": "멀티모달 이미지 생성의 품질을 측정(Alignment Evaluation)하는 이론적 틀을 제공하여, 콘텐츠 제작 자동화 시 모델의 산출물을 모니터링하는 평가 기준 수립에 기여함.",
+        "keywords": [
+          "멀티모달",
+          "평가모델",
+          "이미지생성"
+        ],
+        "planning_insight": "멀티모달 AI 활용 콘텐츠 서비스 기획 시, 생성물의 품질 편차를 자동 평가하는 내부 루틴을 설계하여 제작 자동화 서비스의 신뢰도 관리 체계 구축 가능."
       }
     ]
   },
@@ -278,13 +281,13 @@
       "published_at": "2026-12-08T11:10:43+09:00",
       "summary": "[지디넷코리아]인공지능(AI)이 단순 질의응답을 넘어 이용자의 의도를 파악하고 실제 금융거래까지 실행하는 ‘에이전틱 금융(Agentic Finance)’ 시대가 열리고 있다. 관련업계서는 에이전틱 금융은 현재 금융 작동 방식은 물론 산업의 균형까지 송두리째 흔들 수 있다고 내다보고 있다. 에이전틱 금융 시대 도래 전 ▲권한과 위임 ▲은행·빅테크·핀테크 간 주도권 재편 ▲책임과 규제에 관한 내용을 세 편의 기사로 소개한다. [편집자주]은행 앱을 열지 않아도 계좌 이체와 송금, 금융상품 가입과 변경·해지까지 가능해지면서 'AI발 머니무브'에 대한 경계감이 짙어지고 있다. 은행은 아주 저렴한 금리를 제공했던 저원가성 예금 유출로 인한 자금 조달 부담에, 카드사는 가맹점 수수료가 줄어들 것으로 관측된다. 이 때문에 에이전틱 금융사 주도권 전반을 뒤흔들 만한 강력한 변수로 꼽히고 있는 실정이다.해외에서도 같은 흐름이 확인된다. 국제결제은행(BIS) 산하 금융안정연구소(FSI)가 지난 2일…",
       "category_score": 98,
-      "score_reason": "AI가 단순 챗봇을 넘어 금융 거래를 직접 실행하는 '에이전틱 금융'으로의 변화는 소비자 행동과 금융 시장 지형을 바꾸는 거대한 트렌드임.",
+      "score_reason": "단순 정보 검색을 넘어 금융 거래까지 실행하는 '에이전틱 금융'으로의 변화는 은행 앱의 종말과 플랫폼 주도권 이동을 예고하는 강력한 시장 변화 신호임.",
       "keywords": [
-        "에이전틱 금융",
-        "탈(脫)앱",
-        "AI 비서"
+        "에이전틱AI",
+        "금융 플랫폼",
+        "고객 경험 변화"
       ],
-      "planning_insight": "플랫폼의 탈(脫)앱 현상에 대응하여, 사용자의 의도를 선제적으로 파악하고 해결하는 '에이전트 중심의 서비스 경험' 설계 전략 필요.",
+      "planning_insight": "서비스 기획 시 '앱 호출'이 아닌 '의도 파악 및 대행' 중심의 인터페이스 재설계와 고객 데이터 확보 전략이 필수적임.",
       "integrated_score": 96,
       "criteria_scores": {
         "content_strategy": 24,
@@ -298,11 +301,44 @@
         "AI·데이터 관련성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "단순 질의응답을 넘어 금융 거래를 직접 실행하는 '에이전틱 금융' 시대의 개막",
-      "importance_reason": "AI가 단순 정보 제공을 넘어 실제 업무를 수행하는 에이전트화(Agentic) 트렌드를 가장 잘 보여주는 시장 변화 사례임."
+      "one_line_summary": "단순 질의를 넘어 실제 거래를 수행하는 '에이전틱 금융' 시대로의 전환",
+      "importance_reason": "사용자 접점인 앱의 종말과 AI 에이전트로의 권한 위임은 플랫폼 비즈니스 모델 전체를 재설계해야 할 강력한 시장 신호임."
     },
     {
       "rank": 2,
+      "id": "9d09cda7824ea2dc54ae14bf8285727494a174b81b56d1f90d4d47c0622221c4",
+      "title": "AI 에이전트 바꿔도 정보 그대로…엔비디아·오픈AI·MS 맞손",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261208072501",
+      "published_at": "2026-12-08T11:10:05+09:00",
+      "summary": "[지디넷코리아]엔비디아와 오픈AI, 마이크로소프트(MS)가 서로 다른 인공지능(AI) 에이전트 간 호환성을 확보하기 위해 손을 잡았다. 이용자가 AI 서비스를 바꾸더라도 기존에 축적한 업무 정보와 작업 내역을 활용할 수 있는 환경을 구축한다는 구상이다.7일(현지시간) 블룸버그통신에 따르면 엔비디아와 오픈AI, MS, 노션은 AI 에이전트 간 데이터 공유를 위한 컨소시엄을 구성한다. 서로 다른 AI 에이전트가 데이터와 업무 정보를 주고받도록 신규 표준과 기존 표준에 대한 지원을 확대하기로 했다.4개 기업은 공동 서한을 통해 다른 AI 기업에도 참여를 요청했다. 컨소시엄에 가입하지 않은 기업도 응용프로그램 인터페이스(API)를 활용해 자사 AI 에이전트 호환성을 높일 수 있도록 할 방침이다.이번 협력은 AI 에이전트가 처리하는 업무와 생성하는 데이터가 늘면서 추진됐다. 최근 AI 에이전트는 수일에서 수개월 동안 이용자를 대신해 업무를 수행하며 각종 데이터를 생성하고 저장한다.아이반 자…",
+      "category_score": 95,
+      "score_reason": "엔비디아, 오픈AI, MS 등 거대 기업들이 AI 에이전트 간 데이터 호환성 표준을 위해 연합한 것은 AI 생태계가 '단일 폐쇄형'에서 '상호운용성 기반 플랫폼'으로 이동하고 있음을 의미함.",
+      "keywords": [
+        "AI 에이전트",
+        "상호운용성",
+        "표준화"
+      ],
+      "planning_insight": "특정 모델에 매몰되지 않는 범용적 에이전트 연동 아키텍처를 도입하여 서비스 생태계 확장성을 우선 고려해야 함.",
+      "integrated_score": 94,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 25,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "엔비디아·오픈AI·MS, AI 에이전트 간 데이터 호환을 위한 연합 결성",
+      "importance_reason": "폐쇄형 AI 생태계에서 개방형 상호운용성 체계로의 이동은 플랫폼 종속성을 낮추고 서비스 연동성을 극대화하는 중대한 전환점임."
+    },
+    {
+      "rank": 3,
       "id": "929ce645cb06feed3233b6496665af7a58c211fbb58c08fa2a79302089dcf77c",
       "title": "prompt2adapter: From a Task Description to a System 1.5 Adapter",
       "source": "arXiv cs.CL",
@@ -312,60 +348,27 @@
       "published_at": "2026-12-08T14:00:00+09:00",
       "summary": "arXiv:2612.08325v1 Announce Type: new Abstract: We present prompt2adapter, a system that turns a task's description and a handful of labeled examples into a LoRA and an activated LoRA on the model an LLM application already serves. Such tasks are usually done by prompting a small model, which decides well only after reasoning at hundreds of tokens (System 2), or by a general decision model, a second model to serve (System 1). An adapter is System 1.5, answering in a few tokens on the served mod…",
       "category_score": 98,
-      "score_reason": "LLM 애플리케이션의 핵심인 LoRA 어댑터를 자동 생성하는 기술로, 콘텐츠 개인화 및 특정 태스크 맞춤형 모델 구축에 즉각적인 활용 가능성을 제시함.",
+      "score_reason": "LLM을 활용한 애플리케이션 최적화(LoRA 전환)를 통해 추론 효율성을 극대화하는 실용적 기술로, 기획자가 AI 서비스의 비용 및 성능을 설계할 때 핵심적인 방법론을 제시함.",
       "keywords": [
         "LoRA",
-        "모델 튜닝",
-        "자동화"
+        "서비스 최적화",
+        "LLM 효율화"
       ],
-      "planning_insight": "특정 브랜드의 톤앤매너를 학습한 어댑터를 실시간 생성하여, 초개인화된 대량 콘텐츠 제작 파이프라인 구축 가능.",
-      "integrated_score": 93,
+      "planning_insight": "복잡한 프롬프트 엔지니어링 대신 태스크별 어댑터 전환 모델을 도입하여 운영 비용 절감과 응답 품질 최적화를 동시에 달성.",
+      "integrated_score": 92,
       "criteria_scores": {
-        "content_strategy": 24,
-        "trend_signal_timeliness": 22,
+        "content_strategy": 22,
+        "trend_signal_timeliness": 23,
         "ai_data_relevance": 25,
         "market_consumer_impact": 22
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성"
-      ],
-      "one_line_summary": "태스크 설명을 LoRA 어댑터로 즉시 변환하는 'prompt2adapter' 기술 등장",
-      "importance_reason": "범용 LLM을 특정 도메인이나 콘텐츠 스타일로 실시간 커스터마이징할 수 있는 기술적 돌파구로, 콘텐츠 개인화 수준을 비약적으로 높일 수 있음."
-    },
-    {
-      "rank": 3,
-      "id": "6945c88f04a44690d47eda8f9034ad99d38283943001c2b46432475e9004fe8d",
-      "title": "계약이 만료되면 다운로드 버튼이 잠긴다",
-      "source": "무신사 테크",
-      "group": "tech_blog",
-      "category": "fashion_commerce",
-      "url": "https://techblog.musinsa.com/%EA%B3%84%EC%95%BD%EC%9D%B4-%EB%A7%8C%EB%A3%8C%EB%90%98%EB%A9%B4-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%EB%B2%84%ED%8A%BC%EC%9D%B4-%EC%9E%A0%EA%B8%B4%EB%8B%A4-3fd810615487",
-      "published_at": "2026-12-08T07:01:01+09:00",
-      "summary": "브랜드 에셋의 법적 리스크에 대응하는 MAS(Musinsa Asset Studio) 구축기 (1부: 정책과 UX) 들어가며 안녕하세요. 무신사 Core Product에서 브랜드 에셋 관리 시스템 MAS(Musinsa Asset Studio)를 담당하고 있는 PM 천재화입니다. MAS는 무신사 스탠다드의 마케팅 에셋을 등록하고, 승인하고, 국가별 담당자가 내려받는 과정을 한곳에서 관리하는 시스템입니다. 올해 8월에 한국과 중국 조직을 대상으로 문을 열었습니다. 글로벌 진출 과정에서 마주친 에셋 사용의 법적 리스크와, 이를 줄이기 위해 MAS에 넣은 장치를 이야기해 보려고 합니다. 만료된 모델컷은 어떻게 사고가 되는가 패션 브랜드의 마케팅 에셋에는 유효기간이 있습니다. 모델 초상권이나 촬영물 라이선스는 계약한 기간, 국가, 채널 안에서만 쓸 수 있고, 그 범위를 하루라도 벗어나면 위약금 청구 대상이 됩니다. 이런 대화를 한번 상상해 보세요. 캠페인 준비가 한창인 어느 오후입니다. “이…",
-      "category_score": 95,
-      "score_reason": "법적 리스크 관리라는 비즈니스 요구사항을 시스템 아키텍처와 UX로 정교하게 풀어낸 사례로, 운영 효율성과 사용자 경험을 결합한 기획 관점의 깊이가 매우 우수함.",
-      "keywords": [
-        "리스크 관리",
-        "UX",
-        "플랫폼 운영"
-      ],
-      "planning_insight": "콘텐츠 제작뿐만 아니라 라이프사이클 전체를 관리하는 시스템적 사고가 마케팅 운영의 핵심 경쟁력임을 증명함.",
-      "integrated_score": 91,
-      "criteria_scores": {
-        "content_strategy": 25,
-        "trend_signal_timeliness": 22,
-        "ai_data_relevance": 21,
-        "market_consumer_impact": 23
-      },
-      "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "마케팅 에셋 라이선스 만료를 시스템적으로 통제하는 브랜드 에셋 관리 시스템(MAS) 구축 사례",
-      "importance_reason": "대규모 콘텐츠 관리 시 발생하는 법적 리스크를 운영 자동화와 UX 제어로 해결한 우수 사례로, 실무 콘텐츠 기획자에게 시사점이 매우 큼."
+      "one_line_summary": "태스크 설명을 시스템 1.5 수준의 어댑터로 즉시 변환하는 효율화 기술",
+      "importance_reason": "AI 서비스 운영의 핵심은 추론 비용과 응답 속도임. 범용 모델 대비 비용 효율적인 경량화 모델 즉시 구현은 상용화 단계의 필수 역량임."
     },
     {
       "rank": 4,
@@ -377,67 +380,65 @@
       "url": "https://zdnet.co.kr/view/?no=20261209092536",
       "published_at": "2026-12-09T09:49:37+09:00",
       "summary": "[지디넷코리아]카페24는 자사 플랫폼 기반 소비자 대상 직접 판매(D2C) 쇼핑몰에서 챗GPT 광고 캠페인을 직접 만들고 운영할 수 있는 '챗GPT 광고' 서비스를 출시했다고 9일 밝혔다.이번 출시로 자사몰 운영자는 별도의 상품 자료를 준비하지 않고도 생성형 인공지능(AI)을 활용한 마케팅에 나설 수 있게 됐다. ▲상품 데이터 연결 ▲홍보 집행 ▲효과 분석 등을 기존 쇼핑몰 관리 화면에서 처리하는 방식이다.챗GPT는 올해 8월 기준 주간 활성 이용자(WAU)가 12억명 이상이다. 검색어와 피드를 중심으로 홍보물을 보여주는 기존 방식과 달리 이용자와 AI가 나눈 대화 내용을 토대로 적합한 상품이나 서비스를 제시한다.판매자는 관리자 메뉴에서 챗GPT 광고 계정에 접속해 조회 및 관리 권한을 허용하고 연결 대상을 지정하면 된다. 계정이 없다면 카페24나 챗GPT 광고 관리자(Ads Manager)를 통해 신규 개설이 가능하다.연결 이후에는 판매 중인 ▲제품의 이름 ▲판매가 ▲사진 등이…",
-      "category_score": 95,
-      "score_reason": "D2C 쇼핑몰에서 챗GPT를 활용해 직접 광고를 운영하는 사례는 AI가 마케팅 자동화의 핵심 도구로 대중화되고 있음을 보여주는 강력한 신호임.",
+      "category_score": 92,
+      "score_reason": "D2C 쇼핑몰 운영자가 생성형 AI를 통해 광고 캠페인을 자동 생성·운영하는 서비스는 커머스 마케팅 비용 효율화와 자동화를 이끄는 핵심 트렌드임.",
       "keywords": [
-        "AI 마케팅",
-        "광고 자동화",
-        "D2C"
+        "커머스 자동화",
+        "D2C",
+        "AI 광고"
       ],
-      "planning_insight": "마케팅 콘텐츠 제작의 기술적 장벽이 낮아짐에 따라, 이제는 데이터 분석 역량과 크리에이티브한 기획력이 더 중요한 차별화 요소로 부각됨.",
-      "integrated_score": 89,
+      "planning_insight": "판매 데이터 기반의 자동화된 소재 생성 기획을 통해 운영 리소스는 줄이고 광고 캠페인의 타겟팅 정교도를 높이는 방향성 제시.",
+      "integrated_score": 90,
       "criteria_scores": {
-        "content_strategy": 23,
+        "content_strategy": 25,
         "trend_signal_timeliness": 22,
+        "ai_data_relevance": 21,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "카페24, 쇼핑몰 관리 화면 내 생성형 AI 기반 광고 자동 생성 서비스 출시",
+      "importance_reason": "마케팅 콘텐츠 제작의 진입장벽을 제거하는 것은 커머스 플랫폼의 필수 기능으로 자리 잡고 있으며, 광고 효율화의 대중화를 상징함."
+    },
+    {
+      "rank": 5,
+      "id": "6945c88f04a44690d47eda8f9034ad99d38283943001c2b46432475e9004fe8d",
+      "title": "계약이 만료되면 다운로드 버튼이 잠긴다",
+      "source": "무신사 테크",
+      "group": "tech_blog",
+      "category": "fashion_commerce",
+      "url": "https://techblog.musinsa.com/%EA%B3%84%EC%95%BD%EC%9D%B4-%EB%A7%8C%EB%A3%8C%EB%90%98%EB%A9%B4-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%EB%B2%84%ED%8A%BC%EC%9D%B4-%EC%9E%A0%EA%B8%B4%EB%8B%A4-3fd810615487",
+      "published_at": "2026-12-08T07:01:01+09:00",
+      "summary": "브랜드 에셋의 법적 리스크에 대응하는 MAS(Musinsa Asset Studio) 구축기 (1부: 정책과 UX) 들어가며 안녕하세요. 무신사 Core Product에서 브랜드 에셋 관리 시스템 MAS(Musinsa Asset Studio)를 담당하고 있는 PM 천재화입니다. MAS는 무신사 스탠다드의 마케팅 에셋을 등록하고, 승인하고, 국가별 담당자가 내려받는 과정을 한곳에서 관리하는 시스템입니다. 올해 8월에 한국과 중국 조직을 대상으로 문을 열었습니다. 글로벌 진출 과정에서 마주친 에셋 사용의 법적 리스크와, 이를 줄이기 위해 MAS에 넣은 장치를 이야기해 보려고 합니다. 만료된 모델컷은 어떻게 사고가 되는가 패션 브랜드의 마케팅 에셋에는 유효기간이 있습니다. 모델 초상권이나 촬영물 라이선스는 계약한 기간, 국가, 채널 안에서만 쓸 수 있고, 그 범위를 하루라도 벗어나면 위약금 청구 대상이 됩니다. 이런 대화를 한번 상상해 보세요. 캠페인 준비가 한창인 어느 오후입니다. “이…",
+      "category_score": 95,
+      "score_reason": "법적 리스크 관리를 위한 플랫폼(MAS) 구축 사례로, 정책과 UX를 결합하여 비즈니스 효율성을 극대화한 구체적인 사례를 제시함. 기획자 및 전략가에게 실질적인 인사이트를 제공함.",
+      "keywords": [
+        "디지털 에셋 관리",
+        "컴플라이언스",
+        "플랫폼 운영"
+      ],
+      "planning_insight": "콘텐츠 제작-배포 프로세스 내에 리스크 관리 로직(자동 차단/연장)을 설계하여 법적 컴플라이언스를 시스템적으로 해결해야 함.",
+      "integrated_score": 88,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 20,
         "ai_data_relevance": 22,
         "market_consumer_impact": 22
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성"
+        "시장·소비자 영향력"
       ],
-      "one_line_summary": "카페24, D2C 쇼핑몰 운영자를 위한 챗GPT 광고 자동화 서비스 출시",
-      "importance_reason": "AI 마케팅 도구가 플랫폼 내부로 내재화되어 소상공인 수준까지 대중화되고 있음을 보여주는 대표적인 실무 사례임."
-    },
-    {
-      "rank": 5,
-      "id": "9db598683ff056992787520802a83ddef91875d9b087a328d08056e76da8cae4",
-      "title": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
-      "source": "arXiv cs.CL",
-      "group": "ai_data",
-      "category": "llm_nlp_research",
-      "url": "https://arxiv.org/abs/2612.08326",
-      "published_at": "2026-12-08T14:00:00+09:00",
-      "summary": "arXiv:2612.08326v1 Announce Type: new Abstract: Conventional language-model inference treats each request as a single answer-generation task, making it difficult to verify individual requirements, localize failures, or repair only the part that failed. We introduce \\emph{Programmatic Inference} (ProgInf), an inference paradigm in which a model compiles a bounded natural-language request into an executable, request-specific program. The model synthesizes the complete program, including any decom…",
-      "category_score": 92,
-      "score_reason": "LLM 요청을 자가 검증 프로그램으로 변환하여 오류를 국소화하는 방법론으로, 신뢰성 있는 AI 콘텐츠 워크플로우 설계에 필수적임.",
-      "keywords": [
-        "LLM",
-        "검증",
-        "신뢰성"
-      ],
-      "planning_insight": "AI 자동화 프로세스 설계 시 오류 탐지 및 수정이 가능한 모듈형 워크플로우 설계를 표준으로 도입해야 함.",
-      "integrated_score": 88,
-      "criteria_scores": {
-        "content_strategy": 21,
-        "trend_signal_timeliness": 22,
-        "ai_data_relevance": 23,
-        "market_consumer_impact": 22
-      },
-      "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성"
-      ],
-      "one_line_summary": "LLM 요청을 자가 검증 프로그램으로 변환하는 'ProgInf' 방법론 발표",
-      "importance_reason": "AI 생성 결과물의 오류를 국소화하고 검증하는 기술은 기업이 AI 기반 콘텐츠 생산 시스템을 도입할 때 가장 큰 걸림돌인 '신뢰성'을 해결할 열쇠임."
+      "one_line_summary": "무신사의 브랜드 에셋 관리 시스템(MAS): 계약 기반 자동 제어 UX 사례",
+      "importance_reason": "AI 시대에도 콘텐츠의 저작권 및 라이선스 관리는 핵심적인 리스크임. 이를 기술적으로 통제하는 시스템 구축은 콘텐츠 기업의 표준 모델이 됨."
     }
   ],
   "hot_keywords": [
     {
       "keyword": "AI",
-      "count": 80,
+      "count": 78,
       "groups": [
         "ai_data",
         "news",
@@ -452,21 +453,8 @@
       ]
     },
     {
-      "keyword": "model",
-      "count": 18,
-      "groups": [
-        "ai_data",
-        "news"
-      ],
-      "sources": [
-        "BBC Technology",
-        "NYT Technology",
-        "arXiv cs.CL"
-      ]
-    },
-    {
       "keyword": "데이터",
-      "count": 17,
+      "count": 27,
       "groups": [
         "news"
       ],
@@ -476,17 +464,14 @@
       ]
     },
     {
-      "keyword": "UI",
-      "count": 13,
+      "keyword": "분석",
+      "count": 12,
       "groups": [
-        "ai_data",
         "news"
       ],
       "sources": [
-        "BBC Technology",
-        "NYT Technology",
         "ZDNet Korea",
-        "arXiv cs.CL"
+        "매일경제 기업"
       ]
     },
     {
@@ -499,12 +484,25 @@
         "ZDNet Korea",
         "매일경제 기업"
       ]
+    },
+    {
+      "keyword": "model",
+      "count": 11,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "arXiv cs.CL"
+      ]
     }
   ],
   "overall_summary": [
-    "AI 에이전트 기술이 단순 챗봇을 넘어 금융, 광고, 업무 자동화 영역으로 빠르게 스며들며 서비스 운영 방식을 근본적으로 바꾸고 있습니다.",
-    "기술적 진보뿐만 아니라 법적 리스크 관리, 콘텐츠 라이프사이클 통제 등 실무적인 운영 효율성 확보를 위한 시스템 기획의 중요성이 강조됩니다.",
-    "플랫폼은 양질의 인간 콘텐츠와 AI 기술을 결합하는 전략을 취하고 있으며, 기업은 AI를 활용한 개인화 및 오류 검증 워크플로우 구축에 집중하고 있습니다."
+    "AI 에이전트 기술이 정보 탐색 단계를 지나 실제 거래와 업무 대행을 수행하는 '에이전틱' 단계로 진화하고 있음.",
+    "모델 간 데이터 호환성과 상호운용성이 확보됨에 따라, AI 서비스 생태계가 폐쇄형에서 개방형 플랫폼 중심으로 급격히 재편 중임.",
+    "단순 콘텐츠 생성을 넘어, AI 모델의 효율적 운영(LoRA 어댑터)과 관리(법적 컴플라이언스 시스템) 등 기술적 안정성을 확보하는 전략이 비즈니스의 핵심 경쟁력이 되고 있음."
   ],
   "method": "gemini",
   "fallback_used": false,

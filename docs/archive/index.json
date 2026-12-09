@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-09T16:01:10.840701+09:00",
+  "updated_at": "2026-12-10T02:11:46.753262+09:00",
   "archives": [
+    {
+      "id": "2026-12-10_02-11",
+      "date": "2026-12-10",
+      "time": "02:11",
+      "label": "2026-12-10 02:11",
+      "generated_at": "2026-12-10T02:11:28.583935+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "분석",
+        "플랫폼",
+        "model"
+      ],
+      "integrated_titles": [
+        "금융사 앱을 열지 않는다…687조원 흔드는 'AI발 머니무브'",
+        "AI 에이전트 바꿔도 정보 그대로…엔비디아·오픈AI·MS 맞손",
+        "prompt2adapter: From a Task Description to a System 1.5 Adapter",
+        "카페24, 쇼핑몰 광고 만드는 '챗GPT 광고' 서비스 출시",
+        "계약이 만료되면 다운로드 버튼이 잠긴다"
+      ],
+      "path_json": "archive/2026-12-10/02-11.json",
+      "path_md": "archive/2026-12-10/02-11.md"
+    },
     {
       "id": "2026-12-09_16-00",
       "date": "2026-12-09",
