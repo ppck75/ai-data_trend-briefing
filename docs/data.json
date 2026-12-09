@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T10:23:37.611115+09:00",
+  "updated_at": "2026-12-09T12:38:33.784281+09:00",
   "total_items": 200,
   "items": [
     {
@@ -556,6 +556,24 @@
       "fetched_at": "2026-12-09T10:23:37.518569+09:00",
       "language": "en",
       "importance_weight": 0.8,
+      "importance_score": null,
+      "keywords": [],
+      "planning_insight": ""
+    },
+    {
+      "id": "023c7463f4683279911d3897bee61ac00c150286afa565bf27c38eccf964b898",
+      "source": "Hugging Face Blog",
+      "group": "ai_data",
+      "category": "open_source_ai",
+      "icon": "🤗",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "published_at": "2026-12-09T05:06:21+09:00",
+      "entry_updated_at": "2026-12-09T05:06:21+09:00",
+      "fetched_at": "2026-12-09T12:38:33.485461+09:00",
+      "language": "en",
+      "importance_weight": 0.9,
       "importance_score": null,
       "keywords": [],
       "planning_insight": ""
@@ -3579,24 +3597,6 @@
       "entry_updated_at": "2026-12-07T14:00:00+09:00",
       "fetched_at": "2026-12-07T16:52:04.919239+09:00",
       "language": "en",
-      "importance_weight": 0.85,
-      "importance_score": null,
-      "keywords": [],
-      "planning_insight": ""
-    },
-    {
-      "id": "e5db7ad133913595a0c2346bdc48b36f78f8b3220757744991c5475adcd9b4d1",
-      "source": "매일경제 기업",
-      "group": "news",
-      "category": "business",
-      "icon": "🏢",
-      "title": "LG엔솔, 전 세계 생산시설 가동 중단…사이버 공격 여파",
-      "summary": "LG에너지솔루션의 국내외 생산시설이 사이버 공격 여파로 가동을 멈췄다. 추가 피해를 막기 위해 네트워크 시스템을 선제적으로 차단했으며, 안전성 점검을 거쳐 생산을 순차적으로 재개한..",
-      "url": "https://www.mk.co.kr/news/business/12227689",
-      "published_at": "2026-12-07T12:30:41+09:00",
-      "entry_updated_at": "2026-12-07T12:30:41+09:00",
-      "fetched_at": "2026-12-07T12:43:11.416318+09:00",
-      "language": "ko",
       "importance_weight": 0.85,
       "importance_score": null,
       "keywords": [],
