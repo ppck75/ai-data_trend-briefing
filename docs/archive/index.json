@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-10T19:41:02.311749+09:00",
+  "updated_at": "2026-12-11T03:44:54.142003+09:00",
   "archives": [
+    {
+      "id": "2026-12-11_03-44",
+      "date": "2026-12-11",
+      "time": "03:44",
+      "label": "2026-12-11 03:44",
+      "generated_at": "2026-12-11T03:44:32.954005+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": true,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "UI",
+        "플랫폼",
+        "model"
+      ],
+      "integrated_titles": [
+        "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+        "AI 시대, 디자이너의 역량을 평가하는 과제 만들기",
+        "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
+        "Jetpack Compose 기반 커스텀 3D 캐러셀 개발기",
+        "JuiceFS P2P 워밍업 — GPU 노드들이 캐시를 서로 나눠 채우게 하기"
+      ],
+      "path_json": "archive/2026-12-11/03-44.json",
+      "path_md": "archive/2026-12-11/03-44.md"
+    },
     {
       "id": "2026-12-10_19-40",
       "date": "2026-12-10",
