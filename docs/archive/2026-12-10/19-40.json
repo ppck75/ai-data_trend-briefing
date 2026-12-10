@@ -1,0 +1,548 @@
+{
+  "briefing_date": "2026-12-10",
+  "generated_at": "2026-12-10T19:40:53.771159+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 172,
+    "tech_blog": 4,
+    "ai_data": 24
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "f92d0f2081237a724071bb4cfb3527690d8e2a4d2a695a551348775423e6cd39",
+        "title": "노벨툰, AI로 웹툰 제작 문턱 낮춘다…콘티부터 숏폼까지 자동화",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261210121441",
+        "published_at": "2026-12-10T12:14:41+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 콘텐츠 제작 플랫폼 노벨툰이 개인 창작자를 겨냥한 올인원 AI 웹툰 스튜디오를 개발했다. 웹소설 원고를 웹툰으로 전환하는 제작 공정을 하나의 플랫폼으로 통합해 개인 창작자의 비용 부담과 진입 장벽을 낮춘다는 구상이다.노벨툰은 별도 소프트웨어 설치 없이 웹 브라우저에서 웹소설을 세로 스크롤 웹툰과 홍보용 숏폼 영상으로 제작할 수 있는 AI 웹툰 스튜디오를 구축했다고 10일 밝혔다.기존 AI 웹툰 솔루션이 대형 제작사와 플랫폼을 중심으로 기업 간 거래(B2B) 시장에 집중했다면 노벨툰은 개인 웹소설 작가와 예비 창작자를 주요 고객층으로 설정했다.이용자가 웹소설 원고나 대본 파일을 입력하면 AI가 글자 수에 따라 웹툰 제작에 필요한 컷을 자동으로 분할한다. 5천~6천자 분량 원고를 기준으로 약 60~100컷을 구성한다.장면에 따라 카메라 구도와 인물 클로즈업 등을 배치하는 자동 연출 기능도 적용했다. 공격과 회피 등 액션 장면에 서로 다른 앵글을 활용하고…",
+        "category_score": 64,
+        "score_reason": "AI, 플랫폼, 숏폼 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI",
+          "플랫폼",
+          "숏폼",
+          "콘텐츠",
+          "자동화"
+        ],
+        "planning_insight": "이 항목은 AI, 플랫폼, 숏폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 2,
+        "id": "9f618448760b12860ef7da7d91e2a6af1076f7e561eed7372c9d2047c91150b8",
+        "title": "카페24, 쇼핑몰 광고 만드는 '챗GPT 광고' 서비스 출시",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261209092536",
+        "published_at": "2026-12-09T09:49:37+09:00",
+        "summary": "[지디넷코리아]카페24는 자사 플랫폼 기반 소비자 대상 직접 판매(D2C) 쇼핑몰에서 챗GPT 광고 캠페인을 직접 만들고 운영할 수 있는 '챗GPT 광고' 서비스를 출시했다고 9일 밝혔다.이번 출시로 자사몰 운영자는 별도의 상품 자료를 준비하지 않고도 생성형 인공지능(AI)을 활용한 마케팅에 나설 수 있게 됐다. ▲상품 데이터 연결 ▲홍보 집행 ▲효과 분석 등을 기존 쇼핑몰 관리 화면에서 처리하는 방식이다.챗GPT는 올해 8월 기준 주간 활성 이용자(WAU)가 12억명 이상이다. 검색어와 피드를 중심으로 홍보물을 보여주는 기존 방식과 달리 이용자와 AI가 나눈 대화 내용을 토대로 적합한 상품이나 서비스를 제시한다.판매자는 관리자 메뉴에서 챗GPT 광고 계정에 접속해 조회 및 관리 권한을 허용하고 연결 대상을 지정하면 된다. 계정이 없다면 카페24나 챗GPT 광고 관리자(Ads Manager)를 통해 신규 개설이 가능하다.연결 이후에는 판매 중인 ▲제품의 이름 ▲판매가 ▲사진 등이…",
+        "category_score": 62,
+        "score_reason": "AI, 광고, 마케팅 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI",
+          "광고",
+          "마케팅",
+          "플랫폼",
+          "소비자"
+        ],
+        "planning_insight": "이 항목은 AI, 광고, 마케팅 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 3,
+        "id": "64e59c5e026bad8c223b8e27953bf5a091d8b4dc6dacb995152f86a4125444ed",
+        "title": "국립국악원, 국악을 숏폼 배경음악으로…로파이·시티팝 결합",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261210112805",
+        "published_at": "2026-12-10T11:28:05+09:00",
+        "summary": "[지디넷코리아]국립국악원이 숏폼 영상 중심의 콘텐츠 소비 환경에 맞춰 전통음악을 재해석했다. 국악에 로파이와 시티팝 등 현대 음악 장르를 결합하고 반복 재생에 적합한 음원 구조를 적용해 일상 속 국악 소비 확대에 나선다.국립국악원은 오는 18일 낮 12시부터 스포티파이와 유튜브뮤직, 벅스, 멜론 등 주요 음원 플랫폼을 통해 '생활음악 시리즈 27집'을 공개한다고 10일 밝혔다.이번 앨범은 숏폼 영상 배경음악과 카페·전시 공간 음악 등 일상에서 활용하는 음악에 대한 관심이 높아지는 흐름에 맞춰 기획했다.전통음악 선율을 바탕으로 로파이(Lo-fi), 앰비언트(Ambient), 시티팝(City Pop) 등 현대적인 사운드를 더했다. 자연의 소리도 활용했다.특히 각 곡은 15~30초 안에 핵심 선율과 분위기를 느낄 수 있도록 구성했다. 곡이 끝난 뒤 자연스럽게 처음으로 이어지는 루프형 구조를 적용해 영상과 공간 배경음악으로 활용하기 쉽도록 했다.타이틀곡 '달빛 아래 현금'은 한갑득류 거문…",
+        "category_score": 58,
+        "score_reason": "플랫폼, 숏폼, 유튜브 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "플랫폼",
+          "숏폼",
+          "유튜브",
+          "콘텐츠"
+        ],
+        "planning_insight": "이 항목은 플랫폼, 숏폼, 유튜브 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 4,
+        "id": "27acc2ae4f0559f2df0068f8c50aa2dcbe4fcef9e55da080a78a1e02914b3d65",
+        "title": "텐센트 클라우드 엔터프라이즈, 소버린 AI 클라우드 플랫폼 구축 실무 가이드 발간",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261208191025",
+        "published_at": "2026-12-08T19:10:25+09:00",
+        "summary": "[지디넷코리아]3대 핵심 축과 4단계 구축 스펙트럼으로 규제 산업이 데이터, 운영 및 기술에 대한 통제권을 유지하면서 소버린 AI를 도입할 수 있도록 지원 선전, 중국, 2026년 12월 7일 /PRNewswire/ -- 텐센트 클라우드 엔터프라이즈(Tencent Cloud Enterprise)가 최근 가트너 리서치가 수록된 소버린 AI 클라우드 플랫폼 구축 실무 가이드(A Practical Guide to Building Sovereign AI Cloud Platforms Featuring Gartner Research)를 발간했다. 이 보고서는 규제가 엄격한 산업의 조직이 데이터와 운영, 기술 스택에 대한 통제권을 유지하면서 생성형 AI와 에이전틱 AI를 구축하는 방법을 제시한다. 이 가이드는 가트너(Gartner) 리서치와 금융 서비스, 의료, 정부, 통신 분야의 텐센트 클라우드 엔터프라이즈 구축 사례를 바탕으로 작성됐다. Tencent Cloud Enterprise 비즈니스…",
+        "category_score": 56,
+        "score_reason": "AI, 생성형 AI, 플랫폼 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI",
+          "생성형 AI",
+          "플랫폼",
+          "데이터"
+        ],
+        "planning_insight": "이 항목은 AI, 생성형 AI, 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 5,
+        "id": "44361dbf0cd5634167b9d47dc4b75eaaba31e8e667bf1ec84d56ec2f4af0205e",
+        "title": "제미나이서 앤트로픽·오픈AI 모델도 쓴다…구글 클라우드 AI 생태계 확장",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261210114343",
+        "published_at": "2026-12-10T11:44:13+09:00",
+        "summary": "[지디넷코리아]구글 클라우드가 기업용 인공지능(AI) 에이전트에 자체 모델 제미나이뿐 아니라 앤트로픽과 오픈AI 모델까지 도입한다.기업이 특정 AI 모델이나 클라우드 환경에 종속되지 않고 업무 특성에 맞는 기술을 활용할 수 있도록 선택권을 넓혀 기업용 AI 시장 공략에 속도를 낸다는 전략이다.구글 클라우드는 9일(현지시간) 전 세계 기업 고객을 대상으로 웹과 모바일 환경에서 '제미나이 에이전트'를 공식 출시하고 AI 모델 선택권과 업무 자동화 기능을 확대한다고 발표했다.기업은 제미나이 에이전트에서 자체 모델인 '제미나이 4'와 앤트로픽의 '클로드 오퍼스 5.5', '클로드 소넷 5.5'를 활용할 수 있다. 다음 주부터 오픈AI 모델도 프리뷰 버전으로 제공하고 순차적으로 지원 범위를 확대할 예정이다.구글 클라우드는 출시가 완료되면 글로벌 대형 클라우드 사업자 가운데 유일하게 3개사의 주요 폐쇄형 거대언어모델(LLM)을 단일 기업용 AI 플랫폼과 보안 체계에서 제공하게 될 전망이다.제…",
+        "category_score": 54,
+        "score_reason": "AI, 플랫폼, 자동화 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI",
+          "플랫폼",
+          "자동화",
+          "LLM"
+        ],
+        "planning_insight": "이 항목은 AI, 플랫폼, 자동화 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "c205cf20d93b849c4664ef6d538f00805db69f88f610d2538bcc3921d0dc7f3a",
+        "title": "Kubernetes에서 HBase WAL 저장소 고르기",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/0483461",
+        "published_at": "2026-12-09T17:24:06+09:00",
+        "summary": "이 글은 HBase를 Kubernetes에서 실행하기 위해 WAL(Write-Ahead Log) 저장소가 갖춰야 할 네 가지 조건을 정리하고, 이 조건으로 HDFS(Hadoop Distributed File System)와 JuiceFS를 비교해 WAL을 어디에 저장할지 정한 과정을 다룹니다. 결론은 HFile을 JuiceFS에, WAL을 WAL 전용 소규모 HDFS에 저장하는 구성입니다. AIDA(Advanced Interface for Data & AI)는 네이버의 사내 통합 데이터 플랫폼입니다. YARN(Yet Another Resource Negotiator)의 Docker 컨테이너 지원 기능으로 Hadoop 클러스터에서 HBase를 실행하는 방식으로, HBase 클러스터의 설치와 운영을 지원해 왔습니다. 이 방식으로 HBase 클러스터를 오래 운영하면서 두 가지 문제가 생겼습니다. 첫째, NodeManager나 DataNode를 rolling restart하는 등 Hado…",
+        "category_score": 57,
+        "score_reason": "UI, 데이터, 플랫폼 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "UI",
+          "데이터",
+          "플랫폼",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 UI, 데이터, 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 2,
+        "id": "f0f1a6a0d1d5c0520c89b83cd540950f7ac2f2ae4886f271a8f189af04f744ba",
+        "title": "if(kakao)26 기술 발표를 숏츠 자동화로 만들며 배운 AI 편집과 검토의 경계",
+        "source": "카카오 기술블로그",
+        "group": "tech_blog",
+        "category": "platform_tech",
+        "url": "https://tech.kakao.com/posts/852",
+        "published_at": "2026-12-09T00:00:00+09:00",
+        "summary": "if(kakao)26의 기술 세션을 숏츠로 옮기는 과정에서, 구간을 고르고 화면을 만드는 기능에 검토와 수정, 원본 추적, 업로드 확인 절차를 덧붙였습니다. 이 글에서는 그 과정에서 드러난 문제와 설계가 달라진 이유를 소개합니다. 기술 발표의 1분에는 앞뒤 조건이 따라옵니다 컨퍼런스 발표에는 짧게 요약해서 소개하고 싶은 순간이 많습니다. 모델의 성능을 개선한 방법, 시스템을 바꾼 이유, 운영 중 발견한 예상 밖의 제약 같은 이야기입니다. 숏츠로 이런 질...",
+        "category_score": 48,
+        "score_reason": "AI, 성능, 자동화 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI",
+          "성능",
+          "자동화"
+        ],
+        "planning_insight": "이 항목은 AI, 성능, 자동화 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 3,
+        "id": "e00f44eb2338003bdf5347f179eef2e20cacae33e21182fbb04ca6147c3e2d2b",
+        "title": "에이전트, 개념부터 같이 정리해봐요 - 워크플로와 하네스, 도구",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/3643442",
+        "published_at": "2026-12-08T16:18:05+09:00",
+        "summary": "2025년부터는 '에이전트', 2026년 들어서는 '하네스(harness)'라는 말을 저와 동료들이 일상에서 아무렇지 않게 쓰고 있습니다. 그런데 대화를 이어 가다 보면 각자 머릿속에 그리는 그림이 다르다는 것을 여러 번 느꼈습니다. 누구는 루프를, 누구는 챗봇을, 누구는 자동화 파이프라인을 떠올렸습니다. 에이전트 아키텍처 스터디를 하면서 가장 자주 부딪힌 것도 결국 용어 문제였습니다. 이 용어들이 어딘가에 공통의 개념으로 정리되어 있는지 찾아봤지만, 제가 찾은 범위에서는 없었습니다. 같은 개념을 업체나 글마다 다르게 부르기도 했습니다. 그래서 정답을 제시하기보다 각 용어가 무엇을 가리키는지 같이 맞춰 보고 싶었습니다. 기준을 한 번 꺼내 놓고 맞춰 두면 이후 논의가 훨씬 수월해질 것 같았습니다. 이 글은 LLM API를 호출해 보았거나 ChatGPT, Claude Code 같은 AI 도구를 써 본 개발자를 위한 글입니다. 에이전트를 직접 만들어 본 경험은 없어도 괜찮고, 에이전트…",
+        "category_score": 47,
+        "score_reason": "AI, 자동화, LLM 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI",
+          "자동화",
+          "LLM"
+        ],
+        "planning_insight": "이 항목은 AI, 자동화, LLM 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 4,
+        "id": "cf74dd47988751ea78db6ff53dd926c4435ec26e72654481c88e3bcee5d75495",
+        "title": "한 몸에서 이웃으로: Cilium에서 분리해 eBPF 다시 만든 n3r Egress Gateway",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/1793962",
+        "published_at": "2026-12-09T15:55:36+09:00",
+        "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 네이버 컨테이너 플랫폼 n3r의 Egress Gateway는 원래 Cilium 포크 안에 들어 있었습니다. Cilium 버전을 올릴 때마다 수정한 코드의 diff를 전부 검토해야 했고, 장애가 나면 Cilium 문제인지 우리 코드 문제인지 가르기 어려웠으며, eBPF verifier의 instruction 한계 때문에 기능을 넣기도 힘들었습니다. 그래서 Cilium은 CNI로 그대로 두고, 그 옆에 독립된 eBPF datapath(tcx multi-prog)로 Egress Gateway를 처음부터 다시 만들었습니다. ​ 이 영상은 레퍼런스 없이 바닥부터 만들며 내려야 했던 설계 결정 네 가지와, 그 결정이 맞는지 확인한 검증 과정을 다룹니다. ​ 발표 대상 Kubernetes 네트워크나 CNI를 운영하는 분 eBPF로 datapath를 직접 만들 계획…",
+        "category_score": 36,
+        "score_reason": "플랫폼 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "플랫폼"
+        ],
+        "planning_insight": "이 항목은 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "32a955503ccd9717652d5a75c6e01ccd1b62e6ea7842a7ff28ad482a650b48d1",
+        "title": "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.11774",
+        "published_at": "2026-12-09T14:00:00+09:00",
+        "summary": "arXiv:2612.11774v1 Announce Type: new Abstract: When digitizing historical sources with Large Language Models, researchers usually let the model process a page in one request. But does performance improve if the model checks its output against the page? I introduce Mabillon, an open-source agent that zooms in on uncertain areas of each page and checks its output before going on to the next. On 120 printed pages from six sources including gazettes and city directories, it is compared with one ca…",
+        "category_score": 56,
+        "score_reason": "LLM, agent, agents 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "LLM",
+          "agent",
+          "agents",
+          "model",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 LLM, agent, agents 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 2,
+        "id": "f51d5b1724fc1f1dfa5fdfc3019aa667aefd3abbdae2cd86041b20dab9e2fd33",
+        "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.08248",
+        "published_at": "2026-12-08T14:00:00+09:00",
+        "summary": "arXiv:2612.08248v1 Announce Type: new Abstract: Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health and living conditions. Yet a model can perform well on held-out locations without measuring local conditions: it might extrapolate from regional geography, fetch web pages published after the survey, or recite memorized training data. To separate these possibilities across 68,603 wealth clusters and 4…",
+        "category_score": 56,
+        "score_reason": "agent, agents, multimodal 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "agent",
+          "agents",
+          "multimodal",
+          "model",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 agent, agents, multimodal 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 3,
+        "id": "211c544605f00a1420d7aebd0ecfb382ac1ac48bb5bbec4b3e7cce966e5b4c9e",
+        "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "published_at": "2026-12-10T02:04:49+09:00",
+        "summary": "",
+        "category_score": 54,
+        "score_reason": "agent, agents 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "agent",
+          "agents"
+        ],
+        "planning_insight": "이 항목은 agent, agents 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 4,
+        "id": "0755dcf265f131b85520182234cf6b73e853e7d5399ccc8f2702ab5d07034d8d",
+        "title": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.11742",
+        "published_at": "2026-12-09T14:00:00+09:00",
+        "summary": "arXiv:2612.11742v1 Announce Type: new Abstract: Large Language Models (LLMs) deployed in real-world applications face prompts crafted to bypass their safety controls. Generative guardrails, such as LLM-based moderators and cloud moderation APIs, detect adversarial content but add hundreds of milliseconds per request and, in the cloud case, route user text to third parties. A compact sentence-embedding classifier avoids these costs, but where it succeeds and fails, and how many false alarms it r…",
+        "category_score": 53,
+        "score_reason": "LLM, embedding, model 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "LLM",
+          "embedding",
+          "model",
+          "API",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 LLM, embedding, model 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 5,
+        "id": "2a85ffa829e3aca0c6c2af6df7876922a5112b53de5a4fb05d1fba3a454c4c54",
+        "title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.11744",
+        "published_at": "2026-12-09T14:00:00+09:00",
+        "summary": "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether the evidence suffices, or whether a drafted action is safe. Each such step pays for the generation and then parses the text back into a choice. We argue that steps of this kind are low-entropy decisions that one model can serve by scoring a list of…",
+        "category_score": 53,
+        "score_reason": "LLM, agent, agents 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "LLM",
+          "agent",
+          "agents",
+          "model"
+        ],
+        "planning_insight": "이 항목은 LLM, agent, agents 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "f92d0f2081237a724071bb4cfb3527690d8e2a4d2a695a551348775423e6cd39",
+      "title": "노벨툰, AI로 웹툰 제작 문턱 낮춘다…콘티부터 숏폼까지 자동화",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261210121441",
+      "published_at": "2026-12-10T12:14:41+09:00",
+      "summary": "[지디넷코리아]인공지능(AI) 콘텐츠 제작 플랫폼 노벨툰이 개인 창작자를 겨냥한 올인원 AI 웹툰 스튜디오를 개발했다. 웹소설 원고를 웹툰으로 전환하는 제작 공정을 하나의 플랫폼으로 통합해 개인 창작자의 비용 부담과 진입 장벽을 낮춘다는 구상이다.노벨툰은 별도 소프트웨어 설치 없이 웹 브라우저에서 웹소설을 세로 스크롤 웹툰과 홍보용 숏폼 영상으로 제작할 수 있는 AI 웹툰 스튜디오를 구축했다고 10일 밝혔다.기존 AI 웹툰 솔루션이 대형 제작사와 플랫폼을 중심으로 기업 간 거래(B2B) 시장에 집중했다면 노벨툰은 개인 웹소설 작가와 예비 창작자를 주요 고객층으로 설정했다.이용자가 웹소설 원고나 대본 파일을 입력하면 AI가 글자 수에 따라 웹툰 제작에 필요한 컷을 자동으로 분할한다. 5천~6천자 분량 원고를 기준으로 약 60~100컷을 구성한다.장면에 따라 카메라 구도와 인물 클로즈업 등을 배치하는 자동 연출 기능도 적용했다. 공격과 회피 등 액션 장면에 서로 다른 앵글을 활용하고…",
+      "category_score": 64,
+      "score_reason": "AI, 플랫폼, 숏폼 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "AI",
+        "플랫폼",
+        "숏폼",
+        "콘텐츠",
+        "자동화"
+      ],
+      "planning_insight": "이 항목은 AI, 플랫폼, 숏폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 70,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 15,
+        "market_consumer_impact": 16
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "[지디넷코리아]인공지능(AI) 콘텐츠 제작 플랫폼 노벨툰이 개인 창작자를 겨냥한 올인원 AI 웹툰 스튜디오를 개발했다. 웹소설 원고를 웹툰으로 전환하는 제작 공정을 하나의 플랫폼으로 통합해 개인 창작자의 비용 부담과…",
+      "importance_reason": "AI, 플랫폼, 숏폼 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 2,
+      "id": "9f618448760b12860ef7da7d91e2a6af1076f7e561eed7372c9d2047c91150b8",
+      "title": "카페24, 쇼핑몰 광고 만드는 '챗GPT 광고' 서비스 출시",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261209092536",
+      "published_at": "2026-12-09T09:49:37+09:00",
+      "summary": "[지디넷코리아]카페24는 자사 플랫폼 기반 소비자 대상 직접 판매(D2C) 쇼핑몰에서 챗GPT 광고 캠페인을 직접 만들고 운영할 수 있는 '챗GPT 광고' 서비스를 출시했다고 9일 밝혔다.이번 출시로 자사몰 운영자는 별도의 상품 자료를 준비하지 않고도 생성형 인공지능(AI)을 활용한 마케팅에 나설 수 있게 됐다. ▲상품 데이터 연결 ▲홍보 집행 ▲효과 분석 등을 기존 쇼핑몰 관리 화면에서 처리하는 방식이다.챗GPT는 올해 8월 기준 주간 활성 이용자(WAU)가 12억명 이상이다. 검색어와 피드를 중심으로 홍보물을 보여주는 기존 방식과 달리 이용자와 AI가 나눈 대화 내용을 토대로 적합한 상품이나 서비스를 제시한다.판매자는 관리자 메뉴에서 챗GPT 광고 계정에 접속해 조회 및 관리 권한을 허용하고 연결 대상을 지정하면 된다. 계정이 없다면 카페24나 챗GPT 광고 관리자(Ads Manager)를 통해 신규 개설이 가능하다.연결 이후에는 판매 중인 ▲제품의 이름 ▲판매가 ▲사진 등이…",
+      "category_score": 62,
+      "score_reason": "AI, 광고, 마케팅 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "AI",
+        "광고",
+        "마케팅",
+        "플랫폼",
+        "소비자"
+      ],
+      "planning_insight": "이 항목은 AI, 광고, 마케팅 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 69,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 11,
+        "market_consumer_impact": 20
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "[지디넷코리아]카페24는 자사 플랫폼 기반 소비자 대상 직접 판매(D2C) 쇼핑몰에서 챗GPT 광고 캠페인을 직접 만들고 운영할 수 있는 '챗GPT 광고' 서비스를 출시했다고 9일 밝혔다.이번 출시로 자사몰 운영자는…",
+      "importance_reason": "AI, 광고, 마케팅 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 3,
+      "id": "44361dbf0cd5634167b9d47dc4b75eaaba31e8e667bf1ec84d56ec2f4af0205e",
+      "title": "제미나이서 앤트로픽·오픈AI 모델도 쓴다…구글 클라우드 AI 생태계 확장",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261210114343",
+      "published_at": "2026-12-10T11:44:13+09:00",
+      "summary": "[지디넷코리아]구글 클라우드가 기업용 인공지능(AI) 에이전트에 자체 모델 제미나이뿐 아니라 앤트로픽과 오픈AI 모델까지 도입한다.기업이 특정 AI 모델이나 클라우드 환경에 종속되지 않고 업무 특성에 맞는 기술을 활용할 수 있도록 선택권을 넓혀 기업용 AI 시장 공략에 속도를 낸다는 전략이다.구글 클라우드는 9일(현지시간) 전 세계 기업 고객을 대상으로 웹과 모바일 환경에서 '제미나이 에이전트'를 공식 출시하고 AI 모델 선택권과 업무 자동화 기능을 확대한다고 발표했다.기업은 제미나이 에이전트에서 자체 모델인 '제미나이 4'와 앤트로픽의 '클로드 오퍼스 5.5', '클로드 소넷 5.5'를 활용할 수 있다. 다음 주부터 오픈AI 모델도 프리뷰 버전으로 제공하고 순차적으로 지원 범위를 확대할 예정이다.구글 클라우드는 출시가 완료되면 글로벌 대형 클라우드 사업자 가운데 유일하게 3개사의 주요 폐쇄형 거대언어모델(LLM)을 단일 기업용 AI 플랫폼과 보안 체계에서 제공하게 될 전망이다.제…",
+      "category_score": 54,
+      "score_reason": "AI, 플랫폼, 자동화 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "AI",
+        "플랫폼",
+        "자동화",
+        "LLM"
+      ],
+      "planning_insight": "이 항목은 AI, 플랫폼, 자동화 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 66,
+      "criteria_scores": {
+        "content_strategy": 10,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 19,
+        "market_consumer_impact": 12
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "[지디넷코리아]구글 클라우드가 기업용 인공지능(AI) 에이전트에 자체 모델 제미나이뿐 아니라 앤트로픽과 오픈AI 모델까지 도입한다.기업이 특정 AI 모델이나 클라우드 환경에 종속되지 않고 업무 특성에 맞는 기술을 활…",
+      "importance_reason": "AI, 플랫폼, 자동화 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 4,
+      "id": "c205cf20d93b849c4664ef6d538f00805db69f88f610d2538bcc3921d0dc7f3a",
+      "title": "Kubernetes에서 HBase WAL 저장소 고르기",
+      "source": "네이버 D2",
+      "group": "tech_blog",
+      "category": "search_ai",
+      "url": "https://d2.naver.com/helloworld/0483461",
+      "published_at": "2026-12-09T17:24:06+09:00",
+      "summary": "이 글은 HBase를 Kubernetes에서 실행하기 위해 WAL(Write-Ahead Log) 저장소가 갖춰야 할 네 가지 조건을 정리하고, 이 조건으로 HDFS(Hadoop Distributed File System)와 JuiceFS를 비교해 WAL을 어디에 저장할지 정한 과정을 다룹니다. 결론은 HFile을 JuiceFS에, WAL을 WAL 전용 소규모 HDFS에 저장하는 구성입니다. AIDA(Advanced Interface for Data & AI)는 네이버의 사내 통합 데이터 플랫폼입니다. YARN(Yet Another Resource Negotiator)의 Docker 컨테이너 지원 기능으로 Hadoop 클러스터에서 HBase를 실행하는 방식으로, HBase 클러스터의 설치와 운영을 지원해 왔습니다. 이 방식으로 HBase 클러스터를 오래 운영하면서 두 가지 문제가 생겼습니다. 첫째, NodeManager나 DataNode를 rolling restart하는 등 Hado…",
+      "category_score": 57,
+      "score_reason": "UI, 데이터, 플랫폼 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "UI",
+        "데이터",
+        "플랫폼",
+        "AI"
+      ],
+      "planning_insight": "이 항목은 UI, 데이터, 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 65,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 15,
+        "market_consumer_impact": 12
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "이 글은 HBase를 Kubernetes에서 실행하기 위해 WAL(Write-Ahead Log) 저장소가 갖춰야 할 네 가지 조건을 정리하고, 이 조건으로 HDFS(Hadoop Distributed File Syst…",
+      "importance_reason": "UI, 데이터, 플랫폼 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 5,
+      "id": "64e59c5e026bad8c223b8e27953bf5a091d8b4dc6dacb995152f86a4125444ed",
+      "title": "국립국악원, 국악을 숏폼 배경음악으로…로파이·시티팝 결합",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261210112805",
+      "published_at": "2026-12-10T11:28:05+09:00",
+      "summary": "[지디넷코리아]국립국악원이 숏폼 영상 중심의 콘텐츠 소비 환경에 맞춰 전통음악을 재해석했다. 국악에 로파이와 시티팝 등 현대 음악 장르를 결합하고 반복 재생에 적합한 음원 구조를 적용해 일상 속 국악 소비 확대에 나선다.국립국악원은 오는 18일 낮 12시부터 스포티파이와 유튜브뮤직, 벅스, 멜론 등 주요 음원 플랫폼을 통해 '생활음악 시리즈 27집'을 공개한다고 10일 밝혔다.이번 앨범은 숏폼 영상 배경음악과 카페·전시 공간 음악 등 일상에서 활용하는 음악에 대한 관심이 높아지는 흐름에 맞춰 기획했다.전통음악 선율을 바탕으로 로파이(Lo-fi), 앰비언트(Ambient), 시티팝(City Pop) 등 현대적인 사운드를 더했다. 자연의 소리도 활용했다.특히 각 곡은 15~30초 안에 핵심 선율과 분위기를 느낄 수 있도록 구성했다. 곡이 끝난 뒤 자연스럽게 처음으로 이어지는 루프형 구조를 적용해 영상과 공간 배경음악으로 활용하기 쉽도록 했다.타이틀곡 '달빛 아래 현금'은 한갑득류 거문…",
+      "category_score": 58,
+      "score_reason": "플랫폼, 숏폼, 유튜브 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "플랫폼",
+        "숏폼",
+        "유튜브",
+        "콘텐츠"
+      ],
+      "planning_insight": "이 항목은 플랫폼, 숏폼, 유튜브 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 62,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 7,
+        "market_consumer_impact": 16
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "[지디넷코리아]국립국악원이 숏폼 영상 중심의 콘텐츠 소비 환경에 맞춰 전통음악을 재해석했다. 국악에 로파이와 시티팝 등 현대 음악 장르를 결합하고 반복 재생에 적합한 음원 구조를 적용해 일상 속 국악 소비 확대에 나…",
+      "importance_reason": "플랫폼, 숏폼, 유튜브 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 78,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "네이버 D2"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 28,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "네이버 D2",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 18,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "네이버 D2",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "model",
+      "count": 18,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "Hugging Face Blog",
+        "NYT Technology",
+        "arXiv cs.CL"
+      ]
+    },
+    {
+      "keyword": "UI",
+      "count": 16,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "Hugging Face Blog",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "오늘 선별된 주요 흐름은 플랫폼, AI, 숏폼, 콘텐츠, 자동화 키워드를 중심으로 나타났습니다.",
+    "통합 Top 5에는 news, tech_blog 그룹의 항목이 반영되었습니다.",
+    "콘텐츠 전략 관점에서는 반복 키워드와 원문을 함께 확인해 후속 리서치 주제로 확장하는 것이 좋습니다."
+  ],
+  "method": "fallback",
+  "fallback_used": true,
+  "gemini_call_count": 3,
+  "category_methods": {
+    "news": "fallback",
+    "tech_blog": "fallback",
+    "ai_data": "fallback"
+  }
+}
