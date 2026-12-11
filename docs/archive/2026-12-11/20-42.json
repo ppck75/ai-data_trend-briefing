@@ -1,0 +1,543 @@
+{
+  "briefing_date": "2026-12-11",
+  "generated_at": "2026-12-11T20:42:51.858404+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 166,
+    "tech_blog": 6,
+    "ai_data": 28
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "44361dbf0cd5634167b9d47dc4b75eaaba31e8e667bf1ec84d56ec2f4af0205e",
+        "title": "제미나이서 앤트로픽·오픈AI 모델도 쓴다…구글 클라우드 AI 생태계 확장",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261210114343",
+        "published_at": "2026-12-10T11:44:13+09:00",
+        "summary": "[지디넷코리아]구글 클라우드가 기업용 인공지능(AI) 에이전트에 자체 모델 제미나이뿐 아니라 앤트로픽과 오픈AI 모델까지 도입한다.기업이 특정 AI 모델이나 클라우드 환경에 종속되지 않고 업무 특성에 맞는 기술을 활용할 수 있도록 선택권을 넓혀 기업용 AI 시장 공략에 속도를 낸다는 전략이다.구글 클라우드는 9일(현지시간) 전 세계 기업 고객을 대상으로 웹과 모바일 환경에서 '제미나이 에이전트'를 공식 출시하고 AI 모델 선택권과 업무 자동화 기능을 확대한다고 발표했다.기업은 제미나이 에이전트에서 자체 모델인 '제미나이 4'와 앤트로픽의 '클로드 오퍼스 5.5', '클로드 소넷 5.5'를 활용할 수 있다. 다음 주부터 오픈AI 모델도 프리뷰 버전으로 제공하고 순차적으로 지원 범위를 확대할 예정이다.구글 클라우드는 출시가 완료되면 글로벌 대형 클라우드 사업자 가운데 유일하게 3개사의 주요 폐쇄형 거대언어모델(LLM)을 단일 기업용 AI 플랫폼과 보안 체계에서 제공하게 될 전망이다.제…",
+        "category_score": 98,
+        "score_reason": "구글 클라우드가 자사 모델 외에 앤트로픽, 오픈AI 모델을 통합 지원하는 '제미나이 에이전트' 출시. 멀티 모델 AI 전략이 본격화되는 시장 신호.",
+        "keywords": [
+          "AI",
+          "멀티모델",
+          "플랫폼"
+        ],
+        "planning_insight": "단일 모델 의존도를 낮추는 기업용 멀티 LLM 전략 수립의 필요성 제기. 에이전트 서비스 기획 시 모델 호환성 고려."
+      },
+      {
+        "rank": 2,
+        "id": "eb11fcb8e83ea820c0e1f46073068537460237cf3ec2f09b4b9b684ee8a4797a",
+        "title": "최태원 \"AI 에이전트·피지컬 AI…명함 10장 갖는 '멀티잡'시대로\"",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261211172241",
+        "published_at": "2026-12-11T17:22:41+09:00",
+        "summary": "[지디넷코리아]최태원 대한상공회의소(대한상의) 회장이 인공지능(AI) 인프라 투자 과잉과 일자리 대체 우려에 대해 “AI 에이전트와 피지컬 AI가 기존 IT 시장의 ‘사람 머릿수’ 한계를 돌파하며 메모리 반도체 수요를 견인할 것”이라며 “노동 시장 역시 ‘1인 1회사’ 관행을 깨고 명함을 10장씩 갖는 ‘멀티 잡’ 시대로 재설계해야 한다”고 강조했다. 최 회장은 11일 열린 ‘제5회 한국은행-대한상의 세미나’ 특별대담에서 “최근 AI 수요의 견조함과 투자 회수(리턴) 시차에 대한 시장의 의구심이 있지만, 큰 견지에서 AI 수요 자체는 흔들리지 않고 계속 늘어날 것”이라며 이같이 밝혔다. 최 회장은 AI 수요가 기존 빅테크(하이퍼스케일러)의 클라우드 AI와 챗봇 중심의 B2C 영역을 넘어 ▲AI 프런티어 랩 ▲휴머노이드 로봇·AI 모빌리티·스마트 팹 등 ‘피지컬 AI’ ▲AI 에이전트 ▲국가별 독자 모델인 ‘소버린 AI’ 등 네 가지 새로운 축으로 급속히 확장되고 있다고 분석했다.…",
+        "category_score": 95,
+        "score_reason": "피지컬 AI와 AI 에이전트 확산에 따른 노동 시장의 구조적 변화(멀티잡 시대) 언급. 단순 기술을 넘어 경제/사회적 트렌드 담론 제시.",
+        "keywords": [
+          "AI",
+          "노동시장",
+          "피지컬AI"
+        ],
+        "planning_insight": "AI 에이전트가 수행할 수 있는 업무 범위를 정의하고, 인간의 역할을 '조율자' 및 '멀티페르소나 전문가'로 전환하는 콘텐츠 필요."
+      },
+      {
+        "rank": 3,
+        "id": "44593ebd9d344984e7192ffc60439eed71f28ff2e053fc9ab87b5a6347cf1db4",
+        "title": "센드버드 \"고객도 AI 비서 보낸다…기업, 에이전트 간 소통 대비해야\"",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261210111508",
+        "published_at": "2026-12-10T11:19:08+09:00",
+        "summary": "[지디넷코리아]개인 인공지능(AI) 비서가 소비자를 대신해 상품을 탐색하고 예약·구매까지 수행하면서 기업의 고객 응대 방식에도 변화가 요구되고 있다. 기업 역시 고객이 보낸 AI 비서와 직접 소통하고 거래를 처리할 수 있는 역량을 갖춰야 한다는 분석이 나온다.이상희 센드버드코리아 대표는 10일 지디넷코리아가 서울 신라호텔에서 개최한 ‘AI & 클라우드 컨퍼런스(ACC) 2026’에서 ‘커스터머 에이전트의 대두와 현대 AX 조직의 학습과 성장’을 주제로 연설에 나서 이같이 말했다.이 대표는 “개인 AI 에이전트도 기업이 고민해야 하는 고객 지원 업무의 대상이 되고 있다”며 “많은 기업이 정책적 준비를 기다리면서 개인 AI 비서의 문의를 차단하는 방안을 고민하고 있지만 이미 전 세계적으로 AI 비서들이 유의미한 수요를 기업에 보내고 있다”고 말했다.이날 이 대표가 인용한 어도비 조사에 따르면 생성형 AI를 통해 유입된 고객의 구매 전환율은 다른 경로를 통해 유입된 고객보다 약 60%…",
+        "category_score": 92,
+        "score_reason": "소비자가 AI 비서를 통해 기업과 거래하는 시대 도래. 기업-고객 간 소통의 주체가 인간-인간에서 에이전트-에이전트로 이동함을 시사.",
+        "keywords": [
+          "AI",
+          "커스터머에이전트",
+          "커머스"
+        ],
+        "planning_insight": "향후 고객 경험(CX) 전략은 사람이 아닌 'AI 비서'를 설득하는 인터페이스와 구조화된 데이터 제공이 핵심이 될 것임."
+      },
+      {
+        "rank": 4,
+        "id": "e51a079cb7e9acfe7a0cd1f58b0b5ea95622a0cd63234176ce546ddbc9d1f4b8",
+        "title": "AI 시대, 브랜드 성공전략...\"자사 차별점 일관되게 설명해야\"",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261210172135",
+        "published_at": "2026-12-10T17:47:23+09:00",
+        "summary": "[지디넷코리아]자사의 차별점을 일관되게 설명할 수 있는 브랜드가 인공지능(AI) 시대에 소비자의 선택을 받을 것이라는 전망이 나왔다. 이런 선택을 지속하려면 소비자에게 각인할 수 있는 브랜드를 만들고, 소구할 수 있는 마케팅 포인트를 잡아 구매가 이뤄지는 영역에 알맞게 광고를 배치하라는 조언도 이어졌다.임마누엘 카페24 지능형경험설계팀 팀장은 10일 서울 코엑스에서 열린 ‘익스팬드 2027’에서 “상세페이지에 자주 묻는 질문에 대한 정보를 다 채웠다면 고객은 이제 무엇으로 (상품을) 고르겠냐”며 “브랜드의 차별점, 그 답이 보이는 브랜드가 선택받는다”고 말했다.이번 컨퍼런스는 ‘함께, 어제의 성장 너머로’를 주제로 열렸으며, AI가 바꾼 커머스 환경 변화와 내년도 성장 전략, 선택받는 브랜드의 특징 등이 발표됐다.그는 AI가 골라주는 시대일수록 브랜드는 분명하고 일관돼야 한다고 강조했다. 자사몰, 사회관계망서비스(SNS), 광고 채널마다 표현은 달라도 약속하는 가치는 하나여야 한다…",
+        "category_score": 89,
+        "score_reason": "AI 시대 브랜드 성공 전략으로 '일관된 차별점' 강조. 마케팅 자동화 환경에서 브랜드 정체성 확보의 중요성을 관통하는 인사이트.",
+        "keywords": [
+          "AI",
+          "브랜딩",
+          "마케팅"
+        ],
+        "planning_insight": "알고리즘 기반 광고 노출과 AI 추천 환경에서 소비자의 구매 결정 트리(Tree)를 공략하는 브랜드 스토리텔링 체계화 필요."
+      },
+      {
+        "rank": 5,
+        "id": "f92d0f2081237a724071bb4cfb3527690d8e2a4d2a695a551348775423e6cd39",
+        "title": "노벨툰, AI로 웹툰 제작 문턱 낮춘다…콘티부터 숏폼까지 자동화",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261210121441",
+        "published_at": "2026-12-10T12:14:41+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 콘텐츠 제작 플랫폼 노벨툰이 개인 창작자를 겨냥한 올인원 AI 웹툰 스튜디오를 개발했다. 웹소설 원고를 웹툰으로 전환하는 제작 공정을 하나의 플랫폼으로 통합해 개인 창작자의 비용 부담과 진입 장벽을 낮춘다는 구상이다.노벨툰은 별도 소프트웨어 설치 없이 웹 브라우저에서 웹소설을 세로 스크롤 웹툰과 홍보용 숏폼 영상으로 제작할 수 있는 AI 웹툰 스튜디오를 구축했다고 10일 밝혔다.기존 AI 웹툰 솔루션이 대형 제작사와 플랫폼을 중심으로 기업 간 거래(B2B) 시장에 집중했다면 노벨툰은 개인 웹소설 작가와 예비 창작자를 주요 고객층으로 설정했다.이용자가 웹소설 원고나 대본 파일을 입력하면 AI가 글자 수에 따라 웹툰 제작에 필요한 컷을 자동으로 분할한다. 5천~6천자 분량 원고를 기준으로 약 60~100컷을 구성한다.장면에 따라 카메라 구도와 인물 클로즈업 등을 배치하는 자동 연출 기능도 적용했다. 공격과 회피 등 액션 장면에 서로 다른 앵글을 활용하고…",
+        "category_score": 86,
+        "score_reason": "개인 창작자 중심의 올인원 AI 웹툰 스튜디오 등장. 콘텐츠 제작 방식이 B2B 중심에서 1인 제작자 중심으로 확장되는 트렌드.",
+        "keywords": [
+          "AI",
+          "콘텐츠제작",
+          "플랫폼"
+        ],
+        "planning_insight": "웹소설의 웹툰·숏폼 자동화는 콘텐츠 IP의 원소스 멀티유즈(OSMU) 생산성을 극대화하는 모델로, 크리에이터 이코노미 확장을 견인함."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "193caa16df75e0641b271aa7ff718850375cdc28ffbaeda2c282c40b1706bc36",
+        "title": "JuiceFS P2P 워밍업 — GPU 노드들이 캐시를 서로 나눠 채우게 하기",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/9583491",
+        "published_at": "2026-12-10T17:37:11+09:00",
+        "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다. 네이버에서 JuiceFS를 도입한 과정은 AI 플랫폼을 위한 스토리지 JuiceFS 도입기 , Hadoop 생태계와의 연동은 JuiceFS: 오브젝트 스토리지를 활용하는 HDFS 호환 분산 파일 시스템 에서 다뤘습니다. 이 글은 그 이후에 부딪힌 문제를 다룹니다. 여러 GPU 노드가 동시에 캐시를 워밍업하면 노드마다 같은 데이터를 따로 내려받게 됩니다. 이 중복 전송 문제를 해결하기 위해, 노드끼리 캐시를 나눠 채우는 P2P 워밍업을 설계했습니다. 그 결과 10개 노드가 100GiB 데이터셋을 동시에 워밍업했을 때, 각자 내려받는 경우보다…",
+        "category_score": 62,
+        "score_reason": "UI, 데이터, 플랫폼 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "UI",
+          "데이터",
+          "플랫폼",
+          "AI",
+          "백엔드"
+        ],
+        "planning_insight": "이 항목은 UI, 데이터, 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 2,
+        "id": "dc9be0e574d690eb5d466d7b7f9edafa64287958548126dfe12b6700346398d2",
+        "title": "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/3643442",
+        "published_at": "2026-12-10T17:35:56+09:00",
+        "summary": "2025년부터는 '에이전트', 2026년 들어서는 '하네스(harness)'라는 말을 저와 동료들이 일상에서 아무렇지 않게 쓰고 있습니다. 그런데 대화를 이어 가다 보면 각자 머릿속에 그리는 그림이 다르다는 것을 여러 번 느꼈습니다. 누구는 루프를, 누구는 챗봇을, 누구는 자동화 파이프라인을 떠올렸습니다. 에이전트 아키텍처 스터디를 하면서 가장 자주 부딪힌 것도 결국 용어 문제였습니다. 이 용어들이 어딘가에 공통의 개념으로 정리되어 있는지 찾아봤지만, 제가 찾은 범위에서는 없었습니다. 같은 개념을 업체나 글마다 다르게 부르기도 했습니다. 그래서 정답을 제시하기보다 각 용어가 무엇을 가리키는지 같이 맞춰 보고 싶었습니다. 기준을 한 번 꺼내 놓고 맞춰 두면 이후 논의가 훨씬 수월해질 것 같았습니다. 이 글은 LLM API를 호출해 보았거나 ChatGPT, Claude Code 같은 AI 도구를 써 본 개발자를 위한 글입니다. 에이전트를 직접 만들어 본 경험은 없어도 괜찮고, 에이전트…",
+        "category_score": 47,
+        "score_reason": "AI, 자동화, LLM 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI",
+          "자동화",
+          "LLM"
+        ],
+        "planning_insight": "이 항목은 AI, 자동화, LLM 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 3,
+        "id": "7aacb0aaea926ba9c5195a9df595b75bde0a7f17017ae57ce71fb5d0da47b967",
+        "title": "자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기",
+        "source": "카카오 기술블로그",
+        "group": "tech_blog",
+        "category": "platform_tech",
+        "url": "https://tech.kakao.com/posts/853",
+        "published_at": "2026-12-11T00:00:00+09:00",
+        "summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니모달 AI 모델 ‘Kanana-o’ 를 연구·개발하는 Edwin(강우영), James(이재명), Jayden(부종철), Brook(박범희), Daniel(김영준)입니다. Kanana-o는 텍스트뿐 아니라 이미지와 음성을 함께 이해하고, 음성으로도 답할 수 있는 카카오의 자체 옴니모달 AI 모델입니다. 저희는 2025년 5월 옴니모달 AI 모델 개발기를 국내 최초로 공개한 데 이...",
+        "category_score": 43,
+        "score_reason": "AI, multimodal 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI",
+          "multimodal"
+        ],
+        "planning_insight": "이 항목은 AI, multimodal 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 4,
+        "id": "ef6f55f4cbab452efb01865b1bd5474100d867a72568f62d09f35e832b654ba6",
+        "title": "Jetpack Compose 기반 커스텀 3D 캐러셀 개발기",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/7426315",
+        "published_at": "2026-12-10T17:26:57+09:00",
+        "summary": "Jetpack Compose(안드로이드의 선언형 UI 툴킷)로 가로로 넘기는 목록을 만들 때는 대부분 LazyRow 부터 떠올리실 겁니다. 그런데 최근 저희 팀에서 만든 화면 중에는 아무리 고민해도 LazyRow 로는 만들 수 없는 UI가 있었습니다. 이 글에서는 그 UI를 커스텀 3D 캐러셀로 직접 만든 경험을 소개하고, 그 과정에서 만난 다음 세 가지 이슈를 어떻게 풀었는지 정리합니다. 드래그하는 동안 매 프레임 바뀌는 값을 '리컴포지션'(상태가 바뀌어 컴포저블 함수가 다시 실행되는 것) 없이 카드 여러 장에 전달하기 y축으로 기울인 카드를 눌렀더니 엉뚱한 카드가 열리는 '3D 터치 판정 버그'(Compose 1.7.0부터) LazyRow 없이 'Paging 3'로 다음 페이지를 불러오기 마지막으로 이 UI를 AI와 함께 만들며 배운 점도 덧붙입니다. ThingsBook과 두 가지 UI ThingsBook은 네이버가 북미를 대상으로 출시한 SNS 서비스입니다. 책이나 영화, 음…",
+        "category_score": 41,
+        "score_reason": "UI, AI 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "UI",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 UI, AI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 5,
+        "id": "225b08792cee04196d229da6355eb15c08d9c1736fbe0239a5cf32f3053852a5",
+        "title": "AI 시대, 디자이너의 역량을 평가하는 과제 만들기",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/challenge2026",
+        "published_at": "2026-12-10T13:53:00+09:00",
+        "summary": "새로운 디자인 평가 기준을 고민한 토스의 첫 번째 실험. 토스 Product Designer Challenge의 기획 과정을 소개해요.",
+        "category_score": 41,
+        "score_reason": "실험, AI 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "실험",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 실험, AI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "211c544605f00a1420d7aebd0ecfb382ac1ac48bb5bbec4b3e7cce966e5b4c9e",
+        "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "published_at": "2026-12-10T02:04:49+09:00",
+        "summary": "",
+        "category_score": 98,
+        "score_reason": "에이전트가 능동적으로 상황을 인지하고 보고하는 메커니즘을 다루며, 실제 비즈니스 자동화 워크플로우 구축에 가장 핵심적인 실무 기술을 제시함.",
+        "keywords": [
+          "AI 에이전트",
+          "워크플로우 자동화"
+        ],
+        "planning_insight": "단순 응답을 넘어 스스로 상황을 모니터링하고 보고하는 에이전트를 통해 실시간 비즈니스 의사결정 자동화 시스템을 설계할 수 있음."
+      },
+      {
+        "rank": 2,
+        "id": "56c98eaab34f96b1e185617b8b855b8b067a06bea8d408ff9a8dcd5542db1c2b",
+        "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.13750",
+        "published_at": "2026-12-10T14:00:00+09:00",
+        "summary": "arXiv:2612.13750v1 Announce Type: new Abstract: Enterprise technical support logs are noisy, multi-authored, and verbose, substantially degrading retrieval and triage systems that depend on clean diagnostic signals. We propose FineSum, a compact 8B-parameter LLM trained via distillation from a LLaMA-3.3-70B-Instruct teacher using teacher-generated one-sentence summaries, requiring no human-written training summaries. The distillation targets a strict output contract: every summary is constraine…",
+        "category_score": 95,
+        "score_reason": "기업 내부의 비정형 데이터(로그)를 효율적으로 요약하고 검색(RAG)하는 경량 모델 최적화 기법을 제시하여 실무적 효용성이 매우 높음.",
+        "keywords": [
+          "RAG",
+          "LLM 최적화",
+          "기업용 AI"
+        ],
+        "planning_insight": "기업 내부의 노이즈가 많은 데이터를 효율적인 검색 자산으로 변환하기 위한 경량 모델(SLM) 활용 전략 수립 가능."
+      },
+      {
+        "rank": 3,
+        "id": "a2e075d59b3d00ddd70a973bbbe8204d02c806bb34850fa2896cd7a2e332231b",
+        "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.15525",
+        "published_at": "2026-12-11T14:00:00+09:00",
+        "summary": "arXiv:2612.15525v1 Announce Type: new Abstract: Tool-based memory systems enable agents to autonomously manage long-term memories, but may introduce substantial token overhead through unnecessary retrieval and excessive memory returns. We propose SwiftMem, a lightweight and token-efficient memory system that uses plain text files and three simple memory tools. SwiftMem introduces memory probing to guide retrieval decisions, tag-based query enhancement to improve retrieval quality, and Adaptive…",
+        "category_score": 92,
+        "score_reason": "에이전트의 장기 기억 구현 시 발생하는 비용 문제(토큰 오버헤드)를 해결하는 효율적인 아키텍처를 제안함.",
+        "keywords": [
+          "에이전트 메모리",
+          "비용 효율화"
+        ],
+        "planning_insight": "고비용의 컨텍스트 윈도우 사용을 최소화하면서도 대규모 콘텐츠 문맥을 유지하는 효율적인 기억 장치 설계 전략 필요."
+      },
+      {
+        "rank": 4,
+        "id": "3bea0cb351fd8844b32f5ff48cf56b82873948ec9a92c30c8c68f048afc42167",
+        "title": "Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.15528",
+        "published_at": "2026-12-11T14:00:00+09:00",
+        "summary": "arXiv:2612.15528v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) is increasingly used in financial applications where generated answers must be grounded in specific documents, filings, or disclosures. Yet even with relevant context, answers may contradict, overextend, or misinterpret the supplied evidence. This paper presents a comparative study of intrinsic hallucination detection for financial RAG, where the task is to determine whether an answer is faithful to a supplied…",
+        "category_score": 89,
+        "score_reason": "금융 등 고신뢰도가 요구되는 산업군에서 RAG의 환각을 검증하는 방법론을 다룸으로써 실무적 안정성을 강화하는 지표 제공.",
+        "keywords": [
+          "RAG",
+          "할루시네이션 검증",
+          "데이터 신뢰도"
+        ],
+        "planning_insight": "콘텐츠 자동화 시스템 구축 시 생성물의 정확성을 보장하기 위한 신뢰도 평가 파이프라인 수립의 중요성을 시사함."
+      },
+      {
+        "rank": 5,
+        "id": "3457135529bf5953ee855e3160bf7b70e7801fa1a691b518e8c95197b7bfb923",
+        "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+        "published_at": "2026-12-10T04:14:53+09:00",
+        "summary": "",
+        "category_score": 88,
+        "score_reason": "소형 언어 모델(SLM)을 활용한 로컬 환경 구축 가능성을 제시하여, 데이터 보안이 중요한 환경에서 콘텐츠 제작 환경의 유연성을 확대함.",
+        "keywords": [
+          "SLM",
+          "온프레미스 AI",
+          "콘텐츠 제작"
+        ],
+        "planning_insight": "클라우드 API 의존도를 낮추고 보안이 확보된 로컬 환경에서 신속하게 프로토타이핑을 수행하는 개발 환경 구축 인사이트 제공."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "193caa16df75e0641b271aa7ff718850375cdc28ffbaeda2c282c40b1706bc36",
+      "title": "JuiceFS P2P 워밍업 — GPU 노드들이 캐시를 서로 나눠 채우게 하기",
+      "source": "네이버 D2",
+      "group": "tech_blog",
+      "category": "search_ai",
+      "url": "https://d2.naver.com/helloworld/9583491",
+      "published_at": "2026-12-10T17:37:11+09:00",
+      "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다. 네이버에서 JuiceFS를 도입한 과정은 AI 플랫폼을 위한 스토리지 JuiceFS 도입기 , Hadoop 생태계와의 연동은 JuiceFS: 오브젝트 스토리지를 활용하는 HDFS 호환 분산 파일 시스템 에서 다뤘습니다. 이 글은 그 이후에 부딪힌 문제를 다룹니다. 여러 GPU 노드가 동시에 캐시를 워밍업하면 노드마다 같은 데이터를 따로 내려받게 됩니다. 이 중복 전송 문제를 해결하기 위해, 노드끼리 캐시를 나눠 채우는 P2P 워밍업을 설계했습니다. 그 결과 10개 노드가 100GiB 데이터셋을 동시에 워밍업했을 때, 각자 내려받는 경우보다…",
+      "category_score": 62,
+      "score_reason": "UI, 데이터, 플랫폼 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "UI",
+        "데이터",
+        "플랫폼",
+        "AI",
+        "백엔드"
+      ],
+      "planning_insight": "이 항목은 UI, 데이터, 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 65,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 15,
+        "market_consumer_impact": 12
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는…",
+      "importance_reason": "UI, 데이터, 플랫폼 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 2,
+      "id": "7aacb0aaea926ba9c5195a9df595b75bde0a7f17017ae57ce71fb5d0da47b967",
+      "title": "자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기",
+      "source": "카카오 기술블로그",
+      "group": "tech_blog",
+      "category": "platform_tech",
+      "url": "https://tech.kakao.com/posts/853",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니모달 AI 모델 ‘Kanana-o’ 를 연구·개발하는 Edwin(강우영), James(이재명), Jayden(부종철), Brook(박범희), Daniel(김영준)입니다. Kanana-o는 텍스트뿐 아니라 이미지와 음성을 함께 이해하고, 음성으로도 답할 수 있는 카카오의 자체 옴니모달 AI 모델입니다. 저희는 2025년 5월 옴니모달 AI 모델 개발기를 국내 최초로 공개한 데 이...",
+      "category_score": 43,
+      "score_reason": "AI, multimodal 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "AI",
+        "multimodal"
+      ],
+      "planning_insight": "이 항목은 AI, multimodal 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 62,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 15,
+        "market_consumer_impact": 8
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니모달 AI 모델 ‘Kanana-o’ 를 연구·개발하는 Edwin(강우영), James(이재명), Jayden(부종철), Brook(박범희),…",
+      "importance_reason": "AI, multimodal 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 3,
+      "id": "dc9be0e574d690eb5d466d7b7f9edafa64287958548126dfe12b6700346398d2",
+      "title": "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
+      "source": "네이버 D2",
+      "group": "tech_blog",
+      "category": "search_ai",
+      "url": "https://d2.naver.com/helloworld/3643442",
+      "published_at": "2026-12-10T17:35:56+09:00",
+      "summary": "2025년부터는 '에이전트', 2026년 들어서는 '하네스(harness)'라는 말을 저와 동료들이 일상에서 아무렇지 않게 쓰고 있습니다. 그런데 대화를 이어 가다 보면 각자 머릿속에 그리는 그림이 다르다는 것을 여러 번 느꼈습니다. 누구는 루프를, 누구는 챗봇을, 누구는 자동화 파이프라인을 떠올렸습니다. 에이전트 아키텍처 스터디를 하면서 가장 자주 부딪힌 것도 결국 용어 문제였습니다. 이 용어들이 어딘가에 공통의 개념으로 정리되어 있는지 찾아봤지만, 제가 찾은 범위에서는 없었습니다. 같은 개념을 업체나 글마다 다르게 부르기도 했습니다. 그래서 정답을 제시하기보다 각 용어가 무엇을 가리키는지 같이 맞춰 보고 싶었습니다. 기준을 한 번 꺼내 놓고 맞춰 두면 이후 논의가 훨씬 수월해질 것 같았습니다. 이 글은 LLM API를 호출해 보았거나 ChatGPT, Claude Code 같은 AI 도구를 써 본 개발자를 위한 글입니다. 에이전트를 직접 만들어 본 경험은 없어도 괜찮고, 에이전트…",
+      "category_score": 47,
+      "score_reason": "AI, 자동화, LLM 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "AI",
+        "자동화",
+        "LLM"
+      ],
+      "planning_insight": "이 항목은 AI, 자동화, LLM 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 61,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 20,
+        "ai_data_relevance": 19,
+        "market_consumer_impact": 8
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "2025년부터는 '에이전트', 2026년 들어서는 '하네스(harness)'라는 말을 저와 동료들이 일상에서 아무렇지 않게 쓰고 있습니다. 그런데 대화를 이어 가다 보면 각자 머릿속에 그리는 그림이 다르다는 것을 여…",
+      "importance_reason": "AI, 자동화, LLM 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 4,
+      "id": "44593ebd9d344984e7192ffc60439eed71f28ff2e053fc9ab87b5a6347cf1db4",
+      "title": "센드버드 \"고객도 AI 비서 보낸다…기업, 에이전트 간 소통 대비해야\"",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261210111508",
+      "published_at": "2026-12-10T11:19:08+09:00",
+      "summary": "[지디넷코리아]개인 인공지능(AI) 비서가 소비자를 대신해 상품을 탐색하고 예약·구매까지 수행하면서 기업의 고객 응대 방식에도 변화가 요구되고 있다. 기업 역시 고객이 보낸 AI 비서와 직접 소통하고 거래를 처리할 수 있는 역량을 갖춰야 한다는 분석이 나온다.이상희 센드버드코리아 대표는 10일 지디넷코리아가 서울 신라호텔에서 개최한 ‘AI & 클라우드 컨퍼런스(ACC) 2026’에서 ‘커스터머 에이전트의 대두와 현대 AX 조직의 학습과 성장’을 주제로 연설에 나서 이같이 말했다.이 대표는 “개인 AI 에이전트도 기업이 고민해야 하는 고객 지원 업무의 대상이 되고 있다”며 “많은 기업이 정책적 준비를 기다리면서 개인 AI 비서의 문의를 차단하는 방안을 고민하고 있지만 이미 전 세계적으로 AI 비서들이 유의미한 수요를 기업에 보내고 있다”고 말했다.이날 이 대표가 인용한 어도비 조사에 따르면 생성형 AI를 통해 유입된 고객의 구매 전환율은 다른 경로를 통해 유입된 고객보다 약 60%…",
+      "category_score": 92,
+      "score_reason": "소비자가 AI 비서를 통해 기업과 거래하는 시대 도래. 기업-고객 간 소통의 주체가 인간-인간에서 에이전트-에이전트로 이동함을 시사.",
+      "keywords": [
+        "AI",
+        "커스터머에이전트",
+        "커머스"
+      ],
+      "planning_insight": "이 항목은 AI, 커스터머에이전트, 커머스 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 57,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 20,
+        "ai_data_relevance": 11,
+        "market_consumer_impact": 12
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "[지디넷코리아]개인 인공지능(AI) 비서가 소비자를 대신해 상품을 탐색하고 예약·구매까지 수행하면서 기업의 고객 응대 방식에도 변화가 요구되고 있다. 기업 역시 고객이 보낸 AI 비서와 직접 소통하고 거래를 처리할…",
+      "importance_reason": "AI, 커스터머에이전트, 커머스 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 5,
+      "id": "e51a079cb7e9acfe7a0cd1f58b0b5ea95622a0cd63234176ce546ddbc9d1f4b8",
+      "title": "AI 시대, 브랜드 성공전략...\"자사 차별점 일관되게 설명해야\"",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261210172135",
+      "published_at": "2026-12-10T17:47:23+09:00",
+      "summary": "[지디넷코리아]자사의 차별점을 일관되게 설명할 수 있는 브랜드가 인공지능(AI) 시대에 소비자의 선택을 받을 것이라는 전망이 나왔다. 이런 선택을 지속하려면 소비자에게 각인할 수 있는 브랜드를 만들고, 소구할 수 있는 마케팅 포인트를 잡아 구매가 이뤄지는 영역에 알맞게 광고를 배치하라는 조언도 이어졌다.임마누엘 카페24 지능형경험설계팀 팀장은 10일 서울 코엑스에서 열린 ‘익스팬드 2027’에서 “상세페이지에 자주 묻는 질문에 대한 정보를 다 채웠다면 고객은 이제 무엇으로 (상품을) 고르겠냐”며 “브랜드의 차별점, 그 답이 보이는 브랜드가 선택받는다”고 말했다.이번 컨퍼런스는 ‘함께, 어제의 성장 너머로’를 주제로 열렸으며, AI가 바꾼 커머스 환경 변화와 내년도 성장 전략, 선택받는 브랜드의 특징 등이 발표됐다.그는 AI가 골라주는 시대일수록 브랜드는 분명하고 일관돼야 한다고 강조했다. 자사몰, 사회관계망서비스(SNS), 광고 채널마다 표현은 달라도 약속하는 가치는 하나여야 한다…",
+      "category_score": 89,
+      "score_reason": "AI 시대 브랜드 성공 전략으로 '일관된 차별점' 강조. 마케팅 자동화 환경에서 브랜드 정체성 확보의 중요성을 관통하는 인사이트.",
+      "keywords": [
+        "AI",
+        "브랜딩",
+        "마케팅"
+      ],
+      "planning_insight": "이 항목은 AI, 브랜딩, 마케팅 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 57,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 20,
+        "ai_data_relevance": 11,
+        "market_consumer_impact": 12
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "[지디넷코리아]자사의 차별점을 일관되게 설명할 수 있는 브랜드가 인공지능(AI) 시대에 소비자의 선택을 받을 것이라는 전망이 나왔다. 이런 선택을 지속하려면 소비자에게 각인할 수 있는 브랜드를 만들고, 소구할 수 있…",
+      "importance_reason": "AI, 브랜딩, 마케팅 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 79,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "Hugging Face Blog",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 23,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "네이버 D2",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 19,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "네이버 D2",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "model",
+      "count": 16,
+      "groups": [
+        "ai_data",
+        "tech_blog"
+      ],
+      "sources": [
+        "Hugging Face Blog",
+        "arXiv cs.CL",
+        "카카오 기술블로그"
+      ]
+    },
+    {
+      "keyword": "LLM",
+      "count": 12,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "네이버 D2"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "오늘 선별된 주요 흐름은 AI, UI, 데이터, 플랫폼, 백엔드 키워드를 중심으로 나타났습니다.",
+    "통합 Top 5에는 news, tech_blog 그룹의 항목이 반영되었습니다.",
+    "콘텐츠 전략 관점에서는 반복 키워드와 원문을 함께 확인해 후속 리서치 주제로 확장하는 것이 좋습니다."
+  ],
+  "method": "gemini",
+  "fallback_used": true,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "fallback",
+    "ai_data": "gemini"
+  }
+}
