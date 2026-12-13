@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-13T18:44:57.447164+09:00",
+  "updated_at": "2026-12-14T03:14:25.681595+09:00",
   "archives": [
+    {
+      "id": "2026-12-14_03-14",
+      "date": "2026-12-14",
+      "time": "03:14",
+      "label": "2026-12-14 03:14",
+      "generated_at": "2026-12-14T03:14:10.959933+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "분석",
+        "플랫폼",
+        "LLM"
+      ],
+      "integrated_titles": [
+        "[안광섭 AI 진테제] 손 안의 에이전트 전쟁, 누가 승자일까",
+        "Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG",
+        "자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기",
+        "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
+        "최태원 \"AI 에이전트·피지컬 AI…명함 10장 갖는 '멀티잡'시대로\""
+      ],
+      "path_json": "archive/2026-12-14/03-14.json",
+      "path_md": "archive/2026-12-14/03-14.md"
+    },
     {
       "id": "2026-12-13_17-35",
       "date": "2026-12-13",
