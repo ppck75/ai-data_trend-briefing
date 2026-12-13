@@ -1,0 +1,557 @@
+{
+  "briefing_date": "2026-12-13",
+  "generated_at": "2026-12-13T09:26:26.221708+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 168,
+    "tech_blog": 7,
+    "ai_data": 25
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "a34bc3d46023eb8105ada03a25daf7ae7d5f06078fca4cf22105e81714c09b35",
+        "title": "[안광섭 AI 진테제] 손 안의 에이전트 전쟁, 누가 승자일까",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261212212202",
+        "published_at": "2026-12-12T21:22:02+09:00",
+        "summary": "[지디넷코리아]이번 주 국내에 개인 AI 에이전트가 한꺼번에 몰렸다. 메타는 지난 10일 개인 비서 ‘뮤즈(Muse)’를 국내에 정식 출시했고, 앤트로픽은 같은 날(미국 시간) 한국을 포함한 150여 개국에 업무 에이전트 ‘클로드 듀엣(Claude Duet)’을 내놨다.과학기술정보통신부와 SKT·KT·카카오 컨소시엄이 준비한 ‘모두의 AI’는 14일 공개되고 15일 정식 출시된다. 네이버도 자체 에이전트 이름을 ‘버드(Bird)’로 정하고 이르면 다음 주, 늦어도 연내에 내놓겠다고 했다. 국내에는 이미 피클, 부이, 키링 같은 서비스가 나와 있고, 해외에서는 오픈AI의 닷츠(dots)와 그록 봇(Grok Bot)이 같은 시장을 두고 경쟁하고 있다.서비스가 이렇게 몰리면 흔히 세 가지 전망이 따라 나온다. 좋은 모델과 넓은 연결을 가진 쪽이 이긴다는 것, 에이전트를 돌리려면 스마트폰이 한 단계 좋아져야 한다는 것, 그리고 에이전트가 쓰는 데이터가 폭증해 통신사에 기회가 온다는 것이다…",
+        "category_score": 98,
+        "score_reason": "AI 에이전트 서비스의 본격적인 시장 침투와 기업용·개인용 에이전트 경쟁 가속화를 다룬 핵심 트렌드 기사임.",
+        "keywords": [
+          "AI",
+          "AI 에이전트",
+          "플랫폼"
+        ],
+        "planning_insight": "개인 비서 및 업무 에이전트의 시장 확산에 따른 사용자 경험(UX) 변화와 AI 플랫폼 점유율 확보 전략이 필요함."
+      },
+      {
+        "rank": 2,
+        "id": "44361dbf0cd5634167b9d47dc4b75eaaba31e8e667bf1ec84d56ec2f4af0205e",
+        "title": "제미나이서 앤트로픽·오픈AI 모델도 쓴다…구글 클라우드 AI 생태계 확장",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261210114343",
+        "published_at": "2026-12-10T11:44:13+09:00",
+        "summary": "[지디넷코리아]구글 클라우드가 기업용 인공지능(AI) 에이전트에 자체 모델 제미나이뿐 아니라 앤트로픽과 오픈AI 모델까지 도입한다.기업이 특정 AI 모델이나 클라우드 환경에 종속되지 않고 업무 특성에 맞는 기술을 활용할 수 있도록 선택권을 넓혀 기업용 AI 시장 공략에 속도를 낸다는 전략이다.구글 클라우드는 9일(현지시간) 전 세계 기업 고객을 대상으로 웹과 모바일 환경에서 '제미나이 에이전트'를 공식 출시하고 AI 모델 선택권과 업무 자동화 기능을 확대한다고 발표했다.기업은 제미나이 에이전트에서 자체 모델인 '제미나이 4'와 앤트로픽의 '클로드 오퍼스 5.5', '클로드 소넷 5.5'를 활용할 수 있다. 다음 주부터 오픈AI 모델도 프리뷰 버전으로 제공하고 순차적으로 지원 범위를 확대할 예정이다.구글 클라우드는 출시가 완료되면 글로벌 대형 클라우드 사업자 가운데 유일하게 3개사의 주요 폐쇄형 거대언어모델(LLM)을 단일 기업용 AI 플랫폼과 보안 체계에서 제공하게 될 전망이다.제…",
+        "category_score": 95,
+        "score_reason": "특정 AI 모델에 종속되지 않는 기업용 멀티 모델 생태계 확장은 플랫폼 전략의 변곡점임.",
+        "keywords": [
+          "AI",
+          "플랫폼",
+          "생태계"
+        ],
+        "planning_insight": "기업들이 단일 AI 모델에서 벗어나 하이브리드·멀티 모델을 선택하는 추세에 맞춰 유연한 AI 서비스 포트폴리오를 구성해야 함."
+      },
+      {
+        "rank": 3,
+        "id": "44593ebd9d344984e7192ffc60439eed71f28ff2e053fc9ab87b5a6347cf1db4",
+        "title": "센드버드 \"고객도 AI 비서 보낸다…기업, 에이전트 간 소통 대비해야\"",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261210111508",
+        "published_at": "2026-12-10T11:19:08+09:00",
+        "summary": "[지디넷코리아]개인 인공지능(AI) 비서가 소비자를 대신해 상품을 탐색하고 예약·구매까지 수행하면서 기업의 고객 응대 방식에도 변화가 요구되고 있다. 기업 역시 고객이 보낸 AI 비서와 직접 소통하고 거래를 처리할 수 있는 역량을 갖춰야 한다는 분석이 나온다.이상희 센드버드코리아 대표는 10일 지디넷코리아가 서울 신라호텔에서 개최한 ‘AI & 클라우드 컨퍼런스(ACC) 2026’에서 ‘커스터머 에이전트의 대두와 현대 AX 조직의 학습과 성장’을 주제로 연설에 나서 이같이 말했다.이 대표는 “개인 AI 에이전트도 기업이 고민해야 하는 고객 지원 업무의 대상이 되고 있다”며 “많은 기업이 정책적 준비를 기다리면서 개인 AI 비서의 문의를 차단하는 방안을 고민하고 있지만 이미 전 세계적으로 AI 비서들이 유의미한 수요를 기업에 보내고 있다”고 말했다.이날 이 대표가 인용한 어도비 조사에 따르면 생성형 AI를 통해 유입된 고객의 구매 전환율은 다른 경로를 통해 유입된 고객보다 약 60%…",
+        "category_score": 92,
+        "score_reason": "고객 스스로가 AI 비서를 활용하여 기업과 소통하는 환경 변화를 선제적으로 조명함.",
+        "keywords": [
+          "AI",
+          "커머스",
+          "고객경험"
+        ],
+        "planning_insight": "소비자 AI 에이전트와 기업 시스템 간의 인터페이스 최적화(Machine-to-Machine)가 차세대 서비스 핵심 경쟁력이 될 것."
+      },
+      {
+        "rank": 4,
+        "id": "e51a079cb7e9acfe7a0cd1f58b0b5ea95622a0cd63234176ce546ddbc9d1f4b8",
+        "title": "AI 시대, 브랜드 성공전략...\"자사 차별점 일관되게 설명해야\"",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261210172135",
+        "published_at": "2026-12-10T17:47:23+09:00",
+        "summary": "[지디넷코리아]자사의 차별점을 일관되게 설명할 수 있는 브랜드가 인공지능(AI) 시대에 소비자의 선택을 받을 것이라는 전망이 나왔다. 이런 선택을 지속하려면 소비자에게 각인할 수 있는 브랜드를 만들고, 소구할 수 있는 마케팅 포인트를 잡아 구매가 이뤄지는 영역에 알맞게 광고를 배치하라는 조언도 이어졌다.임마누엘 카페24 지능형경험설계팀 팀장은 10일 서울 코엑스에서 열린 ‘익스팬드 2027’에서 “상세페이지에 자주 묻는 질문에 대한 정보를 다 채웠다면 고객은 이제 무엇으로 (상품을) 고르겠냐”며 “브랜드의 차별점, 그 답이 보이는 브랜드가 선택받는다”고 말했다.이번 컨퍼런스는 ‘함께, 어제의 성장 너머로’를 주제로 열렸으며, AI가 바꾼 커머스 환경 변화와 내년도 성장 전략, 선택받는 브랜드의 특징 등이 발표됐다.그는 AI가 골라주는 시대일수록 브랜드는 분명하고 일관돼야 한다고 강조했다. 자사몰, 사회관계망서비스(SNS), 광고 채널마다 표현은 달라도 약속하는 가치는 하나여야 한다…",
+        "category_score": 89,
+        "score_reason": "AI 시대에도 지속가능한 브랜드의 본질(차별화)을 강조하며 마케팅과 광고 영역의 변화를 통찰함.",
+        "keywords": [
+          "AI",
+          "브랜딩",
+          "광고"
+        ],
+        "planning_insight": "AI가 범람하는 시대일수록 명확한 브랜드 차별점과 소비자 각인 전략이 커머스 구매 결정에 결정적 영향을 미침."
+      },
+      {
+        "rank": 5,
+        "id": "db091b3a2f12c1f33d428227aa4962bddae381f9ea856a73ff4a1a90bd0ee887",
+        "title": "일손 부족이 키운 기업용 로봇 시장…내년 71조원 규모로 큰다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261211150254",
+        "published_at": "2026-12-12T11:10:27+09:00",
+        "summary": "[지디넷코리아]내년 전 세계 기업용 로봇 시장 규모가 71조원을 넘어설 것이라는 전망이 나왔다.글로벌 시장조사업체 가트너는 2027년 기업용 로봇 매출이 540억 달러(약 71조 1000억원)에 달할 것으로 12일 내다봤다. 올해 예상치인 420억 달러(약 55조 3000억원)보다 28.6% 증가한 수치다. 이번 전망에는 소프트웨어와 하드웨어, 서비스 매출을 모두 포함했다.시장 성장을 이끄는 핵심 요인은 산업 현장의 인력 부족 문제다. 이선 차이 가트너 수석 애널리스트는 \"내년에는 인력 부족 문제를 해결하는 스마트 로봇의 가치가 수요 확대를 이끌 것\"이라고 분석했다. 그는 인공지능(AI) 기반 시각 인식과 인지 기능의 발전이 로봇 성능을 끌어올리고 있다고 봤다. 여기에 특정 목적에 최적화한 센싱 기술이 더해지면서 다양한 산업에서 로봇 활용 가능성이 넓어질 것이라고 설명했다.스마트 로봇 시장의 중심축은 단일 기능 제품에서 다기능 제품으로 이동하고 있다. 단일 기능 로봇은 용접이나 바…",
+        "category_score": 86,
+        "score_reason": "인력 부족이라는 사회적 신호와 기업용 로봇/AI 솔루션 시장의 급성장을 연결하여 확장성 있는 트렌드를 제시함.",
+        "keywords": [
+          "AI",
+          "로봇",
+          "시장변화"
+        ],
+        "planning_insight": "노동력 대체가 아닌 업무 효율 증대를 위한 스마트 로봇 및 AI 기반 자동화 솔루션 시장의 기회를 타겟팅할 필요가 있음."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "225b08792cee04196d229da6355eb15c08d9c1736fbe0239a5cf32f3053852a5",
+        "title": "AI 시대, 디자이너의 역량을 평가하는 과제 만들기",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/challenge2026",
+        "published_at": "2026-12-10T13:53:00+09:00",
+        "summary": "새로운 디자인 평가 기준을 고민한 토스의 첫 번째 실험. 토스 Product Designer Challenge의 기획 과정을 소개해요.",
+        "category_score": 98,
+        "score_reason": "AI 시대에 필요한 인재상과 직무 역량을 서비스 기획 관점에서 재정의하고, 이를 검증하기 위한 구체적인 평가 프레임워크를 제시함.",
+        "keywords": [
+          "AI",
+          "디자인",
+          "채용",
+          "기획"
+        ],
+        "planning_insight": "기술의 변화가 조직의 평가 방식과 제품 기획 역량에 미치는 영향을 분석하고, 새로운 기준을 실험적으로 설계하는 방법론을 배울 수 있음."
+      },
+      {
+        "rank": 2,
+        "id": "dc9be0e574d690eb5d466d7b7f9edafa64287958548126dfe12b6700346398d2",
+        "title": "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/3643442",
+        "published_at": "2026-12-10T17:35:56+09:00",
+        "summary": "2025년부터는 '에이전트', 2026년 들어서는 '하네스(harness)'라는 말을 저와 동료들이 일상에서 아무렇지 않게 쓰고 있습니다. 그런데 대화를 이어 가다 보면 각자 머릿속에 그리는 그림이 다르다는 것을 여러 번 느꼈습니다. 누구는 루프를, 누구는 챗봇을, 누구는 자동화 파이프라인을 떠올렸습니다. 에이전트 아키텍처 스터디를 하면서 가장 자주 부딪힌 것도 결국 용어 문제였습니다. 이 용어들이 어딘가에 공통의 개념으로 정리되어 있는지 찾아봤지만, 제가 찾은 범위에서는 없었습니다. 같은 개념을 업체나 글마다 다르게 부르기도 했습니다. 그래서 정답을 제시하기보다 각 용어가 무엇을 가리키는지 같이 맞춰 보고 싶었습니다. 기준을 한 번 꺼내 놓고 맞춰 두면 이후 논의가 훨씬 수월해질 것 같았습니다. 이 글은 LLM API를 호출해 보았거나 ChatGPT, Claude Code 같은 AI 도구를 써 본 개발자를 위한 글입니다. 에이전트를 직접 만들어 본 경험은 없어도 괜찮고, 에이전트…",
+        "category_score": 95,
+        "score_reason": "에이전트, 하네스 등 최신 AI 아키텍처 용어를 조직 내 언어로 통일하는 과정을 다루며, 이는 제품 기획의 의사결정 구조와 커뮤니케이션 전략에 매우 중요함.",
+        "keywords": [
+          "AI",
+          "에이전트",
+          "커뮤니케이션"
+        ],
+        "planning_insight": "기술 트렌드 도입 시 발생하는 사내 용어 혼란을 줄이고, 기획자와 개발자 간의 공통 개념 모델(Mental Model)을 구축하는 운영 전략을 제공함."
+      },
+      {
+        "rank": 3,
+        "id": "7aacb0aaea926ba9c5195a9df595b75bde0a7f17017ae57ce71fb5d0da47b967",
+        "title": "자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기",
+        "source": "카카오 기술블로그",
+        "group": "tech_blog",
+        "category": "platform_tech",
+        "url": "https://tech.kakao.com/posts/853",
+        "published_at": "2026-12-11T00:00:00+09:00",
+        "summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니모달 AI 모델 ‘Kanana-o’ 를 연구·개발하는 Edwin(강우영), James(이재명), Jayden(부종철), Brook(박범희), Daniel(김영준)입니다. Kanana-o는 텍스트뿐 아니라 이미지와 음성을 함께 이해하고, 음성으로도 답할 수 있는 카카오의 자체 옴니모달 AI 모델입니다. 저희는 2025년 5월 옴니모달 AI 모델 개발기를 국내 최초로 공개한 데 이...",
+        "category_score": 92,
+        "score_reason": "자체 옴니모달 AI 모델 개발을 통해 플랫폼 기술이 어떻게 사용자 경험(UX) 확장(음성, 이미지 연동)으로 이어지는지 보여주는 실질적인 사례임.",
+        "keywords": [
+          "AI",
+          "멀티모달",
+          "온디바이스",
+          "플랫폼"
+        ],
+        "planning_insight": "데이터 활용을 넘어 모델의 내재화를 통해 서비스의 독자적인 경쟁력을 구축하고 온디바이스 환경에서 차별적 가치를 창출하는 모델을 제시함."
+      },
+      {
+        "rank": 4,
+        "id": "ef6f55f4cbab452efb01865b1bd5474100d867a72568f62d09f35e832b654ba6",
+        "title": "Jetpack Compose 기반 커스텀 3D 캐러셀 개발기",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/7426315",
+        "published_at": "2026-12-10T17:26:57+09:00",
+        "summary": "Jetpack Compose(안드로이드의 선언형 UI 툴킷)로 가로로 넘기는 목록을 만들 때는 대부분 LazyRow 부터 떠올리실 겁니다. 그런데 최근 저희 팀에서 만든 화면 중에는 아무리 고민해도 LazyRow 로는 만들 수 없는 UI가 있었습니다. 이 글에서는 그 UI를 커스텀 3D 캐러셀로 직접 만든 경험을 소개하고, 그 과정에서 만난 다음 세 가지 이슈를 어떻게 풀었는지 정리합니다. 드래그하는 동안 매 프레임 바뀌는 값을 '리컴포지션'(상태가 바뀌어 컴포저블 함수가 다시 실행되는 것) 없이 카드 여러 장에 전달하기 y축으로 기울인 카드를 눌렀더니 엉뚱한 카드가 열리는 '3D 터치 판정 버그'(Compose 1.7.0부터) LazyRow 없이 'Paging 3'로 다음 페이지를 불러오기 마지막으로 이 UI를 AI와 함께 만들며 배운 점도 덧붙입니다. ThingsBook과 두 가지 UI ThingsBook은 네이버가 북미를 대상으로 출시한 SNS 서비스입니다. 책이나 영화, 음…",
+        "category_score": 88,
+        "score_reason": "기존의 표준 컴포넌트(LazyRow)가 해결하지 못하는 사용자 경험 요구사항을 커스텀 구현으로 풀어낸 명확한 UX/UI 개선 사례임.",
+        "keywords": [
+          "UX",
+          "UI",
+          "캐러셀",
+          "상태관리"
+        ],
+        "planning_insight": "기존 도구의 한계를 인식하고 기획의 창의성을 기술적으로 실현하기 위해 리컴포지션과 인터랙션 판정 로직을 설계하는 구체적인 문제 해결 역량을 보여줌."
+      },
+      {
+        "rank": 5,
+        "id": "193caa16df75e0641b271aa7ff718850375cdc28ffbaeda2c282c40b1706bc36",
+        "title": "JuiceFS P2P 워밍업 — GPU 노드들이 캐시를 서로 나눠 채우게 하기",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/9583491",
+        "published_at": "2026-12-10T17:37:11+09:00",
+        "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다. 네이버에서 JuiceFS를 도입한 과정은 AI 플랫폼을 위한 스토리지 JuiceFS 도입기 , Hadoop 생태계와의 연동은 JuiceFS: 오브젝트 스토리지를 활용하는 HDFS 호환 분산 파일 시스템 에서 다뤘습니다. 이 글은 그 이후에 부딪힌 문제를 다룹니다. 여러 GPU 노드가 동시에 캐시를 워밍업하면 노드마다 같은 데이터를 따로 내려받게 됩니다. 이 중복 전송 문제를 해결하기 위해, 노드끼리 캐시를 나눠 채우는 P2P 워밍업을 설계했습니다. 그 결과 10개 노드가 100GiB 데이터셋을 동시에 워밍업했을 때, 각자 내려받는 경우보다…",
+        "category_score": 85,
+        "score_reason": "대규모 AI 데이터 처리 시 발생하는 병목 문제를 해결하기 위한 스토리지 최적화 사례로, 플랫폼 성능이 곧 제품의 학습/서빙 경험을 결정함을 잘 보여줌.",
+        "keywords": [
+          "AI",
+          "데이터 파이프라인",
+          "인프라",
+          "플랫폼"
+        ],
+        "planning_insight": "데이터의 처리 방식이 서비스의 품질과 속도에 직결되는 구조적 문제임을 시사하며, 대규모 서비스 운영을 위한 기술적 토대 마련의 중요성을 전달함."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "56c98eaab34f96b1e185617b8b855b8b067a06bea8d408ff9a8dcd5542db1c2b",
+        "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.13750",
+        "published_at": "2026-12-10T14:00:00+09:00",
+        "summary": "arXiv:2612.13750v1 Announce Type: new Abstract: Enterprise technical support logs are noisy, multi-authored, and verbose, substantially degrading retrieval and triage systems that depend on clean diagnostic signals. We propose FineSum, a compact 8B-parameter LLM trained via distillation from a LLaMA-3.3-70B-Instruct teacher using teacher-generated one-sentence summaries, requiring no human-written training summaries. The distillation targets a strict output contract: every summary is constraine…",
+        "category_score": 98,
+        "score_reason": "기업 내부의 복잡한 로그 데이터를 자동 요약하고 지식 베이스 검색 효율을 높이는 실질적인 LLM 최적화 사례를 제시함.",
+        "keywords": [
+          "LLM",
+          "데이터 요약",
+          "기업용 AI",
+          "RAG"
+        ],
+        "planning_insight": "엔터프라이즈 환경에서 데이터 처리 자동화 및 지식 관리 시스템을 기획할 때 고비용 모델 대신 효율적인 8B 파라미터급 모델을 활용하는 전략 수립 가능."
+      },
+      {
+        "rank": 2,
+        "id": "3bea0cb351fd8844b32f5ff48cf56b82873948ec9a92c30c8c68f048afc42167",
+        "title": "Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.15528",
+        "published_at": "2026-12-11T14:00:00+09:00",
+        "summary": "arXiv:2612.15528v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) is increasingly used in financial applications where generated answers must be grounded in specific documents, filings, or disclosures. Yet even with relevant context, answers may contradict, overextend, or misinterpret the supplied evidence. This paper presents a comparative study of intrinsic hallucination detection for financial RAG, where the task is to determine whether an answer is faithful to a supplied…",
+        "category_score": 95,
+        "score_reason": "RAG 시스템의 가장 큰 문제인 환각(Hallucination) 현상을 금융 도메인에서 검증하는 평가 방법론을 다룸.",
+        "keywords": [
+          "RAG",
+          "환각 탐지",
+          "데이터 신뢰성",
+          "금융AI"
+        ],
+        "planning_insight": "AI 기반 콘텐츠 생성 시 정확성과 신뢰성이 중요한 도메인에서 환각을 방지하고 사실 기반의 답변을 보장하기 위한 사후 검증 프로세스 설계에 필수적임."
+      },
+      {
+        "rank": 3,
+        "id": "a2e075d59b3d00ddd70a973bbbe8204d02c806bb34850fa2896cd7a2e332231b",
+        "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.15525",
+        "published_at": "2026-12-11T14:00:00+09:00",
+        "summary": "arXiv:2612.15525v1 Announce Type: new Abstract: Tool-based memory systems enable agents to autonomously manage long-term memories, but may introduce substantial token overhead through unnecessary retrieval and excessive memory returns. We propose SwiftMem, a lightweight and token-efficient memory system that uses plain text files and three simple memory tools. SwiftMem introduces memory probing to guide retrieval decisions, tag-based query enhancement to improve retrieval quality, and Adaptive…",
+        "category_score": 92,
+        "score_reason": "LLM 에이전트 운용 시 메모리 효율을 개선하여 토큰 비용과 성능을 최적화하는 구체적인 기술적 해법을 제시함.",
+        "keywords": [
+          "LLM 에이전트",
+          "메모리 시스템",
+          "비용 최적화"
+        ],
+        "planning_insight": "에이전트 기반 자동화 워크플로우를 기획할 때, 장기 기억 관리에 따른 토큰 오버헤드를 줄여 효율적인 상시 작동 시스템을 구축하는 가이드라인 확보 가능."
+      },
+      {
+        "rank": 4,
+        "id": "0c1dd581d8c547086865c80965c7be1722e7cddb7c8bb0e37aaba66d32f90a4d",
+        "title": "ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.15511",
+        "published_at": "2026-12-11T14:00:00+09:00",
+        "summary": "arXiv:2612.15511v1 Announce Type: new Abstract: Temporal questions fail when retrieval loses one entity, metric, or period even though the corpus contains every required fact. Pooled queries favor dominant passages, while early conflict resolution can collapse revisions, guidance, or historical values that remain valid for different periods. ChronoRAG-G converts a question into ordered evidence obligations, where each obligation names one required answer fact, and preserves a stable slot identi…",
+        "category_score": 89,
+        "score_reason": "시간적 흐름과 연관된 데이터 질문을 해결하는 RAG 아키텍처로, 복잡한 맥락 데이터를 처리하는 고도화된 방식임.",
+        "keywords": [
+          "RAG",
+          "데이터 아키텍처",
+          "시계열 분석"
+        ],
+        "planning_insight": "변화하는 데이터(뉴스, 기록 등)를 기반으로 콘텐츠를 추천하거나 분석할 때, 과거와 현재의 맥락을 정확히 구분하여 참조하는 고도화된 RAG 설계 인사이트를 제공함."
+      },
+      {
+        "rank": 5,
+        "id": "e171d688b457e4c3610276d28719f41a31efaa74130ba5a90726002e15f0d0c8",
+        "title": "The Open Data Behind Nemotron Models",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "published_at": "2026-12-11T04:15:09+09:00",
+        "summary": "",
+        "category_score": 85,
+        "score_reason": "최신 고성능 오픈소스 모델(Nemotron)의 데이터셋 배경을 공개하여 투명하고 신뢰할 수 있는 데이터 준비 중요성을 강조함.",
+        "keywords": [
+          "오픈소스",
+          "데이터셋",
+          "모델 학습",
+          "AI 투명성"
+        ],
+        "planning_insight": "자체 데이터로 파인튜닝하거나 도메인 특화 모델을 구축할 때 데이터 품질의 중요성을 인식하고, 오픈 데이터를 활용한 콘텐츠 자동화 인프라 구축의 참고점이 됨."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "a34bc3d46023eb8105ada03a25daf7ae7d5f06078fca4cf22105e81714c09b35",
+      "title": "[안광섭 AI 진테제] 손 안의 에이전트 전쟁, 누가 승자일까",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261212212202",
+      "published_at": "2026-12-12T21:22:02+09:00",
+      "summary": "[지디넷코리아]이번 주 국내에 개인 AI 에이전트가 한꺼번에 몰렸다. 메타는 지난 10일 개인 비서 ‘뮤즈(Muse)’를 국내에 정식 출시했고, 앤트로픽은 같은 날(미국 시간) 한국을 포함한 150여 개국에 업무 에이전트 ‘클로드 듀엣(Claude Duet)’을 내놨다.과학기술정보통신부와 SKT·KT·카카오 컨소시엄이 준비한 ‘모두의 AI’는 14일 공개되고 15일 정식 출시된다. 네이버도 자체 에이전트 이름을 ‘버드(Bird)’로 정하고 이르면 다음 주, 늦어도 연내에 내놓겠다고 했다. 국내에는 이미 피클, 부이, 키링 같은 서비스가 나와 있고, 해외에서는 오픈AI의 닷츠(dots)와 그록 봇(Grok Bot)이 같은 시장을 두고 경쟁하고 있다.서비스가 이렇게 몰리면 흔히 세 가지 전망이 따라 나온다. 좋은 모델과 넓은 연결을 가진 쪽이 이긴다는 것, 에이전트를 돌리려면 스마트폰이 한 단계 좋아져야 한다는 것, 그리고 에이전트가 쓰는 데이터가 폭증해 통신사에 기회가 온다는 것이다…",
+      "category_score": 98,
+      "score_reason": "AI 에이전트 서비스의 본격적인 시장 침투와 기업용·개인용 에이전트 경쟁 가속화를 다룬 핵심 트렌드 기사임.",
+      "keywords": [
+        "AI 에이전트",
+        "플랫폼 경쟁",
+        "사용자 경험"
+      ],
+      "planning_insight": "에이전트 중심의 인터페이스 변화에 발맞춰 기존 콘텐츠의 구조를 '검색 최적화'에서 '에이전트 인지 최적화'로 전환해야 함.",
+      "integrated_score": 98,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 24
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "글로벌 및 국내 주요 AI 에이전트 서비스의 본격적인 시장 침투와 플랫폼 경쟁 가속화",
+      "importance_reason": "AI 에이전트의 등장은 단순한 기능 추가를 넘어 사용자가 콘텐츠를 소비하고 서비스와 상호작용하는 근본적인 방식을 변화시키고 있음."
+    },
+    {
+      "rank": 2,
+      "id": "225b08792cee04196d229da6355eb15c08d9c1736fbe0239a5cf32f3053852a5",
+      "title": "AI 시대, 디자이너의 역량을 평가하는 과제 만들기",
+      "source": "토스 기술블로그",
+      "group": "tech_blog",
+      "category": "product_tech",
+      "url": "https://toss.tech/article/challenge2026",
+      "published_at": "2026-12-10T13:53:00+09:00",
+      "summary": "새로운 디자인 평가 기준을 고민한 토스의 첫 번째 실험. 토스 Product Designer Challenge의 기획 과정을 소개해요.",
+      "category_score": 98,
+      "score_reason": "AI 시대에 필요한 인재상과 직무 역량을 서비스 기획 관점에서 재정의하고, 이를 검증하기 위한 구체적인 평가 프레임워크를 제시함.",
+      "keywords": [
+        "디자인 평가",
+        "AI 시대 인재상",
+        "기획 역량"
+      ],
+      "planning_insight": "AI 도구를 활용해 업무 효율을 높이는 것을 넘어, 결과물의 질을 판단하고 기획 의도를 정교화하는 '메타 역량' 중심의 평가 체계 도입이 필요함.",
+      "integrated_score": 96,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "AI 시대에 최적화된 기획·디자인 역량 평가 프레임워크와 사내 실험",
+      "importance_reason": "기술의 발전으로 업무 방식이 변함에 따라 직무 평가 기준을 재정립하는 것은 조직의 콘텐츠 경쟁력을 유지하는 핵심 요소임."
+    },
+    {
+      "rank": 3,
+      "id": "44593ebd9d344984e7192ffc60439eed71f28ff2e053fc9ab87b5a6347cf1db4",
+      "title": "센드버드 \"고객도 AI 비서 보낸다…기업, 에이전트 간 소통 대비해야\"",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261210111508",
+      "published_at": "2026-12-10T11:19:08+09:00",
+      "summary": "[지디넷코리아]개인 인공지능(AI) 비서가 소비자를 대신해 상품을 탐색하고 예약·구매까지 수행하면서 기업의 고객 응대 방식에도 변화가 요구되고 있다. 기업 역시 고객이 보낸 AI 비서와 직접 소통하고 거래를 처리할 수 있는 역량을 갖춰야 한다는 분석이 나온다.이상희 센드버드코리아 대표는 10일 지디넷코리아가 서울 신라호텔에서 개최한 ‘AI & 클라우드 컨퍼런스(ACC) 2026’에서 ‘커스터머 에이전트의 대두와 현대 AX 조직의 학습과 성장’을 주제로 연설에 나서 이같이 말했다.이 대표는 “개인 AI 에이전트도 기업이 고민해야 하는 고객 지원 업무의 대상이 되고 있다”며 “많은 기업이 정책적 준비를 기다리면서 개인 AI 비서의 문의를 차단하는 방안을 고민하고 있지만 이미 전 세계적으로 AI 비서들이 유의미한 수요를 기업에 보내고 있다”고 말했다.이날 이 대표가 인용한 어도비 조사에 따르면 생성형 AI를 통해 유입된 고객의 구매 전환율은 다른 경로를 통해 유입된 고객보다 약 60%…",
+      "category_score": 92,
+      "score_reason": "고객 스스로가 AI 비서를 활용하여 기업과 소통하는 환경 변화를 선제적으로 조명함.",
+      "keywords": [
+        "멀티 모델",
+        "AI 생태계",
+        "플랫폼 전략"
+      ],
+      "planning_insight": "콘텐츠 제작 환경에서도 단일 생성형 도구에 의존하기보다, 태스크별로 강점이 있는 최적의 모델 조합을 선택하는 '모델 믹스(Model Mix)' 전략이 필요함.",
+      "integrated_score": 94,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "구글 클라우드 등 주요 플랫폼의 멀티 모델(앤트로픽, 오픈AI 등) 지원을 통한 생태계 확장",
+      "importance_reason": "단일 모델 종속에서 벗어나 하이브리드 모델 전략으로 이동하는 흐름은 기업용 AI 도입의 표준이 될 것임."
+    },
+    {
+      "rank": 4,
+      "id": "56c98eaab34f96b1e185617b8b855b8b067a06bea8d408ff9a8dcd5542db1c2b",
+      "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.13750",
+      "published_at": "2026-12-10T14:00:00+09:00",
+      "summary": "arXiv:2612.13750v1 Announce Type: new Abstract: Enterprise technical support logs are noisy, multi-authored, and verbose, substantially degrading retrieval and triage systems that depend on clean diagnostic signals. We propose FineSum, a compact 8B-parameter LLM trained via distillation from a LLaMA-3.3-70B-Instruct teacher using teacher-generated one-sentence summaries, requiring no human-written training summaries. The distillation targets a strict output contract: every summary is constraine…",
+      "category_score": 98,
+      "score_reason": "기업 내부의 복잡한 로그 데이터를 자동 요약하고 지식 베이스 검색 효율을 높이는 실질적인 LLM 최적화 사례를 제시함.",
+      "keywords": [
+        "LLM 최적화",
+        "데이터 요약",
+        "기업용 RAG"
+      ],
+      "planning_insight": "엔터프라이즈 내부 지식 데이터를 기반으로 콘텐츠 자동화 시스템을 구축할 때 8B급 모델의 distillation 기법을 적용해 성능과 비용 효율을 동시에 확보할 수 있음.",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "AI·데이터 관련성",
+        "콘텐츠 전략 활용성"
+      ],
+      "one_line_summary": "기업 내부 로그 및 지식 관리 효율을 높이기 위한 소형 LLM 최적화 사례",
+      "importance_reason": "거대 모델의 비용 부담을 줄이면서도 기업 내부 데이터를 활용한 정확한 요약 및 검색 성능을 확보하는 실질적 기술 접근법임."
+    },
+    {
+      "rank": 5,
+      "id": "7aacb0aaea926ba9c5195a9df595b75bde0a7f17017ae57ce71fb5d0da47b967",
+      "title": "자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기",
+      "source": "카카오 기술블로그",
+      "group": "tech_blog",
+      "category": "platform_tech",
+      "url": "https://tech.kakao.com/posts/853",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니모달 AI 모델 ‘Kanana-o’ 를 연구·개발하는 Edwin(강우영), James(이재명), Jayden(부종철), Brook(박범희), Daniel(김영준)입니다. Kanana-o는 텍스트뿐 아니라 이미지와 음성을 함께 이해하고, 음성으로도 답할 수 있는 카카오의 자체 옴니모달 AI 모델입니다. 저희는 2025년 5월 옴니모달 AI 모델 개발기를 국내 최초로 공개한 데 이...",
+      "category_score": 92,
+      "score_reason": "자체 옴니모달 AI 모델 개발을 통해 플랫폼 기술이 어떻게 사용자 경험(UX) 확장(음성, 이미지 연동)으로 이어지는지 보여주는 실질적인 사례임.",
+      "keywords": [
+        "AI",
+        "멀티모달",
+        "온디바이스",
+        "플랫폼"
+      ],
+      "planning_insight": "이 항목은 AI, 멀티모달, 온디바이스 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 59,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 11,
+        "market_consumer_impact": 12
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니모달 AI 모델 ‘Kanana-o’ 를 연구·개발하는 Edwin(강우영), James(이재명), Jayden(부종철), Brook(박범희),…",
+      "importance_reason": "AI, 멀티모달, 온디바이스 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 86,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "Hugging Face Blog",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 22,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "네이버 D2",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 19,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "네이버 D2",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "분석",
+      "count": 15,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "model",
+      "count": 14,
+      "groups": [
+        "ai_data",
+        "tech_blog"
+      ],
+      "sources": [
+        "Hugging Face Blog",
+        "arXiv cs.CL",
+        "카카오 기술블로그"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "개인 및 업무용 AI 에이전트 시장이 본격화되며 플랫폼 간 경쟁이 치열해지고, 이에 따라 소비자-기업 간 상호작용 방식이 인간 중심에서 '에이전트 중심'으로 빠르게 전환되고 있습니다.",
+    "기술의 진화가 조직의 업무 방식과 인재 평가 기준을 근본적으로 바꾸고 있으며, 플랫폼 단위에서는 단일 모델 의존성을 탈피하고 멀티 모델을 유연하게 활용하는 전략이 대세가 되고 있습니다.",
+    "기업용 AI 도입은 고비용 대형 모델을 넘어 데이터 효율성을 극대화한 경량화 모델과 정교한 RAG 설계 중심으로 실용적인 단계에 진입했습니다."
+  ],
+  "method": "gemini",
+  "fallback_used": false,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "gemini",
+    "ai_data": "gemini"
+  }
+}
