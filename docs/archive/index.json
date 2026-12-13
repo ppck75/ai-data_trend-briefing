@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-13T09:26:47.024052+09:00",
+  "updated_at": "2026-12-13T18:44:57.447164+09:00",
   "archives": [
+    {
+      "id": "2026-12-13_17-35",
+      "date": "2026-12-13",
+      "time": "17:35",
+      "label": "2026-12-13 17:35",
+      "generated_at": "2026-12-13T18:44:42.946435+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "분석",
+        "플랫폼",
+        "LLM"
+      ],
+      "integrated_titles": [
+        "[안광섭 AI 진테제] 손 안의 에이전트 전쟁, 누가 승자일까",
+        "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
+        "Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG",
+        "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+        "AI 시대, 브랜드 성공전략...\"자사 차별점 일관되게 설명해야\""
+      ],
+      "path_json": "archive/2026-12-13/17-35.json",
+      "path_md": "archive/2026-12-13/17-35.md"
+    },
     {
       "id": "2026-12-13_09-26",
       "date": "2026-12-13",
