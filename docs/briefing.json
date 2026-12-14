@@ -1,11 +1,11 @@
 {
   "briefing_date": "2026-12-14",
-  "generated_at": "2026-12-14T09:01:29.728894+09:00",
+  "generated_at": "2026-12-14T19:08:23.729842+09:00",
   "source_total": 200,
   "category_counts": {
-    "news": 184,
-    "tech_blog": 1,
-    "ai_data": 15
+    "news": 171,
+    "tech_blog": 5,
+    "ai_data": 24
   },
   "category_top5": {
     "news": [
@@ -20,13 +20,14 @@
         "published_at": "2026-12-12T09:56:53+09:00",
         "summary": "[지디넷코리아]오픈AI가 한 번 지시하면 하루 이상 스스로 문제 해결에 매달리는 신형 인공지능(AI) 모델을 선보였다. 소프트웨어(SW) 개발과 하드웨어(HW) 설계 역량을 높이고 영상 속 소리와 움직임을 함께 분석하는 기능도 추가했다.오픈AI는 AI 모델 'GPT-6.3 아스트라'를 공개하고 챗GPT와 코덱스, 애플리케이션 프로그래밍 인터페이스(API)를 통해 제공한다고 12일 밝혔다.이번 모델에서 눈에 띄는 변화는 장시간 작업을 수행하는 '퍼시스턴트 모드'다. 코덱스와 리스폰스 API에 적용되는 이 기능은 이용자가 한 번 요청하면 AI가 여러 해결책을 시도하고 기존 가정을 재검토하며 결과물을 개선하는 방식으로 작동한다. 과제에 따라 작업 시간이 하루를 넘길 수도 있다.게임 개발에선 AI가 수천 차례 플레이를 시뮬레이션해 난도가 급격히 높아지는 구간을 찾아 수정할 수 있다. 애니메이션 제작에선 장면 구현에 필요한 전용 렌더링 도구를 직접 개발하고 조명을 반복 조정하는 작업까지 맡…",
         "category_score": 98,
-        "score_reason": "오픈AI의 GPT-6.3 아스트라 출시와 '퍼시스턴트 모드(장시간 자율 해결)' 도입은 단순 모델 업데이트를 넘어 AI 에이전트 시장의 기술적 변곡점을 제시함.",
+        "score_reason": "오픈AI의 신규 모델 'GPT-6.3 아스트라' 출시 및 '퍼시스턴트 모드(에이전트 자율성)' 도입은 AI 에이전트 시장의 기술적 변곡점이며, 코딩·전문 업무 효율화라는 강력한 트렌드를 제시함.",
         "keywords": [
           "AI",
           "에이전트",
-          "오픈AI"
+          "오픈AI",
+          "생산성"
         ],
-        "planning_insight": "AI가 단순 챗봇에서 업무 실행 주체로 전환됨에 따라, 기업의 워크플로우를 AI 에이전트 중심으로 재설계하는 콘텐츠 전략 필요."
+        "planning_insight": "AI의 단순 챗봇 기능에서 자율적 문제 해결(에이전트)로 이동함에 따라, 기업의 워크플로우를 혁신할 수 있는 '자동화 시나리오' 기반 콘텐츠 전략 필요."
       },
       {
         "rank": 2,
@@ -39,16 +40,57 @@
         "published_at": "2026-12-13T15:47:51+09:00",
         "summary": "[지디넷코리아]지디넷코리아는 IT 업계의 이슈를 미리 체크하는 '이번 주 꼭 챙겨봐야 할 뉴스'를 제공합니다. '꼭 챙길 뉴스'는 정보통신, 소프트웨어(SW), 전자기기, 소재부품, 콘텐츠, 플랫폼, e커머스, 금융, 디지털 헬스케어, 게임, 블록체인, 과학 등의 소식을 담았습니다. 바쁜 현대인들의 월요병을 조금이나마 덜어 줄 '꼭 챙길 뉴스'를 통해 한 주 동안 발생할 IT 이슈를 미리 확인해 보시기 바랍니다. [편집자주]전국민이 쓸 수 있는 AI 서비스가 '모두의 AI'가 15일부터 사용할 수 있게 됩니다. 3개 컨소시엄을 중심으로 국내 여러 기업이 참여하고 정부의 지원을 통한 국산 AI 서비스에 이목이 집중됩니다. 이에 앞서 14일 '모두의 AI' 출시 행사를 개최합니다. 국민 누구나 국산 인공지능(AI) 서비스를 이용할 수 있도록 추진한 모두의 AI 사업 비전과 발전 방향을 발표합니다. SK텔레콤·카카오·KT 등 3사가 각사 AI 서비스를 소개하며 일반 국민이 직접 서비스를…",
         "category_score": 95,
-        "score_reason": "국가적 차원의 '모두의 AI' 도입은 AI 대중화의 신호탄이며, 국내 기업들의 생태계 결합 사례로서 트렌드 확장성이 매우 높음.",
+        "score_reason": "정부와 주요 플랫폼 기업(SKT, KT, 카카오)이 협력하는 '모두의 AI' 출시는 한국 AI 산업의 국가적 전략 방향을 보여주는 핵심 신호임.",
         "keywords": [
           "AI",
           "플랫폼",
-          "국가인프라"
+          "정부",
+          "국가전략"
         ],
-        "planning_insight": "AI 일상화에 따른 'AI 리터러시' 교육 및 대중적인 활용 사례 콘텐츠를 선점하여 사용자 접점 확대."
+        "planning_insight": "국가 단위의 AI 서비스 표준화 시도에 주목하여, 일반 대중의 AI 경험 확산과 그로 인한 플랫폼 생태계 변화를 분석하는 콘텐츠 기획이 유효함."
       },
       {
         "rank": 3,
+        "id": "7ce091f071ca9d4ce405002b63a664dc9b6b253dc65c9a8444e85d21ebeb9bf2",
+        "title": "AI 에이전트가 바꾼 경쟁 공식…국산 AI에 기회",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261211172924",
+        "published_at": "2026-12-12T22:22:23+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 에이전트 확산으로 국산 AI 모델에도 기회가 생겼다. 높은 성능뿐 아니라 적은 비용으로 업무를 처리하는 능력도 중요해지고 있어서다.글로벌 AI 모델 중개 플랫폼 오픈라우터가 지난 8일(현지시간) 공개한 '2026년 AI 현황' 보고서에 따르면 AI 에이전트 활용이 늘면서 가격 경쟁력을 갖춘 중국 AI 모델 사용량이 급증했다.최근 8주간 오픈웨이트 모델 사용량 중 중국 기업이 차지한 비중은 87%에 달했다. 오픈웨이트는 외부에서도 모델을 내려받아 구동할 수 있도록 학습 결과인 가중치를 공개한 모델이다.AI 에이전트는 사람이 질문하고 답변을 받는 기존 AI 서비스와 달리 업무를 마칠 때까지 AI 모델을 반복해서 사용한다. 소프트웨어 개발을 맡기면 코드를 작성하고 오류를 찾고 수정하는 과정마다 AI 모델을 이용하는 식이다.실제로 올해 10월 오픈라우터에서 AI 에이전트형 요청 1건당 평균 토큰 사용량은 사람 중심 요청의 24배에 달했다. 토큰은 AI가 정보…",
+        "category_score": 92,
+        "score_reason": "AI 에이전트 확산에 따른 가격 경쟁력 기반의 국산 모델 및 중국 모델 사용 급증 현상은 글로벌 AI 시장의 지형 변화를 의미함.",
+        "keywords": [
+          "AI",
+          "에이전트",
+          "오픈웨이트",
+          "시장변화"
+        ],
+        "planning_insight": "비용 효율적인 AI 도입이 화두가 됨에 따라, 기업들에게 실질적인 비용 절감과 성능을 동시에 잡는 '가성비 AI 전략'을 제안하는 데이터 기반 콘텐츠 생산."
+      },
+      {
+        "rank": 4,
+        "id": "c3e69a10b230f5454e040a82c7cc526cf61b797f9c60e01bedb93da74133fdaf",
+        "title": "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261213201725",
+        "published_at": "2026-12-13T20:28:24+09:00",
+        "summary": "[지디넷코리아]삼성전자가 국내 인공지능(AI) 반도체 기업 리벨리온에 2억 달러(약 2655억원) 규모 투자를 검토한다.리벨리온은 AI 연산에 특화한 신경망처리장치(NPU)를 설계하는 국내 팹리스 스타트업이다. 13일 업계에 따르면 삼성전자는 리벨리온에 2억 달러 규모 지분 투자를 검토하고 있는 것으로 알려졌다. 국내외 벤처캐피털(VC)도 별도로 1억 달러(약 1327억원) 투자를 계획하고 있어 총 유치 규모는 3억 달러(약 3982억원)에 이를 전망이다.투자가 성사되면 리벨리온의 투자 후 기업가치는 5조원으로 지난 3월 프리 IPO 당시 3조 4000억원보다 약 47% 높아진다.삼성전자는 미국 실리콘밸리 삼성전략혁신센터(SSIC) 산하 삼성카탈리스트펀드(SCF)를 통해 투자를 집행할 것으로 보인다. SCF는 삼성전자가 전액 출자한 벤처 투자 조직으로 AI 반도체 기업 텐스토렌트와 생성형 AI 기업 앤트로픽 등에 투자했다.양사 간 논의는 막바지 단계로 이르면 내년 1분기 중 투자…",
+        "category_score": 89,
+        "score_reason": "삼성전자의 국내 AI 팹리스 리벨리온 투자 검토는 하드웨어와 AI 소프트웨어 간의 전략적 연합을 보여주며 시장 전체의 AI 경쟁력 강화를 시사함.",
+        "keywords": [
+          "삼성전자",
+          "AI",
+          "반도체",
+          "투자"
+        ],
+        "planning_insight": "AI 인프라 경쟁의 핵심이 칩 설계와 플랫폼의 결합에 있음을 시사하며, 하이엔드 테크 분야의 산업 분석 콘텐츠 적합."
+      },
+      {
+        "rank": 5,
         "id": "dfbb64d4804c7ac8137ec8930662f0d66e04fb54d6d0065a278d10bd234b54e1",
         "title": "현대차·기아 '셔클'로 무인택시 부른다…15일 상암서 운행",
         "source": "ZDNet Korea",
@@ -57,57 +99,60 @@
         "url": "https://zdnet.co.kr/view/?no=20261213154752",
         "published_at": "2026-12-13T15:47:52+09:00",
         "summary": "[지디넷코리아]현대자동차·기아가 인공지능(AI) 기반 모빌리티 플랫폼 '셔클'을 앞세워 무인 자율주행택시 시장에 진출한다. 기존 수요응답형 교통(DRT) 서비스에서 자율주행 차량 호출과 배차, 실시간 관제까지 사업 영역을 넓힌다.현대차·기아는 서울 마포구 상암동 자율주행 시범운행지구에 새로 도입되는 레벨4 자율주행택시에 셔클을 적용하고 오는 15일부터 시민 대상 서비스를 시작한다고 13일 밝혔다.이번 서비스는 지난 9월 현대차·기아가 서울시 자율주행자동차 운송플랫폼 민간사업자로 선정된 데 따른 것이다.셔클은 AI와 실시간 교통 정보를 활용해 최적의 이동 경로를 생성하고 차량 배차와 승하차 관리, 운행 모니터링 등을 지원하는 플랫폼이다. 현대차·기아는 2019년부터 전국 42개 지방자치단체에서 셔클 기반 수요응답형 교통 서비스를 운영해왔다.이번에 도입되는 레벨4 자율주행택시는 운전석에 운전자가 탑승하지 않는다. 기존 레벨3 서비스에서 시험운전자가 담당하던 승객 탑승 확인과 출발 안내…",
-        "category_score": 92,
-        "score_reason": "AI 기반 모빌리티 플랫폼 '셔클'의 무인택시 적용은 서비스형 모빌리티(MaaS)와 AI 결합의 실질적 소비자 접점 서비스로 시장 변화를 주도함.",
-        "keywords": [
-          "AI",
-          "플랫폼",
-          "모빌리티"
-        ],
-        "planning_insight": "AI 기술이 오프라인 서비스 경험을 어떻게 바꾸는지 실증하는 휴먼터치 기반 콘텐츠가 소비자 공감을 유도할 것."
-      },
-      {
-        "rank": 4,
-        "id": "cecddba945806bddd1276c41e7ed3020ca004c698b9783492e4f79b8ba1e7779",
-        "title": "인티큐브, AI 캐릭터 대화 서비스 '후츄' 선보여...로보트태권V IP 제휴",
-        "source": "ZDNet Korea",
-        "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261214082811",
-        "published_at": "2026-12-14T08:28:18+09:00",
-        "summary": "[지디넷코리아]AI 및 컨택센터 전문기업인 인티큐브(대표 조형석)는 대화형 인공지능(AI) 기술과 콘텐츠 지식재산권(IP)을 결합한 AI 캐릭터 대화 서비스 ‘후츄(WhoChu)’를 정식 출시했다고 14일 밝혔다.후츄는 공식 IP를 기반으로 구현된 AI 캐릭터와 실시간으로 대화를 나누고, 원작의 세계관 속에서 다양한 이야기에 직접 참여할 수 있는 AI 엔터테인먼트 플랫폼이다. 기업용 컨택센터 시장에서 대화형 AI 기술과 사업 역량을 축적해 온 인티큐브가 이를 소비자 대상(B2C) 서비스로 확장한다는 점에서 의미가 있다는 것이 회사 측의 설명이다.인티큐브는 서비스 출시에 앞서 인기 캐릭터 창작자인 ‘묘한량’, ‘그림왕양치기’ 작가 및 ‘로보트태권V’ IP 권리자와 공식 계약을 체결했다.이용자는 묘한량 작가의 ‘묘한량’ ‘깜팀장’ ‘로로’를 비롯해 그림왕양치기 작가의 ‘일하기 싫어증’ ‘참 절했어요’ ‘긍정왕’ 세계관 속 캐릭터와 대화할 수 있다. 국내 대표 애니메이션 IP인 ‘로보트…",
-        "category_score": 89,
-        "score_reason": "콘텐츠 IP와 AI 대화형 기술의 결합은 커머스와 엔터테인먼트가 AI 에이전트를 통해 소비자와 깊게 관계 맺는 차세대 플랫폼 비즈니스 모델을 보여줌.",
-        "keywords": [
-          "AI",
-          "엔터테인먼트",
-          "IP"
-        ],
-        "planning_insight": "팬덤 문화와 AI 개인 비서를 연결한 인터랙티브 스토리텔링 콘텐츠 전략 수립 가능."
-      },
-      {
-        "rank": 5,
-        "id": "85901526a9a17a3efe736fc56bcbce83b9810b39f2e3b1cab82eae4db1e0bb18",
-        "title": "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고",
-        "source": "ZDNet Korea",
-        "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261213101641",
-        "published_at": "2026-12-13T12:23:06+09:00",
-        "summary": "[지디넷코리아]영국 중앙은행인 영란은행(BoE)과 금융행위감독청(FCA)이 금융권의 인공지능(AI) 도입 확산과 함께 소수 빅테크 모델 및 인프라로의 쏠림 현상이 금융 시스템 전체를 흔드는 시스템 리스크를 초래할 수 있다고 경고했다.영란은행과 FCA는 지난 3일 공개한 ‘2026 AI 컨소시엄 보고서(Artificial Intelligence Consortium Report 2026)’에서 금융사들이 소수의 파운데이션 모델과 클라우드 인프라에 동시에 의존하는 ‘모델 단일화’와 제3자 집중 리스크를 핵심 취약점으로 지목했다. 이 보고서는 양 기관이 금융회사·기술기업·학계 전문가 26명으로 구성한 민관 협의체 워크숍을 통해 도출한 분석 결과다.보고서가 가장 우려하는 대목은 개별 금융사의 합리적 자동화가 시장 전체의 ‘집단 쏠림’으로 번지는 경로다. 글로벌 금융사들이 소수 빅테크가 공급하는 범용 거대언어모델(LLM)과 유사한 시장 데이터를 기반으로 투자 판단·리스크 관리·여신 심사를 수…",
         "category_score": 86,
-        "score_reason": "AI 모델 쏠림 현상에 대한 금융권의 경고는 기술적 가능성을 넘어 사회적/제도적 안전망이 중요한 화두로 떠오르고 있음을 증명함.",
+        "score_reason": "현대차·기아의 '셔클' 기반 무인 자율주행택시 상용화는 AI가 물리적인 플랫폼과 결합하여 소비자의 일상 이동 방식을 바꾸는 트렌드를 잘 보여줌.",
         "keywords": [
           "AI",
-          "리스크",
+          "모빌리티",
+          "자율주행",
           "플랫폼"
         ],
-        "planning_insight": "AI의 기술적 우수성뿐만 아니라 안정성과 데이터 보안을 강조하는 B2B 신뢰 기반 콘텐츠 전략이 중요해짐."
+        "planning_insight": "AI의 영역이 디지털 콘텐츠를 넘어 모빌리티·물리적 서비스(O2O)로 확장되는 양상을 추적하고, 사용자 경험(UX) 측면의 변화를 다루는 기획."
       }
     ],
     "tech_blog": [
       {
         "rank": 1,
+        "id": "c0e094805c0428f87b8f0bb79914d5111ff716fae5439bacf699aac75a414d7a",
+        "title": "ML 서빙, 모델만 완성하면 될까요?: 모델을 서비스하기 위해 DeciML이 풀어 온 문제들",
+        "source": "무신사 테크",
+        "group": "tech_blog",
+        "category": "fashion_commerce",
+        "url": "https://techblog.musinsa.com/ml-%EC%84%9C%EB%B9%99-%EB%AA%A8%EB%8D%B8%EB%A7%8C-%EC%99%84%EC%84%B1%ED%95%98%EB%A9%B4-%EB%90%A0%EA%B9%8C%EC%9A%94-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%84%9C%EB%B9%84%EC%8A%A4%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%B4-deciml%EC%9D%B4-%ED%92%80%EC%96%B4-%EC%98%A8-%EB%AC%B8%EC%A0%9C%EB%93%A4-506638f94e6f",
+        "published_at": "2026-12-14T07:01:01+09:00",
+        "summary": "이전 글: 예측을 넘어 결정과 발견으로: DeciML과 NeXA를 만든 이유 안녕하세요. 무신사 Core-E Personalization 팀에서 DeciML을 만들고 있는 ML Engineer 김윤태입니다. 앞선 1편에서는 DeciML과 NeXA를 만든 이유와, 반복되는 운영 문제를 플랫폼이 맡도록 한 설계 방향을 설명했습니다. 이번 편에서는 실제 서빙 환경에서 마주한 제약을 어떻게 해석하고, 그에 맞춰 실행 방식과 운영 기준을 어떻게 정했는지 이야기해보려고 합니다. ML 모델을 서비스하다 보면 모델의 추론 속도와 상관없이 서비스가 기다릴 수 있는 시간 안에 결과를 주지 못하는 경우가 종종 발생합니다. 요청을 처리할 때는 모델 연산 외에도 피처 데이터 등을 조회하고 앞선 요청의 처리가 끝나기를 기다리기도 하면서 부가적인 지연 시간이 생기기 때문입니다. 그렇다고 결과를 미리 계산해 두자니, 유효 시간이 짧으면 대용량 추론을 자주 돌려야 하고, 가능한 결과의 조합이 많아지면 계산보다…",
+        "category_score": 95,
+        "score_reason": "단순 모델 개발을 넘어 ML 서빙 운영의 제약 사항을 서비스 관점에서 해석하고, 이를 플랫폼화하는 전략적 접근을 다루고 있어 실무적 인사이트가 매우 높음.",
+        "keywords": [
+          "ML 서빙",
+          "플랫폼 전략",
+          "운영 최적화",
+          "개인화"
+        ],
+        "planning_insight": "모델의 성능(속도/정확도)보다 비즈니스 가용성(Latency 제약)에 맞춘 서빙 구조 설계가 사용자 경험에 미치는 직접적인 영향 분석이 가능함."
+      },
+      {
+        "rank": 2,
+        "id": "737c26ab38826d25be421f72b9fab1eea4022b0e3f93a21ab479fbd5f2a1c46a",
+        "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/3951194",
+        "published_at": "2026-12-14T13:33:37+09:00",
+        "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 실사에 가까운 ai 인물을 만들고 이를 이용해서 긴 영상을 만드는데 필요한 프롬프트 작성 방법을 공유합니다. ​ 발표 대상 AI로 이미지·영상을 만드는 데 관심 있는 분 MCP와 시각적 프롬프팅 활용법이 궁금한 분 ​ 목차 서문 실사 같은 AI 사진 MCP Registry 시각적인 프롬프팅 광고 이미지 영상 만들기 kpop 댄스 쇼츠 ​ ​ ​ ◎ NAVER Engineering Day란? ​ NAVER에서는 사내 개발 경험과 기술 트렌드를 교류를 할 수 있는 프로그램이 많이 있습니다. 그중 이제는 매회 평균 100개 이상의 발표가 이루어지는 NAVER Engineering Day를 빼놓을 수 없는데요. 2016년부터 시작된 ENGINEERING DAY는 실무에서의 기술 개발 경험과 새로운 기술과 플랫폼 도입 시 유용하게 활용될 수 있는 팁 등을 공유…",
+        "category_score": 92,
+        "score_reason": "AI 기술(MCP, 프롬프팅)을 실제 광고 소재 제작이라는 비즈니스 영역에 어떻게 적용하는지 구체적인 워크플로우를 제시함.",
+        "keywords": [
+          "생성형 AI",
+          "광고 제작",
+          "프롬프팅",
+          "콘텐츠 전략"
+        ],
+        "planning_insight": "AI 기반의 콘텐츠 제작 파이프라인 구축 시, 일관된 품질 확보를 위한 프롬프트 엔지니어링과 기술적 제약 해소 전략을 참고할 수 있음."
+      },
+      {
+        "rank": 3,
         "id": "7aacb0aaea926ba9c5195a9df595b75bde0a7f17017ae57ce71fb5d0da47b967",
         "title": "자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기",
         "source": "카카오 기술블로그",
@@ -116,40 +161,55 @@
         "url": "https://tech.kakao.com/posts/853",
         "published_at": "2026-12-11T00:00:00+09:00",
         "summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니모달 AI 모델 ‘Kanana-o’ 를 연구·개발하는 Edwin(강우영), James(이재명), Jayden(부종철), Brook(박범희), Daniel(김영준)입니다. Kanana-o는 텍스트뿐 아니라 이미지와 음성을 함께 이해하고, 음성으로도 답할 수 있는 카카오의 자체 옴니모달 AI 모델입니다. 저희는 2025년 5월 옴니모달 AI 모델 개발기를 국내 최초로 공개한 데 이...",
-        "category_score": 87,
-        "score_reason": "온디바이스 옴니모달 AI 기술을 통해 서비스의 사용자 경험(UX) 확장 가능성을 제시함. 단순히 인프라 기술에 그치지 않고, 텍스트·이미지·음성을 통합하는 제품 전략을 보여주어 기획적 가치가 높음.",
+        "category_score": 88,
+        "score_reason": "온디바이스 옴니모달 모델이라는 최신 기술 트렌드를 플랫폼 서비스에 어떻게 통합하는지 보여주는 개발 사례로, 제품 고도화 전략을 파악하기 좋음.",
         "keywords": [
-          "AI",
+          "온디바이스 AI",
           "옴니모달",
-          "온디바이스",
-          "사용자경험",
-          "플랫폼전략"
+          "카카오",
+          "제품 고도화"
         ],
-        "planning_insight": "AI 모델의 경량화와 온디바이스 구현은 차세대 모바일 서비스의 개인화 경험을 결정짓는 핵심 요소임. 멀티모달 인터페이스를 통한 서비스 기획의 확장성을 고려해야 함."
+        "planning_insight": "서비스 인터페이스에 텍스트, 이미지, 음성을 통합하여 사용자 경험을 입체적으로 확장하려는 제품 기획적 시도 확인 가능."
+      },
+      {
+        "rank": 4,
+        "id": "baa3d748262073080829162f9cc895d6f241991497ca3bf21de520d562ddd9c8",
+        "title": "당근의 Inbound Traffic 안정성 향상기: HAProxy → NLB → Istio Ingress Gateway 구간의 타임아웃 트러블슈팅",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%EB%8B%B9%EA%B7%BC%EC%9D%98-inbound-traffic-%EC%95%88%EC%A0%95%EC%84%B1-%ED%96%A5%EC%83%81%EA%B8%B0-haproxy-nlb-istio-ingress-gateway-%EA%B5%AC%EA%B0%84%EC%9D%98-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-ca60c01af1f1",
+        "published_at": "2026-12-14T10:50:20+09:00",
+        "summary": "안녕하세요, 저는 당근 SRE팀 클라우드파트에서 일하고 있는 Yany(최용환)입니다. 저는 당근의 클라우드 인프라 전반을 관리하고 있고, 특히 당근 및 당근페이의 트래픽 경로가 안정적으로 동작하도록 운영하고 있어요. 최근 HAProxy와 Istio Ingress Gateway 사이 구간에서 두 가지 타임아웃 이슈를 겪었어요. 이 글에서는 각 타임아웃을 어떻게 추적했는지, 그리고 그중 하나가 NLB 설정 때문이었다는 걸 어떻게 알아냈는지 정리했어요. 1. 당근의 inbound traffic 경로 인터넷 서비스를 운영하는 다른 회사들과 비슷하게 당근에도 트래픽이 발생하는 여러 진입점이 존재해요. 당근은 당근 앱의 요청은 물론, 당근페이에서 당근 서버를 호출하는 요청까지 대부분의 트래픽을 L7 로드밸런서인 HAProxy로 받아요. 당근 앱의 요청은 CloudFront를 거쳐, 당근페이의 요청은 PrivateLink를 거쳐 각각 별도의 HAProxy 클러스터로 들어와요. HAProxy를…",
+        "category_score": 82,
+        "score_reason": "대규모 트래픽을 처리하는 서비스의 인프라 안정성이 곧 사용자 경험(UX)이라는 점을 잘 보여줌. 중복 항목 중 더 상세한 국문 항목을 선정.",
+        "keywords": [
+          "트래픽 관리",
+          "인프라 최적화",
+          "서비스 가용성",
+          "트러블슈팅"
+        ],
+        "planning_insight": "대규모 서비스의 인프라 경로 최적화 과정에서 발생하는 트래픽 병목 현상이 사용자 서비스 이용 흐름에 미치는 영향력을 체계적으로 분석함."
+      },
+      {
+        "rank": 5,
+        "id": "9bf43ee8486e993f4572c5521d07d4c88f30d98d1c1cc17fe8fcb5e7982bf854",
+        "title": "Improving the Reliability of Karrot’s Inbound Traffic: Troubleshooting Timeouts Across HAProxy →…",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/improving-the-reliability-of-karrots-inbound-traffic-troubleshooting-timeouts-across-haproxy-31b360e38489",
+        "published_at": "2026-12-14T10:52:14+09:00",
+        "summary": "Improving the Reliability of Karrot’s Inbound Traffic: Troubleshooting Timeouts Across HAProxy → NLB → Istio Ingress Gateway Hi, I’m Yany (Yonghwan Choi), an SRE at Karrot. I manage our cloud infrastructure, with a particular focus on keeping the traffic paths for Karrot and Karrot Pay reliable. We recently ran into two different timeout issues between HAProxy and the Istio Ingress Gateway. In this post, I’ll walk through how we investigated each one, and how we discovered that one of them was…",
+        "category_score": 32,
+        "score_reason": "최근 수집 항목 중 출처 가중치와 최신성을 기준으로 선별되었습니다.",
+        "keywords": [],
+        "planning_insight": "콘텐츠 전략가 관점에서 시장 변화 신호인지 후속 확인할 필요가 있습니다."
       }
     ],
     "ai_data": [
       {
         "rank": 1,
-        "id": "3bea0cb351fd8844b32f5ff48cf56b82873948ec9a92c30c8c68f048afc42167",
-        "title": "Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.15528",
-        "published_at": "2026-12-11T14:00:00+09:00",
-        "summary": "arXiv:2612.15528v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) is increasingly used in financial applications where generated answers must be grounded in specific documents, filings, or disclosures. Yet even with relevant context, answers may contradict, overextend, or misinterpret the supplied evidence. This paper presents a comparative study of intrinsic hallucination detection for financial RAG, where the task is to determine whether an answer is faithful to a supplied…",
-        "category_score": 98,
-        "score_reason": "기업형 RAG 구축 시 가장 큰 걸림돌인 '환각 현상'과 '신뢰성'을 정면으로 다루며, 실제 비즈니스 환경에서의 정확도 평가 지표를 제시함.",
-        "keywords": [
-          "RAG",
-          "환각 탐지",
-          "금융 AI"
-        ],
-        "planning_insight": "RAG 기반 콘텐츠 생성 시스템을 설계할 때, 단순 응답 생성을 넘어 답변의 정확도를 실시간으로 검증하는 'Faithfulness' 모니터링 체계를 도입해야 함."
-      },
-      {
-        "rank": 2,
         "id": "a2e075d59b3d00ddd70a973bbbe8204d02c806bb34850fa2896cd7a2e332231b",
         "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
         "source": "arXiv cs.CL",
@@ -158,14 +218,35 @@
         "url": "https://arxiv.org/abs/2612.15525",
         "published_at": "2026-12-11T14:00:00+09:00",
         "summary": "arXiv:2612.15525v1 Announce Type: new Abstract: Tool-based memory systems enable agents to autonomously manage long-term memories, but may introduce substantial token overhead through unnecessary retrieval and excessive memory returns. We propose SwiftMem, a lightweight and token-efficient memory system that uses plain text files and three simple memory tools. SwiftMem introduces memory probing to guide retrieval decisions, tag-based query enhancement to improve retrieval quality, and Adaptive…",
-        "category_score": 95,
-        "score_reason": "에이전트 메모리 시스템의 고비용 문제를 해결하는 경량화 기술로, 자동화 에이전트의 효율적인 운용 가능성을 높임.",
+        "category_score": 98,
+        "score_reason": "LLM 에이전트의 메모리 효율성을 개선하여 실제 서비스 운영 시 비용 절감과 성능 최적화를 가능케 함",
         "keywords": [
-          "LLM 에이전트",
-          "메모리 시스템",
-          "효율화"
+          "에이전트",
+          "메모리",
+          "LLM",
+          "최적화"
         ],
-        "planning_insight": "개인화된 콘텐츠 자동 생성 에이전트를 구축할 때, 토큰 비용을 최소화하면서도 장기 기억을 효과적으로 유지하는 메모리 최적화 전략이 필수적임."
+        "planning_insight": "에이전트 서비스 기획 시 토큰 오버헤드를 줄이는 경량 메모리 시스템 도입으로 실시간성 확보 및 운영 비용 절감 전략 수립"
+      },
+      {
+        "rank": 2,
+        "id": "3bea0cb351fd8844b32f5ff48cf56b82873948ec9a92c30c8c68f048afc42167",
+        "title": "Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.15528",
+        "published_at": "2026-12-11T14:00:00+09:00",
+        "summary": "arXiv:2612.15528v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) is increasingly used in financial applications where generated answers must be grounded in specific documents, filings, or disclosures. Yet even with relevant context, answers may contradict, overextend, or misinterpret the supplied evidence. This paper presents a comparative study of intrinsic hallucination detection for financial RAG, where the task is to determine whether an answer is faithful to a supplied…",
+        "category_score": 95,
+        "score_reason": "금융 등 신뢰성이 중요한 도메인에서 RAG의 환각 현상을 제어하는 기술로, 콘텐츠 신뢰도 확보에 핵심적임",
+        "keywords": [
+          "RAG",
+          "할루시네이션",
+          "신뢰성",
+          "콘텐츠 검증"
+        ],
+        "planning_insight": "기업용 AI 콘텐츠 생성 파이프라인에서 할루시네이션 탐지 및 검증 아키텍처를 우선순위로 설계하여 신뢰도 기반의 자동화 환경 구축"
       },
       {
         "rank": 3,
@@ -178,51 +259,54 @@
         "published_at": "2026-12-11T14:00:00+09:00",
         "summary": "arXiv:2612.15511v1 Announce Type: new Abstract: Temporal questions fail when retrieval loses one entity, metric, or period even though the corpus contains every required fact. Pooled queries favor dominant passages, while early conflict resolution can collapse revisions, guidance, or historical values that remain valid for different periods. ChronoRAG-G converts a question into ordered evidence obligations, where each obligation names one required answer fact, and preserves a stable slot identi…",
         "category_score": 92,
-        "score_reason": "시간적 맥락(Temporal)을 기반으로 한 복잡한 질문 해결 능력을 개선한 RAG 기술로, 콘텐츠 분석 및 정보 검색 시스템 고도화에 필수적임.",
+        "score_reason": "시간적 흐름과 맥락을 파악하는 고도화된 RAG 기술로, 뉴스나 트렌드 분석 등 시계열 콘텐츠 자동화에 매우 적합함",
         "keywords": [
           "RAG",
-          "시계열 데이터",
-          "정보 검색"
+          "시계열",
+          "데이터 분석",
+          "컨텍스트"
         ],
-        "planning_insight": "시간의 흐름이 중요한 뉴스 분석이나 타임라인 기반 콘텐츠 추천 엔진에 도입하여 검색 정확도를 획기적으로 개선할 수 있음."
+        "planning_insight": "과거 기록과 현재 시점의 데이터를 통합 분석해야 하는 리포트 생성 및 요약 서비스에 도입하여 답변의 정확도 개선"
       },
       {
         "rank": 4,
-        "id": "7091a0f2a3a4eccf8f4e2d0b8cf4af4553b278d70dd3feeed2b0c0ce85bcd642",
-        "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+        "id": "257bfaa1b845c22ec5a731cf9c08b09753b4f10c6d4eddb826bf0d2ab37d1c97",
+        "title": "Selective Tool-Context Calibration for MCP Agents",
         "source": "arXiv cs.CL",
         "group": "ai_data",
         "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.15508",
-        "published_at": "2026-12-11T14:00:00+09:00",
-        "summary": "arXiv:2612.15508v1 Announce Type: new Abstract: Every production tool-calling stack validates tool names against a registry, so \"check the list\" sounds like a solved problem. We show it is not, on a deployed drug-discovery agent over an authoritative 41-tool registry. Putting the complete registry in the context window, together with an explicit statement that it is exhaustive, removes false denial of real tools (71% -> 0% for the base model, 76% -> 5% for its domain fine-tune, p 54%, p = 0.14;…",
+        "url": "https://arxiv.org/abs/2612.17474",
+        "published_at": "2026-12-14T14:00:00+09:00",
+        "summary": "arXiv:2612.17474v1 Announce Type: new Abstract: Zero-intervention Model Context Protocol deployments expose the full tool pool with original descriptions, but small open-weight LLMs struggle with large distracting pools, and full-pool prompting is costly or infeasible. We study selective tool-context calibration for frozen small LLMs: a training-free, accuracy-only calibration gate replaces an axis's fixed default only when the calibrated choice's advantage is statistically supported out-of-fol…",
         "category_score": 89,
-        "score_reason": "LLM의 툴 사용 시 발생하는 '과도한 거부' 및 '환각' 문제를 실무적 관점에서 지적함.",
+        "score_reason": "에이전트의 도구 선택 능력을 최적화하는 기법으로, 사용자 요청에 맞는 자동화 도구 연동 효율을 극대화함",
         "keywords": [
-          "툴 호출",
-          "LLM 제어",
-          "시스템 기획"
+          "에이전트",
+          "도구 사용",
+          "LLM",
+          "자동화"
         ],
-        "planning_insight": "AI 에이전트를 통한 업무 자동화 시스템 기획 시, 모델이 스스로 판단하게 두기보다 명확한 툴 레지스트리 관리 체계가 수반되어야 함."
+        "planning_insight": "다양한 외부 툴(API)을 사용하는 에이전트 환경에서 가용 도구를 적절히 제어하여 모델의 혼동을 줄이고 서비스 품질 제고"
       },
       {
         "rank": 5,
-        "id": "d67fae76e27237bd87a3f8baf6ec7ef28fb9afee572e2a9601f1fa73fb25eb36",
-        "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "id": "81f46afb418b3e0cf03e6b8da0ef6a65e72d25577cc9c78817ba26cdca0ff642",
+        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
         "source": "Hugging Face Blog",
         "group": "ai_data",
         "category": "open_source_ai",
-        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-        "published_at": "2026-12-10T18:18:08+09:00",
+        "url": "https://huggingface.co/blog/training-swarms-part-2",
+        "published_at": "2026-12-11T09:00:00+09:00",
         "summary": "",
-        "category_score": 85,
-        "score_reason": "멀티모달 시대의 핵심인 음성 인식 기술의 고도화를 다루며, 실시간 데이터 처리와 모델 최적화 지점을 제시함.",
+        "category_score": 86,
+        "score_reason": "다중 에이전트(Multi-agent) 시스템의 협업 방식에 대한 기술로, 콘텐츠 생성 및 기획 업무 자동화의 미래를 제시함",
         "keywords": [
-          "멀티모달",
-          "음성 인식",
-          "AI 모델"
+          "멀티 에이전트",
+          "협업",
+          "콘텐츠 자동화",
+          "AI 워크플로우"
         ],
-        "planning_insight": "영상 콘텐츠 자동 자막 생성, 음성 인터랙티브 서비스 등 멀티모달 서비스 기획 시 모델 정밀도와 비용 효율성을 균형 있게 고려해야 함."
+        "planning_insight": "단일 에이전트의 한계를 넘어, 역할 분담 기반의 에이전트 스웜(Swarm) 모델을 통해 콘텐츠 기획-제작-검수 자동화 체계 설계"
       }
     ]
   },
@@ -238,19 +322,19 @@
       "published_at": "2026-12-12T09:56:53+09:00",
       "summary": "[지디넷코리아]오픈AI가 한 번 지시하면 하루 이상 스스로 문제 해결에 매달리는 신형 인공지능(AI) 모델을 선보였다. 소프트웨어(SW) 개발과 하드웨어(HW) 설계 역량을 높이고 영상 속 소리와 움직임을 함께 분석하는 기능도 추가했다.오픈AI는 AI 모델 'GPT-6.3 아스트라'를 공개하고 챗GPT와 코덱스, 애플리케이션 프로그래밍 인터페이스(API)를 통해 제공한다고 12일 밝혔다.이번 모델에서 눈에 띄는 변화는 장시간 작업을 수행하는 '퍼시스턴트 모드'다. 코덱스와 리스폰스 API에 적용되는 이 기능은 이용자가 한 번 요청하면 AI가 여러 해결책을 시도하고 기존 가정을 재검토하며 결과물을 개선하는 방식으로 작동한다. 과제에 따라 작업 시간이 하루를 넘길 수도 있다.게임 개발에선 AI가 수천 차례 플레이를 시뮬레이션해 난도가 급격히 높아지는 구간을 찾아 수정할 수 있다. 애니메이션 제작에선 장면 구현에 필요한 전용 렌더링 도구를 직접 개발하고 조명을 반복 조정하는 작업까지 맡…",
       "category_score": 98,
-      "score_reason": "오픈AI의 GPT-6.3 아스트라 출시와 '퍼시스턴트 모드(장시간 자율 해결)' 도입은 단순 모델 업데이트를 넘어 AI 에이전트 시장의 기술적 변곡점을 제시함.",
+      "score_reason": "오픈AI의 신규 모델 'GPT-6.3 아스트라' 출시 및 '퍼시스턴트 모드(에이전트 자율성)' 도입은 AI 에이전트 시장의 기술적 변곡점이며, 코딩·전문 업무 효율화라는 강력한 트렌드를 제시함.",
       "keywords": [
         "AI 에이전트",
-        "퍼시스턴트 모드",
-        "워크플로우 자동화"
+        "자율성",
+        "워크플로우 혁신"
       ],
-      "planning_insight": "단순 콘텐츠 생성 중심의 AI 활용에서 벗어나, 데이터 수집-분석-보고서 작성 등 복합적인 업무 프로세스를 자동화하는 워크플로우 기획으로 전환해야 함.",
+      "planning_insight": "AI 에이전트를 활용한 24시간 자동화 콘텐츠 생산 파이프라인 기획 및 복합적인 문제 해결형 마케팅 캠페인 구조 설계 필요.",
       "integrated_score": 98,
       "criteria_scores": {
         "content_strategy": 25,
         "trend_signal_timeliness": 25,
-        "ai_data_relevance": 24,
-        "market_consumer_impact": 24
+        "ai_data_relevance": 25,
+        "market_consumer_impact": 23
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
@@ -258,11 +342,79 @@
         "AI·데이터 관련성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "오픈AI, 장시간 자율 문제 해결이 가능한 'GPT-6.3 아스트라' 공개",
-      "importance_reason": "AI가 단순 질문 응답을 넘어 스스로 과업을 수행하고 결과를 개선하는 '에이전트' 시대로 진입했음을 알리는 기술적 변곡점임."
+      "one_line_summary": "오픈AI의 'GPT-6.3 아스트라' 공개: AI가 스스로 문제를 해결하는 에이전트 시대로의 전환",
+      "importance_reason": "AI 모델이 단순히 질문에 답하는 단계를 넘어, 수일간 자율적 의사결정과 개선을 수행하는 '퍼시스턴트 모드' 도입은 서비스/콘텐츠 기획 패러다임의 근본적 변화를 의미함."
     },
     {
       "rank": 2,
+      "id": "c3e69a10b230f5454e040a82c7cc526cf61b797f9c60e01bedb93da74133fdaf",
+      "title": "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261213201725",
+      "published_at": "2026-12-13T20:28:24+09:00",
+      "summary": "[지디넷코리아]삼성전자가 국내 인공지능(AI) 반도체 기업 리벨리온에 2억 달러(약 2655억원) 규모 투자를 검토한다.리벨리온은 AI 연산에 특화한 신경망처리장치(NPU)를 설계하는 국내 팹리스 스타트업이다. 13일 업계에 따르면 삼성전자는 리벨리온에 2억 달러 규모 지분 투자를 검토하고 있는 것으로 알려졌다. 국내외 벤처캐피털(VC)도 별도로 1억 달러(약 1327억원) 투자를 계획하고 있어 총 유치 규모는 3억 달러(약 3982억원)에 이를 전망이다.투자가 성사되면 리벨리온의 투자 후 기업가치는 5조원으로 지난 3월 프리 IPO 당시 3조 4000억원보다 약 47% 높아진다.삼성전자는 미국 실리콘밸리 삼성전략혁신센터(SSIC) 산하 삼성카탈리스트펀드(SCF)를 통해 투자를 집행할 것으로 보인다. SCF는 삼성전자가 전액 출자한 벤처 투자 조직으로 AI 반도체 기업 텐스토렌트와 생성형 AI 기업 앤트로픽 등에 투자했다.양사 간 논의는 막바지 단계로 이르면 내년 1분기 중 투자…",
+      "category_score": 89,
+      "score_reason": "삼성전자의 국내 AI 팹리스 리벨리온 투자 검토는 하드웨어와 AI 소프트웨어 간의 전략적 연합을 보여주며 시장 전체의 AI 경쟁력 강화를 시사함.",
+      "keywords": [
+        "삼성전자",
+        "AI 반도체",
+        "리벨리온",
+        "인프라 전략"
+      ],
+      "planning_insight": "AI 기술 도입을 고려하는 기업들에게 인프라(칩/플랫폼)와 결합된 하이엔드 테크 기반의 리서치 콘텐츠 및 B2B 인사이트 제공 전략 수립.",
+      "integrated_score": 94,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 24
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "삼성전자의 AI 팹리스 '리벨리온' 투자: AI 하드웨어와 소프트웨어 생태계의 전략적 결합",
+      "importance_reason": "AI 성능 최적화를 위한 칩 설계 역량의 중요성이 커지며, 테크 기업들의 인프라 내재화 움직임이 콘텐츠 기획자가 고려해야 할 산업 환경의 핵심 변수가 됨."
+    },
+    {
+      "rank": 3,
+      "id": "c0e094805c0428f87b8f0bb79914d5111ff716fae5439bacf699aac75a414d7a",
+      "title": "ML 서빙, 모델만 완성하면 될까요?: 모델을 서비스하기 위해 DeciML이 풀어 온 문제들",
+      "source": "무신사 테크",
+      "group": "tech_blog",
+      "category": "fashion_commerce",
+      "url": "https://techblog.musinsa.com/ml-%EC%84%9C%EB%B9%99-%EB%AA%A8%EB%8D%B8%EB%A7%8C-%EC%99%84%EC%84%B1%ED%95%98%EB%A9%B4-%EB%90%A0%EA%B9%8C%EC%9A%94-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%84%9C%EB%B9%84%EC%8A%A4%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%B4-deciml%EC%9D%B4-%ED%92%80%EC%96%B4-%EC%98%A8-%EB%AC%B8%EC%A0%9C%EB%93%A4-506638f94e6f",
+      "published_at": "2026-12-14T07:01:01+09:00",
+      "summary": "이전 글: 예측을 넘어 결정과 발견으로: DeciML과 NeXA를 만든 이유 안녕하세요. 무신사 Core-E Personalization 팀에서 DeciML을 만들고 있는 ML Engineer 김윤태입니다. 앞선 1편에서는 DeciML과 NeXA를 만든 이유와, 반복되는 운영 문제를 플랫폼이 맡도록 한 설계 방향을 설명했습니다. 이번 편에서는 실제 서빙 환경에서 마주한 제약을 어떻게 해석하고, 그에 맞춰 실행 방식과 운영 기준을 어떻게 정했는지 이야기해보려고 합니다. ML 모델을 서비스하다 보면 모델의 추론 속도와 상관없이 서비스가 기다릴 수 있는 시간 안에 결과를 주지 못하는 경우가 종종 발생합니다. 요청을 처리할 때는 모델 연산 외에도 피처 데이터 등을 조회하고 앞선 요청의 처리가 끝나기를 기다리기도 하면서 부가적인 지연 시간이 생기기 때문입니다. 그렇다고 결과를 미리 계산해 두자니, 유효 시간이 짧으면 대용량 추론을 자주 돌려야 하고, 가능한 결과의 조합이 많아지면 계산보다…",
+      "category_score": 95,
+      "score_reason": "단순 모델 개발을 넘어 ML 서빙 운영의 제약 사항을 서비스 관점에서 해석하고, 이를 플랫폼화하는 전략적 접근을 다루고 있어 실무적 인사이트가 매우 높음.",
+      "keywords": [
+        "ML 서빙",
+        "플랫폼 최적화",
+        "사용자 경험",
+        "개인화"
+      ],
+      "planning_insight": "개인화 추천 시스템 도입 시 기술적 제약 사항을 비즈니스 로직과 결합하여 사용자에게 심리스(Seamless)한 경험을 제공하는 기획 프로세스 공유.",
+      "integrated_score": 92,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "무신사 기술블로그: 모델 개발을 넘어 '서비스 가용성'에 맞춘 ML 서빙 운영 전략",
+      "importance_reason": "AI 모델의 성능(정확도)보다 실제 서비스 환경에서의 지연 시간(Latency) 관리가 사용자 경험(UX)과 직결됨을 보여주는 실무적 지표."
+    },
+    {
+      "rank": 4,
       "id": "3bea0cb351fd8844b32f5ff48cf56b82873948ec9a92c30c8c68f048afc42167",
       "title": "Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG",
       "source": "arXiv cs.CL",
@@ -271,134 +423,68 @@
       "url": "https://arxiv.org/abs/2612.15528",
       "published_at": "2026-12-11T14:00:00+09:00",
       "summary": "arXiv:2612.15528v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) is increasingly used in financial applications where generated answers must be grounded in specific documents, filings, or disclosures. Yet even with relevant context, answers may contradict, overextend, or misinterpret the supplied evidence. This paper presents a comparative study of intrinsic hallucination detection for financial RAG, where the task is to determine whether an answer is faithful to a supplied…",
-      "category_score": 98,
-      "score_reason": "기업형 RAG 구축 시 가장 큰 걸림돌인 '환각 현상'과 '신뢰성'을 정면으로 다루며, 실제 비즈니스 환경에서의 정확도 평가 지표를 제시함.",
+      "category_score": 95,
+      "score_reason": "금융 등 신뢰성이 중요한 도메인에서 RAG의 환각 현상을 제어하는 기술로, 콘텐츠 신뢰도 확보에 핵심적임",
       "keywords": [
         "RAG",
-        "환각 탐지",
-        "데이터 신뢰성"
+        "할루시네이션",
+        "신뢰성",
+        "금융"
       ],
-      "planning_insight": "RAG 기반 정보 큐레이션 서비스 구축 시, 답변의 충실도(Faithfulness)를 실시간 모니터링하고 검증하는 레이어를 반드시 포함해야 함.",
-      "integrated_score": 95,
+      "planning_insight": "기업 블로그 및 리포트 작성 시 AI 자동화 프로세스에 적용 가능한 '신뢰도 검증 필터링 시스템' 아키텍처 설계.",
+      "integrated_score": 90,
       "criteria_scores": {
         "content_strategy": 23,
-        "trend_signal_timeliness": 24,
+        "trend_signal_timeliness": 21,
         "ai_data_relevance": 25,
-        "market_consumer_impact": 23
+        "market_consumer_impact": 21
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
         "AI·데이터 관련성"
       ],
-      "one_line_summary": "금융 RAG 모델의 환각 탐지(Hallucination Detection) 비교 연구",
-      "importance_reason": "기업용 AI 도입의 최대 걸림돌인 신뢰성 문제를 정면으로 다루며, 데이터 기반 서비스의 정확도 관리 가이드를 제시함."
+      "one_line_summary": "금융 RAG 모델의 할루시네이션 탐지 및 검증 기술: AI 콘텐츠 신뢰도 확보를 위한 필수 전략",
+      "importance_reason": "생성형 AI가 확산될수록 기업이 가장 경계해야 할 것은 잘못된 정보의 확산이며, 이를 제어하는 기술적 아키텍처는 콘텐츠 전략가에게 필수적인 리스크 관리 지표임."
     },
     {
-      "rank": 3,
-      "id": "7aacb0aaea926ba9c5195a9df595b75bde0a7f17017ae57ce71fb5d0da47b967",
-      "title": "자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기",
-      "source": "카카오 기술블로그",
+      "rank": 5,
+      "id": "737c26ab38826d25be421f72b9fab1eea4022b0e3f93a21ab479fbd5f2a1c46a",
+      "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+      "source": "네이버 D2",
       "group": "tech_blog",
-      "category": "platform_tech",
-      "url": "https://tech.kakao.com/posts/853",
-      "published_at": "2026-12-11T00:00:00+09:00",
-      "summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니모달 AI 모델 ‘Kanana-o’ 를 연구·개발하는 Edwin(강우영), James(이재명), Jayden(부종철), Brook(박범희), Daniel(김영준)입니다. Kanana-o는 텍스트뿐 아니라 이미지와 음성을 함께 이해하고, 음성으로도 답할 수 있는 카카오의 자체 옴니모달 AI 모델입니다. 저희는 2025년 5월 옴니모달 AI 모델 개발기를 국내 최초로 공개한 데 이...",
-      "category_score": 87,
-      "score_reason": "온디바이스 옴니모달 AI 기술을 통해 서비스의 사용자 경험(UX) 확장 가능성을 제시함. 단순히 인프라 기술에 그치지 않고, 텍스트·이미지·음성을 통합하는 제품 전략을 보여주어 기획적 가치가 높음.",
+      "category": "search_ai",
+      "url": "https://d2.naver.com/helloworld/3951194",
+      "published_at": "2026-12-14T13:33:37+09:00",
+      "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 실사에 가까운 ai 인물을 만들고 이를 이용해서 긴 영상을 만드는데 필요한 프롬프트 작성 방법을 공유합니다. ​ 발표 대상 AI로 이미지·영상을 만드는 데 관심 있는 분 MCP와 시각적 프롬프팅 활용법이 궁금한 분 ​ 목차 서문 실사 같은 AI 사진 MCP Registry 시각적인 프롬프팅 광고 이미지 영상 만들기 kpop 댄스 쇼츠 ​ ​ ​ ◎ NAVER Engineering Day란? ​ NAVER에서는 사내 개발 경험과 기술 트렌드를 교류를 할 수 있는 프로그램이 많이 있습니다. 그중 이제는 매회 평균 100개 이상의 발표가 이루어지는 NAVER Engineering Day를 빼놓을 수 없는데요. 2016년부터 시작된 ENGINEERING DAY는 실무에서의 기술 개발 경험과 새로운 기술과 플랫폼 도입 시 유용하게 활용될 수 있는 팁 등을 공유…",
+      "category_score": 92,
+      "score_reason": "AI 기술(MCP, 프롬프팅)을 실제 광고 소재 제작이라는 비즈니스 영역에 어떻게 적용하는지 구체적인 워크플로우를 제시함.",
       "keywords": [
-        "온디바이스 AI",
-        "옴니모달",
-        "사용자 경험"
+        "광고 제작",
+        "프롬프팅",
+        "MCP",
+        "AI 콘텐츠 제작"
       ],
-      "planning_insight": "텍스트 위주의 단순 챗봇 인터페이스를 넘어, 음성과 이미지가 결합된 멀티모달 UX 콘텐츠로 서비스 기획을 확장할 시점임.",
-      "integrated_score": 93,
+      "planning_insight": "브랜디드 콘텐츠 및 숏폼 제작 시 프롬프트 엔지니어링을 통한 브랜드 정체성 유지 및 영상 퀄리티 관리 프레임워크 구축.",
+      "integrated_score": 88,
       "criteria_scores": {
-        "content_strategy": 24,
-        "trend_signal_timeliness": 23,
-        "ai_data_relevance": 23,
-        "market_consumer_impact": 23
-      },
-      "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성",
-        "시장·소비자 영향력"
-      ],
-      "one_line_summary": "카카오, 텍스트·이미지·음성을 통합 이해하는 온디바이스 옴니모달 AI 모델 개발",
-      "importance_reason": "클라우드 의존도를 낮추고 기기 내에서 처리하는 '온디바이스 AI'와 감각을 통합하는 '옴니모달' 트렌드를 보여줌."
-    },
-    {
-      "rank": 4,
-      "id": "a2e075d59b3d00ddd70a973bbbe8204d02c806bb34850fa2896cd7a2e332231b",
-      "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
-      "source": "arXiv cs.CL",
-      "group": "ai_data",
-      "category": "llm_nlp_research",
-      "url": "https://arxiv.org/abs/2612.15525",
-      "published_at": "2026-12-11T14:00:00+09:00",
-      "summary": "arXiv:2612.15525v1 Announce Type: new Abstract: Tool-based memory systems enable agents to autonomously manage long-term memories, but may introduce substantial token overhead through unnecessary retrieval and excessive memory returns. We propose SwiftMem, a lightweight and token-efficient memory system that uses plain text files and three simple memory tools. SwiftMem introduces memory probing to guide retrieval decisions, tag-based query enhancement to improve retrieval quality, and Adaptive…",
-      "category_score": 95,
-      "score_reason": "에이전트 메모리 시스템의 고비용 문제를 해결하는 경량화 기술로, 자동화 에이전트의 효율적인 운용 가능성을 높임.",
-      "keywords": [
-        "LLM 에이전트",
-        "메모리 최적화",
-        "비용 효율성"
-      ],
-      "planning_insight": "개인화된 콘텐츠를 지속적으로 생성/추천하는 AI 에이전트 설계 시, 장기 기억 관리와 토큰 비용 최적화는 생존을 위한 필수 전략임.",
-      "integrated_score": 91,
-      "criteria_scores": {
-        "content_strategy": 22,
-        "trend_signal_timeliness": 23,
-        "ai_data_relevance": 24,
+        "content_strategy": 23,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 21,
         "market_consumer_impact": 22
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
         "트렌드 신호성·시의성",
-        "AI·데이터 관련성"
-      ],
-      "one_line_summary": "LLM 에이전트를 위한 경량화된 토큰 효율적 메모리 시스템 'SwiftMem'",
-      "importance_reason": "지속적인 콘텐츠 자동화 에이전트 운영 시 발생하는 고비용/고토큰 문제를 해결하는 실무적 기술임."
-    },
-    {
-      "rank": 5,
-      "id": "1491978def76429eb64dba12441863f6a94687f6cb697a9c9c030f2ca8474194",
-      "title": "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다",
-      "source": "ZDNet Korea",
-      "group": "news",
-      "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261213154751",
-      "published_at": "2026-12-13T15:47:51+09:00",
-      "summary": "[지디넷코리아]지디넷코리아는 IT 업계의 이슈를 미리 체크하는 '이번 주 꼭 챙겨봐야 할 뉴스'를 제공합니다. '꼭 챙길 뉴스'는 정보통신, 소프트웨어(SW), 전자기기, 소재부품, 콘텐츠, 플랫폼, e커머스, 금융, 디지털 헬스케어, 게임, 블록체인, 과학 등의 소식을 담았습니다. 바쁜 현대인들의 월요병을 조금이나마 덜어 줄 '꼭 챙길 뉴스'를 통해 한 주 동안 발생할 IT 이슈를 미리 확인해 보시기 바랍니다. [편집자주]전국민이 쓸 수 있는 AI 서비스가 '모두의 AI'가 15일부터 사용할 수 있게 됩니다. 3개 컨소시엄을 중심으로 국내 여러 기업이 참여하고 정부의 지원을 통한 국산 AI 서비스에 이목이 집중됩니다. 이에 앞서 14일 '모두의 AI' 출시 행사를 개최합니다. 국민 누구나 국산 인공지능(AI) 서비스를 이용할 수 있도록 추진한 모두의 AI 사업 비전과 발전 방향을 발표합니다. SK텔레콤·카카오·KT 등 3사가 각사 AI 서비스를 소개하며 일반 국민이 직접 서비스를…",
-      "category_score": 95,
-      "score_reason": "국가적 차원의 '모두의 AI' 도입은 AI 대중화의 신호탄이며, 국내 기업들의 생태계 결합 사례로서 트렌드 확장성이 매우 높음.",
-      "keywords": [
-        "AI 대중화",
-        "국가인프라",
-        "AI 리터러시"
-      ],
-      "planning_insight": "AI 일상화에 따라 일반 대중의 AI 리터러시가 높아질 것으로 예상됨. 이를 타깃으로 한 쉬운 활용 가이드와 대중적인 AI 활용 사례 캠페인이 유효함.",
-      "integrated_score": 89,
-      "criteria_scores": {
-        "content_strategy": 22,
-        "trend_signal_timeliness": 23,
-        "ai_data_relevance": 21,
-        "market_consumer_impact": 23
-      },
-      "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "전 국민 대상 '모두의 AI' 서비스 15일 출시",
-      "importance_reason": "AI 기술이 특정 기업의 도구를 넘어 국가적 인프라로 자리 잡으며 서비스 환경의 근본적 변화를 예고함."
+      "one_line_summary": "네이버 D2: MCP 기반 프롬프팅을 활용한 실사 느낌의 광고 영상 자동화 제작법",
+      "importance_reason": "AI 기술을 실제 마케팅 소재(광고 영상) 제작 워크플로우에 직접 대입하여 생산성을 극대화한 구체적인 방법론 제시."
     }
   ],
   "hot_keywords": [
     {
       "keyword": "AI",
-      "count": 84,
+      "count": 88,
       "groups": [
         "ai_data",
         "news",
@@ -416,37 +502,45 @@
       "keyword": "데이터",
       "count": 19,
       "groups": [
-        "news"
+        "news",
+        "tech_blog"
       ],
       "sources": [
         "ZDNet Korea",
-        "매일경제 기업"
+        "매일경제 기업",
+        "무신사 테크"
       ]
     },
     {
-      "keyword": "분석",
+      "keyword": "model",
       "count": 17,
       "groups": [
-        "news"
+        "ai_data",
+        "tech_blog"
       ],
       "sources": [
-        "ZDNet Korea"
+        "Hugging Face Blog",
+        "arXiv cs.CL",
+        "카카오 기술블로그"
       ]
     },
     {
       "keyword": "플랫폼",
-      "count": 16,
+      "count": 17,
       "groups": [
-        "news"
+        "news",
+        "tech_blog"
       ],
       "sources": [
         "ZDNet Korea",
-        "매일경제 기업"
+        "네이버 D2",
+        "매일경제 기업",
+        "무신사 테크"
       ]
     },
     {
-      "keyword": "콘텐츠",
-      "count": 12,
+      "keyword": "분석",
+      "count": 16,
       "groups": [
         "news"
       ],
@@ -456,9 +550,9 @@
     }
   ],
   "overall_summary": [
-    "AI는 단순 답변 제공을 넘어 '스스로 해결하고 과업을 수행하는 에이전트' 모델로 급격히 진화하고 있음.",
-    "기술의 완성도만큼이나 비즈니스 적용을 위한 '환각 방지(신뢰성)'와 '운영 효율성(메모리/비용 최적화)'이 주요 연구 과제로 급부상함.",
-    "온디바이스 및 옴니모달 기술이 대중화되면서, 콘텐츠 전략가들은 텍스트 기반 기획을 넘어 감각 통합형 UX 기획을 준비해야 하는 시점임."
+    "AI 에이전트의 자율적 문제 해결 능력이 강화됨에 따라 단순 챗봇 생태계에서 업무 자동화 워크플로우로 중심이 이동하고 있습니다.",
+    "기술 기업들은 모델 성능 고도화와 함께 서비스 가용성, 인프라 내재화, 데이터 신뢰성 확보라는 실무적 가치를 해결하는 단계에 진입했습니다.",
+    "콘텐츠 전략가들은 이제 AI를 단순 도구가 아닌 '협업 팀원'으로 정의하고, 제작 파이프라인에 AI 신뢰도 검증과 인프라 최적화 전략을 포함해야 합니다."
   ],
   "method": "gemini",
   "fallback_used": false,

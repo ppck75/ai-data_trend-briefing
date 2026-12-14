@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-14T09:01:43.490494+09:00",
+  "updated_at": "2026-12-14T19:08:59.852486+09:00",
   "archives": [
+    {
+      "id": "2026-12-14_19-08",
+      "date": "2026-12-14",
+      "time": "19:08",
+      "label": "2026-12-14 19:08",
+      "generated_at": "2026-12-14T19:08:23.729842+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "model",
+        "플랫폼",
+        "분석"
+      ],
+      "integrated_titles": [
+        "오픈AI, 'GPT-6.3 아스트라' 공개…코딩·전문 업무 평가서 1위",
+        "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토",
+        "ML 서빙, 모델만 완성하면 될까요?: 모델을 서비스하기 위해 DeciML이 풀어 온 문제들",
+        "Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG",
+        "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅"
+      ],
+      "path_json": "archive/2026-12-14/19-08.json",
+      "path_md": "archive/2026-12-14/19-08.md"
+    },
     {
       "id": "2026-12-14_07-35",
       "date": "2026-12-14",
