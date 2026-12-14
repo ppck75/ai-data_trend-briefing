@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-14T19:08:59.852486+09:00",
+  "updated_at": "2026-12-15T04:53:45.446179+09:00",
   "archives": [
+    {
+      "id": "2026-12-15_04-53",
+      "date": "2026-12-15",
+      "time": "04:53",
+      "label": "2026-12-15 04:53",
+      "generated_at": "2026-12-15T04:53:26.334302+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "플랫폼",
+        "분석",
+        "데이터",
+        "콘텐츠"
+      ],
+      "integrated_titles": [
+        "페르소나AI, '모두의 AI' 에이전트 서비스 출시… 전 국민 AI시대 연다",
+        "AI 에이전트가 바꾼 경쟁 공식…국산 AI에 기회",
+        "ML 서빙, 모델만 완성하면 될까요?: 모델을 서비스하기 위해 DeciML이 풀어 온 문제들",
+        "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+        "Selective Tool-Context Calibration for MCP Agents"
+      ],
+      "path_json": "archive/2026-12-15/04-53.json",
+      "path_md": "archive/2026-12-15/04-53.md"
+    },
     {
       "id": "2026-12-14_19-08",
       "date": "2026-12-14",

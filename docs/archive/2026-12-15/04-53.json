@@ -1,0 +1,530 @@
+{
+  "briefing_date": "2026-12-15",
+  "generated_at": "2026-12-15T04:53:26.334302+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 186,
+    "tech_blog": 4,
+    "ai_data": 10
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "d18b0eaf464b9e2a4a02e17979dfeebdf75907a7f3a5e2db818ca4bd0c68c645",
+        "title": "페르소나AI, '모두의 AI' 에이전트 서비스 출시… 전 국민 AI시대 연다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261214192935",
+        "published_at": "2026-12-14T19:29:35+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 전문기업 페르소나AI(대표 유승재)가 정부의 대국민 인공지능 서비스인 ‘모두의 AI’ 사업을 통해 AI 에이전트 대중화에 나선다.과학기술정보통신부가 추진하는 ‘모두의 AI’는 15일 정식 출범한다. SK텔레콤, 카카오, KT 등 국내 대표 기업들이 국산 AI 모델을 기반으로 국민 누구나 비용 부담 없이 인공지능을 활용할 수 있는 서비스를 선보인다.앞서 과학기술정보통신부는 14일 서울 광진구 파이팩토리에서 배경훈 부총리 겸 과기정통부 장관과 SK텔레콤·KT·카카오 최고경영자(CEO), 일반 국민 등 300여명이 참석한 가운데 '모두아이' 출시 행사를 열어 세부 서비스를 처음 공개했다. '모두 아이'는 과기정통부가 이전 '모두의 AI'를 약칭으로 한 것으로, 이날 공식 출범했다.오는 15일부터 스마트폰 애플리케이션뿐 아니라 전화와 문자, 메신저, TV 등 다양한 수단으로 AI를 이용하고, 각종 생활 정보 검색부터 예약·공공서비스 신청까지 무료로 AI의 도…",
+        "category_score": 98,
+        "score_reason": "정부와 주요 플랫폼 기업(SKT, KT, 카카오)이 결합한 국가 단위의 AI 에이전트 서비스 출시는 소비자 경험의 근본적 변화를 예고하며, 국내외 AI 플랫폼 경쟁의 핵심 트렌드로 확장됨.",
+        "keywords": [
+          "AI 에이전트",
+          "플랫폼",
+          "국가 전략"
+        ],
+        "planning_insight": "범국민 AI 서비스 확산에 따른 'AI 리터러시' 콘텐츠와 에이전트 활용 가이드라인을 중심으로 한 정보성 콘텐츠 기획 필요."
+      },
+      {
+        "rank": 2,
+        "id": "72837f387f0f72d5ed67ae1f8a6f75066c8f9aad00a3ea18415d329325f267a7",
+        "title": "최수연 \"세제 혜택\"·정신아 \"AI 규제 정비\"…개보위원장 만난 플랫폼 대표들",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261214184417",
+        "published_at": "2026-12-14T19:05:19+09:00",
+        "summary": "[지디넷코리아]최수연 네이버 대표가 개인정보 유출 사고를 예방하기 위해 투자하는 기업에 세제 혜택을 제공해달라고 정부에 제안했다. 정신아 카카오 대표는 이용자를 대신해 판단하고 행동하는 인공지능(AI) 에이전트의 등장으로 기존 개인정보 보호 법체계를 적용하는 데 한계가 있다며 제도 개선을 요청했다.개인정보보호위원회는 14일 오전 서울 중구 한국프레스센터에서 주요 플랫폼 기업 최고경영자(CEO)들과 정책 소통 간담회를 열고 개인정보 유출 예방과 AI 시대 개인정보 보호 방안을 논의했다.이날 간담회에는 송경희 개인정보위원장을 비롯해 최수연 네이버 대표, 정신아 카카오 대표, 해롤드 로저스 쿠팡 대표, 김범석 우아한형제들 대표, 허서홍 GS리테일 대표와 각 사 개인정보보호책임자(CPO)가 참석했다.최수연 대표는 AI 기술 발전으로 사이버 공격이 정교해지고 규모도 커지면서 기업이 감당해야 하는 보안 부담이 커지고 있다고 토로했다. 공격자는 단 한 곳의 취약점만 찾아내면 되지만 이를 방어하…",
+        "category_score": 95,
+        "score_reason": "플랫폼 기업 CEO들과 규제 당국 간의 AI 법체계 정비 논의는 향후 광고, 개인정보 활용, 커머스 데이터 정책에 직접적인 영향을 미치는 구조적 변화 신호임.",
+        "keywords": [
+          "플랫폼",
+          "AI 규제",
+          "개인정보"
+        ],
+        "planning_insight": "AI 에이전트 시대의 데이터 보안 및 프라이버시 이슈를 다루는 전문성 있는 분석 콘텐츠를 통해 업계 리더십 확보."
+      },
+      {
+        "rank": 3,
+        "id": "7ce091f071ca9d4ce405002b63a664dc9b6b253dc65c9a8444e85d21ebeb9bf2",
+        "title": "AI 에이전트가 바꾼 경쟁 공식…국산 AI에 기회",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261211172924",
+        "published_at": "2026-12-12T22:22:23+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 에이전트 확산으로 국산 AI 모델에도 기회가 생겼다. 높은 성능뿐 아니라 적은 비용으로 업무를 처리하는 능력도 중요해지고 있어서다.글로벌 AI 모델 중개 플랫폼 오픈라우터가 지난 8일(현지시간) 공개한 '2026년 AI 현황' 보고서에 따르면 AI 에이전트 활용이 늘면서 가격 경쟁력을 갖춘 중국 AI 모델 사용량이 급증했다.최근 8주간 오픈웨이트 모델 사용량 중 중국 기업이 차지한 비중은 87%에 달했다. 오픈웨이트는 외부에서도 모델을 내려받아 구동할 수 있도록 학습 결과인 가중치를 공개한 모델이다.AI 에이전트는 사람이 질문하고 답변을 받는 기존 AI 서비스와 달리 업무를 마칠 때까지 AI 모델을 반복해서 사용한다. 소프트웨어 개발을 맡기면 코드를 작성하고 오류를 찾고 수정하는 과정마다 AI 모델을 이용하는 식이다.실제로 올해 10월 오픈라우터에서 AI 에이전트형 요청 1건당 평균 토큰 사용량은 사람 중심 요청의 24배에 달했다. 토큰은 AI가 정보…",
+        "category_score": 92,
+        "score_reason": "AI 에이전트의 확산으로 인해 모델의 '토큰 비용'과 '운영 효율성'이 기업 경쟁력의 핵심 지표로 부상하고 있으며, 이는 기존 AI 마케팅 시장의 판도를 바꾸는 신호임.",
+        "keywords": [
+          "AI 에이전트",
+          "비용 효율화",
+          "시장 변화"
+        ],
+        "planning_insight": "단순 AI 기술 소개를 넘어, 기업 입장에서의 비용 절감과 실질적인 생산성 향상 데이터를 결합한 실용적 콘텐츠가 반복 수요를 창출할 것임."
+      },
+      {
+        "rank": 4,
+        "id": "fdcc1b70e4f3372dc330586078186ec2e411c8cbada40e3fa6ab3a12a15ca2bd",
+        "title": "숏폼 제작부터 성과 분석까지 ‘올인원’…AI 마케팅 가성비 플랫폼 ‘위컷’ 출격",
+        "source": "매일경제 기업",
+        "group": "news",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/business/12233839",
+        "published_at": "2026-12-14T17:20:19+09:00",
+        "summary": "1인 크리에이터와 소상공인의 최대 고민인 소셜미디어(SNS) 콘텐츠 제작 시간과 비용을 줄여줄 수 잇는 통합 자동화 도구가 나왔다. 국내 소프트웨어 개발 기업 루프컴퍼니는 인공지능..",
+        "category_score": 89,
+        "score_reason": "숏폼 콘텐츠 제작과 마케팅 성과 분석의 자동화는 소상공인과 1인 크리에이터의 소비자 행동 및 비즈니스 방식을 변화시키는 실질적인 커머스 도구임.",
+        "keywords": [
+          "숏폼",
+          "AI 마케팅",
+          "커머스",
+          "자동화"
+        ],
+        "planning_insight": "AI 기반 마케팅 자동화 툴 활용법을 튜토리얼 형태로 제공하여 잠재 고객의 직접적인 행동을 유도하는 참여형 콘텐츠 전략."
+      },
+      {
+        "rank": 5,
+        "id": "4fb616611ae5fbb37ba0b6502a7ea4cf94ba92a3c503112deffa3f288d3e382b",
+        "title": "키노라이츠, 왓챠 인수 마무리…시리즈B 투자도 유치",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261214201626",
+        "published_at": "2026-12-14T20:18:04+09:00",
+        "summary": "[지디넷코리아]콘텐츠 검색·추천 플랫폼 키노라이츠가 토종 온라인동영상서비스(OTT) 왓챠를 품었다. 이용자 취향을 분석해 해외 콘텐츠 판권을 확보하는 기존 사업에 자체 OTT를 더해 콘텐츠 수입부터 유통, 시청까지 아우르는 사업 구조를 갖추게 됐다.키노라이츠(공동대표 양준영·장승룡)는 왓챠 인수 절차를 마무리하고 시리즈B 투자를 유치했다고 14일 밝혔다.서울회생법원은 지난 11일 관계인집회를 열고 키노라이츠의 왓챠 인수를 담은 회생계획을 인가했다.이번 투자에는 케이넷투자파트너스, 코로프라넥스트코리아, 에스투엘파트너스 등이 신규 투자자로 이름을 올렸다. 기존 주주인 카카오벤처스와 유니온투자파트너스도 참여했다.키노라이츠가 왓챠 인수를 통해 주목하는 것은 콘텐츠 취향 데이터와 유통 채널의 결합이다. 월간 이용자 100만명 규모의 키노라이츠와 7억건 이상의 별점·리뷰를 보유한 왓챠피디아의 데이터를 활용해 이용자 수요에 맞는 작품을 발굴하고 왓챠를 통해 제공한다는 전략이다.2018년 설립된…",
+        "category_score": 85,
+        "score_reason": "데이터 기반 콘텐츠 검색 플랫폼이 직접 OTT 서비스를 인수하는 것은 콘텐츠 생태계 내 '수입-유통-소비'의 수직 계열화 흐름을 보여주는 시장 변화 사례임.",
+        "keywords": [
+          "콘텐츠 플랫폼",
+          "OTT",
+          "데이터"
+        ],
+        "planning_insight": "데이터 기반의 개인화 추천이 어떻게 콘텐츠 소비를 바꾸는지 분석하는 업계 리포트 형식의 심층 콘텐츠 기획."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "c0e094805c0428f87b8f0bb79914d5111ff716fae5439bacf699aac75a414d7a",
+        "title": "ML 서빙, 모델만 완성하면 될까요?: 모델을 서비스하기 위해 DeciML이 풀어 온 문제들",
+        "source": "무신사 테크",
+        "group": "tech_blog",
+        "category": "fashion_commerce",
+        "url": "https://techblog.musinsa.com/ml-%EC%84%9C%EB%B9%99-%EB%AA%A8%EB%8D%B8%EB%A7%8C-%EC%99%84%EC%84%B1%ED%95%98%EB%A9%B4-%EB%90%A0%EA%B9%8C%EC%9A%94-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%84%9C%EB%B9%84%EC%8A%A4%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%B4-deciml%EC%9D%B4-%ED%92%80%EC%96%B4-%EC%98%A8-%EB%AC%B8%EC%A0%9C%EB%93%A4-506638f94e6f",
+        "published_at": "2026-12-14T07:01:01+09:00",
+        "summary": "이전 글: 예측을 넘어 결정과 발견으로: DeciML과 NeXA를 만든 이유 안녕하세요. 무신사 Core-E Personalization 팀에서 DeciML을 만들고 있는 ML Engineer 김윤태입니다. 앞선 1편에서는 DeciML과 NeXA를 만든 이유와, 반복되는 운영 문제를 플랫폼이 맡도록 한 설계 방향을 설명했습니다. 이번 편에서는 실제 서빙 환경에서 마주한 제약을 어떻게 해석하고, 그에 맞춰 실행 방식과 운영 기준을 어떻게 정했는지 이야기해보려고 합니다. ML 모델을 서비스하다 보면 모델의 추론 속도와 상관없이 서비스가 기다릴 수 있는 시간 안에 결과를 주지 못하는 경우가 종종 발생합니다. 요청을 처리할 때는 모델 연산 외에도 피처 데이터 등을 조회하고 앞선 요청의 처리가 끝나기를 기다리기도 하면서 부가적인 지연 시간이 생기기 때문입니다. 그렇다고 결과를 미리 계산해 두자니, 유효 시간이 짧으면 대용량 추론을 자주 돌려야 하고, 가능한 결과의 조합이 많아지면 계산보다…",
+        "category_score": 95,
+        "score_reason": "단순 모델 개발을 넘어 ML을 서비스화하는 과정에서의 운영적 제약과 플랫폼 설계 전략을 상세히 다루어, 데이터 기반 서비스 기획 및 제품 운영에 실질적인 인사이트를 제공함.",
+        "keywords": [
+          "ML 서빙",
+          "플랫폼 운영",
+          "개인화",
+          "서비스 기획"
+        ],
+        "planning_insight": "모델의 성능보다 실제 서빙 환경의 제약 조건을 고려한 운영 로직 설계가 사용자 경험(Latency)에 직결됨을 시사함."
+      },
+      {
+        "rank": 2,
+        "id": "737c26ab38826d25be421f72b9fab1eea4022b0e3f93a21ab479fbd5f2a1c46a",
+        "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/3951194",
+        "published_at": "2026-12-14T13:33:37+09:00",
+        "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 실사에 가까운 ai 인물을 만들고 이를 이용해서 긴 영상을 만드는데 필요한 프롬프트 작성 방법을 공유합니다. ​ 발표 대상 AI로 이미지·영상을 만드는 데 관심 있는 분 MCP와 시각적 프롬프팅 활용법이 궁금한 분 ​ 목차 서문 실사 같은 AI 사진 MCP Registry 시각적인 프롬프팅 광고 이미지 영상 만들기 kpop 댄스 쇼츠 ​ ​ ​ ◎ NAVER Engineering Day란? ​ NAVER에서는 사내 개발 경험과 기술 트렌드를 교류를 할 수 있는 프로그램이 많이 있습니다. 그중 이제는 매회 평균 100개 이상의 발표가 이루어지는 NAVER Engineering Day를 빼놓을 수 없는데요. 2016년부터 시작된 ENGINEERING DAY는 실무에서의 기술 개발 경험과 새로운 기술과 플랫폼 도입 시 유용하게 활용될 수 있는 팁 등을 공유…",
+        "category_score": 90,
+        "score_reason": "AI 기술을 광고 콘텐츠 제작이라는 구체적인 서비스 영역에 접목하여 프롬프팅 전략을 공유함. 마케팅 자동화 및 콘텐츠 전략가에게 매우 유용한 실무적 가이드를 제공함.",
+        "keywords": [
+          "AI",
+          "프롬프팅",
+          "광고 콘텐츠",
+          "디지털 마케팅"
+        ],
+        "planning_insight": "AI 생성형 모델을 활용할 때 일관된 브랜드 품질(실사 느낌)을 유지하기 위한 체계적인 프롬프트 구조화 방법론을 제시함."
+      },
+      {
+        "rank": 3,
+        "id": "baa3d748262073080829162f9cc895d6f241991497ca3bf21de520d562ddd9c8",
+        "title": "당근의 Inbound Traffic 안정성 향상기: HAProxy → NLB → Istio Ingress Gateway 구간의 타임아웃 트러블슈팅",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%EB%8B%B9%EA%B7%BC%EC%9D%98-inbound-traffic-%EC%95%88%EC%A0%95%EC%84%B1-%ED%96%A5%EC%83%81%EA%B8%B0-haproxy-nlb-istio-ingress-gateway-%EA%B5%AC%EA%B0%84%EC%9D%98-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-ca60c01af1f1",
+        "published_at": "2026-12-14T10:50:20+09:00",
+        "summary": "안녕하세요, 저는 당근 SRE팀 클라우드파트에서 일하고 있는 Yany(최용환)입니다. 저는 당근의 클라우드 인프라 전반을 관리하고 있고, 특히 당근 및 당근페이의 트래픽 경로가 안정적으로 동작하도록 운영하고 있어요. 최근 HAProxy와 Istio Ingress Gateway 사이 구간에서 두 가지 타임아웃 이슈를 겪었어요. 이 글에서는 각 타임아웃을 어떻게 추적했는지, 그리고 그중 하나가 NLB 설정 때문이었다는 걸 어떻게 알아냈는지 정리했어요. 1. 당근의 inbound traffic 경로 인터넷 서비스를 운영하는 다른 회사들과 비슷하게 당근에도 트래픽이 발생하는 여러 진입점이 존재해요. 당근은 당근 앱의 요청은 물론, 당근페이에서 당근 서버를 호출하는 요청까지 대부분의 트래픽을 L7 로드밸런서인 HAProxy로 받아요. 당근 앱의 요청은 CloudFront를 거쳐, 당근페이의 요청은 PrivateLink를 거쳐 각각 별도의 HAProxy 클러스터로 들어와요. HAProxy를…",
+        "category_score": 75,
+        "score_reason": "중복 항목 중 상세 내용이 포함된 항목 선택. 대규모 트래픽을 처리하는 플랫폼의 안정성 확보 과정은 모든 서비스 기획자가 이해해야 할 기본 인프라 운영 철학을 담고 있음.",
+        "keywords": [
+          "인프라",
+          "트래픽 관리",
+          "플랫폼 안정성",
+          "SRE"
+        ],
+        "planning_insight": "사용자 접점의 서비스 품질은 코드 레벨뿐 아니라, 네트워크 진입점(Gateway)의 설정과 트래픽 경로 최적화에 의해 결정됨."
+      },
+      {
+        "rank": 4,
+        "id": "9bf43ee8486e993f4572c5521d07d4c88f30d98d1c1cc17fe8fcb5e7982bf854",
+        "title": "Improving the Reliability of Karrot’s Inbound Traffic: Troubleshooting Timeouts Across HAProxy →…",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/improving-the-reliability-of-karrots-inbound-traffic-troubleshooting-timeouts-across-haproxy-31b360e38489",
+        "published_at": "2026-12-14T10:52:14+09:00",
+        "summary": "Improving the Reliability of Karrot’s Inbound Traffic: Troubleshooting Timeouts Across HAProxy → NLB → Istio Ingress Gateway Hi, I’m Yany (Yonghwan Choi), an SRE at Karrot. I manage our cloud infrastructure, with a particular focus on keeping the traffic paths for Karrot and Karrot Pay reliable. We recently ran into two different timeout issues between HAProxy and the Istio Ingress Gateway. In this post, I’ll walk through how we investigated each one, and how we discovered that one of them was…",
+        "category_score": 32,
+        "score_reason": "최근 수집 항목 중 출처 가중치와 최신성을 기준으로 선별되었습니다.",
+        "keywords": [],
+        "planning_insight": "콘텐츠 전략가 관점에서 시장 변화 신호인지 후속 확인할 필요가 있습니다."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "257bfaa1b845c22ec5a731cf9c08b09753b4f10c6d4eddb826bf0d2ab37d1c97",
+        "title": "Selective Tool-Context Calibration for MCP Agents",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.17474",
+        "published_at": "2026-12-14T14:00:00+09:00",
+        "summary": "arXiv:2612.17474v1 Announce Type: new Abstract: Zero-intervention Model Context Protocol deployments expose the full tool pool with original descriptions, but small open-weight LLMs struggle with large distracting pools, and full-pool prompting is costly or infeasible. We study selective tool-context calibration for frozen small LLMs: a training-free, accuracy-only calibration gate replaces an axis's fixed default only when the calibrated choice's advantage is statistically supported out-of-fol…",
+        "category_score": 95,
+        "score_reason": "에이전트 시스템에서 도구(Tool) 활용의 효율성을 높이는 MCP(Model Context Protocol) 관련 연구로, 실무 에이전트 설계 및 자동화 기획에 필수적임.",
+        "keywords": [
+          "에이전트",
+          "MCP",
+          "도구 선택"
+        ],
+        "planning_insight": "에이전트 기반 자동화 서비스 기획 시, 불필요한 도구 노출을 줄이고 문맥을 보정하여 신뢰성을 높이는 최적화 전략 수립 가능."
+      },
+      {
+        "rank": 2,
+        "id": "c901f9e87b97d5b1f6b2653f08dd1cfacaa7696b6a330b2c70714d1fb3767666",
+        "title": "FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.17470",
+        "published_at": "2026-12-14T14:00:00+09:00",
+        "summary": "arXiv:2612.17470v1 Announce Type: new Abstract: The key value (KV) cache of a large language model (LLM) dominates memory in long context inference. Eviction methods shrink it by keeping the same number of tokens for every input, although how much an input needs varies widely. We ask whether this budget can be set per input without training, and propose FitKV, which reads how strongly the final prompt queries agree on where to attend and sets a budget between a user given minimum and the full p…",
+        "category_score": 92,
+        "score_reason": "긴 문맥(Long Context) 추론 시 비용 효율을 최적화하는 KV 캐시 관리 기술로, 대규모 콘텐츠 처리 서비스 비용 절감에 직결됨.",
+        "keywords": [
+          "LLM",
+          "비용 최적화",
+          "긴 문맥"
+        ],
+        "planning_insight": "방대한 문서를 다루는 RAG 서비스나 롱폼 콘텐츠 자동 생성 서비스 운영 시 추론 비용을 획기적으로 낮추는 기술적 근거 확보 가능."
+      },
+      {
+        "rank": 3,
+        "id": "1e87d965472bc1c285c62517f496a8c91df99db4961af6bfd4fb52d43ce64dbc",
+        "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.17348",
+        "published_at": "2026-12-14T14:00:00+09:00",
+        "summary": "arXiv:2612.17348v1 Announce Type: new Abstract: Tool selection asks a model to pick the tool that fits a user request, or to answer that none does. Every request passes through it before any work is done. MetaTool Task2 is a widely used benchmark for that decision. In every released row the correct tool is the first of ten candidates; GPQA Diamond has been reported to fix its answer the same way (Xu et al., 2026). If the answer never moves, the benchmark cannot distinguish a model that reads th…",
+        "category_score": 88,
+        "score_reason": "LLM의 도구 선택 과정에서 발생하는 '위치 편향(Position Bias)' 문제를 다루어 프롬프트 엔지니어링 및 모델 신뢰도 검증에 실질적인 지침을 제공함.",
+        "keywords": [
+          "LLM",
+          "프롬프트 엔지니어링",
+          "벤치마크"
+        ],
+        "planning_insight": "여러 도구 중 하나를 선택하는 에이전트 서비스를 기획할 때, 프롬프트 구조가 결과에 미치는 왜곡을 방지하기 위한 설계 가이드라인으로 활용."
+      },
+      {
+        "rank": 4,
+        "id": "fa5a26d8cc50413600413e9852abf4fc6cf2ef5d0ea4b054361bf0b446bee156",
+        "title": "Millrace: Efficient Pipelined Training for Speculative Decoding",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.17468",
+        "published_at": "2026-12-14T14:00:00+09:00",
+        "summary": "arXiv:2612.17468v1 Announce Type: new Abstract: Speculative decoding accelerates large language model inference by using a smaller draft model to propose tokens for the larger model to verify in parallel. Modern drafts learn from the larger model's intermediate features, making their training cost depend on how these features are prepared and delivered. Storing all features for 250B tokens requires 7.68 PB with a 92B model, yet preparing them during training can leave trainers waiting for compl…",
+        "category_score": 85,
+        "score_reason": "추론 속도를 가속화하는 Speculative Decoding 기술의 파이프라인 최적화로, 실시간 콘텐츠 추천 및 생성 서비스의 사용자 경험을 개선할 수 있음.",
+        "keywords": [
+          "추론 가속화",
+          "생성 속도",
+          "서비스 최적화"
+        ],
+        "planning_insight": "실시간성(Real-time)이 중요한 챗봇 서비스나 개인화 콘텐츠 생성 자동화 시 속도 병목을 해결할 전략적 기술 옵션."
+      },
+      {
+        "rank": 5,
+        "id": "27ebc64894f50da20fcb8c82ab13ef1c6ca01ad588270e64cedd20e6caa9c5a8",
+        "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.17349",
+        "published_at": "2026-12-14T14:00:00+09:00",
+        "summary": "arXiv:2612.17349v1 Announce Type: new Abstract: Low-precision quantization enables efficient LLM deployment, but its effect on distinct linguistic capabilities is poorly characterised: prior evaluations report aggregate metrics (perplexity, task accuracy), obscuring differential degradation. We evaluate four instruction-tuned models (Qwen 2.5-7B, Mistral 7B, Llama 3.1-8B, Gemma-2-9B) across four NLG tasks (summarisation, dialogue, data-to-text, simplification) and five quantization conditions (…",
+        "category_score": 82,
+        "score_reason": "모델 양자화(Quantization)가 언어 능력에 미치는 차별적 영향을 분석하여, 경량화 모델 도입 시의 품질 저하 범위를 파악 가능하게 함.",
+        "keywords": [
+          "LLM 경량화",
+          "양자화",
+          "모델 배포"
+        ],
+        "planning_insight": "비용 절감을 위해 로컬/경량화 모델을 도입할 때 콘텐츠의 품질 저하 위험을 사전 평가하고 기술 스택을 결정하는 데 필수적인 판단 기준 제공."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "d18b0eaf464b9e2a4a02e17979dfeebdf75907a7f3a5e2db818ca4bd0c68c645",
+      "title": "페르소나AI, '모두의 AI' 에이전트 서비스 출시… 전 국민 AI시대 연다",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261214192935",
+      "published_at": "2026-12-14T19:29:35+09:00",
+      "summary": "[지디넷코리아]인공지능(AI) 전문기업 페르소나AI(대표 유승재)가 정부의 대국민 인공지능 서비스인 ‘모두의 AI’ 사업을 통해 AI 에이전트 대중화에 나선다.과학기술정보통신부가 추진하는 ‘모두의 AI’는 15일 정식 출범한다. SK텔레콤, 카카오, KT 등 국내 대표 기업들이 국산 AI 모델을 기반으로 국민 누구나 비용 부담 없이 인공지능을 활용할 수 있는 서비스를 선보인다.앞서 과학기술정보통신부는 14일 서울 광진구 파이팩토리에서 배경훈 부총리 겸 과기정통부 장관과 SK텔레콤·KT·카카오 최고경영자(CEO), 일반 국민 등 300여명이 참석한 가운데 '모두아이' 출시 행사를 열어 세부 서비스를 처음 공개했다. '모두 아이'는 과기정통부가 이전 '모두의 AI'를 약칭으로 한 것으로, 이날 공식 출범했다.오는 15일부터 스마트폰 애플리케이션뿐 아니라 전화와 문자, 메신저, TV 등 다양한 수단으로 AI를 이용하고, 각종 생활 정보 검색부터 예약·공공서비스 신청까지 무료로 AI의 도…",
+      "category_score": 98,
+      "score_reason": "정부와 주요 플랫폼 기업(SKT, KT, 카카오)이 결합한 국가 단위의 AI 에이전트 서비스 출시는 소비자 경험의 근본적 변화를 예고하며, 국내외 AI 플랫폼 경쟁의 핵심 트렌드로 확장됨.",
+      "keywords": [
+        "AI 에이전트",
+        "범국민 서비스",
+        "AI 리터러시"
+      ],
+      "planning_insight": "일반 대중 대상의 'AI 활용 가이드', '에이전트 프롬프트 큐레이션' 등 AI 리터러시 강화 콘텐츠가 핵심 마케팅 포인트로 부상할 것임.",
+      "integrated_score": 96,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "정부 주도 '모두의 AI' 출범으로 AI 에이전트 대중화 시대 본격 개막",
+      "importance_reason": "국가 단위의 AI 서비스 인프라 구축은 일반 소비자의 AI 경험 방식을 근본적으로 재편하며, 향후 모든 비즈니스의 표준 인터페이스가 될 에이전트 생태계의 기폭제임."
+    },
+    {
+      "rank": 2,
+      "id": "7ce091f071ca9d4ce405002b63a664dc9b6b253dc65c9a8444e85d21ebeb9bf2",
+      "title": "AI 에이전트가 바꾼 경쟁 공식…국산 AI에 기회",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261211172924",
+      "published_at": "2026-12-12T22:22:23+09:00",
+      "summary": "[지디넷코리아]인공지능(AI) 에이전트 확산으로 국산 AI 모델에도 기회가 생겼다. 높은 성능뿐 아니라 적은 비용으로 업무를 처리하는 능력도 중요해지고 있어서다.글로벌 AI 모델 중개 플랫폼 오픈라우터가 지난 8일(현지시간) 공개한 '2026년 AI 현황' 보고서에 따르면 AI 에이전트 활용이 늘면서 가격 경쟁력을 갖춘 중국 AI 모델 사용량이 급증했다.최근 8주간 오픈웨이트 모델 사용량 중 중국 기업이 차지한 비중은 87%에 달했다. 오픈웨이트는 외부에서도 모델을 내려받아 구동할 수 있도록 학습 결과인 가중치를 공개한 모델이다.AI 에이전트는 사람이 질문하고 답변을 받는 기존 AI 서비스와 달리 업무를 마칠 때까지 AI 모델을 반복해서 사용한다. 소프트웨어 개발을 맡기면 코드를 작성하고 오류를 찾고 수정하는 과정마다 AI 모델을 이용하는 식이다.실제로 올해 10월 오픈라우터에서 AI 에이전트형 요청 1건당 평균 토큰 사용량은 사람 중심 요청의 24배에 달했다. 토큰은 AI가 정보…",
+      "category_score": 92,
+      "score_reason": "AI 에이전트의 확산으로 인해 모델의 '토큰 비용'과 '운영 효율성'이 기업 경쟁력의 핵심 지표로 부상하고 있으며, 이는 기존 AI 마케팅 시장의 판도를 바꾸는 신호임.",
+      "keywords": [
+        "AI 에이전트",
+        "토큰 비용",
+        "운영 효율성"
+      ],
+      "planning_insight": "AI 도입 시 기술적 성능만큼이나 '비용-효율-성과'를 수치화한 데이터 기반 리포트가 기업 B2B 콘텐츠 시장에서 수요가 높을 것임.",
+      "integrated_score": 93,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "AI 에이전트 확산에 따른 모델 토큰 비용 경쟁과 국산 AI 모델의 새로운 기회",
+      "importance_reason": "AI 에이전트가 단발성 질의보다 반복적 연산을 수행하면서 '토큰 효율성'이 기업 수익성을 결정짓는 핵심 지표로 부상함."
+    },
+    {
+      "rank": 3,
+      "id": "c0e094805c0428f87b8f0bb79914d5111ff716fae5439bacf699aac75a414d7a",
+      "title": "ML 서빙, 모델만 완성하면 될까요?: 모델을 서비스하기 위해 DeciML이 풀어 온 문제들",
+      "source": "무신사 테크",
+      "group": "tech_blog",
+      "category": "fashion_commerce",
+      "url": "https://techblog.musinsa.com/ml-%EC%84%9C%EB%B9%99-%EB%AA%A8%EB%8D%B8%EB%A7%8C-%EC%99%84%EC%84%B1%ED%95%98%EB%A9%B4-%EB%90%A0%EA%B9%8C%EC%9A%94-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%84%9C%EB%B9%84%EC%8A%A4%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%B4-deciml%EC%9D%B4-%ED%92%80%EC%96%B4-%EC%98%A8-%EB%AC%B8%EC%A0%9C%EB%93%A4-506638f94e6f",
+      "published_at": "2026-12-14T07:01:01+09:00",
+      "summary": "이전 글: 예측을 넘어 결정과 발견으로: DeciML과 NeXA를 만든 이유 안녕하세요. 무신사 Core-E Personalization 팀에서 DeciML을 만들고 있는 ML Engineer 김윤태입니다. 앞선 1편에서는 DeciML과 NeXA를 만든 이유와, 반복되는 운영 문제를 플랫폼이 맡도록 한 설계 방향을 설명했습니다. 이번 편에서는 실제 서빙 환경에서 마주한 제약을 어떻게 해석하고, 그에 맞춰 실행 방식과 운영 기준을 어떻게 정했는지 이야기해보려고 합니다. ML 모델을 서비스하다 보면 모델의 추론 속도와 상관없이 서비스가 기다릴 수 있는 시간 안에 결과를 주지 못하는 경우가 종종 발생합니다. 요청을 처리할 때는 모델 연산 외에도 피처 데이터 등을 조회하고 앞선 요청의 처리가 끝나기를 기다리기도 하면서 부가적인 지연 시간이 생기기 때문입니다. 그렇다고 결과를 미리 계산해 두자니, 유효 시간이 짧으면 대용량 추론을 자주 돌려야 하고, 가능한 결과의 조합이 많아지면 계산보다…",
+      "category_score": 95,
+      "score_reason": "단순 모델 개발을 넘어 ML을 서비스화하는 과정에서의 운영적 제약과 플랫폼 설계 전략을 상세히 다루어, 데이터 기반 서비스 기획 및 제품 운영에 실질적인 인사이트를 제공함.",
+      "keywords": [
+        "ML 서빙",
+        "서비스 기획",
+        "운영 전략"
+      ],
+      "planning_insight": "기술 블로그의 인사이트를 기반으로 'AI 모델을 실제 서비스 환경에 최적화하여 배포하는 방법론'에 대한 실무자용 가이드 콘텐츠 제작 가능.",
+      "integrated_score": 91,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성",
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "ML 모델 완성보다 중요한 서비스 서빙 환경의 제약과 최적화 전략",
+      "importance_reason": "AI 기술의 실제 서비스 적용 과정에서 마주하는 지연 시간(Latency)과 운영 제약은 기획자가 반드시 이해해야 할 실전 데이터 의사결정 사례임."
+    },
+    {
+      "rank": 4,
+      "id": "737c26ab38826d25be421f72b9fab1eea4022b0e3f93a21ab479fbd5f2a1c46a",
+      "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+      "source": "네이버 D2",
+      "group": "tech_blog",
+      "category": "search_ai",
+      "url": "https://d2.naver.com/helloworld/3951194",
+      "published_at": "2026-12-14T13:33:37+09:00",
+      "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 실사에 가까운 ai 인물을 만들고 이를 이용해서 긴 영상을 만드는데 필요한 프롬프트 작성 방법을 공유합니다. ​ 발표 대상 AI로 이미지·영상을 만드는 데 관심 있는 분 MCP와 시각적 프롬프팅 활용법이 궁금한 분 ​ 목차 서문 실사 같은 AI 사진 MCP Registry 시각적인 프롬프팅 광고 이미지 영상 만들기 kpop 댄스 쇼츠 ​ ​ ​ ◎ NAVER Engineering Day란? ​ NAVER에서는 사내 개발 경험과 기술 트렌드를 교류를 할 수 있는 프로그램이 많이 있습니다. 그중 이제는 매회 평균 100개 이상의 발표가 이루어지는 NAVER Engineering Day를 빼놓을 수 없는데요. 2016년부터 시작된 ENGINEERING DAY는 실무에서의 기술 개발 경험과 새로운 기술과 플랫폼 도입 시 유용하게 활용될 수 있는 팁 등을 공유…",
+      "category_score": 90,
+      "score_reason": "AI 기술을 광고 콘텐츠 제작이라는 구체적인 서비스 영역에 접목하여 프롬프팅 전략을 공유함. 마케팅 자동화 및 콘텐츠 전략가에게 매우 유용한 실무적 가이드를 제공함.",
+      "keywords": [
+        "AI 영상 제작",
+        "프롬프팅",
+        "디지털 마케팅"
+      ],
+      "planning_insight": "광고 효율 극대화를 위해 AI 모델별 최적 프롬프트 매뉴얼을 구축하고, 숏폼 콘텐츠 제작 파이프라인을 자동화하는 전략 제안.",
+      "integrated_score": 88,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 21,
+        "ai_data_relevance": 22,
+        "market_consumer_impact": 21
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "harness MCP 기반의 일관된 실사 AI 인물 영상 제작 프롬프팅 전략",
+      "importance_reason": "생성형 AI를 단순 유희가 아닌 비즈니스 광고 자산으로 활용하기 위한 '일관성 유지'와 '프롬프트 구조화'는 마케팅 콘텐츠 기획자의 핵심 역량임."
+    },
+    {
+      "rank": 5,
+      "id": "257bfaa1b845c22ec5a731cf9c08b09753b4f10c6d4eddb826bf0d2ab37d1c97",
+      "title": "Selective Tool-Context Calibration for MCP Agents",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.17474",
+      "published_at": "2026-12-14T14:00:00+09:00",
+      "summary": "arXiv:2612.17474v1 Announce Type: new Abstract: Zero-intervention Model Context Protocol deployments expose the full tool pool with original descriptions, but small open-weight LLMs struggle with large distracting pools, and full-pool prompting is costly or infeasible. We study selective tool-context calibration for frozen small LLMs: a training-free, accuracy-only calibration gate replaces an axis's fixed default only when the calibrated choice's advantage is statistically supported out-of-fol…",
+      "category_score": 95,
+      "score_reason": "에이전트 시스템에서 도구(Tool) 활용의 효율성을 높이는 MCP(Model Context Protocol) 관련 연구로, 실무 에이전트 설계 및 자동화 기획에 필수적임.",
+      "keywords": [
+        "에이전트",
+        "MCP",
+        "도구 선택"
+      ],
+      "planning_insight": "복잡한 기능을 가진 AI 에이전트 설계 시 사용자 경험을 해치지 않는 '도구 노출 UI/UX 및 프롬프트 제어 전략' 기획 시 기술적 근거로 활용.",
+      "integrated_score": 87,
+      "criteria_scores": {
+        "content_strategy": 20,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 21
+      },
+      "applied_criteria": [
+        "AI·데이터 관련성",
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "소형 LLM의 에이전트 효율을 극대화하는 Selective Tool-Context Calibration 연구",
+      "importance_reason": "에이전트가 사용할 수 있는 도구가 많아질수록 모델은 혼란을 겪음. 최적화된 도구 노출 전략은 AI 에이전트 서비스 기획 시 필수적인 신뢰성 검증 기준임."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 84,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "네이버 D2"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 23,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "네이버 D2",
+        "매일경제 기업",
+        "무신사 테크"
+      ]
+    },
+    {
+      "keyword": "분석",
+      "count": 20,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 20,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업",
+        "무신사 테크"
+      ]
+    },
+    {
+      "keyword": "콘텐츠",
+      "count": 14,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "정부 주도 AI 에이전트 서비스 출시로 AI의 일상화가 가속화되며, 일반 이용자의 AI 리터러시가 마케팅의 핵심 변수가 되고 있음.",
+    "AI 에이전트의 반복 작업이 증가함에 따라, 모델 성능뿐 아니라 토큰 비용 관리와 운영 효율화가 기업의 비즈니스 경쟁력으로 직결됨.",
+    "실무적으로는 모델 자체의 생성보다 프롬프트 구조화 및 서빙 환경 최적화(Latency 관리, 도구 선택 최적화)가 서비스 안정성과 품질을 결정하는 결정적 요인으로 부상함."
+  ],
+  "method": "gemini",
+  "fallback_used": false,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "gemini",
+    "ai_data": "gemini"
+  }
+}
