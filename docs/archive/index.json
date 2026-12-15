@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-16T01:10:26.976733+09:00",
+  "updated_at": "2026-12-16T08:38:56.454619+09:00",
   "archives": [
+    {
+      "id": "2026-12-16_07-35",
+      "date": "2026-12-16",
+      "time": "07:35",
+      "label": "2026-12-16 07:35",
+      "generated_at": "2026-12-16T08:38:35.224610+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "플랫폼",
+        "model",
+        "데이터",
+        "UI"
+      ],
+      "integrated_titles": [
+        "\"카카오페이로 결제할까요”… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔린다",
+        "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+        "AI Native 조직으로 가는 길 ― 오늘의 문서가 내일 AI의 지식이 되기까지",
+        "최수연 \"세제 혜택\"·정신아 \"AI 규제 정비\"…개보위원장 만난 플랫폼 대표들",
+        "임성근 셰프도 AI로 구현…KT알파 쇼핑, 방송 제작에 AI 활용 확대"
+      ],
+      "path_json": "archive/2026-12-16/07-35.json",
+      "path_md": "archive/2026-12-16/07-35.md"
+    },
     {
       "id": "2026-12-16_01-10",
       "date": "2026-12-16",
