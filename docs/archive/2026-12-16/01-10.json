@@ -1,0 +1,547 @@
+{
+  "briefing_date": "2026-12-16",
+  "generated_at": "2026-12-16T01:10:11.831379+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 170,
+    "tech_blog": 9,
+    "ai_data": 21
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "7f9c175d1db1f6e07778d17753b6c9354bfeea99f8c42dd35f434dc5dc3b7c90",
+        "title": "\"카카오페이로 결제할까요”… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔린다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261215172102",
+        "published_at": "2026-12-15T17:34:31+09:00",
+        "summary": "[지디넷코리아]카카오페이가 메타(Meta)의 개인용 인공지능(AI) 에이전트 ‘뮤즈(Muse)’에 결제 서비스 연동을 추진한다. 15일 업계에 따르면 카카오페이는 지난 10일 국내에 공식 출시된 메타의 개인용 AI 에이전트 뮤즈에 결제 서비스를 제공하는 방안을 논의하고 있다. 국내 간편결제 서비스 가운데 뮤즈의 공식 결제수단으로 연동이 추진되는 곳은 카카오페이가 유일하다.카카오페이 관계자는 \"메타 ‘뮤즈’에 카카오페이 결제 연동을 논의 중\"이라면서 \"상품 탐색과 결제 수단 추천, 결제창 호출은 AI 에이전트가 수행하고, 결제 실행은 사용자가 직접 승인하는 AI 에이전트 연동형 일반결제 서비스로 준비하고 있다\"고 설명했다. 다만, 구체적인 내용은 밝히지 않았다.메타가 선보인 뮤즈는 단순 질의응답을 넘어 웹 검색과 예약, 쇼핑 등 사용자의 일상 업무를 대신 수행하는 개인용 AI 에이전트다. 결제 연동이 이뤄지면 이용자는 뮤즈 앱에서 대화형으로 상품을 탐색하고 주문한 뒤, 외부 쇼핑몰이…",
+        "category_score": 98,
+        "score_reason": "글로벌 AI 에이전트와 국내 간편결제 플랫폼의 실질적인 연동 사례로, AI 비서가 커머스의 결제 인터페이스를 점유하는 시장의 구조적 변화를 상징함.",
+        "keywords": [
+          "AI 에이전트",
+          "플랫폼",
+          "결제",
+          "커머스"
+        ],
+        "planning_insight": "AI 에이전트가 단순 정보 탐색을 넘어 실제 트랜잭션(결제)을 대행하는 '액션 중심의 AI 플랫폼'으로 진화함에 따라, 콘텐츠 전략 역시 사용자의 구매 의사결정 경로(Customer Journey)를 점유하는 AI 비서 최적화가 필수적임."
+      },
+      {
+        "rank": 2,
+        "id": "d18b0eaf464b9e2a4a02e17979dfeebdf75907a7f3a5e2db818ca4bd0c68c645",
+        "title": "페르소나AI, '모두의 AI' 에이전트 서비스 출시… 전 국민 AI시대 연다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261214192935",
+        "published_at": "2026-12-14T19:29:35+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 전문기업 페르소나AI(대표 유승재)가 정부의 대국민 인공지능 서비스인 ‘모두의 AI’ 사업을 통해 AI 에이전트 대중화에 나선다.과학기술정보통신부가 추진하는 ‘모두의 AI’는 15일 정식 출범한다. SK텔레콤, 카카오, KT 등 국내 대표 기업들이 국산 AI 모델을 기반으로 국민 누구나 비용 부담 없이 인공지능을 활용할 수 있는 서비스를 선보인다.앞서 과학기술정보통신부는 14일 서울 광진구 파이팩토리에서 배경훈 부총리 겸 과기정통부 장관과 SK텔레콤·KT·카카오 최고경영자(CEO), 일반 국민 등 300여명이 참석한 가운데 '모두아이' 출시 행사를 열어 세부 서비스를 처음 공개했다. '모두 아이'는 과기정통부가 이전 '모두의 AI'를 약칭으로 한 것으로, 이날 공식 출범했다.오는 15일부터 스마트폰 애플리케이션뿐 아니라 전화와 문자, 메신저, TV 등 다양한 수단으로 AI를 이용하고, 각종 생활 정보 검색부터 예약·공공서비스 신청까지 무료로 AI의 도…",
+        "category_score": 95,
+        "score_reason": "정부 주도 '모두의 AI' 프로젝트는 국산 AI 모델의 대중적 활용을 강제하는 대규모 신호탄으로, 향후 국내 콘텐츠 소비 행태와 AI 생태계 전반에 지대한 영향을 미칠 트렌드임.",
+        "keywords": [
+          "국산 AI",
+          "대중화",
+          "플랫폼"
+        ],
+        "planning_insight": "국가적 AI 인프라 보급에 맞춰 일반 대중의 AI 인터페이스 숙련도가 급격히 상승할 전망임. 국산 AI 플랫폼에 최적화된 콘텐츠 메타데이터 구조를 사전에 구축하여 검색 및 추천 선점을 도모해야 함."
+      },
+      {
+        "rank": 3,
+        "id": "72837f387f0f72d5ed67ae1f8a6f75066c8f9aad00a3ea18415d329325f267a7",
+        "title": "최수연 \"세제 혜택\"·정신아 \"AI 규제 정비\"…개보위원장 만난 플랫폼 대표들",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261214184417",
+        "published_at": "2026-12-14T19:05:19+09:00",
+        "summary": "[지디넷코리아]최수연 네이버 대표가 개인정보 유출 사고를 예방하기 위해 투자하는 기업에 세제 혜택을 제공해달라고 정부에 제안했다. 정신아 카카오 대표는 이용자를 대신해 판단하고 행동하는 인공지능(AI) 에이전트의 등장으로 기존 개인정보 보호 법체계를 적용하는 데 한계가 있다며 제도 개선을 요청했다.개인정보보호위원회는 14일 오전 서울 중구 한국프레스센터에서 주요 플랫폼 기업 최고경영자(CEO)들과 정책 소통 간담회를 열고 개인정보 유출 예방과 AI 시대 개인정보 보호 방안을 논의했다.이날 간담회에는 송경희 개인정보위원장을 비롯해 최수연 네이버 대표, 정신아 카카오 대표, 해롤드 로저스 쿠팡 대표, 김범석 우아한형제들 대표, 허서홍 GS리테일 대표와 각 사 개인정보보호책임자(CPO)가 참석했다.최수연 대표는 AI 기술 발전으로 사이버 공격이 정교해지고 규모도 커지면서 기업이 감당해야 하는 보안 부담이 커지고 있다고 토로했다. 공격자는 단 한 곳의 취약점만 찾아내면 되지만 이를 방어하…",
+        "category_score": 92,
+        "score_reason": "주요 플랫폼 CEO들이 AI 에이전트와 개인정보보호 법체계의 충돌을 공식적으로 제기한 사례로, 향후 AI 서비스의 규제 및 비즈니스 모델(BM) 설계에 결정적 가이드라인이 될 이슈임.",
+        "keywords": [
+          "플랫폼",
+          "AI 규제",
+          "개인정보"
+        ],
+        "planning_insight": "AI 에이전트의 데이터 학습 및 활용 방식에 대한 제도적 변화가 예고됨. 콘텐츠 전략가들은 '개인화'와 '개인정보 보호' 사이의 균형을 맞춘 책임감 있는(Responsible) AI 기반 마케팅 프레임워크를 수립해야 함."
+      },
+      {
+        "rank": 4,
+        "id": "67ea8c68fc267453086d14f2e24183471f428207fbe5cfb59e5048d78da45d09",
+        "title": "임성근 셰프도 AI로 구현…KT알파 쇼핑, 방송 제작에 AI 활용 확대",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261215180830",
+        "published_at": "2026-12-15T18:09:58+09:00",
+        "summary": "[지디넷코리아]홈쇼핑 방송에 인공지능(AI)으로 구현한 유명 셰프와 쇼호스트가 등장한다. 해외에 직접 나가지 않고도 현지 명소를 배경으로 여행 상품을 소개하고, 모델이 착용하지 않은 옷도 AI를 활용해 착장 영상으로 제작할 수 있게 된다.KT알파 쇼핑(대표 박정민)은 AI를 활용한 방송 콘텐츠 제작을 확대한다고 밝혔다.오는 16일 방송하는 '임성근의 탕탕탕 특집전'에는 임성근 셰프를 AI로 구현한 캐릭터가 등장한다. KT알파 쇼핑은 임 셰프의 라이선스를 확보하고 기존 방송 영상을 학습에 활용했다. 얼굴과 체형은 물론 특유의 몸짓과 말투를 재현했으며 음성 복제 기술을 통해 목소리도 구현했다.해당 프로그램은 실제 임 셰프가 출연하는 영상과 AI 캐릭터가 진행하는 방송을 결합한 형태로 제작됐다.18일에는 AI 쇼호스트가 진행하는 '패션원데이 논스톱 특가쇼'를 방송한다. KT알파 쇼핑은 AI 쇼호스트를 활용해 방송 제작에 걸리는 시간을 기존보다 절반 이상 줄였다고 설명했다.AI 기반 시각…",
+        "category_score": 89,
+        "score_reason": "쇼핑 방송 제작에 실시간 AI 캐릭터와 음성 복제 기술을 적극 도입하는 구체적 사례로, 광고 및 커머스 콘텐츠 제작 효율성을 극대화하는 실무적 트렌드임.",
+        "keywords": [
+          "AI 제작",
+          "커머스",
+          "광고"
+        ],
+        "planning_insight": "제작 비용을 획기적으로 낮추는 'AI 가상 휴먼'과 '방송 자동화'가 커머스의 기본이 될 것임. IP 보유 기업은 자사 콘텐츠의 AI 학습 라이선스 전략을 구체화하여 새로운 수익원을 창출해야 함."
+      },
+      {
+        "rank": 5,
+        "id": "fdcc1b70e4f3372dc330586078186ec2e411c8cbada40e3fa6ab3a12a15ca2bd",
+        "title": "숏폼 제작부터 성과 분석까지 ‘올인원’…AI 마케팅 가성비 플랫폼 ‘위컷’ 출격",
+        "source": "매일경제 기업",
+        "group": "news",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/business/12233839",
+        "published_at": "2026-12-14T17:20:19+09:00",
+        "summary": "1인 크리에이터와 소상공인의 최대 고민인 소셜미디어(SNS) 콘텐츠 제작 시간과 비용을 줄여줄 수 잇는 통합 자동화 도구가 나왔다. 국내 소프트웨어 개발 기업 루프컴퍼니는 인공지능..",
+        "category_score": 86,
+        "score_reason": "숏폼 콘텐츠의 제작부터 성과 분석까지 통합 자동화하는 플랫폼의 등장은 1인 크리에이터와 소상공인의 마케팅 방식이 'AI 올인원'으로 전환되고 있음을 보여줌.",
+        "keywords": [
+          "숏폼",
+          "AI 마케팅",
+          "자동화"
+        ],
+        "planning_insight": "숏폼은 이제 단순 제작물이 아니라 AI 기반의 성과 최적화 프로세스에 의해 운영되는 단위임. 데이터 분석을 통한 제작 피드백 루프를 자동화하여 콘텐츠 생산성을 고도화하는 도구 활용 전략이 필수적임."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "896855b90f25c5e1b2aa4f874416e3124a48b42b63195f3f194e56ff56e13dc3",
+        "title": "AI Native 조직으로 가는 길 ― 오늘의 문서가 내일 AI의 지식이 되기까지",
+        "source": "카카오 기술블로그",
+        "group": "tech_blog",
+        "category": "platform_tech",
+        "url": "https://tech.kakao.com/posts/855",
+        "published_at": "2026-12-15T00:00:00+09:00",
+        "summary": "1. 개요 첫 번째 글에서는 DBaaS를 구축하는 조직이 AI Native DBaaS 구축을 위해 어떤 고민을 하고 어떤 선택을 했는지를 설명했습니다. 이제부터는 그 로드맵 위에 실제 어떤 일들을 진행했는지를 설명하려고 합니다. AI Native 조직으로 나가기 위해 업무 프로세스를 어떻게 변경하고 그 위에 Knowledge Base를 구축했는지 공유하고자 합니다. Knowledge Base를 구축하는 것은 다른 시스템을 구축하는 것과 많이 달랐습니다...",
+        "category_score": 95,
+        "score_reason": "AI 네이티브 조직으로 전환하기 위한 업무 프로세스 혁신과 Knowledge Base 구축이라는 전략적 시사점을 제공함. 단순 기술 구현을 넘어 조직의 지식 체계를 어떻게 AI와 결합할지 다루어 콘텐츠 전략 수립에 최적임.",
+        "keywords": [
+          "AI Native",
+          "Knowledge Base",
+          "조직 운영"
+        ],
+        "planning_insight": "사내 파편화된 문서를 AI 학습 데이터로 체계화하는 과정은 사내 콘텐츠 전략의 핵심 로드맵으로 활용 가능."
+      },
+      {
+        "rank": 2,
+        "id": "b9902013bc13477c980015f9f091b2550cc4c826924b98166b3034587f6d02d9",
+        "title": "폭발하는 수요를 감당하는 토스증권 LLM 게이트웨이 구축기",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/securities-llm-gateway",
+        "published_at": "2026-12-15T17:29:00+09:00",
+        "summary": "클라우드 LLM 호출을 직접 운영하는 게이트웨이 한 곳으로 모은 방법과, 게이트웨이와 클라우드 모델이 멈출 수 있다는 전제로 대비해 온 과정을 소개해요.",
+        "category_score": 92,
+        "score_reason": "LLM 서비스 도입 시 발생할 수 있는 수요 폭발과 장애 대비 전략을 다룸. 서비스 운영의 연속성과 게이트웨이 전략을 보여주어 제품 기획자가 서비스 확장성 설계 시 참고하기 좋음.",
+        "keywords": [
+          "LLM",
+          "게이트웨이",
+          "운영 전략"
+        ],
+        "planning_insight": "외부 AI 모델에 의존하는 서비스 구성 시 장애 방어와 트래픽 관리의 구조적 설계 필수성 확인."
+      },
+      {
+        "rank": 3,
+        "id": "c0e094805c0428f87b8f0bb79914d5111ff716fae5439bacf699aac75a414d7a",
+        "title": "ML 서빙, 모델만 완성하면 될까요?: 모델을 서비스하기 위해 DeciML이 풀어 온 문제들",
+        "source": "무신사 테크",
+        "group": "tech_blog",
+        "category": "fashion_commerce",
+        "url": "https://techblog.musinsa.com/ml-%EC%84%9C%EB%B9%99-%EB%AA%A8%EB%8D%B8%EB%A7%8C-%EC%99%84%EC%84%B1%ED%95%98%EB%A9%B4-%EB%90%A0%EA%B9%8C%EC%9A%94-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%84%9C%EB%B9%84%EC%8A%A4%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%B4-deciml%EC%9D%B4-%ED%92%80%EC%96%B4-%EC%98%A8-%EB%AC%B8%EC%A0%9C%EB%93%A4-506638f94e6f",
+        "published_at": "2026-12-14T07:01:01+09:00",
+        "summary": "이전 글: 예측을 넘어 결정과 발견으로: DeciML과 NeXA를 만든 이유 안녕하세요. 무신사 Core-E Personalization 팀에서 DeciML을 만들고 있는 ML Engineer 김윤태입니다. 앞선 1편에서는 DeciML과 NeXA를 만든 이유와, 반복되는 운영 문제를 플랫폼이 맡도록 한 설계 방향을 설명했습니다. 이번 편에서는 실제 서빙 환경에서 마주한 제약을 어떻게 해석하고, 그에 맞춰 실행 방식과 운영 기준을 어떻게 정했는지 이야기해보려고 합니다. ML 모델을 서비스하다 보면 모델의 추론 속도와 상관없이 서비스가 기다릴 수 있는 시간 안에 결과를 주지 못하는 경우가 종종 발생합니다. 요청을 처리할 때는 모델 연산 외에도 피처 데이터 등을 조회하고 앞선 요청의 처리가 끝나기를 기다리기도 하면서 부가적인 지연 시간이 생기기 때문입니다. 그렇다고 결과를 미리 계산해 두자니, 유효 시간이 짧으면 대용량 추론을 자주 돌려야 하고, 가능한 결과의 조합이 많아지면 계산보다…",
+        "category_score": 88,
+        "score_reason": "ML 서빙 플랫폼 운영의 실제적 제약 사항을 다루며, 단순 모델링을 넘어 '운영 플랫폼'으로서의 제품 설계 관점을 제시함.",
+        "keywords": [
+          "ML 서빙",
+          "플랫폼 운영",
+          "데이터 기반 의사결정"
+        ],
+        "planning_insight": "모델의 성능뿐 아니라 '비즈니스 허용 시간 내 결과 제공'이라는 사용자 경험 중심의 운영 지표 설정이 필요함."
+      },
+      {
+        "rank": 4,
+        "id": "737c26ab38826d25be421f72b9fab1eea4022b0e3f93a21ab479fbd5f2a1c46a",
+        "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/3951194",
+        "published_at": "2026-12-14T13:33:37+09:00",
+        "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 실사에 가까운 ai 인물을 만들고 이를 이용해서 긴 영상을 만드는데 필요한 프롬프트 작성 방법을 공유합니다. ​ 발표 대상 AI로 이미지·영상을 만드는 데 관심 있는 분 MCP와 시각적 프롬프팅 활용법이 궁금한 분 ​ 목차 서문 실사 같은 AI 사진 MCP Registry 시각적인 프롬프팅 광고 이미지 영상 만들기 kpop 댄스 쇼츠 ​ ​ ​ ◎ NAVER Engineering Day란? ​ NAVER에서는 사내 개발 경험과 기술 트렌드를 교류를 할 수 있는 프로그램이 많이 있습니다. 그중 이제는 매회 평균 100개 이상의 발표가 이루어지는 NAVER Engineering Day를 빼놓을 수 없는데요. 2016년부터 시작된 ENGINEERING DAY는 실무에서의 기술 개발 경험과 새로운 기술과 플랫폼 도입 시 유용하게 활용될 수 있는 팁 등을 공유…",
+        "category_score": 85,
+        "score_reason": "시각적 프롬프팅과 AI 인물을 활용한 광고 콘텐츠 제작 공정으로, 콘텐츠 생산성 향상을 위한 AI 도구 활용 사례를 구체적으로 보여줌.",
+        "keywords": [
+          "AI 프롬프팅",
+          "콘텐츠 제작",
+          "영상 자동화"
+        ],
+        "planning_insight": "광고 효율화를 위한 기술적 프롬프트 관리 체계는 마케팅 콘텐츠 운영 자동화의 좋은 레퍼런스."
+      },
+      {
+        "rank": 5,
+        "id": "960cdb468e6421db4aa607aa661a24acebf6abafd5ff57811ca0b401d6f50e34",
+        "title": "선제 대응 3년 차 - 네이버가 양자내성암호로 전환해 온 과정",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/8385956",
+        "published_at": "2026-12-15T16:49:16+09:00",
+        "summary": "2026년 12월 초 미국 정부와 빅테크가 지금의 공개키 암호를 대체할 양자내성암호(Post-Quantum Cryptography, PQC)로의 전환을 서두르자는 발표를 잇달아 냈습니다. AI 기업들은 인터넷에서 사용되는 일부 암호의 수학적 약점을 발견해 미국 정부에 알렸다고 밝히기도 했습니다. 약점의 정체는 아직 밝혀지지 않았지만 결론은 같습니다. 양자내성암호로의 전환을 서둘러야 한다는 것입니다. 네이버는 이 발표들보다 열 달 넘게 앞선 2026년 1월부터 주요 서비스의 HTTPS 연결에 양자내성암호 키 교환을 적용해 운영하고 있습니다. 브라우저나 앱이 X25519MLKEM768을 제안하면 이 방식을 우선 선택합니다. X25519MLKEM768은 기존 타원곡선 키 교환(X25519)에 NIST(미국 국립표준기술연구소) 표준 ML-KEM을 더한 하이브리드 방식입니다. 이렇게 빠르게 전환할 수 있었던 것은 네이버 서비스의 HTTPS 연결을 nFront라는 공통 플랫폼 한 곳에서 처리…",
+        "category_score": 82,
+        "score_reason": "양자내성암호 전환이라는 미래 지향적 플랫폼 운영 전략을 다룸. 서비스 보안성을 유지하면서도 변화하는 표준에 선제적으로 대응하는 운영 철학을 보여줌.",
+        "keywords": [
+          "플랫폼 보안",
+          "미래 대응",
+          "서비스 표준화"
+        ],
+        "planning_insight": "서비스 안전성을 보장하기 위한 기술적 전환 또한 제품의 신뢰도를 높이는 브랜드 전략의 일부임."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "da68b21ce794fba9a7114678f566b99dc011efa3e1a4baf08eeb14d13d2c6c08",
+        "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+        "published_at": "2026-12-15T06:49:44+09:00",
+        "summary": "",
+        "category_score": 98,
+        "score_reason": "사용자 요청을 자가 검증 프로그램으로 변환하는 접근은 AI 에이전트의 신뢰성과 자동화 수준을 획기적으로 높일 수 있는 핵심 기술 트렌드임.",
+        "keywords": [
+          "에이전트",
+          "자동화",
+          "신뢰성"
+        ],
+        "planning_insight": "콘텐츠 생성 파이프라인에 도입하여 결과물의 정확도를 실시간으로 검증하고 품질을 자동 최적화하는 전략 수립 가능."
+      },
+      {
+        "rank": 2,
+        "id": "257bfaa1b845c22ec5a731cf9c08b09753b4f10c6d4eddb826bf0d2ab37d1c97",
+        "title": "Selective Tool-Context Calibration for MCP Agents",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.17474",
+        "published_at": "2026-12-14T14:00:00+09:00",
+        "summary": "arXiv:2612.17474v1 Announce Type: new Abstract: Zero-intervention Model Context Protocol deployments expose the full tool pool with original descriptions, but small open-weight LLMs struggle with large distracting pools, and full-pool prompting is costly or infeasible. We study selective tool-context calibration for frozen small LLMs: a training-free, accuracy-only calibration gate replaces an axis's fixed default only when the calibrated choice's advantage is statistically supported out-of-fol…",
+        "category_score": 95,
+        "score_reason": "MCP(Model Context Protocol) 기반 에이전트의 도구 선택 최적화는 복잡한 데이터 분석 및 자동화 워크플로우를 효율적으로 구축하는 데 필수적임.",
+        "keywords": [
+          "에이전트",
+          "MCP",
+          "최적화"
+        ],
+        "planning_insight": "AI 에이전트가 다양한 API 도구를 능숙하게 활용하도록 설계할 때 필요한 프롬프트 및 컨텍스트 관리 전략에 직접 활용 가능."
+      },
+      {
+        "rank": 3,
+        "id": "60ac4c91aa860d69b04ee86666d6b5515d53bfac9a68073d292ff3c86d046787",
+        "title": "Large Language Model Disagreement Reflects Code Definition Complexity and Human Coding Difficulty",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.19378",
+        "published_at": "2026-12-15T14:00:00+09:00",
+        "summary": "arXiv:2612.19378v1 Announce Type: new Abstract: Learning analytics often relies on qualitative coding to identify, scale, and interpret constructs in data. Prior work has shown that disagreement between two large language model agents indicates ambiguity in a codebook. We extend that line of research in three ways. First, we test the result on a second dataset from a different tutoring setting, with Qwen 2.5 (7B) and Llama 3.1 (8B) as the two agents. Again, codes with lower human inter-rater re…",
+        "category_score": 92,
+        "score_reason": "LLM 에이전트 간의 의견 불일치를 데이터 분석의 모호함과 연결한 연구로, 자동화된 데이터 분석 및 분류 프로세스의 정확성 향상에 기여함.",
+        "keywords": [
+          "데이터 분석",
+          "LLM",
+          "에이전트"
+        ],
+        "planning_insight": "멀티 에이전트 시스템을 통한 데이터 라벨링 및 콘텐츠 분류 체계 구축 시, 불일치 구간을 정밀하게 탐지하여 데이터 신뢰도를 높이는 전략으로 활용 가능."
+      },
+      {
+        "rank": 4,
+        "id": "0152135e063d6b30b3e7b7da65c2c9f17b097bf65888b4155cb3e1a797e92a35",
+        "title": "Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.19303",
+        "published_at": "2026-12-15T14:00:00+09:00",
+        "summary": "arXiv:2612.19303v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used to simulate people (as participants in social-science studies, as characters in games and training scenarios, and as agents in simulated societies). In most of this work, a person is a short description in a prompt, and whatever psychology the simulation has is left implicit in the language model. We review the literature on modeling human personalities with LLMs and find that, although personalit…",
+        "category_score": 89,
+        "score_reason": "심리학적으로 정교화된 페르소나 모델링은 개인화된 콘텐츠 추천 및 챗봇 인터페이스 고도화에 실질적인 인사이트를 제공함.",
+        "keywords": [
+          "페르소나",
+          "개인화",
+          "LLM"
+        ],
+        "planning_insight": "단순한 역할 부여를 넘어 심리적으로 grounded된 에이전트를 설계하여 사용자와 더 깊은 몰입형 상호작용을 유도하는 콘텐츠 전략에 적용 가능."
+      },
+      {
+        "rank": 5,
+        "id": "fa5a26d8cc50413600413e9852abf4fc6cf2ef5d0ea4b054361bf0b446bee156",
+        "title": "Millrace: Efficient Pipelined Training for Speculative Decoding",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.17468",
+        "published_at": "2026-12-14T14:00:00+09:00",
+        "summary": "arXiv:2612.17468v1 Announce Type: new Abstract: Speculative decoding accelerates large language model inference by using a smaller draft model to propose tokens for the larger model to verify in parallel. Modern drafts learn from the larger model's intermediate features, making their training cost depend on how these features are prepared and delivered. Storing all features for 250B tokens requires 7.68 PB with a 92B model, yet preparing them during training can leave trainers waiting for compl…",
+        "category_score": 86,
+        "score_reason": "추측 디코딩(Speculative Decoding) 효율화 기술은 콘텐츠 생성 서비스의 실시간 응답 속도를 개선하여 UX를 최적화하는 핵심적인 엔지니어링 기술임.",
+        "keywords": [
+          "LLM",
+          "추론 효율화",
+          "인프라"
+        ],
+        "planning_insight": "대규모 콘텐츠 생성 서비스 운영 시 비용 절감 및 사용자 대기 시간 단축을 위한 기술적 의사결정의 기초 자료로 활용 가능."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "7f9c175d1db1f6e07778d17753b6c9354bfeea99f8c42dd35f434dc5dc3b7c90",
+      "title": "\"카카오페이로 결제할까요”… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔린다",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261215172102",
+      "published_at": "2026-12-15T17:34:31+09:00",
+      "summary": "[지디넷코리아]카카오페이가 메타(Meta)의 개인용 인공지능(AI) 에이전트 ‘뮤즈(Muse)’에 결제 서비스 연동을 추진한다. 15일 업계에 따르면 카카오페이는 지난 10일 국내에 공식 출시된 메타의 개인용 AI 에이전트 뮤즈에 결제 서비스를 제공하는 방안을 논의하고 있다. 국내 간편결제 서비스 가운데 뮤즈의 공식 결제수단으로 연동이 추진되는 곳은 카카오페이가 유일하다.카카오페이 관계자는 \"메타 ‘뮤즈’에 카카오페이 결제 연동을 논의 중\"이라면서 \"상품 탐색과 결제 수단 추천, 결제창 호출은 AI 에이전트가 수행하고, 결제 실행은 사용자가 직접 승인하는 AI 에이전트 연동형 일반결제 서비스로 준비하고 있다\"고 설명했다. 다만, 구체적인 내용은 밝히지 않았다.메타가 선보인 뮤즈는 단순 질의응답을 넘어 웹 검색과 예약, 쇼핑 등 사용자의 일상 업무를 대신 수행하는 개인용 AI 에이전트다. 결제 연동이 이뤄지면 이용자는 뮤즈 앱에서 대화형으로 상품을 탐색하고 주문한 뒤, 외부 쇼핑몰이…",
+      "category_score": 98,
+      "score_reason": "글로벌 AI 에이전트와 국내 간편결제 플랫폼의 실질적인 연동 사례로, AI 비서가 커머스의 결제 인터페이스를 점유하는 시장의 구조적 변화를 상징함.",
+      "keywords": [
+        "AI 에이전트",
+        "플랫폼",
+        "결제",
+        "커머스"
+      ],
+      "planning_insight": "이 항목은 AI 에이전트, 플랫폼, 결제 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 62,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 7,
+        "market_consumer_impact": 16
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "[지디넷코리아]카카오페이가 메타(Meta)의 개인용 인공지능(AI) 에이전트 ‘뮤즈(Muse)’에 결제 서비스 연동을 추진한다. 15일 업계에 따르면 카카오페이는 지난 10일 국내에 공식 출시된 메타의 개인용 AI…",
+      "importance_reason": "AI 에이전트, 플랫폼, 결제 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 2,
+      "id": "0152135e063d6b30b3e7b7da65c2c9f17b097bf65888b4155cb3e1a797e92a35",
+      "title": "Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.19303",
+      "published_at": "2026-12-15T14:00:00+09:00",
+      "summary": "arXiv:2612.19303v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used to simulate people (as participants in social-science studies, as characters in games and training scenarios, and as agents in simulated societies). In most of this work, a person is a short description in a prompt, and whatever psychology the simulation has is left implicit in the language model. We review the literature on modeling human personalities with LLMs and find that, although personalit…",
+      "category_score": 89,
+      "score_reason": "심리학적으로 정교화된 페르소나 모델링은 개인화된 콘텐츠 추천 및 챗봇 인터페이스 고도화에 실질적인 인사이트를 제공함.",
+      "keywords": [
+        "페르소나",
+        "개인화",
+        "LLM"
+      ],
+      "planning_insight": "이 항목은 페르소나, 개인화, LLM 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 61,
+      "criteria_scores": {
+        "content_strategy": 10,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 20,
+        "market_consumer_impact": 8
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "arXiv:2612.19303v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used to simulate people (a…",
+      "importance_reason": "페르소나, 개인화, LLM 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 3,
+      "id": "da68b21ce794fba9a7114678f566b99dc011efa3e1a4baf08eeb14d13d2c6c08",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "source": "Hugging Face Blog",
+      "group": "ai_data",
+      "category": "open_source_ai",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "published_at": "2026-12-15T06:49:44+09:00",
+      "summary": "",
+      "category_score": 98,
+      "score_reason": "사용자 요청을 자가 검증 프로그램으로 변환하는 접근은 AI 에이전트의 신뢰성과 자동화 수준을 획기적으로 높일 수 있는 핵심 기술 트렌드임.",
+      "keywords": [
+        "에이전트",
+        "자동화",
+        "신뢰성"
+      ],
+      "planning_insight": "이 항목은 에이전트, 자동화, 신뢰성 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 57,
+      "criteria_scores": {
+        "content_strategy": 10,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 16,
+        "market_consumer_impact": 8
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "importance_reason": "에이전트, 자동화, 신뢰성 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 4,
+      "id": "60ac4c91aa860d69b04ee86666d6b5515d53bfac9a68073d292ff3c86d046787",
+      "title": "Large Language Model Disagreement Reflects Code Definition Complexity and Human Coding Difficulty",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.19378",
+      "published_at": "2026-12-15T14:00:00+09:00",
+      "summary": "arXiv:2612.19378v1 Announce Type: new Abstract: Learning analytics often relies on qualitative coding to identify, scale, and interpret constructs in data. Prior work has shown that disagreement between two large language model agents indicates ambiguity in a codebook. We extend that line of research in three ways. First, we test the result on a second dataset from a different tutoring setting, with Qwen 2.5 (7B) and Llama 3.1 (8B) as the two agents. Again, codes with lower human inter-rater re…",
+      "category_score": 92,
+      "score_reason": "LLM 에이전트 간의 의견 불일치를 데이터 분석의 모호함과 연결한 연구로, 자동화된 데이터 분석 및 분류 프로세스의 정확성 향상에 기여함.",
+      "keywords": [
+        "데이터 분석",
+        "LLM",
+        "에이전트"
+      ],
+      "planning_insight": "이 항목은 데이터 분석, LLM, 에이전트 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 57,
+      "criteria_scores": {
+        "content_strategy": 10,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 16,
+        "market_consumer_impact": 8
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "arXiv:2612.19378v1 Announce Type: new Abstract: Learning analytics often relies on qualitative coding to identify, scale…",
+      "importance_reason": "데이터 분석, LLM, 에이전트 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 5,
+      "id": "67ea8c68fc267453086d14f2e24183471f428207fbe5cfb59e5048d78da45d09",
+      "title": "임성근 셰프도 AI로 구현…KT알파 쇼핑, 방송 제작에 AI 활용 확대",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261215180830",
+      "published_at": "2026-12-15T18:09:58+09:00",
+      "summary": "[지디넷코리아]홈쇼핑 방송에 인공지능(AI)으로 구현한 유명 셰프와 쇼호스트가 등장한다. 해외에 직접 나가지 않고도 현지 명소를 배경으로 여행 상품을 소개하고, 모델이 착용하지 않은 옷도 AI를 활용해 착장 영상으로 제작할 수 있게 된다.KT알파 쇼핑(대표 박정민)은 AI를 활용한 방송 콘텐츠 제작을 확대한다고 밝혔다.오는 16일 방송하는 '임성근의 탕탕탕 특집전'에는 임성근 셰프를 AI로 구현한 캐릭터가 등장한다. KT알파 쇼핑은 임 셰프의 라이선스를 확보하고 기존 방송 영상을 학습에 활용했다. 얼굴과 체형은 물론 특유의 몸짓과 말투를 재현했으며 음성 복제 기술을 통해 목소리도 구현했다.해당 프로그램은 실제 임 셰프가 출연하는 영상과 AI 캐릭터가 진행하는 방송을 결합한 형태로 제작됐다.18일에는 AI 쇼호스트가 진행하는 '패션원데이 논스톱 특가쇼'를 방송한다. KT알파 쇼핑은 AI 쇼호스트를 활용해 방송 제작에 걸리는 시간을 기존보다 절반 이상 줄였다고 설명했다.AI 기반 시각…",
+      "category_score": 89,
+      "score_reason": "쇼핑 방송 제작에 실시간 AI 캐릭터와 음성 복제 기술을 적극 도입하는 구체적 사례로, 광고 및 커머스 콘텐츠 제작 효율성을 극대화하는 실무적 트렌드임.",
+      "keywords": [
+        "AI 제작",
+        "커머스",
+        "광고"
+      ],
+      "planning_insight": "이 항목은 AI 제작, 커머스, 광고 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 56,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 7,
+        "market_consumer_impact": 12
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "[지디넷코리아]홈쇼핑 방송에 인공지능(AI)으로 구현한 유명 셰프와 쇼호스트가 등장한다. 해외에 직접 나가지 않고도 현지 명소를 배경으로 여행 상품을 소개하고, 모델이 착용하지 않은 옷도 AI를 활용해 착장 영상으로…",
+      "importance_reason": "AI 제작, 커머스, 광고 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 89,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "네이버 D2"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 23,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "네이버 D2",
+        "매일경제 기업",
+        "무신사 테크"
+      ]
+    },
+    {
+      "keyword": "model",
+      "count": 19,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "BBC Technology",
+        "arXiv cs.CL"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 17,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업",
+        "무신사 테크"
+      ]
+    },
+    {
+      "keyword": "UI",
+      "count": 14,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "오늘 선별된 주요 흐름은 커머스, LLM, 에이전트, AI 에이전트, 플랫폼 키워드를 중심으로 나타났습니다.",
+    "통합 Top 5에는 ai_data, news 그룹의 항목이 반영되었습니다.",
+    "콘텐츠 전략 관점에서는 반복 키워드와 원문을 함께 확인해 후속 리서치 주제로 확장하는 것이 좋습니다."
+  ],
+  "method": "gemini",
+  "fallback_used": true,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "gemini",
+    "ai_data": "gemini"
+  }
+}
