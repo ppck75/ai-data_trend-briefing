@@ -1,0 +1,565 @@
+{
+  "briefing_date": "2026-12-16",
+  "generated_at": "2026-12-16T23:44:14.229102+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 153,
+    "tech_blog": 11,
+    "ai_data": 36
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "a9bef9e8a19e19a4eb721899a4279543ad9907e2b51a40152639084f1a59a6c6",
+        "title": "AI 시대 대비해 '원앱' 키운다지만…정작 AI는 앱을 열지 않는다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261216085126",
+        "published_at": "2026-12-16T10:58:02+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 시대의 고객 접점을 사수하겠다며 국내 금융권이 모든 서비스와 광고를 한데 묶는 ‘원앱(One-App)’ 경쟁에 매달리고 있다. 그러나 앱 화면을 열지 않는 ‘제로 UI’가 본질인 AI 에이전트 시대에, 덩치를 키우고 광고·쇼핑으로 체류시간을 늘리는 상업화는 초고속·무마찰 금융과 정반대로 가는 엇박자다. 국내 금융 플랫폼의 구조적 모순과 체류시간의 착시, AI 시대의 대안 전략을 3부작으로 짚어본다. [편집자주]국내 금융권이 슈퍼앱을 중심으로 고객 접점 통합에 사활을 걸고 있다. 기존에 운영하던 금융 앱을 정리하고 대표 플랫폼으로 기능을 집중하는 가운데 비금융 서비스와 광고·커머스 기능까지 경쟁적으로 추가하고 있다. 금융사들은 AI 에이전트가 고객 대신 계좌 조회와 송금·상품 비교를 수행하는 시대에 대비해 자사 앱 안에 고객과 데이터를 묶어두기 위한 전략이라고 설명한다.하지만 에이전트 금융의 본질은 고객이 앱을 직접 열어 메뉴를 탐색하지 않는 제로 UI…",
+        "category_score": 67,
+        "score_reason": "AI, 광고, 커머스 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI",
+          "광고",
+          "커머스",
+          "플랫폼",
+          "데이터"
+        ],
+        "planning_insight": "이 항목은 AI, 광고, 커머스 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 2,
+        "id": "4fb616611ae5fbb37ba0b6502a7ea4cf94ba92a3c503112deffa3f288d3e382b",
+        "title": "키노라이츠, 왓챠 인수 마무리…시리즈B 투자도 유치",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261214201626",
+        "published_at": "2026-12-14T20:18:04+09:00",
+        "summary": "[지디넷코리아]콘텐츠 검색·추천 플랫폼 키노라이츠가 토종 온라인동영상서비스(OTT) 왓챠를 품었다. 이용자 취향을 분석해 해외 콘텐츠 판권을 확보하는 기존 사업에 자체 OTT를 더해 콘텐츠 수입부터 유통, 시청까지 아우르는 사업 구조를 갖추게 됐다.키노라이츠(공동대표 양준영·장승룡)는 왓챠 인수 절차를 마무리하고 시리즈B 투자를 유치했다고 14일 밝혔다.서울회생법원은 지난 11일 관계인집회를 열고 키노라이츠의 왓챠 인수를 담은 회생계획을 인가했다.이번 투자에는 케이넷투자파트너스, 코로프라넥스트코리아, 에스투엘파트너스 등이 신규 투자자로 이름을 올렸다. 기존 주주인 카카오벤처스와 유니온투자파트너스도 참여했다.키노라이츠가 왓챠 인수를 통해 주목하는 것은 콘텐츠 취향 데이터와 유통 채널의 결합이다. 월간 이용자 100만명 규모의 키노라이츠와 7억건 이상의 별점·리뷰를 보유한 왓챠피디아의 데이터를 활용해 이용자 수요에 맞는 작품을 발굴하고 왓챠를 통해 제공한다는 전략이다.2018년 설립된…",
+        "category_score": 62,
+        "score_reason": "플랫폼, 추천, 데이터 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "플랫폼",
+          "추천",
+          "데이터",
+          "검색",
+          "콘텐츠"
+        ],
+        "planning_insight": "이 항목은 플랫폼, 추천, 데이터 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 3,
+        "id": "fdcc1b70e4f3372dc330586078186ec2e411c8cbada40e3fa6ab3a12a15ca2bd",
+        "title": "숏폼 제작부터 성과 분석까지 ‘올인원’…AI 마케팅 가성비 플랫폼 ‘위컷’ 출격",
+        "source": "매일경제 기업",
+        "group": "news",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/business/12233839",
+        "published_at": "2026-12-14T17:20:19+09:00",
+        "summary": "1인 크리에이터와 소상공인의 최대 고민인 소셜미디어(SNS) 콘텐츠 제작 시간과 비용을 줄여줄 수 잇는 통합 자동화 도구가 나왔다. 국내 소프트웨어 개발 기업 루프컴퍼니는 인공지능..",
+        "category_score": 62,
+        "score_reason": "AI, 마케팅, 플랫폼 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI",
+          "마케팅",
+          "플랫폼",
+          "숏폼",
+          "콘텐츠"
+        ],
+        "planning_insight": "이 항목은 AI, 마케팅, 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 4,
+        "id": "6877bdeeda1eea4d34bd922c619dab3aec57f733563e5cb1ae88cbf59ce9dc00",
+        "title": "CJ ENM, 잠재고객 시청 패턴 분석해 TV광고 내보낸다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261216104721",
+        "published_at": "2026-12-16T10:47:21+09:00",
+        "summary": "[지디넷코리아]CJ ENM이 광고주별로 잠재고객이 주로 보는 TV 채널과 시간대를 찾아 광고를 내보내는 서비스를 내년 상반기 출시한다. 아웃도어 브랜드 시에라 디자인을 대상으로 시범 운영한 결과 잠재고객에게 광고가 도달하는 효율이 동종 브랜드 평균의 두 배를 웃돌았다.CJ ENM은 15일 서울 강남구 그랜드 인터컨티넨탈 서울 파르나스에서 광고주 설명회 ‘밋 앤 그로우 2027’을 열고 데이터 관리 플랫폼 ‘CJ DMP’를 TV 광고에 처음 적용한 결과를 공개했다. 광고주와 광고업계 관계자 등 1000여명이 참석했다.CJ ENM은 지난 10월 공개한 CJ DMP로 아웃도어와 화장품 브랜드의 잠재고객이 언제 어떤 채널을 보는지 분석했다. 시청률만 따지면 광고 편성 후보에서 빠지기 쉬운 채널과 시간대에도 광고를 배치했다.CJ ENM에 따르면 시에라 디자인의 잠재고객 도달 효율은 아웃도어 브랜드 5곳 평균보다 104%, 노출 효율은 56% 높았다. 화장품 브랜드 메종 드 위미에르는 같은…",
+        "category_score": 58,
+        "score_reason": "광고, 플랫폼, 브랜드 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "광고",
+          "플랫폼",
+          "브랜드",
+          "데이터"
+        ],
+        "planning_insight": "이 항목은 광고, 플랫폼, 브랜드 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 5,
+        "id": "340fc17ebd6084cb5aeb39966ca358891aa5bffa167f6430a290f9442272b768",
+        "title": "인디게임사는 왜 스팀으로 향하나…부담 커진 모바일 마케팅",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261216110523",
+        "published_at": "2026-12-16T11:14:17+09:00",
+        "summary": "[지디넷코리아]국내 인디게임 개발사들이 PC 게임 유통 플랫폼 스팀으로 눈을 돌리고 있다. 모바일 게임 시장 경쟁이 치열해지면서 신규 이용자를 확보하는 데 필요한 광고비가 늘어난 영향이다. 마케팅에 투입할 수 있는 자금이 제한적인 인디게임 개발사들은 체험판과 이용자 커뮤니티 등을 활용해 게임을 알릴 수 있는 PC 시장에서 활로를 모색하고 있다.16일 게임업계에 따르면 마케팅 비용 부담이 커지면서 국내 인디게임 개발 현장에서는 모바일보다 PC 게임 시장에 주목하는 분위기가 형성되고 있다.모바일 게임 시장은 여전히 국내 게임산업에서 가장 큰 비중을 차지하고 있다. 다만 시장 성장세가 둔화하고 신규 이용자 확보 경쟁이 치열해지면서 자금력이 부족한 개발사들의 시장 진입 부담도 커지고 있다.한국콘텐츠진흥원이 발간한 '2025 대한민국 게임백서'에 따르면 2024년 국내 모바일 게임 시장 규모는 14조 710억원으로 전체 국내 게임산업 매출의 59%를 차지했다.국내 모바일 게임 시장은 202…",
+        "category_score": 57,
+        "score_reason": "광고, 마케팅, 플랫폼 관련 신호가 있어 news 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "광고",
+          "마케팅",
+          "플랫폼",
+          "콘텐츠"
+        ],
+        "planning_insight": "이 항목은 광고, 마케팅, 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "cacf6c11e79247c298488747df3add0d18830b91af8136b05aaff6ceb3194fe4",
+        "title": "더 빠르고 안전하게: 토스증권 셀프서비스 ML 플랫폼 구축기",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/securities-ml-platform",
+        "published_at": "2026-12-16T14:07:00+09:00",
+        "summary": "더 많은 메이커가 직접 실험하고 모델을 배포할 수 있도록, 토스증권이 셀프서비스 ML 플랫폼을 만든 과정을 소개합니다.",
+        "category_score": 98,
+        "score_reason": "셀프서비스 ML 플랫폼은 조직의 기획 역량과 데이터 활용성을 극대화하는 핵심 인프라로, 콘텐츠 전략가의 제품 내재화 관점에서 가장 가치 있는 인사이트를 제공함.",
+        "keywords": [
+          "ML 플랫폼",
+          "셀프서비스",
+          "데이터 활용"
+        ],
+        "planning_insight": "비전문가(메이커)들이 직접 데이터 실험과 모델 배포를 수행하게 하는 플랫폼 설계는 제품의 실험 속도를 비약적으로 높이는 핵심 전략임."
+      },
+      {
+        "rank": 2,
+        "id": "896855b90f25c5e1b2aa4f874416e3124a48b42b63195f3f194e56ff56e13dc3",
+        "title": "AI Native 조직으로 가는 길 ― 오늘의 문서가 내일 AI의 지식이 되기까지",
+        "source": "카카오 기술블로그",
+        "group": "tech_blog",
+        "category": "platform_tech",
+        "url": "https://tech.kakao.com/posts/855",
+        "published_at": "2026-12-15T00:00:00+09:00",
+        "summary": "1. 개요 첫 번째 글에서는 DBaaS를 구축하는 조직이 AI Native DBaaS 구축을 위해 어떤 고민을 하고 어떤 선택을 했는지를 설명했습니다. 이제부터는 그 로드맵 위에 실제 어떤 일들을 진행했는지를 설명하려고 합니다. AI Native 조직으로 나가기 위해 업무 프로세스를 어떻게 변경하고 그 위에 Knowledge Base를 구축했는지 공유하고자 합니다. Knowledge Base를 구축하는 것은 다른 시스템을 구축하는 것과 많이 달랐습니다...",
+        "category_score": 95,
+        "score_reason": "AI Native 조직으로의 전환을 위해 '지식 관리(Knowledge Base)' 프로세스를 구축하는 과정을 다룸. 이는 단순 개발 기술을 넘어 조직의 지식 자산을 AI가 활용 가능한 형태로 구조화하는 콘텐츠 전략의 정수를 보여줌.",
+        "keywords": [
+          "AI Native",
+          "지식 관리",
+          "조직 운영"
+        ],
+        "planning_insight": "AI 효율성을 높이기 위해서는 업무 프로세스를 데이터화하고 파편화된 정보를 체계적인 지식 구조로 재설계해야 함."
+      },
+      {
+        "rank": 3,
+        "id": "b9902013bc13477c980015f9f091b2550cc4c826924b98166b3034587f6d02d9",
+        "title": "폭발하는 수요를 감당하는 토스증권 LLM 게이트웨이 구축기",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/securities-llm-gateway",
+        "published_at": "2026-12-15T17:29:00+09:00",
+        "summary": "클라우드 LLM 호출을 직접 운영하는 게이트웨이 한 곳으로 모은 방법과, 게이트웨이와 클라우드 모델이 멈출 수 있다는 전제로 대비해 온 과정을 소개해요.",
+        "category_score": 92,
+        "score_reason": "LLM 게이트웨이 구축을 통해 외부 AI 모델의 의존성을 관리하고 서비스의 안정성을 확보하는 전략적 의사결정을 담고 있어 서비스 기획 시 참고할 가치가 높음.",
+        "keywords": [
+          "LLM",
+          "게이트웨이",
+          "운영 전략"
+        ],
+        "planning_insight": "API 기반 AI 서비스를 제품에 도입할 때 발생할 수 있는 장애를 상정하고, 단일 진입점(게이트웨이)을 통해 통제 및 복구 체계를 갖추는 것은 필수적인 운영 전략임."
+      },
+      {
+        "rank": 4,
+        "id": "c0e094805c0428f87b8f0bb79914d5111ff716fae5439bacf699aac75a414d7a",
+        "title": "ML 서빙, 모델만 완성하면 될까요?: 모델을 서비스하기 위해 DeciML이 풀어 온 문제들",
+        "source": "무신사 테크",
+        "group": "tech_blog",
+        "category": "fashion_commerce",
+        "url": "https://techblog.musinsa.com/ml-%EC%84%9C%EB%B9%99-%EB%AA%A8%EB%8D%B8%EB%A7%8C-%EC%99%84%EC%84%B1%ED%95%98%EB%A9%B4-%EB%90%A0%EA%B9%8C%EC%9A%94-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%84%9C%EB%B9%84%EC%8A%A4%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%B4-deciml%EC%9D%B4-%ED%92%80%EC%96%B4-%EC%98%A8-%EB%AC%B8%EC%A0%9C%EB%93%A4-506638f94e6f",
+        "published_at": "2026-12-14T07:01:01+09:00",
+        "summary": "이전 글: 예측을 넘어 결정과 발견으로: DeciML과 NeXA를 만든 이유 안녕하세요. 무신사 Core-E Personalization 팀에서 DeciML을 만들고 있는 ML Engineer 김윤태입니다. 앞선 1편에서는 DeciML과 NeXA를 만든 이유와, 반복되는 운영 문제를 플랫폼이 맡도록 한 설계 방향을 설명했습니다. 이번 편에서는 실제 서빙 환경에서 마주한 제약을 어떻게 해석하고, 그에 맞춰 실행 방식과 운영 기준을 어떻게 정했는지 이야기해보려고 합니다. ML 모델을 서비스하다 보면 모델의 추론 속도와 상관없이 서비스가 기다릴 수 있는 시간 안에 결과를 주지 못하는 경우가 종종 발생합니다. 요청을 처리할 때는 모델 연산 외에도 피처 데이터 등을 조회하고 앞선 요청의 처리가 끝나기를 기다리기도 하면서 부가적인 지연 시간이 생기기 때문입니다. 그렇다고 결과를 미리 계산해 두자니, 유효 시간이 짧으면 대용량 추론을 자주 돌려야 하고, 가능한 결과의 조합이 많아지면 계산보다…",
+        "category_score": 89,
+        "score_reason": "모델의 추론 속도와 사용자 경험(UX) 간의 간극을 어떻게 메울 것인지에 대한 운영적 고민이 포함되어 있음. 사용자 경험 중심의 서빙 설계에 실질적인 도움을 줌.",
+        "keywords": [
+          "ML 서빙",
+          "UX 개선",
+          "추론 효율화"
+        ],
+        "planning_insight": "ML 예측 결과값이 비즈니스 로직에 반영될 때, 단순히 정확도뿐 아니라 사용자 대기 시간과 비즈니스 결정 속도 사이의 균형을 맞추는 것이 플랫폼의 핵심 기능임."
+      },
+      {
+        "rank": 5,
+        "id": "737c26ab38826d25be421f72b9fab1eea4022b0e3f93a21ab479fbd5f2a1c46a",
+        "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/helloworld/3951194",
+        "published_at": "2026-12-14T13:33:37+09:00",
+        "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 실사에 가까운 ai 인물을 만들고 이를 이용해서 긴 영상을 만드는데 필요한 프롬프트 작성 방법을 공유합니다. ​ 발표 대상 AI로 이미지·영상을 만드는 데 관심 있는 분 MCP와 시각적 프롬프팅 활용법이 궁금한 분 ​ 목차 서문 실사 같은 AI 사진 MCP Registry 시각적인 프롬프팅 광고 이미지 영상 만들기 kpop 댄스 쇼츠 ​ ​ ​ ◎ NAVER Engineering Day란? ​ NAVER에서는 사내 개발 경험과 기술 트렌드를 교류를 할 수 있는 프로그램이 많이 있습니다. 그중 이제는 매회 평균 100개 이상의 발표가 이루어지는 NAVER Engineering Day를 빼놓을 수 없는데요. 2016년부터 시작된 ENGINEERING DAY는 실무에서의 기술 개발 경험과 새로운 기술과 플랫폼 도입 시 유용하게 활용될 수 있는 팁 등을 공유…",
+        "category_score": 86,
+        "score_reason": "생성형 AI를 이용한 콘텐츠 제작 과정에서의 프롬프팅 전략 및 워크플로우를 다루고 있어, 콘텐츠 기획자가 실무에 직접적으로 활용 가능한 인사이트를 제공함.",
+        "keywords": [
+          "생성형 AI",
+          "프롬프팅",
+          "콘텐츠 제작"
+        ],
+        "planning_insight": "일관된 AI 결과물을 얻기 위해 표준화된 프롬프팅 가이드와 인프라(MCP)를 사내에 구축하는 것은 콘텐츠 생산 효율을 혁신적으로 개선함."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "cdbdf14565b5acb5242bd282149a835ffd24c0685e04ff54d24fc13f6d89d365",
+        "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "published_at": "2026-12-16T03:00:53+09:00",
+        "summary": "",
+        "category_score": 98,
+        "score_reason": "LLM과 정형 데이터(Tabular) 간의 결합은 기획자가 가장 즉각적으로 활용할 수 있는 데이터 분석 및 추천 자동화의 핵심 영역입니다.",
+        "keywords": [
+          "LLM",
+          "정형데이터",
+          "In-Context Learning"
+        ],
+        "planning_insight": "정형 데이터셋에 대한 인컨텍스트 러닝 구현은 복잡한 데이터 분석 파이프라인 없이도 데이터 기반의 고도화된 콘텐츠 개인화 및 추천 로직을 구축하는 데 유리합니다."
+      },
+      {
+        "rank": 2,
+        "id": "f13edededd143f70c524294a07b229adda98ecb4caa358b2714f4a103aaffb58",
+        "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.23508",
+        "published_at": "2026-12-16T14:00:00+09:00",
+        "summary": "arXiv:2612.23508v1 Announce Type: new Abstract: Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be interrupted by a timeout, malformed response, or inconsistent content. Existing tool-use training methods primarily improve general tool-use capabilities under reliable responses, leaving recovery from such interruptions underexplored. To address this gap,…",
+        "category_score": 95,
+        "score_reason": "AI 에이전트의 실무 적용 시 가장 큰 걸림돌인 '도구 사용 중단(Tool-Response Interruptions)' 문제를 다루어 자동화 서비스의 안정성을 보장합니다.",
+        "keywords": [
+          "에이전트",
+          "도구사용",
+          "워크플로우"
+        ],
+        "planning_insight": "에이전트 기반 콘텐츠 자동화 파이프라인 설계 시 예외 처리와 복구 전략은 필수적이며, 이는 실무형 자동화 기획의 완성도를 높이는 핵심 기술입니다."
+      },
+      {
+        "rank": 3,
+        "id": "de505f71a5727fd5f0d7a37e3042b9863438228b8f8268b59ebbc53d2363063e",
+        "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/diffusersjs",
+        "published_at": "2026-12-15T09:00:00+09:00",
+        "summary": "",
+        "category_score": 92,
+        "score_reason": "브라우저 환경에서의 로컬 멀티모달 생성(이미지, 영상, 음악)은 콘텐츠 제작의 접근성을 극적으로 변화시킵니다.",
+        "keywords": [
+          "멀티모달",
+          "생성형AI",
+          "웹기반"
+        ],
+        "planning_insight": "서버 부담 없는 브라우저 내 로컬 생성 기술은 사용자 참여형 콘텐츠 서비스나 실시간 생성 콘텐츠 기획에 있어 새로운 UX 경험을 제공할 수 있습니다."
+      },
+      {
+        "rank": 4,
+        "id": "257bfaa1b845c22ec5a731cf9c08b09753b4f10c6d4eddb826bf0d2ab37d1c97",
+        "title": "Selective Tool-Context Calibration for MCP Agents",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.17474",
+        "published_at": "2026-12-14T14:00:00+09:00",
+        "summary": "arXiv:2612.17474v1 Announce Type: new Abstract: Zero-intervention Model Context Protocol deployments expose the full tool pool with original descriptions, but small open-weight LLMs struggle with large distracting pools, and full-pool prompting is costly or infeasible. We study selective tool-context calibration for frozen small LLMs: a training-free, accuracy-only calibration gate replaces an axis's fixed default only when the calibrated choice's advantage is statistically supported out-of-fol…",
+        "category_score": 90,
+        "score_reason": "비용 효율성을 위해 소형 모델(sLLM)을 에이전트 환경에 최적화하는 기술로, 기업형 AI 서비스 기획의 현실적인 비용 절감 모델입니다.",
+        "keywords": [
+          "sLLM",
+          "에이전트",
+          "비용최적화"
+        ],
+        "planning_insight": "범용 대형 모델 대신 특정 도구 사용에 특화된 소형 모델을 교체 배치하는 전략은 고비용 AI 운영의 효율성을 제고하는 기획적 핵심 역량입니다."
+      },
+      {
+        "rank": 5,
+        "id": "da68b21ce794fba9a7114678f566b99dc011efa3e1a4baf08eeb14d13d2c6c08",
+        "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+        "published_at": "2026-12-15T06:49:44+09:00",
+        "summary": "",
+        "category_score": 88,
+        "score_reason": "LLM의 출력 결과를 검증 가능한 프로그램으로 변환하는 접근은 AI 신뢰성 확보와 콘텐츠 품질 관리의 자동화를 지원합니다.",
+        "keywords": [
+          "프로그래밍",
+          "자동화",
+          "검증"
+        ],
+        "planning_insight": "LLM의 결과물을 단순 텍스트로 보지 않고 실행 가능한 코드로 처리하면, 콘텐츠 자동 생성 시 발생할 수 있는 할루시네이션 및 오류를 원천 차단하는 견고한 시스템 구축이 가능합니다."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "cacf6c11e79247c298488747df3add0d18830b91af8136b05aaff6ceb3194fe4",
+      "title": "더 빠르고 안전하게: 토스증권 셀프서비스 ML 플랫폼 구축기",
+      "source": "토스 기술블로그",
+      "group": "tech_blog",
+      "category": "product_tech",
+      "url": "https://toss.tech/article/securities-ml-platform",
+      "published_at": "2026-12-16T14:07:00+09:00",
+      "summary": "더 많은 메이커가 직접 실험하고 모델을 배포할 수 있도록, 토스증권이 셀프서비스 ML 플랫폼을 만든 과정을 소개합니다.",
+      "category_score": 98,
+      "score_reason": "셀프서비스 ML 플랫폼은 조직의 기획 역량과 데이터 활용성을 극대화하는 핵심 인프라로, 콘텐츠 전략가의 제품 내재화 관점에서 가장 가치 있는 인사이트를 제공함.",
+      "keywords": [
+        "ML 플랫폼",
+        "셀프서비스",
+        "데이터 활용"
+      ],
+      "planning_insight": "제품 기획 시 비전문가들이 데이터 기반 의사결정을 스스로 수행하게 하는 인프라 구축이 성장의 핵심 동력이 됨",
+      "integrated_score": 98,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 24
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "비개발자도 데이터를 직접 실험하고 모델을 배포하는 '셀프서비스 ML 플랫폼' 구축 사례",
+      "importance_reason": "조직의 기획 역량과 데이터 활용성을 극대화하여 제품 실험 속도를 높이는 핵심 인프라 모델이기 때문"
+    },
+    {
+      "rank": 2,
+      "id": "896855b90f25c5e1b2aa4f874416e3124a48b42b63195f3f194e56ff56e13dc3",
+      "title": "AI Native 조직으로 가는 길 ― 오늘의 문서가 내일 AI의 지식이 되기까지",
+      "source": "카카오 기술블로그",
+      "group": "tech_blog",
+      "category": "platform_tech",
+      "url": "https://tech.kakao.com/posts/855",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "summary": "1. 개요 첫 번째 글에서는 DBaaS를 구축하는 조직이 AI Native DBaaS 구축을 위해 어떤 고민을 하고 어떤 선택을 했는지를 설명했습니다. 이제부터는 그 로드맵 위에 실제 어떤 일들을 진행했는지를 설명하려고 합니다. AI Native 조직으로 나가기 위해 업무 프로세스를 어떻게 변경하고 그 위에 Knowledge Base를 구축했는지 공유하고자 합니다. Knowledge Base를 구축하는 것은 다른 시스템을 구축하는 것과 많이 달랐습니다...",
+      "category_score": 95,
+      "score_reason": "AI Native 조직으로의 전환을 위해 '지식 관리(Knowledge Base)' 프로세스를 구축하는 과정을 다룸. 이는 단순 개발 기술을 넘어 조직의 지식 자산을 AI가 활용 가능한 형태로 구조화하는 콘텐츠 전략의 정수를 보여줌.",
+      "keywords": [
+        "AI Native",
+        "지식 관리",
+        "조직 운영"
+      ],
+      "planning_insight": "AI 효율화는 단순히 툴을 도입하는 것이 아니라, 업무 프로세스의 데이터화 및 체계적인 지식 구조 설계에서 시작됨",
+      "integrated_score": 96,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "AI가 학습 가능한 형태로 업무 지식을 구조화하는 AI Native 조직 전환 로드맵",
+      "importance_reason": "파편화된 정보를 AI 자산으로 변환하는 과정은 콘텐츠 전략가에게 필수적인 지식 관리의 미래를 보여줌"
+    },
+    {
+      "rank": 3,
+      "id": "cdbdf14565b5acb5242bd282149a835ffd24c0685e04ff54d24fc13f6d89d365",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "source": "Hugging Face Blog",
+      "group": "ai_data",
+      "category": "open_source_ai",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "published_at": "2026-12-16T03:00:53+09:00",
+      "summary": "",
+      "category_score": 98,
+      "score_reason": "LLM과 정형 데이터(Tabular) 간의 결합은 기획자가 가장 즉각적으로 활용할 수 있는 데이터 분석 및 추천 자동화의 핵심 영역입니다.",
+      "keywords": [
+        "LLM",
+        "정형데이터",
+        "In-Context Learning"
+      ],
+      "planning_insight": "데이터 기반의 고도화된 콘텐츠 개인화 서비스 구축 시 복잡한 학습 없이도 즉각적인 데이터 활용 가능성 확보",
+      "integrated_score": 94,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 25,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "LLM이 정형 데이터를 직접 이해하고 활용하게 만드는 새로운 인컨텍스트 러닝 모델 등장",
+      "importance_reason": "복잡한 분석 파이프라인 없이도 실시간 데이터 기반 개인화 콘텐츠 생성이 가능한 기술적 돌파구임"
+    },
+    {
+      "rank": 4,
+      "id": "f13edededd143f70c524294a07b229adda98ecb4caa358b2714f4a103aaffb58",
+      "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.23508",
+      "published_at": "2026-12-16T14:00:00+09:00",
+      "summary": "arXiv:2612.23508v1 Announce Type: new Abstract: Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be interrupted by a timeout, malformed response, or inconsistent content. Existing tool-use training methods primarily improve general tool-use capabilities under reliable responses, leaving recovery from such interruptions underexplored. To address this gap,…",
+      "category_score": 95,
+      "score_reason": "AI 에이전트의 실무 적용 시 가장 큰 걸림돌인 '도구 사용 중단(Tool-Response Interruptions)' 문제를 다루어 자동화 서비스의 안정성을 보장합니다.",
+      "keywords": [
+        "에이전트",
+        "도구사용",
+        "워크플로우"
+      ],
+      "planning_insight": "에이전트 기반 콘텐츠 자동화 파이프라인 설계 시 예외 처리와 복구 전략은 시스템 완성도의 핵심 지표임",
+      "integrated_score": 92,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "AI 에이전트의 도구 사용 실패 및 중단 상황을 복구하는 핵심 기술 연구",
+      "importance_reason": "AI 자동화 서비스의 안정성을 보장하기 위해 필수적인 실무적 예외 처리 표준을 다룸"
+    },
+    {
+      "rank": 5,
+      "id": "de505f71a5727fd5f0d7a37e3042b9863438228b8f8268b59ebbc53d2363063e",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "source": "Hugging Face Blog",
+      "group": "ai_data",
+      "category": "open_source_ai",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "published_at": "2026-12-15T09:00:00+09:00",
+      "summary": "",
+      "category_score": 92,
+      "score_reason": "브라우저 환경에서의 로컬 멀티모달 생성(이미지, 영상, 음악)은 콘텐츠 제작의 접근성을 극적으로 변화시킵니다.",
+      "keywords": [
+        "멀티모달",
+        "생성형AI",
+        "웹기반"
+      ],
+      "planning_insight": "실시간 생성형 콘텐츠를 기획할 때 로컬 구동 방식을 활용하면 비용 절감 및 사용자 경험 극대화 가능",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 21
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "브라우저 환경에서 로컬로 구동되는 이미지, 영상, 음악 생성 기술 도입",
+      "importance_reason": "서버 부담 없는 브라우저 기반 생성 환경은 사용자 참여형 콘텐츠 서비스의 새로운 기획 지평을 엶"
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 85,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "Hugging Face Blog",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL"
+      ]
+    },
+    {
+      "keyword": "model",
+      "count": 29,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "BBC Technology",
+        "Hugging Face Blog",
+        "arXiv cs.CL"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 25,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "네이버 D2",
+        "매일경제 기업",
+        "무신사 테크",
+        "토스 기술블로그"
+      ]
+    },
+    {
+      "keyword": "UI",
+      "count": 18,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "BBC Technology",
+        "Hugging Face Blog",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL"
+      ]
+    },
+    {
+      "keyword": "LLM",
+      "count": 17,
+      "groups": [
+        "ai_data",
+        "tech_blog"
+      ],
+      "sources": [
+        "Hugging Face Blog",
+        "arXiv cs.CL",
+        "토스 기술블로그"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "기술적 자동화를 넘어, 내부 지식 관리와 데이터 인프라를 AI가 활용하기 좋은 형태로 구조화하는 전략적 전환이 가속화되고 있음.",
+    "대형 모델의 고비용 구조를 극복하기 위해 에이전트 워크플로우 안정화, 소형 모델 최적화, 로컬 구동 등 운영 효율화 기술이 실무의 중심이 됨.",
+    "데이터와 AI가 결합된 '셀프서비스' 환경이 구축되면서, 콘텐츠 및 서비스 기획자들에게 데이터 직접 활용 역량이 필수적인 생존 조건으로 부상함."
+  ],
+  "method": "gemini",
+  "fallback_used": true,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "fallback",
+    "tech_blog": "gemini",
+    "ai_data": "gemini"
+  }
+}
