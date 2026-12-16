@@ -1,6 +1,6 @@
 {
   "briefing_date": "2026-12-16",
-  "generated_at": "2026-12-16T08:38:35.224610+09:00",
+  "generated_at": "2026-12-16T12:52:30.449745+09:00",
   "source_total": 200,
   "category_counts": {
     "news": 170,
@@ -20,77 +20,54 @@
         "published_at": "2026-12-15T17:34:31+09:00",
         "summary": "[지디넷코리아]카카오페이가 메타(Meta)의 개인용 인공지능(AI) 에이전트 ‘뮤즈(Muse)’에 결제 서비스 연동을 추진한다. 15일 업계에 따르면 카카오페이는 지난 10일 국내에 공식 출시된 메타의 개인용 AI 에이전트 뮤즈에 결제 서비스를 제공하는 방안을 논의하고 있다. 국내 간편결제 서비스 가운데 뮤즈의 공식 결제수단으로 연동이 추진되는 곳은 카카오페이가 유일하다.카카오페이 관계자는 \"메타 ‘뮤즈’에 카카오페이 결제 연동을 논의 중\"이라면서 \"상품 탐색과 결제 수단 추천, 결제창 호출은 AI 에이전트가 수행하고, 결제 실행은 사용자가 직접 승인하는 AI 에이전트 연동형 일반결제 서비스로 준비하고 있다\"고 설명했다. 다만, 구체적인 내용은 밝히지 않았다.메타가 선보인 뮤즈는 단순 질의응답을 넘어 웹 검색과 예약, 쇼핑 등 사용자의 일상 업무를 대신 수행하는 개인용 AI 에이전트다. 결제 연동이 이뤄지면 이용자는 뮤즈 앱에서 대화형으로 상품을 탐색하고 주문한 뒤, 외부 쇼핑몰이…",
         "category_score": 98,
-        "score_reason": "글로벌 AI 에이전트 서비스와 국내 금융 플랫폼의 결합은 단순한 기술 협력을 넘어 'AI 일상화'와 '커머스 인터페이스의 변화'를 상징하는 강력한 시장 신호임.",
+        "score_reason": "글로벌 AI 에이전트 서비스와 국내 금융 플랫폼의 직접적인 결합 사례로, AI가 실제 경제 활동(결제)의 주체로 진화하는 시장의 핵심 변화를 보여줌.",
         "keywords": [
           "AI 에이전트",
           "플랫폼",
-          "결제",
-          "생태계"
+          "간편결제"
         ],
-        "planning_insight": "AI가 단순 정보 제공을 넘어 직접 결제까지 수행하는 'Agentic Commerce'의 등장을 콘텐츠화. 소비자 접점(인터페이스)이 앱에서 AI 챗봇으로 이동하는 변화에 맞춘 플랫폼 전략 필요."
+        "planning_insight": "AI 에이전트 내 결제 기능 도입은 단순한 기능 확장을 넘어, 플랫폼이 사용자 소비의 '관문'이 되는 패러다임 변화를 의미함. AI 기반 쇼핑 큐레이션 및 결제 최적화 전략 수립 필요."
       },
       {
         "rank": 2,
-        "id": "d18b0eaf464b9e2a4a02e17979dfeebdf75907a7f3a5e2db818ca4bd0c68c645",
-        "title": "페르소나AI, '모두의 AI' 에이전트 서비스 출시… 전 국민 AI시대 연다",
+        "id": "1491978def76429eb64dba12441863f6a94687f6cb697a9c9c030f2ca8474194",
+        "title": "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다",
         "source": "ZDNet Korea",
         "group": "news",
         "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261214192935",
-        "published_at": "2026-12-14T19:29:35+09:00",
-        "summary": "[지디넷코리아]인공지능(AI) 전문기업 페르소나AI(대표 유승재)가 정부의 대국민 인공지능 서비스인 ‘모두의 AI’ 사업을 통해 AI 에이전트 대중화에 나선다.과학기술정보통신부가 추진하는 ‘모두의 AI’는 15일 정식 출범한다. SK텔레콤, 카카오, KT 등 국내 대표 기업들이 국산 AI 모델을 기반으로 국민 누구나 비용 부담 없이 인공지능을 활용할 수 있는 서비스를 선보인다.앞서 과학기술정보통신부는 14일 서울 광진구 파이팩토리에서 배경훈 부총리 겸 과기정통부 장관과 SK텔레콤·KT·카카오 최고경영자(CEO), 일반 국민 등 300여명이 참석한 가운데 '모두아이' 출시 행사를 열어 세부 서비스를 처음 공개했다. '모두 아이'는 과기정통부가 이전 '모두의 AI'를 약칭으로 한 것으로, 이날 공식 출범했다.오는 15일부터 스마트폰 애플리케이션뿐 아니라 전화와 문자, 메신저, TV 등 다양한 수단으로 AI를 이용하고, 각종 생활 정보 검색부터 예약·공공서비스 신청까지 무료로 AI의 도…",
+        "url": "https://zdnet.co.kr/view/?no=20261213154751",
+        "published_at": "2026-12-13T15:47:51+09:00",
+        "summary": "[지디넷코리아]지디넷코리아는 IT 업계의 이슈를 미리 체크하는 '이번 주 꼭 챙겨봐야 할 뉴스'를 제공합니다. '꼭 챙길 뉴스'는 정보통신, 소프트웨어(SW), 전자기기, 소재부품, 콘텐츠, 플랫폼, e커머스, 금융, 디지털 헬스케어, 게임, 블록체인, 과학 등의 소식을 담았습니다. 바쁜 현대인들의 월요병을 조금이나마 덜어 줄 '꼭 챙길 뉴스'를 통해 한 주 동안 발생할 IT 이슈를 미리 확인해 보시기 바랍니다. [편집자주]전국민이 쓸 수 있는 AI 서비스가 '모두의 AI'가 15일부터 사용할 수 있게 됩니다. 3개 컨소시엄을 중심으로 국내 여러 기업이 참여하고 정부의 지원을 통한 국산 AI 서비스에 이목이 집중됩니다. 이에 앞서 14일 '모두의 AI' 출시 행사를 개최합니다. 국민 누구나 국산 인공지능(AI) 서비스를 이용할 수 있도록 추진한 모두의 AI 사업 비전과 발전 방향을 발표합니다. SK텔레콤·카카오·KT 등 3사가 각사 AI 서비스를 소개하며 일반 국민이 직접 서비스를…",
         "category_score": 95,
-        "score_reason": "정부 주도 '모두의 AI' 출범은 국내 AI 산업의 대중화와 국산 모델의 생존 전략이 맞물린 중대한 전환점임.",
+        "score_reason": "전 국민 대상 국산 AI 서비스 '모두의 AI' 출시는 국가적 차원의 디지털 전환 시그널이며, 향후 국내 AI 생태계의 표준과 소비자 행동 양식을 바꿀 핵심 트렌드임.",
         "keywords": [
-          "AI",
-          "정부정책",
-          "대중화",
-          "국산화"
+          "AI 서비스",
+          "국가 경쟁력",
+          "디지털 전환"
         ],
-        "planning_insight": "국가적 AI 인프라 구축에 따른 중소기업/개인 대상 서비스 기회 발굴. 범용 AI가 아닌 특정 타겟을 위한 '특화형 AI 모델' 활용 시나리오를 선제적으로 제안."
+        "planning_insight": "공공/민간 주도의 AI 대중화는 사용자들의 AI 접근성을 급격히 높임. 범용 AI 서비스를 활용한 B2B/B2C 서비스 연동 및 특화 콘텐츠 개발이 필수적임."
       },
       {
         "rank": 3,
-        "id": "72837f387f0f72d5ed67ae1f8a6f75066c8f9aad00a3ea18415d329325f267a7",
-        "title": "최수연 \"세제 혜택\"·정신아 \"AI 규제 정비\"…개보위원장 만난 플랫폼 대표들",
+        "id": "d214b0f2075a65048784b3d225af6029eb130caa305844188f36856a40eec54a",
+        "title": "씨메스로보틱스, 내년 피킹 중심 물류 다크 팩토리 솔루션 출시",
         "source": "ZDNet Korea",
         "group": "news",
         "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261214184417",
-        "published_at": "2026-12-14T19:05:19+09:00",
-        "summary": "[지디넷코리아]최수연 네이버 대표가 개인정보 유출 사고를 예방하기 위해 투자하는 기업에 세제 혜택을 제공해달라고 정부에 제안했다. 정신아 카카오 대표는 이용자를 대신해 판단하고 행동하는 인공지능(AI) 에이전트의 등장으로 기존 개인정보 보호 법체계를 적용하는 데 한계가 있다며 제도 개선을 요청했다.개인정보보호위원회는 14일 오전 서울 중구 한국프레스센터에서 주요 플랫폼 기업 최고경영자(CEO)들과 정책 소통 간담회를 열고 개인정보 유출 예방과 AI 시대 개인정보 보호 방안을 논의했다.이날 간담회에는 송경희 개인정보위원장을 비롯해 최수연 네이버 대표, 정신아 카카오 대표, 해롤드 로저스 쿠팡 대표, 김범석 우아한형제들 대표, 허서홍 GS리테일 대표와 각 사 개인정보보호책임자(CPO)가 참석했다.최수연 대표는 AI 기술 발전으로 사이버 공격이 정교해지고 규모도 커지면서 기업이 감당해야 하는 보안 부담이 커지고 있다고 토로했다. 공격자는 단 한 곳의 취약점만 찾아내면 되지만 이를 방어하…",
+        "url": "https://zdnet.co.kr/view/?no=20261214164320",
+        "published_at": "2026-12-14T18:24:58+09:00",
+        "summary": "[지디넷코리아]\"물류자동화 핵심은 피킹이다. 피킹을 주축으로 입고부터 출고까지 사람이 전혀 필요 없는 완전 다크 팩토리(무인 공장) 물류 솔루션을 내년 하반기 시장에 내놓을 계획이다.\" 최근 지디넷코리아가 만난 김정수 씨메스로보틱스 전무는 내년 사업전략을 이처럼 밝혔다. 씨메스로보틱스는 3D 비전과 인공지능(AI) 알고리즘을 결합한 로봇 자동화 솔루션을 개발하는 피지컬 AI 기업이다. 김 전무는 피킹 기술을 중심으로 물류센터 전체를 통합 구축해 시간당 처리능력(CAPA)을 구체적인 수치로 제시하겠다고 강조했다. 현재는 인건비가 로봇보다 저렴하지만, 최저임금이 시급 1만 5000원을 넘으면 로봇 도입 투자수익률(ROI)이 인력 운영을 확실히 앞설 것이라고 전망했다. 국내 시스템통합(SI) 업체 물류자동화 수준은 이미 상향 평준화됐다. 현대무벡스, SFA, LG CNS 등 주요 기업은 자동창고와 컨베이어, 포장 등 대부분 공정을 자동화했다. 하지만 피킹 공정만큼은 기존 자동화 방식 한…",
         "category_score": 92,
-        "score_reason": "주요 플랫폼 CEO들이 정부에 AI 시대에 맞는 제도 개선(개인정보보호 및 규제 정비)을 공식 요구한 점은 향후 AI 비즈니스 모델의 규제 환경 변화를 시사함.",
+        "score_reason": "AI와 로봇을 결합한 물류 자동화(피지컬 AI)는 노동력 부족과 인건비 상승이라는 시장 변화에 대응하는 구체적이고 확장 가능한 해결책임.",
         "keywords": [
-          "AI 규제",
-          "플랫폼",
-          "개인정보보호",
-          "정책"
+          "AI",
+          "로봇",
+          "물류 자동화"
         ],
-        "planning_insight": "AI 에이전트 서비스 기획 시 '개인정보 보호'를 핵심 마케팅 포인트(Privacy-First AI)로 삼아 사용자 신뢰를 확보하는 브랜드 전략 수립."
+        "planning_insight": "물류 혁신은 단순 효율화를 넘어 '다크 팩토리' 모델로 확장 중. 데이터 기반의 자동화 기술이 커머스 산업의 물류 비용 구조를 어떻게 재편하는지 모니터링해야 함."
       },
       {
         "rank": 4,
-        "id": "ba5f6f7e76cb4ca3dbc1ef4c76e21f46311fe2cf5d46046e7d9f5fb2d2dfed07",
-        "title": "“공공 AI, 국산 반도체로 돌려야…국가 AI 주도권 확보의 출발점”",
-        "source": "매일경제 기업",
-        "group": "news",
-        "category": "business",
-        "url": "https://www.mk.co.kr/news/business/12234785",
-        "published_at": "2026-12-15T16:58:35+09:00",
-        "summary": "리벨리온, 공공부문 AX 콘퍼런스 개최 2030년 AI 데이터센터 수요 60%는 추론 국산 NPU로 전력·운영비 부담 절감 기존 GPU 인프라와 병행 운영도 가능인공지능(AI)이 ..",
-        "category_score": 89,
-        "score_reason": "AI 인프라의 국산화(NPU) 시도는 단순 장비 도입을 넘어 비용 효율성과 운영 독립성을 확보하려는 시장의 핵심 요구 사항임.",
-        "keywords": [
-          "AI 인프라",
-          "NPU",
-          "데이터센터",
-          "비용효율화"
-        ],
-        "planning_insight": "AI 비즈니스의 지속가능성은 '운영 비용(OPEX)' 최적화에 있음. GPU 의존도를 낮추는 국산 NPU 기술 트렌드를 활용한 기업형 AI 인프라 솔루션 콘텐츠 필요."
-      },
-      {
-        "rank": 5,
         "id": "67ea8c68fc267453086d14f2e24183471f428207fbe5cfb59e5048d78da45d09",
         "title": "임성근 셰프도 AI로 구현…KT알파 쇼핑, 방송 제작에 AI 활용 확대",
         "source": "ZDNet Korea",
@@ -99,15 +76,33 @@
         "url": "https://zdnet.co.kr/view/?no=20261215180830",
         "published_at": "2026-12-15T18:09:58+09:00",
         "summary": "[지디넷코리아]홈쇼핑 방송에 인공지능(AI)으로 구현한 유명 셰프와 쇼호스트가 등장한다. 해외에 직접 나가지 않고도 현지 명소를 배경으로 여행 상품을 소개하고, 모델이 착용하지 않은 옷도 AI를 활용해 착장 영상으로 제작할 수 있게 된다.KT알파 쇼핑(대표 박정민)은 AI를 활용한 방송 콘텐츠 제작을 확대한다고 밝혔다.오는 16일 방송하는 '임성근의 탕탕탕 특집전'에는 임성근 셰프를 AI로 구현한 캐릭터가 등장한다. KT알파 쇼핑은 임 셰프의 라이선스를 확보하고 기존 방송 영상을 학습에 활용했다. 얼굴과 체형은 물론 특유의 몸짓과 말투를 재현했으며 음성 복제 기술을 통해 목소리도 구현했다.해당 프로그램은 실제 임 셰프가 출연하는 영상과 AI 캐릭터가 진행하는 방송을 결합한 형태로 제작됐다.18일에는 AI 쇼호스트가 진행하는 '패션원데이 논스톱 특가쇼'를 방송한다. KT알파 쇼핑은 AI 쇼호스트를 활용해 방송 제작에 걸리는 시간을 기존보다 절반 이상 줄였다고 설명했다.AI 기반 시각…",
-        "category_score": 86,
-        "score_reason": "유명인의 AI 페르소나를 활용한 실시간 커머스 방송은 기존 쇼핑 방식을 대체할 콘텐츠의 새로운 형태(AI 가상 모델)로 즉각적인 트렌드 확장이 가능함.",
+        "category_score": 89,
+        "score_reason": "커머스 및 광고 콘텐츠 제작에 생성형 AI를 실질적으로 투입하여 인건비 절감과 콘텐츠 제작 효율을 극대화하는 시장 실무 변화의 예시임.",
         "keywords": [
-          "AI",
+          "생성형 AI",
           "커머스",
-          "가상모델",
-          "콘텐츠제작"
+          "콘텐츠 제작"
         ],
-        "planning_insight": "라이브 커머스 분야의 인건비 및 장소 제약(해외 촬영 등)을 AI로 해결하는 기술적 도입. 인플루언서 IP와 AI 기술을 결합한 차세대 콘텐츠 전략 사례로 활용."
+        "planning_insight": "유명인 IP의 AI 가상 구현은 마케팅 비용의 구조적 변화를 예고함. 가상 모델/아바타를 활용한 24시간 커머스 콘텐츠 제작 효율을 높이는 전략이 필요함."
+      },
+      {
+        "rank": 5,
+        "id": "fdcc1b70e4f3372dc330586078186ec2e411c8cbada40e3fa6ab3a12a15ca2bd",
+        "title": "숏폼 제작부터 성과 분석까지 ‘올인원’…AI 마케팅 가성비 플랫폼 ‘위컷’ 출격",
+        "source": "매일경제 기업",
+        "group": "news",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/business/12233839",
+        "published_at": "2026-12-14T17:20:19+09:00",
+        "summary": "1인 크리에이터와 소상공인의 최대 고민인 소셜미디어(SNS) 콘텐츠 제작 시간과 비용을 줄여줄 수 잇는 통합 자동화 도구가 나왔다. 국내 소프트웨어 개발 기업 루프컴퍼니는 인공지능..",
+        "category_score": 86,
+        "score_reason": "숏폼 콘텐츠 수요가 폭발하는 상황에서 AI 자동화 제작 툴은 크리에이터와 소상공인에게 필수적인 비즈니스 인프라로 자리 잡고 있음.",
+        "keywords": [
+          "숏폼",
+          "AI 마케팅",
+          "커머스"
+        ],
+        "planning_insight": "숏폼 시장의 '가성비'는 결국 제작 시간 단축에 달려 있음. AI 자동화 툴을 활용한 채널 운영 다각화와 성과 분석 최적화가 핵심 경쟁력이 될 것."
       }
     ],
     "tech_blog": [
@@ -122,13 +117,13 @@
         "published_at": "2026-12-15T00:00:00+09:00",
         "summary": "1. 개요 첫 번째 글에서는 DBaaS를 구축하는 조직이 AI Native DBaaS 구축을 위해 어떤 고민을 하고 어떤 선택을 했는지를 설명했습니다. 이제부터는 그 로드맵 위에 실제 어떤 일들을 진행했는지를 설명하려고 합니다. AI Native 조직으로 나가기 위해 업무 프로세스를 어떻게 변경하고 그 위에 Knowledge Base를 구축했는지 공유하고자 합니다. Knowledge Base를 구축하는 것은 다른 시스템을 구축하는 것과 많이 달랐습니다...",
         "category_score": 95,
-        "score_reason": "AI 네이티브 조직으로의 전환 과정에서 필요한 업무 프로세스 개선과 지식 기반(Knowledge Base) 구축 전략을 상세히 다루어, 콘텐츠 전략가에게 조직적·구조적 인사이트를 제공함.",
+        "score_reason": "AI Native 조직으로의 전환을 위해 업무 프로세스와 지식 베이스(Knowledge Base)를 어떻게 재설계했는지에 대한 전략적 인사이트를 제공함.",
         "keywords": [
           "AI Native",
-          "지식 관리",
-          "프로세스 혁신"
+          "조직 전략",
+          "Knowledge Base"
         ],
-        "planning_insight": "AI 도구 도입을 넘어, 조직의 내재적 지식이 AI의 학습 자산이 되도록 만드는 구조적 데이터 전략 설계 가능."
+        "planning_insight": "AI 도입 시 기술적 구현보다 중요한 것은 '조직 내 지식의 구조화'와 'AI가 학습 가능한 형태의 업무 프로세스 설계'임을 강조함."
       },
       {
         "rank": 2,
@@ -141,13 +136,13 @@
         "published_at": "2026-12-15T17:29:00+09:00",
         "summary": "클라우드 LLM 호출을 직접 운영하는 게이트웨이 한 곳으로 모은 방법과, 게이트웨이와 클라우드 모델이 멈출 수 있다는 전제로 대비해 온 과정을 소개해요.",
         "category_score": 92,
-        "score_reason": "LLM 서비스의 신뢰성과 운영 효율을 위한 게이트웨이 전략을 제시. 고도화된 사용자 경험(UX) 유지를 위한 안정적 서비스 인프라 설계 사례임.",
+        "score_reason": "급증하는 LLM 수요 대응을 위한 게이트웨이 아키텍처와 장애 대비 전략은 서비스 안정성 측면에서 매우 실용적인 인사이트를 제공함.",
         "keywords": [
           "LLM",
           "게이트웨이",
           "운영 전략"
         ],
-        "planning_insight": "다양한 외부 AI 모델을 서비스에 유연하게 결합하고 장애를 방지하는 운영 로직을 서비스 기획 시 고려해야 함."
+        "planning_insight": "외부 클라우드 서비스 의존도가 높은 AI 서비스에서 리스크 분산과 안정적인 API 호출 설계를 위한 필수 고려사항을 제시함."
       },
       {
         "rank": 3,
@@ -159,14 +154,14 @@
         "url": "https://techblog.musinsa.com/ml-%EC%84%9C%EB%B9%99-%EB%AA%A8%EB%8D%B8%EB%A7%8C-%EC%99%84%EC%84%B1%ED%95%98%EB%A9%B4-%EB%90%A0%EA%B9%8C%EC%9A%94-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%84%9C%EB%B9%84%EC%8A%A4%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%B4-deciml%EC%9D%B4-%ED%92%80%EC%96%B4-%EC%98%A8-%EB%AC%B8%EC%A0%9C%EB%93%A4-506638f94e6f",
         "published_at": "2026-12-14T07:01:01+09:00",
         "summary": "이전 글: 예측을 넘어 결정과 발견으로: DeciML과 NeXA를 만든 이유 안녕하세요. 무신사 Core-E Personalization 팀에서 DeciML을 만들고 있는 ML Engineer 김윤태입니다. 앞선 1편에서는 DeciML과 NeXA를 만든 이유와, 반복되는 운영 문제를 플랫폼이 맡도록 한 설계 방향을 설명했습니다. 이번 편에서는 실제 서빙 환경에서 마주한 제약을 어떻게 해석하고, 그에 맞춰 실행 방식과 운영 기준을 어떻게 정했는지 이야기해보려고 합니다. ML 모델을 서비스하다 보면 모델의 추론 속도와 상관없이 서비스가 기다릴 수 있는 시간 안에 결과를 주지 못하는 경우가 종종 발생합니다. 요청을 처리할 때는 모델 연산 외에도 피처 데이터 등을 조회하고 앞선 요청의 처리가 끝나기를 기다리기도 하면서 부가적인 지연 시간이 생기기 때문입니다. 그렇다고 결과를 미리 계산해 두자니, 유효 시간이 짧으면 대용량 추론을 자주 돌려야 하고, 가능한 결과의 조합이 많아지면 계산보다…",
-        "category_score": 90,
-        "score_reason": "개인화 추천 시스템을 위한 ML 서빙 문제를 다루며, 운영 효율을 위한 플랫폼 설계 철학을 보여줌.",
+        "category_score": 89,
+        "score_reason": "모델 개발 단계를 넘어 실제 서비스 서빙 환경에서의 제약 사항을 해결하는 과정은 제품 기획자가 모델 적용 시 반드시 고려해야 할 운영 기준을 명확히 보여줌.",
         "keywords": [
           "ML 서빙",
-          "개인화",
-          "플랫폼 운영"
+          "운영 최적화",
+          "개인화"
         ],
-        "planning_insight": "알고리즘 기획 단계에서 실제 서빙 환경의 제약 조건을 고려한 모듈 설계가 필수적임을 시사함."
+        "planning_insight": "추론 속도와 서비스 응답 시간의 간극을 좁히는 모델 서빙 설계는 사용자 경험(UX) 측면에서 매우 중요한 기획 요소임."
       },
       {
         "rank": 4,
@@ -178,14 +173,14 @@
         "url": "https://d2.naver.com/helloworld/3951194",
         "published_at": "2026-12-14T13:33:37+09:00",
         "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 실사에 가까운 ai 인물을 만들고 이를 이용해서 긴 영상을 만드는데 필요한 프롬프트 작성 방법을 공유합니다. ​ 발표 대상 AI로 이미지·영상을 만드는 데 관심 있는 분 MCP와 시각적 프롬프팅 활용법이 궁금한 분 ​ 목차 서문 실사 같은 AI 사진 MCP Registry 시각적인 프롬프팅 광고 이미지 영상 만들기 kpop 댄스 쇼츠 ​ ​ ​ ◎ NAVER Engineering Day란? ​ NAVER에서는 사내 개발 경험과 기술 트렌드를 교류를 할 수 있는 프로그램이 많이 있습니다. 그중 이제는 매회 평균 100개 이상의 발표가 이루어지는 NAVER Engineering Day를 빼놓을 수 없는데요. 2016년부터 시작된 ENGINEERING DAY는 실무에서의 기술 개발 경험과 새로운 기술과 플랫폼 도입 시 유용하게 활용될 수 있는 팁 등을 공유…",
-        "category_score": 88,
-        "score_reason": "AI 콘텐츠 생성을 위한 구체적인 프롬프팅 기법과 MCP 활용 사례를 공유하여, 실제 서비스 내 생성형 콘텐츠 전략 수립에 실질적 도움을 줌.",
+        "category_score": 85,
+        "score_reason": "시각적 프롬프팅과 MCP(Model Context Protocol) 활용법을 통해 광고 콘텐츠 제작 워크플로우를 효율화하는 구체적인 실무 방안을 제시함.",
         "keywords": [
-          "프롬프트 엔지니어링",
-          "AI 이미지",
-          "콘텐츠 생산"
+          "MCP",
+          "프롬프팅",
+          "콘텐츠 자동화"
         ],
-        "planning_insight": "콘텐츠 품질 제어를 위한 기술적 표준(Registry 등)을 설정하면 서비스 내 생성형 UI/UX의 일관성을 높일 수 있음."
+        "planning_insight": "콘텐츠 생성 자동화 시 고품질 결과물을 유지하기 위한 프롬프트 전략과 표준화된 시각화 프로세스의 중요성을 확인할 수 있음."
       },
       {
         "rank": 5,
@@ -197,14 +192,14 @@
         "url": "https://d2.naver.com/helloworld/8385956",
         "published_at": "2026-12-15T16:49:16+09:00",
         "summary": "2026년 12월 초 미국 정부와 빅테크가 지금의 공개키 암호를 대체할 양자내성암호(Post-Quantum Cryptography, PQC)로의 전환을 서두르자는 발표를 잇달아 냈습니다. AI 기업들은 인터넷에서 사용되는 일부 암호의 수학적 약점을 발견해 미국 정부에 알렸다고 밝히기도 했습니다. 약점의 정체는 아직 밝혀지지 않았지만 결론은 같습니다. 양자내성암호로의 전환을 서둘러야 한다는 것입니다. 네이버는 이 발표들보다 열 달 넘게 앞선 2026년 1월부터 주요 서비스의 HTTPS 연결에 양자내성암호 키 교환을 적용해 운영하고 있습니다. 브라우저나 앱이 X25519MLKEM768을 제안하면 이 방식을 우선 선택합니다. X25519MLKEM768은 기존 타원곡선 키 교환(X25519)에 NIST(미국 국립표준기술연구소) 표준 ML-KEM을 더한 하이브리드 방식입니다. 이렇게 빠르게 전환할 수 있었던 것은 네이버 서비스의 HTTPS 연결을 nFront라는 공통 플랫폼 한 곳에서 처리…",
-        "category_score": 85,
-        "score_reason": "장기적인 서비스 보안 정책 수립과 사용자 신뢰를 유지하기 위한 플랫폼의 선제적 기술 전환 전략을 보여줌.",
+        "category_score": 82,
+        "score_reason": "플랫폼 서비스의 보안 표준 전환 사례로서, 기술적 대응을 넘어선 기업의 리스크 관리 및 인프라 운영 전략을 확인할 수 있음.",
         "keywords": [
-          "보안",
-          "플랫폼 전략",
-          "신뢰성"
+          "양자내성암호",
+          "플랫폼 보안",
+          "서비스 전략"
         ],
-        "planning_insight": "사용자 데이터 보호를 위한 선제적 인프라 대응은 장기적인 브랜드 신뢰와 서비스 안정성에 필수적인 요소임."
+        "planning_insight": "급변하는 디지털 환경에서 사용자 보안성을 강화하는 플랫폼의 기술적 선제 대응이 브랜드 신뢰도에 미치는 영향을 파악할 수 있음."
       }
     ],
     "ai_data": [
@@ -219,14 +214,14 @@
         "published_at": "2026-12-15T06:49:44+09:00",
         "summary": "",
         "category_score": 98,
-        "score_reason": "사용자 요청을 실행 가능한 프로그램으로 컴파일하여 검증하는 방식은 AI 에이전트의 신뢰성과 자동화 수준을 획기적으로 높일 수 있는 핵심 기술 트렌드임.",
+        "score_reason": "사용자 요청을 실행 가능한 프로그램으로 자동 변환하고 스스로 검증하는 기술은 AI 에이전트의 신뢰성과 자동화 수준을 극대화할 수 있는 핵심 전략 기술임.",
         "keywords": [
-          "에이전트",
-          "프로그래밍",
+          "AI 에이전트",
           "자동화",
-          "검증"
+          "검증",
+          "인프라"
         ],
-        "planning_insight": "기존의 확률적 생성 방식에서 벗어나, 논리적 검증이 가능한 '프로그램 기반 AI 워크플로우'를 구축하여 자동화 서비스의 안정성을 확보해야 함."
+        "planning_insight": "단순 텍스트 생성 단계를 넘어, 비즈니스 로직을 코드 단위로 자동 실행하고 검증하는 에이전트 워크플로우 설계에 필수적인 기술적 근간을 제공함."
       },
       {
         "rank": 2,
@@ -239,37 +234,17 @@
         "published_at": "2026-12-14T14:00:00+09:00",
         "summary": "arXiv:2612.17474v1 Announce Type: new Abstract: Zero-intervention Model Context Protocol deployments expose the full tool pool with original descriptions, but small open-weight LLMs struggle with large distracting pools, and full-pool prompting is costly or infeasible. We study selective tool-context calibration for frozen small LLMs: a training-free, accuracy-only calibration gate replaces an axis's fixed default only when the calibrated choice's advantage is statistically supported out-of-fol…",
         "category_score": 95,
-        "score_reason": "MCP(Model Context Protocol) 기반의 에이전트 환경에서 도구 활용 최적화는 소형 모델(sLLM)을 통한 비용 효율적인 콘텐츠 생성 서비스 구축에 필수적임.",
+        "score_reason": "대규모 툴 사용이 어려운 소형 LLM의 제약을 보완하는 '선택적 툴 컨텍스트 캘리브레이션'은 에이전트 서비스 비용 최적화 및 정확도 향상의 핵심임.",
         "keywords": [
-          "MCP",
           "에이전트",
+          "LLM",
           "Tool-use",
           "비용최적화"
         ],
-        "planning_insight": "제한된 환경에서 특정 도구(콘텐츠 툴)를 효율적으로 호출하는 기법을 활용하여 대규모 API 호출 없이도 정확도 높은 자동화 시스템 설계가 가능함."
+        "planning_insight": "비용 효율적인 AI 서비스 구축을 위해 다수의 도구(API)를 최적으로 활용하는 프롬프트 엔지니어링 및 큐레이션 전략에 활용 가능함."
       },
       {
         "rank": 3,
-        "id": "c901f9e87b97d5b1f6b2653f08dd1cfacaa7696b6a330b2c70714d1fb3767666",
-        "title": "FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.17470",
-        "published_at": "2026-12-14T14:00:00+09:00",
-        "summary": "arXiv:2612.17470v1 Announce Type: new Abstract: The key value (KV) cache of a large language model (LLM) dominates memory in long context inference. Eviction methods shrink it by keeping the same number of tokens for every input, although how much an input needs varies widely. We ask whether this budget can be set per input without training, and propose FitKV, which reads how strongly the final prompt queries agree on where to attend and sets a budget between a user given minimum and the full p…",
-        "category_score": 92,
-        "score_reason": "긴 문맥(Long Context) 추론 시 KV 캐시 메모리 관리는 콘텐츠 분석 및 긴 호흡의 문서 요약 자동화 서비스의 성능과 원가 직결 문제임.",
-        "keywords": [
-          "Long-context",
-          "인프라",
-          "추론 효율성",
-          "RAG"
-        ],
-        "planning_insight": "데이터 입력 크기에 따라 가변적으로 리소스를 최적화하는 모델 운용을 통해, 대용량 콘텐츠 분석 시 응답 속도와 서버 운영 효율을 동시에 개선할 수 있음."
-      },
-      {
-        "rank": 4,
         "id": "60ac4c91aa860d69b04ee86666d6b5515d53bfac9a68073d292ff3c86d046787",
         "title": "Large Language Model Disagreement Reflects Code Definition Complexity and Human Coding Difficulty",
         "source": "arXiv cs.CL",
@@ -278,35 +253,55 @@
         "url": "https://arxiv.org/abs/2612.19378",
         "published_at": "2026-12-15T14:00:00+09:00",
         "summary": "arXiv:2612.19378v1 Announce Type: new Abstract: Learning analytics often relies on qualitative coding to identify, scale, and interpret constructs in data. Prior work has shown that disagreement between two large language model agents indicates ambiguity in a codebook. We extend that line of research in three ways. First, we test the result on a second dataset from a different tutoring setting, with Qwen 2.5 (7B) and Llama 3.1 (8B) as the two agents. Again, codes with lower human inter-rater re…",
-        "category_score": 89,
-        "score_reason": "AI 에이전트 간의 의견 불일치를 통한 데이터 분석 자동화는 복잡한 데이터셋의 모호성을 탐지하고 고품질 콘텐츠를 선별하는 전략적 지표가 됨.",
+        "category_score": 92,
+        "score_reason": "LLM 간의 의견 불일치를 분석하여 데이터의 복잡도와 모호함을 파악하는 기법은 데이터 분석 자동화 및 품질 관리에 매우 유용함.",
         "keywords": [
-          "AI 에이전트",
           "데이터 분석",
-          "품질 평가",
-          "데이터셋"
+          "AI 에이전트",
+          "데이터 품질",
+          "자동화"
         ],
-        "planning_insight": "모델 간의 의견 차이를 '데이터의 모호성' 신호로 활용하여, 사람이 개입해야 할 고난도 콘텐츠 태스크를 사전에 자동 분류하는 체계 구축 가능."
+        "planning_insight": "정성적 데이터 코딩 및 분류 작업에 AI 에이전트를 도입할 때, 모델 간 불일치를 역으로 활용하여 데이터의 모호성을 정량화하는 고도화된 프로세스 수립 가능."
       },
       {
-        "rank": 5,
-        "id": "27ebc64894f50da20fcb8c82ab13ef1c6ca01ad588270e64cedd20e6caa9c5a8",
-        "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+        "rank": 4,
+        "id": "c901f9e87b97d5b1f6b2653f08dd1cfacaa7696b6a330b2c70714d1fb3767666",
+        "title": "FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference",
         "source": "arXiv cs.CL",
         "group": "ai_data",
         "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.17349",
+        "url": "https://arxiv.org/abs/2612.17470",
         "published_at": "2026-12-14T14:00:00+09:00",
-        "summary": "arXiv:2612.17349v1 Announce Type: new Abstract: Low-precision quantization enables efficient LLM deployment, but its effect on distinct linguistic capabilities is poorly characterised: prior evaluations report aggregate metrics (perplexity, task accuracy), obscuring differential degradation. We evaluate four instruction-tuned models (Qwen 2.5-7B, Mistral 7B, Llama 3.1-8B, Gemma-2-9B) across four NLG tasks (summarisation, dialogue, data-to-text, simplification) and five quantization conditions (…",
-        "category_score": 86,
-        "score_reason": "양자화(Quantization)가 언어 능력에 미치는 차별적 영향 분석은 온디바이스 AI 서비스 도입을 고려하는 기획자에게 매우 실무적인 지침을 제공함.",
+        "summary": "arXiv:2612.17470v1 Announce Type: new Abstract: The key value (KV) cache of a large language model (LLM) dominates memory in long context inference. Eviction methods shrink it by keeping the same number of tokens for every input, although how much an input needs varies widely. We ask whether this budget can be set per input without training, and propose FitKV, which reads how strongly the final prompt queries agree on where to attend and sets a budget between a user given minimum and the full p…",
+        "category_score": 88,
+        "score_reason": "긴 컨텍스트 처리를 위한 효율적인 KV 캐시 관리 기술은 고성능 RAG 시스템 구축 시 필수적인 인프라 변화임.",
         "keywords": [
-          "양자화",
-          "모델최적화",
+          "RAG",
           "LLM",
-          "온디바이스"
+          "효율성",
+          "인프라"
         ],
-        "planning_insight": "모델 성능을 저하시키지 않는 최적의 양자화 설정을 통해 모바일 등 경량화된 환경에서도 고성능 콘텐츠 생성 에이전트를 운영하는 기술적 가이드라인 확보."
+        "planning_insight": "방대한 문서를 다루는 기업형 RAG 솔루션에서 인프라 비용을 절감하면서도 성능을 유지하기 위한 핵심 아키텍처 전략으로 채택 가능."
+      },
+      {
+        "rank": 5,
+        "id": "22e7e3731a0933003b5bf216b9f0546370dd993820d6f299ce10d2fa203b3eaa",
+        "title": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.19281",
+        "published_at": "2026-12-15T14:00:00+09:00",
+        "summary": "arXiv:2612.19281v1 Announce Type: new Abstract: Red teaming analysis of large language models by developing and trying jailbreak attacks for harvesting unsafe or harmful content has been a rapidly growing research direction in recent years. Many published papers utilize existing collections of forbidden queries and evaluation methods for benchmarking new attacks and provide success rates or similar scores. In this work, we examine the jailbreaking literature, focusing on the evaluation part of…",
+        "category_score": 85,
+        "score_reason": "LLM의 보안(Jailbreak) 평가 체계 개선 연구는 안전하고 신뢰할 수 있는 콘텐츠 및 서비스 운영을 위해 기획자가 반드시 인지해야 할 영역임.",
+        "keywords": [
+          "LLM",
+          "보안",
+          "레드팀",
+          "리스크 관리"
+        ],
+        "planning_insight": "공공/기업용 AI 서비스를 기획할 때, 단순히 범용 성능에 의존하지 않고 자체적인 서비스 안전성 평가 체계를 구축하는 기준점을 마련할 수 있음."
       }
     ]
   },
@@ -322,19 +317,19 @@
       "published_at": "2026-12-15T17:34:31+09:00",
       "summary": "[지디넷코리아]카카오페이가 메타(Meta)의 개인용 인공지능(AI) 에이전트 ‘뮤즈(Muse)’에 결제 서비스 연동을 추진한다. 15일 업계에 따르면 카카오페이는 지난 10일 국내에 공식 출시된 메타의 개인용 AI 에이전트 뮤즈에 결제 서비스를 제공하는 방안을 논의하고 있다. 국내 간편결제 서비스 가운데 뮤즈의 공식 결제수단으로 연동이 추진되는 곳은 카카오페이가 유일하다.카카오페이 관계자는 \"메타 ‘뮤즈’에 카카오페이 결제 연동을 논의 중\"이라면서 \"상품 탐색과 결제 수단 추천, 결제창 호출은 AI 에이전트가 수행하고, 결제 실행은 사용자가 직접 승인하는 AI 에이전트 연동형 일반결제 서비스로 준비하고 있다\"고 설명했다. 다만, 구체적인 내용은 밝히지 않았다.메타가 선보인 뮤즈는 단순 질의응답을 넘어 웹 검색과 예약, 쇼핑 등 사용자의 일상 업무를 대신 수행하는 개인용 AI 에이전트다. 결제 연동이 이뤄지면 이용자는 뮤즈 앱에서 대화형으로 상품을 탐색하고 주문한 뒤, 외부 쇼핑몰이…",
       "category_score": 98,
-      "score_reason": "글로벌 AI 에이전트 서비스와 국내 금융 플랫폼의 결합은 단순한 기술 협력을 넘어 'AI 일상화'와 '커머스 인터페이스의 변화'를 상징하는 강력한 시장 신호임.",
+      "score_reason": "글로벌 AI 에이전트 서비스와 국내 금융 플랫폼의 직접적인 결합 사례로, AI가 실제 경제 활동(결제)의 주체로 진화하는 시장의 핵심 변화를 보여줌.",
       "keywords": [
         "AI 에이전트",
-        "커머스",
-        "인터페이스 혁신"
+        "플랫폼 결제",
+        "커머스"
       ],
-      "planning_insight": "AI 에이전트가 곧 새로운 플랫폼이 되는 시대입니다. 서비스 기획 시 결제 및 예약 등의 기능을 AI 인터페이스에 어떻게 자연스럽게 녹일지 '에이전트 기반 사용자 여정' 설계를 최우선 과제로 삼아야 합니다.",
-      "integrated_score": 96,
+      "planning_insight": "AI 기반 쇼핑 큐레이션 및 대화형 결제 프로세스에 최적화된 콘텐츠 전략(구매 여정 최적화) 수립이 필요함.",
+      "integrated_score": 98,
       "criteria_scores": {
         "content_strategy": 25,
-        "trend_signal_timeliness": 24,
+        "trend_signal_timeliness": 25,
         "ai_data_relevance": 24,
-        "market_consumer_impact": 23
+        "market_consumer_impact": 24
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
@@ -342,8 +337,8 @@
         "AI·데이터 관련성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "메타 '뮤즈'와 카카오페이 결제 연동 추진, '에이전트 커머스' 시대 개막",
-      "importance_reason": "AI가 단순 검색을 넘어 실제 결제(Action)까지 수행하는 단계로 진입하며, 플랫폼의 비즈니스 인터페이스가 챗봇으로 이동하는 결정적 변화를 보여줌."
+      "one_line_summary": "메타 AI '뮤즈'와 카카오페이 결제 연동 추진, AI 에이전트가 소비의 주체가 되는 시장 패러다임 변화",
+      "importance_reason": "단순 정보 제공을 넘어 AI가 쇼핑과 결제라는 경제 활동의 직접적 주체가 되는 상징적인 사례로, 향후 플랫폼 마케팅의 핵심 변화를 예고함."
     },
     {
       "rank": 2,
@@ -356,28 +351,28 @@
       "published_at": "2026-12-15T06:49:44+09:00",
       "summary": "",
       "category_score": 98,
-      "score_reason": "사용자 요청을 실행 가능한 프로그램으로 컴파일하여 검증하는 방식은 AI 에이전트의 신뢰성과 자동화 수준을 획기적으로 높일 수 있는 핵심 기술 트렌드임.",
+      "score_reason": "사용자 요청을 실행 가능한 프로그램으로 자동 변환하고 스스로 검증하는 기술은 AI 에이전트의 신뢰성과 자동화 수준을 극대화할 수 있는 핵심 전략 기술임.",
       "keywords": [
-        "프로그래밍",
         "AI 에이전트",
         "자동화",
-        "검증"
+        "검증",
+        "인프라"
       ],
-      "planning_insight": "단순 텍스트 생성 기반의 콘텐츠 기획을 넘어, 논리적 결과값을 보장하는 '프로그래밍적 접근'을 AI 워크플로우에 통합하여 기업 서비스의 신뢰도를 확보할 수 있습니다.",
-      "integrated_score": 93,
+      "planning_insight": "단순 텍스트 생성을 넘어 비즈니스 자동화 워크플로우를 설계할 때, '자체 검증(Self-Verifying)' 로직을 결합한 에이전트 기획이 필수적임.",
+      "integrated_score": 95,
       "criteria_scores": {
-        "content_strategy": 22,
-        "trend_signal_timeliness": 23,
+        "content_strategy": 24,
+        "trend_signal_timeliness": 24,
         "ai_data_relevance": 25,
-        "market_consumer_impact": 23
+        "market_consumer_impact": 22
       },
       "applied_criteria": [
-        "AI·데이터 관련성",
+        "콘텐츠 전략 활용성",
         "트렌드 신호성·시의성",
-        "시장·소비자 영향력"
+        "AI·데이터 관련성"
       ],
-      "one_line_summary": "확률적 생성에서 '자기 검증 프로그램' 생성으로, AI 에이전트 신뢰성 기술 진화",
-      "importance_reason": "AI의 '환각 현상(Hallucination)'을 해결하고 서비스 수준의 정확도를 확보하기 위한 필수 기술 경로인 'Programmatic Inference'를 다룸."
+      "one_line_summary": "사용자 요청을 실행 가능한 프로그램으로 컴파일하고 스스로 검증하는 기술(Programmatic Inference) 부상",
+      "importance_reason": "AI의 '환각' 문제를 비즈니스 로직 단위의 검증 시스템으로 해결하려는 시도로, 에이전트의 신뢰성과 실무 적용 수준을 결정짓는 핵심 기술임."
     },
     {
       "rank": 3,
@@ -390,93 +385,91 @@
       "published_at": "2026-12-15T00:00:00+09:00",
       "summary": "1. 개요 첫 번째 글에서는 DBaaS를 구축하는 조직이 AI Native DBaaS 구축을 위해 어떤 고민을 하고 어떤 선택을 했는지를 설명했습니다. 이제부터는 그 로드맵 위에 실제 어떤 일들을 진행했는지를 설명하려고 합니다. AI Native 조직으로 나가기 위해 업무 프로세스를 어떻게 변경하고 그 위에 Knowledge Base를 구축했는지 공유하고자 합니다. Knowledge Base를 구축하는 것은 다른 시스템을 구축하는 것과 많이 달랐습니다...",
       "category_score": 95,
-      "score_reason": "AI 네이티브 조직으로의 전환 과정에서 필요한 업무 프로세스 개선과 지식 기반(Knowledge Base) 구축 전략을 상세히 다루어, 콘텐츠 전략가에게 조직적·구조적 인사이트를 제공함.",
+      "score_reason": "AI Native 조직으로의 전환을 위해 업무 프로세스와 지식 베이스(Knowledge Base)를 어떻게 재설계했는지에 대한 전략적 인사이트를 제공함.",
       "keywords": [
         "AI Native",
-        "지식 관리",
-        "프로세스 혁신"
+        "조직 전략",
+        "지식 베이스"
       ],
-      "planning_insight": "콘텐츠 전략가는 사내 지식을 AI가 학습하기 좋은 데이터셋으로 변환·관리하는 체계를 구축해야 합니다. '문서의 생산'보다 'AI가 이해하기 쉬운 문서의 구조화'에 집중하십시오.",
-      "integrated_score": 91,
+      "planning_insight": "콘텐츠 전략가 및 기획자는 AI 학습을 위한 '데이터 구조화/문서화'를 콘텐츠 기획의 필수 사전 작업으로 포지셔닝해야 함.",
+      "integrated_score": 93,
       "criteria_scores": {
-        "content_strategy": 24,
-        "trend_signal_timeliness": 22,
+        "content_strategy": 23,
+        "trend_signal_timeliness": 24,
         "ai_data_relevance": 23,
-        "market_consumer_impact": 22
+        "market_consumer_impact": 23
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
-        "AI·데이터 관련성",
-        "시장·소비자 영향력"
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
       ],
-      "one_line_summary": "업무 문서를 AI 지식으로, 'AI 네이티브 조직'을 위한 데이터 관리 로드맵",
-      "importance_reason": "기술 도입을 넘어 조직 내부의 축적된 정보를 어떻게 AI가 활용 가능한 형태(Knowledge Base)로 구조화할 것인가에 대한 전략적 정답을 제시함."
+      "one_line_summary": "카카오의 AI Native 전환 사례: 문서화된 지식의 구조화가 AI 성과의 핵심",
+      "importance_reason": "AI 도입이 단순 툴 도입이 아니라 조직 내 데이터 관리 프로세스의 전면적 재설계임을 강조하는 실무적 이정표."
     },
     {
       "rank": 4,
-      "id": "72837f387f0f72d5ed67ae1f8a6f75066c8f9aad00a3ea18415d329325f267a7",
-      "title": "최수연 \"세제 혜택\"·정신아 \"AI 규제 정비\"…개보위원장 만난 플랫폼 대표들",
+      "id": "257bfaa1b845c22ec5a731cf9c08b09753b4f10c6d4eddb826bf0d2ab37d1c97",
+      "title": "Selective Tool-Context Calibration for MCP Agents",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.17474",
+      "published_at": "2026-12-14T14:00:00+09:00",
+      "summary": "arXiv:2612.17474v1 Announce Type: new Abstract: Zero-intervention Model Context Protocol deployments expose the full tool pool with original descriptions, but small open-weight LLMs struggle with large distracting pools, and full-pool prompting is costly or infeasible. We study selective tool-context calibration for frozen small LLMs: a training-free, accuracy-only calibration gate replaces an axis's fixed default only when the calibrated choice's advantage is statistically supported out-of-fol…",
+      "category_score": 95,
+      "score_reason": "대규모 툴 사용이 어려운 소형 LLM의 제약을 보완하는 '선택적 툴 컨텍스트 캘리브레이션'은 에이전트 서비스 비용 최적화 및 정확도 향상의 핵심임.",
+      "keywords": [
+        "에이전트",
+        "LLM",
+        "비용 최적화"
+      ],
+      "planning_insight": "비용 효율적인 B2B/B2C AI 서비스 구축 시, 프롬프트 엔지니어링 단계에서의 도구 선택적 전략이 서비스 경쟁력을 좌우함.",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 21
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "소형 LLM의 제약을 해결하는 '선택적 툴 컨텍스트 캘리브레이션' 기술 연구",
+      "importance_reason": "고성능 LLM의 비용 문제와 소형 모델의 기능적 제약을 동시에 해결하는 실용적 효율화 방안을 제시함."
+    },
+    {
+      "rank": 5,
+      "id": "d214b0f2075a65048784b3d225af6029eb130caa305844188f36856a40eec54a",
+      "title": "씨메스로보틱스, 내년 피킹 중심 물류 다크 팩토리 솔루션 출시",
       "source": "ZDNet Korea",
       "group": "news",
       "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261214184417",
-      "published_at": "2026-12-14T19:05:19+09:00",
-      "summary": "[지디넷코리아]최수연 네이버 대표가 개인정보 유출 사고를 예방하기 위해 투자하는 기업에 세제 혜택을 제공해달라고 정부에 제안했다. 정신아 카카오 대표는 이용자를 대신해 판단하고 행동하는 인공지능(AI) 에이전트의 등장으로 기존 개인정보 보호 법체계를 적용하는 데 한계가 있다며 제도 개선을 요청했다.개인정보보호위원회는 14일 오전 서울 중구 한국프레스센터에서 주요 플랫폼 기업 최고경영자(CEO)들과 정책 소통 간담회를 열고 개인정보 유출 예방과 AI 시대 개인정보 보호 방안을 논의했다.이날 간담회에는 송경희 개인정보위원장을 비롯해 최수연 네이버 대표, 정신아 카카오 대표, 해롤드 로저스 쿠팡 대표, 김범석 우아한형제들 대표, 허서홍 GS리테일 대표와 각 사 개인정보보호책임자(CPO)가 참석했다.최수연 대표는 AI 기술 발전으로 사이버 공격이 정교해지고 규모도 커지면서 기업이 감당해야 하는 보안 부담이 커지고 있다고 토로했다. 공격자는 단 한 곳의 취약점만 찾아내면 되지만 이를 방어하…",
+      "url": "https://zdnet.co.kr/view/?no=20261214164320",
+      "published_at": "2026-12-14T18:24:58+09:00",
+      "summary": "[지디넷코리아]\"물류자동화 핵심은 피킹이다. 피킹을 주축으로 입고부터 출고까지 사람이 전혀 필요 없는 완전 다크 팩토리(무인 공장) 물류 솔루션을 내년 하반기 시장에 내놓을 계획이다.\" 최근 지디넷코리아가 만난 김정수 씨메스로보틱스 전무는 내년 사업전략을 이처럼 밝혔다. 씨메스로보틱스는 3D 비전과 인공지능(AI) 알고리즘을 결합한 로봇 자동화 솔루션을 개발하는 피지컬 AI 기업이다. 김 전무는 피킹 기술을 중심으로 물류센터 전체를 통합 구축해 시간당 처리능력(CAPA)을 구체적인 수치로 제시하겠다고 강조했다. 현재는 인건비가 로봇보다 저렴하지만, 최저임금이 시급 1만 5000원을 넘으면 로봇 도입 투자수익률(ROI)이 인력 운영을 확실히 앞설 것이라고 전망했다. 국내 시스템통합(SI) 업체 물류자동화 수준은 이미 상향 평준화됐다. 현대무벡스, SFA, LG CNS 등 주요 기업은 자동창고와 컨베이어, 포장 등 대부분 공정을 자동화했다. 하지만 피킹 공정만큼은 기존 자동화 방식 한…",
       "category_score": 92,
-      "score_reason": "주요 플랫폼 CEO들이 정부에 AI 시대에 맞는 제도 개선(개인정보보호 및 규제 정비)을 공식 요구한 점은 향후 AI 비즈니스 모델의 규제 환경 변화를 시사함.",
+      "score_reason": "AI와 로봇을 결합한 물류 자동화(피지컬 AI)는 노동력 부족과 인건비 상승이라는 시장 변화에 대응하는 구체적이고 확장 가능한 해결책임.",
       "keywords": [
-        "AI 규제",
-        "정책",
-        "프라이버시"
+        "피지컬 AI",
+        "물류 자동화",
+        "다크 팩토리"
       ],
-      "planning_insight": "AI 에이전트 서비스 기획자는 개인정보보호와 윤리적 가이드라인을 기획 초기 단계부터 설계하여, 규제 리스크를 브랜드 신뢰 강화의 기회로 전환하는 전략이 필요합니다.",
-      "integrated_score": 89,
+      "planning_insight": "물류 및 제조 현장의 자동화 흐름을 이해하고, 이를 뒷받침하는 데이터 기반 의사결정 사례를 리서치 주제로 발전시킬 가치가 높음.",
+      "integrated_score": 88,
       "criteria_scores": {
         "content_strategy": 21,
-        "trend_signal_timeliness": 24,
+        "trend_signal_timeliness": 23,
         "ai_data_relevance": 22,
         "market_consumer_impact": 22
       },
       "applied_criteria": [
         "트렌드 신호성·시의성",
-        "시장·소비자 영향력",
-        "콘텐츠 전략 활용성"
-      ],
-      "one_line_summary": "AI 에이전트 시대, 플랫폼 기업들이 정부에 요구하는 제도 개선과 규제 정비",
-      "importance_reason": "기술적 발전만큼 중요한 것이 규제 프레임워크입니다. AI 서비스의 지속가능성을 가늠할 수 있는 정책적 신호를 담고 있습니다."
-    },
-    {
-      "rank": 5,
-      "id": "67ea8c68fc267453086d14f2e24183471f428207fbe5cfb59e5048d78da45d09",
-      "title": "임성근 셰프도 AI로 구현…KT알파 쇼핑, 방송 제작에 AI 활용 확대",
-      "source": "ZDNet Korea",
-      "group": "news",
-      "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261215180830",
-      "published_at": "2026-12-15T18:09:58+09:00",
-      "summary": "[지디넷코리아]홈쇼핑 방송에 인공지능(AI)으로 구현한 유명 셰프와 쇼호스트가 등장한다. 해외에 직접 나가지 않고도 현지 명소를 배경으로 여행 상품을 소개하고, 모델이 착용하지 않은 옷도 AI를 활용해 착장 영상으로 제작할 수 있게 된다.KT알파 쇼핑(대표 박정민)은 AI를 활용한 방송 콘텐츠 제작을 확대한다고 밝혔다.오는 16일 방송하는 '임성근의 탕탕탕 특집전'에는 임성근 셰프를 AI로 구현한 캐릭터가 등장한다. KT알파 쇼핑은 임 셰프의 라이선스를 확보하고 기존 방송 영상을 학습에 활용했다. 얼굴과 체형은 물론 특유의 몸짓과 말투를 재현했으며 음성 복제 기술을 통해 목소리도 구현했다.해당 프로그램은 실제 임 셰프가 출연하는 영상과 AI 캐릭터가 진행하는 방송을 결합한 형태로 제작됐다.18일에는 AI 쇼호스트가 진행하는 '패션원데이 논스톱 특가쇼'를 방송한다. KT알파 쇼핑은 AI 쇼호스트를 활용해 방송 제작에 걸리는 시간을 기존보다 절반 이상 줄였다고 설명했다.AI 기반 시각…",
-      "category_score": 86,
-      "score_reason": "유명인의 AI 페르소나를 활용한 실시간 커머스 방송은 기존 쇼핑 방식을 대체할 콘텐츠의 새로운 형태(AI 가상 모델)로 즉각적인 트렌드 확장이 가능함.",
-      "keywords": [
-        "AI 커머스",
-        "가상 인플루언서",
-        "제작 효율화"
-      ],
-      "planning_insight": "콘텐츠 제작의 진입장벽을 낮추는 AI 도구(AI 가상 인물, 자동 편집)를 적극 활용하여, 고비용의 라이브 커머스 모델을 효율적이고 유연한 운영 모델로 재편할 수 있습니다.",
-      "integrated_score": 88,
-      "criteria_scores": {
-        "content_strategy": 23,
-        "trend_signal_timeliness": 22,
-        "ai_data_relevance": 21,
-        "market_consumer_impact": 22
-      },
-      "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "KT알파 쇼핑, AI 셰프와 AI 쇼호스트 도입으로 방송 제작 패러다임 전환",
-      "importance_reason": "실제 커머스 방송에 AI 가상 모델이 도입되면서 콘텐츠 제작 방식의 효율성과 비용 절감 사례를 실증적으로 보여줌."
+      "one_line_summary": "물류 피킹 자동화 중심의 '다크 팩토리' 솔루션 출시: AI가 물리적 노동 시장을 재편하는 신호",
+      "importance_reason": "디지털을 넘어 물리적 노동과 자동화가 결합하는 '피지컬 AI'의 확장은 산업계 전반의 인력 운영과 비용 구조의 변화를 예고함."
     }
   ],
   "hot_keywords": [
@@ -551,9 +544,9 @@
     }
   ],
   "overall_summary": [
-    "AI 에이전트가 단순 정보 탐색을 넘어 결제 및 커머스 기능을 통합하며 플랫폼 간 장벽을 허물고 있다.",
-    "기술적 측면에서는 확률적 답변을 넘어 논리적 검증과 안정적 인프라(게이트웨이, KV 캐시 최적화)를 확보하는 것이 핵심 경쟁력이 되고 있다.",
-    "조직과 기업 차원에서는 AI 네이티브로의 전환을 위해 데이터 관리 체계를 혁신하고, 개인정보 보호 및 규제 대응을 위한 선제적 가이드라인을 마련하는 것이 생존 전략으로 부상했다."
+    "AI 에이전트가 단순한 정보 탐색자를 넘어 결제(카카오페이), 실행(Programmatic Inference), 물리적 작업(피지컬 AI)의 주체로 급격히 진화하고 있습니다.",
+    "조직과 기업은 'AI Native' 모델로 나아가기 위해 지식 베이스를 재구조화하고, 비용 효율적인 최적화 모델(선택적 툴 캘리브레이션)을 구축하는 단계에 진입했습니다.",
+    "기술의 복잡성이 증가함에 따라 콘텐츠 기획과 제품 설계 모두 '자동화 효율성'과 '시스템적 신뢰성(검증)'을 동시에 확보하는 전략적 접근이 핵심 경쟁력이 되고 있습니다."
   ],
   "method": "gemini",
   "fallback_used": false,
