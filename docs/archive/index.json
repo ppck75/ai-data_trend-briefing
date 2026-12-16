@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-16T23:44:28.821615+09:00",
+  "updated_at": "2026-12-17T04:04:36.496683+09:00",
   "archives": [
+    {
+      "id": "2026-12-17_04-04",
+      "date": "2026-12-17",
+      "time": "04:04",
+      "label": "2026-12-17 04:04",
+      "generated_at": "2026-12-17T04:04:21.295978+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "플랫폼",
+        "model",
+        "데이터",
+        "LLM"
+      ],
+      "integrated_titles": [
+        "AI 시대 대비해 '원앱' 키운다지만…정작 AI는 앱을 열지 않는다",
+        "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "\"카카오페이로 결제할까요”… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔린다",
+        "더 빠르고 안전하게: 토스증권 셀프서비스 ML 플랫폼 구축기",
+        "AI Native 조직으로 가는 길 ― 오늘의 문서가 내일 AI의 지식이 되기까지"
+      ],
+      "path_json": "archive/2026-12-17/04-04.json",
+      "path_md": "archive/2026-12-17/04-04.md"
+    },
     {
       "id": "2026-12-16_23-44",
       "date": "2026-12-16",
