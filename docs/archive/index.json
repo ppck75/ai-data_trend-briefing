@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-17T11:42:58.751843+09:00",
+  "updated_at": "2026-12-17T19:19:33.235381+09:00",
   "archives": [
+    {
+      "id": "2026-12-17_19-19",
+      "date": "2026-12-17",
+      "time": "19:19",
+      "label": "2026-12-17 19:19",
+      "generated_at": "2026-12-17T19:19:19.141425+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "플랫폼",
+        "데이터",
+        "model",
+        "LLM"
+      ],
+      "integrated_titles": [
+        "미국 4개 주, AI 기업 집단 제소…안전성 검증 없는 고위험 AI 개발 제동",
+        "송금 화면에 광고넣고 174분 체류…'원앱 상업화'가 가린 본질",
+        "지갑 속에 남는 행사, AI 에이전트와 만든 if(kakao)26 디지털카드",
+        "Training LLM Agents to Recover from Tool-Response Interruptions",
+        "[인터뷰] 같은 AI 써도 결과물 다른 이유…캔바 CPO가 꼽은 핵심 역량"
+      ],
+      "path_json": "archive/2026-12-17/19-19.json",
+      "path_md": "archive/2026-12-17/19-19.md"
+    },
     {
       "id": "2026-12-17_12-35",
       "date": "2026-12-17",
