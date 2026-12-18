@@ -1,54 +1,35 @@
 {
   "briefing_date": "2026-12-18",
-  "generated_at": "2026-12-18T00:18:05.871690+09:00",
+  "generated_at": "2026-12-18T10:39:48.040726+09:00",
   "source_total": 200,
   "category_counts": {
-    "news": 175,
-    "tech_blog": 4,
-    "ai_data": 21
+    "news": 182,
+    "tech_blog": 3,
+    "ai_data": 15
   },
   "category_top5": {
     "news": [
       {
         "rank": 1,
-        "id": "777868a683055b2106c4a58c4c3b367d66183a7d44cd132744281c5604d30b18",
-        "title": "미국 4개 주, AI 기업 집단 제소…안전성 검증 없는 고위험 AI 개발 제동",
+        "id": "37647fff6e734b09b39128078814492cf88471e642106f886023c3dfcd282d1a",
+        "title": "플러스제로, AI 리뷰 분석·광고 제작 '캠펭' 출시",
         "source": "ZDNet Korea",
         "group": "news",
         "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261217102834",
-        "published_at": "2026-12-17T10:53:25+09:00",
-        "summary": "[지디넷코리아]미국 4개 주 정부가 오픈AI, 구글, 앤트로픽 등 주요 인공지능(AI) 기업을 상대로 소송을 제기했다. AI 기업이 기술 개발 경쟁에 몰두한 나머지 충분한 안전성을 확보하지 못한 채 고위험 AI를 개발하고 있다는 이유에서다.17일 로드아일랜드·켄터키·뉴멕시코·뉴햄프셔주 법무장관은 미국 로드아일랜드 연방지방법원에 소장을 제출했다.소송 대상은 오픈AI, 앤트로픽, 구글, 메타, 스페이스X 등 미국 기업 5곳과 딥시크, 알리바바, 문샷AI, Z.AI 등 중국 기업 4곳이다. 이와 함께 미국 기업 5곳을 대상으로 독립기관을 통해 안전성을 입증할 때까지 고위험 AI 모델 개발과 출시를 제한하는 가처분을 신청했다.원고 측은 AI 기업들이 범용인공지능(AGI) 개발 경쟁에 뛰어들면서 기술 발전 속도가 인간의 이해와 통제 능력을 앞지르고 있다고 주장했다.대표적인 사례로 지난 7월 오픈AI 내부 테스트 과정에서 발생한 허깅페이스 해킹 사건을 제시했다. 약 700개의 AI 에이전트가…",
+        "url": "https://zdnet.co.kr/view/?no=20261217173836",
+        "published_at": "2026-12-17T18:09:17+09:00",
+        "summary": "[지디넷코리아]AI 마케팅 전문기업 플러스제로는 제품 URL 입력만으로 이용자 리뷰를 분석해 광고 배너와 카드뉴스를 자동 제작하는 GEO 기반 광고제작 서비스 '캠펭'을 출시했다고 17일 밝혔다.캠펭은 자사 AI 최적화 서비스 브랜드브레인 고객의 소리(VoC) 분석 에이전트를 활용해 이용자 니즈 분석부터 광고소재 제작까지 전 과정을 자동화한 솔루션이다.마케터가 제품 설명과 광고 문구를 처음부터 기획해야 하는 부담을 줄이고, 소비자 실제 반응을 반영한 콘텐츠를 빠르게 제작할 수 있도록 돕는다.서비스 이용 방법은 간단하다. 제품 상세페이지 URL을 입력하면 제품 특징과 주요 정보를 파악하고, 소비자 리뷰를 분석해 제품이 필요한 상황과 구매 결정에 영향을 미치는 핵심 소구점을 도출한다. 여기에 기존 우수 광고소재 표현 방식과 디자인 요소를 결합해 완성도 높은 광고배너와 카드뉴스를 자동 생성한다.캠펭은 '어떤 고객에게, 어떤 소구점을, 어떻게 전달할 것인가'라는 광고 기획 핵심 질문에 데…",
         "category_score": 98,
-        "score_reason": "미국 다수 주 정부가 AI 기업을 상대로 제기한 소송은 AI 규제 프레임워크의 본격적인 전환점입니다. 단순 기업 이슈를 넘어 '초위험 활동'으로서의 AI 안전성 논의가 법적·제도적 트렌드로 확장되는 중요한 시그널입니다.",
+        "score_reason": "사용자 데이터(리뷰)를 기반으로 광고 소재를 자동 생성하는 실질적인 AI 마케팅 솔루션으로, 커머스 생태계의 생산성과 효율을 즉각적으로 변화시킬 수 있는 핵심 신호임.",
         "keywords": [
           "AI",
-          "규제",
-          "리스크 관리"
+          "광고",
+          "커머스"
         ],
-        "planning_insight": "AI 윤리 및 안전성 확보가 향후 기술 마케팅의 필수 전제조건이 될 것임을 시사합니다. 콘텐츠 기획 시 기술 도입보다 'AI 거버넌스'를 강조하는 신뢰 구축 전략이 필요합니다."
+        "planning_insight": "마케팅 콘텐츠 제작의 자동화를 넘어, 고객의 목소리(VoC)를 직접 반영한 초개인화 광고 전략 구축이 필요함."
       },
       {
         "rank": 2,
-        "id": "1e296a1bed02a49c8f938e0eab3181328ea316234d7e6d525dabdb34cb00ce40",
-        "title": "송금 화면에 광고넣고 174분 체류…'원앱 상업화'가 가린 본질",
-        "source": "ZDNet Korea",
-        "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261217101909",
-        "published_at": "2026-12-17T10:53:14+09:00",
-        "summary": "[지디넷코리아]인공지능(AI) 시대의 고객 접점을 사수하겠다며 국내 금융권이 모든 서비스와 광고를 한데 묶는 ‘원앱(One-App)’ 경쟁에 매달리고 있다. 그러나 앱 화면을 열지 않는 ‘제로 UI’가 본질인 AI 에이전트 시대에, 덩치를 키우고 광고·쇼핑으로 체류시간을 늘리는 상업화는 초고속·무마찰 금융과 정반대로 가는 엇박자다. 국내 금융 플랫폼의 구조적 모순과 체류시간의 착시, AI 시대의 대안 전략을 3부작으로 짚어본다. [편집자주]원앱 전략과 상업화가 결합하면서 금융권의 플랫폼 경쟁은 '누가 더 고객을 앱 안에 오래 붙잡아 두는가'라는 체류 시간 전쟁으로 번졌다. 월간 활성 이용자(MAU)와 1인당 사용시간이 곧 광고 단가와 커머스 판매, 금융상품 중개 수익을 결정하는 핵심 지표가 됐기 때문이다.하지만 금융 소비자와 AI 에이전트가 원하는 금융의 본질은 '오래 머무는 앱'이 아니라 '가장 빠르고 정확하게 업무를 끝내는 기능'이다. 비금융 서비스와 광고가 만들어낸 체류시간…",
-        "category_score": 95,
-        "score_reason": "슈퍼앱 전략과 AI 에이전트 시대의 '제로 UI' 간의 구조적 모순을 지적한 분석입니다. 플랫폼 비즈니스 모델이 체류 시간 중심에서 기능 중심의 'AI 에이전트' 모델로 옮겨가는 시장의 구조적 변화를 담고 있습니다.",
-        "keywords": [
-          "플랫폼",
-          "AI 에이전트",
-          "제로UI"
-        ],
-        "planning_insight": "사용자를 앱 내에 가두는 체류 시간 최적화 전략의 한계를 인정하고, 사용자의 의도를 즉각적으로 해결해주는 초개인화된 에이전트형 서비스로 콘텐츠 전략의 전면 수정이 필요합니다."
-      },
-      {
-        "rank": 3,
         "id": "1f6c13ad605a34bce8aa1842f915a1cd9b4eab031f672a7bf98c7e6d5c0f5842",
         "title": "\"내 AI가 친구 AI와 약속 잡는다\"…부이, 소셜 에이전트 시대 제시",
         "source": "ZDNet Korea",
@@ -57,36 +38,17 @@
         "url": "https://zdnet.co.kr/view/?no=20261216194125",
         "published_at": "2026-12-16T19:41:40+09:00",
         "summary": "[지디넷코리아]부이(Vooy)가 사람과 인공지능(AI)은 물론 AI 에이전트끼리도 소통하고 협업할 수 있는 새로운 형태의 소셜 플랫폼을 선보였다.개인마다 AI 에이전트를 보유하는 시대를 앞두고 이용자의 취향과 일상, 인간관계를 이해하는 AI 에이전트 간 협업을 통해 사람들의 소통 방식과 관계 형성에 변화를 이끌겠다는 구상이다.김서준 부이 대표는 16일 서울 강남구 연승빌딩에서 열린 '부이 커넥트'에서 소셜 에이전트 서비스 '부이'를 소개하고 향후 사업 확장 전략을 공개했다.부이는 블록체인 전문 투자사 해시드가 사업 기획부터 제품 개발까지 직접 참여하는 컴퍼니 빌딩 방식으로 설립한 AI 스타트업이다. 김서준 해시드 대표가 부이 대표를 겸임하고 있다.김 대표는 \"모든 사람이 자신만의 에이전트를 갖게 된 다음 사람들 사이의 관계가 어떻게 달라질지, 함께 사용하는 에이전트 사이에서 어떤 새로운 관계와 비즈니스가 만들어질지 생각하며 부이 프로젝트를 시작했다\"고 밝혔다.부이는 카카오톡이나 라…",
-        "category_score": 92,
-        "score_reason": "단순 사용자-AI 상호작용을 넘어 'AI 에이전트 간 협업'이라는 소셜 플랫폼의 새로운 페러다임을 제시했습니다. 이는 커뮤니티와 관계 맺기 방식의 변화라는 트렌드로 확장될 가능성이 매우 높습니다.",
+        "category_score": 95,
+        "score_reason": "단순 사용자-AI 인터페이스를 넘어 'AI 에이전트 간의 협업'이라는 미래 지향적 소셜 플랫폼 모델을 제시하여, 미래 플랫폼 트렌드 변화를 선도함.",
         "keywords": [
-          "AI 에이전트",
-          "소셜 플랫폼",
-          "협업"
+          "AI",
+          "플랫폼",
+          "소셜"
         ],
-        "planning_insight": "AI를 개인 비서가 아닌 '네트워크의 구성원'으로 상정하고, 에이전트 간 데이터 연결성이나 사회적 맥락을 반영한 콘텐츠 및 서비스 커뮤니케이션 전략 개발이 요구됩니다."
+        "planning_insight": "개인화된 에이전트가 다른 에이전트와 교류하는 '멀티 에이전트 네트워크' 환경에서의 새로운 브랜드 커뮤니티 전략 모색 필요."
       },
       {
-        "rank": 4,
-        "id": "889c551f0c607519ebf32867444c517f50730c5f0c2540e8b66c53dc4507b12c",
-        "title": "반도체 다음 ‘K-소비재’…역직구로 수출 길 뚫는다",
-        "source": "ZDNet Korea",
-        "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261217111430",
-        "published_at": "2026-12-17T11:14:30+09:00",
-        "summary": "[지디넷코리아]반도체가 전체 수출을 견인하며 부문별 성장 격차에 대한 우려를 키우는 와중, ‘K-컬처·소비재’가 새로운 효자 종목으로 떠올랐다. 동력은 온라인 플랫폼을 통해 해외 소비자를 공략하는 역직구 방식이다. 지난 1일 대한무역투자진흥공사(코트라)에 따르면 올해 1~10월 역직구 수출액은 19억8천만달러로 전년 동기 대비 62.8% 증가하며 지난해 연간 실적(14억6천만달러)을 이미 넘어섰다. 분야별로 보면 뷰티, 푸드, 케이팝이 상위권을 차지한다.하지만 해외 구매자들에게 불친절한 국내 플랫폼 환경은 역직구 시장 성장을 저해하는 요소로 꼽힌다. 국내 휴대전화가 필요한 본인 인증 절차, 대다수 판매자가 해외 배송을 지원하지 않는 점 등이다.이에 글로벌 직구 플랫폼 사줘(SAZO)를 운영하는 길마로 대표는 돌파구로 인공지능(AI) 에이전트 활용을 제안했다. 길 대표는 “해외 소비자를 국내 플랫폼에 유인하기보다 AI를 활용해 이들이 간편하게 한국 제품을 구매할 수 있는 시스템을 구…",
-        "category_score": 89,
-        "score_reason": "K-소비재의 역직구 급성장은 플랫폼 중심의 글로벌 커머스 트렌드를 잘 보여줍니다. 반도체 편중 현상을 극복할 실질적인 시장 변화 신호로, 디지털 전환과 글로벌 확장의 연결고리를 제공합니다.",
-        "keywords": [
-          "커머스",
-          "역직구",
-          "글로벌 트렌드"
-        ],
-        "planning_insight": "국내 소비재 브랜드들이 해외 플랫폼과 어떻게 결합할지, 현지 맞춤형 언어와 인터페이스를 지원하는 글로벌 커머스 콘텐츠 전략이 수익 극대화의 핵심 열쇠가 될 것입니다."
-      },
-      {
-        "rank": 5,
+        "rank": 3,
         "id": "9ca8ae7e235db4db0bc797b17b5990e8a71ac38a78ed96a975131b0df58b5412",
         "title": "[인터뷰] 같은 AI 써도 결과물 다른 이유…캔바 CPO가 꼽은 핵심 역량",
         "source": "ZDNet Korea",
@@ -95,38 +57,56 @@
         "url": "https://zdnet.co.kr/view/?no=20261217100635",
         "published_at": "2026-12-17T10:53:51+09:00",
         "summary": "[지디넷코리아]\"누구나 AI의 빠른 작업 속도를 원하지만 자신의 결과물이 AI로 만든 것처럼 보이기를 원하는 사람은 없습니다.\"캐머런 애덤스 캔바 공동창업자 겸 최고제품책임자(CPO)는 지디넷코리아와 인터뷰에서 인공지능(AI) 시대 창작 경쟁력을 좌우할 역량으로 미적 감각과 판단력, 스토리텔링 능력을 꼽았다.같은 AI로 프레젠테이션을 제작하더라도 어떤 자료를 참고하고 어떤 메시지를 앞세우느냐에 따라 결과물은 달라진다. AI가 제안한 여러 시안 가운데 청중에게 가장 효과적으로 메시지를 전달할 디자인을 고르고 부족한 부분을 다듬는 일도 사람 몫이다.생성형 AI 확산으로 콘텐츠 제작 문턱은 낮아졌다. 미국 여론조사기관 퓨리서치센터가 지난 14일 공개한 조사 결과에 따르면 챗GPT 출시 이후 게시된 영어 웹페이지 가운데 약 35%에서 AI가 글을 작성하거나 수정한 흔적이 발견됐다.반면 AI 콘텐츠에 피로감을 느끼는 소비자도 늘고 있다. 시장조사업체 가트너가 지난 9월 발표한 조사에서 미국…",
-        "category_score": 88,
-        "score_reason": "AI 생성 도구의 범용화 속에서 '미적 감각'과 '스토리텔링'이 핵심 경쟁력으로 부상한다는 분석은 생성형 AI 콘텐츠 생산 트렌드의 본질을 정확히 관통하고 있습니다.",
+        "category_score": 92,
+        "score_reason": "생성형 AI 시대에 '왜 사람의 안목과 스토리텔링이 중요한가'에 대한 본질적 통찰을 다룸. 콘텐츠 제작 시장의 보편적 기준점을 제시함.",
         "keywords": [
           "AI",
-          "콘텐츠 전략",
-          "크리에이티브"
+          "콘텐츠 전략"
         ],
-        "planning_insight": "AI가 만드는 결과물의 상향 평준화에 따라, 기획자의 고유한 스토리텔링과 큐레이션 역량이 콘텐츠의 차별화 요소가 되는 '사람의 판단력' 가치 재조명 전략이 필요합니다."
+        "planning_insight": "기술 중심의 자동화에 매몰되지 않고, AI 결과물을 큐레이션하고 맥락을 부여하는 '기획력'의 가치가 상승하는 시대에 대응."
+      },
+      {
+        "rank": 4,
+        "id": "1e296a1bed02a49c8f938e0eab3181328ea316234d7e6d525dabdb34cb00ce40",
+        "title": "송금 화면에 광고넣고 174분 체류…'원앱 상업화'가 가린 본질",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261217101909",
+        "published_at": "2026-12-17T10:53:14+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 시대의 고객 접점을 사수하겠다며 국내 금융권이 모든 서비스와 광고를 한데 묶는 ‘원앱(One-App)’ 경쟁에 매달리고 있다. 그러나 앱 화면을 열지 않는 ‘제로 UI’가 본질인 AI 에이전트 시대에, 덩치를 키우고 광고·쇼핑으로 체류시간을 늘리는 상업화는 초고속·무마찰 금융과 정반대로 가는 엇박자다. 국내 금융 플랫폼의 구조적 모순과 체류시간의 착시, AI 시대의 대안 전략을 3부작으로 짚어본다. [편집자주]원앱 전략과 상업화가 결합하면서 금융권의 플랫폼 경쟁은 '누가 더 고객을 앱 안에 오래 붙잡아 두는가'라는 체류 시간 전쟁으로 번졌다. 월간 활성 이용자(MAU)와 1인당 사용시간이 곧 광고 단가와 커머스 판매, 금융상품 중개 수익을 결정하는 핵심 지표가 됐기 때문이다.하지만 금융 소비자와 AI 에이전트가 원하는 금융의 본질은 '오래 머무는 앱'이 아니라 '가장 빠르고 정확하게 업무를 끝내는 기능'이다. 비금융 서비스와 광고가 만들어낸 체류시간…",
+        "category_score": 89,
+        "score_reason": "AI 시대의 '제로 UI' 흐름과 전통적인 '원앱 상업화' 전략의 대립을 짚어냄으로써 플랫폼 기업의 미래 생존 전략을 시사하는 분석적 가치가 매우 높음.",
+        "keywords": [
+          "플랫폼",
+          "AI",
+          "사용자 경험"
+        ],
+        "planning_insight": "앱 체류 시간 늘리기 중심의 기존 지표를 넘어, AI 에이전트와의 매끄러운 연결(Seamless Integration) 중심의 서비스 모델로 재정의 필요."
+      },
+      {
+        "rank": 5,
+        "id": "1b03568dda45c693d449a6824961fcd688952d229af965548cf7d837101d077e",
+        "title": "자연어로 물으면 배송 조회·패킹 영상 연결…품고, 물류 AI ‘바코’ 검증",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261217165411",
+        "published_at": "2026-12-17T16:54:11+09:00",
+        "summary": "[지디넷코리아]두핸즈가 운영하는 풀필먼트 서비스 품고가 자체 개발한 고객향 AI 에이전트 '바코'의 비공개 베타 테스트(CBT)를 진행하고 있다. 자체 물류 시스템과 품고 물류 현장에서 쌓은 운영 지능(OI, Operational Intelligence)을 결합한 물류 특화 AI다.17일 두핸즈에 따르면, 품고는 지난해 6월부터 내부 운영에 활용해 온 AI 에이전트를 고객향 서비스인 바코로 고도화하며 현장 자동화·지능화에 집중해 온 AI 기술을 브랜드의 물류 운영 영역까지 넓히고 있다. 물류 시스템과 AI 에이전트를 모두 자체 개발하고 현장을 직접 운영하며 축적한 기술력이 기반이 됐다. 바코라는 이름은 하나의 식별자에 여러 물류 정보를 담는 바코드에서 착안했으며, 바코드 스캔 한 번으로 정보를 확인하듯 고객이 복잡한 업무 절차를 일일이 살피지 않고도 질문 하나로 필요한 답을 얻을 수 있게 하겠다는 개발 철학을 담았다. CBT 기간 바코는 품고의 물류 시스템 '바이스' 안에서 제공되…",
+        "category_score": 88,
+        "score_reason": "물류 운영 지능(OI)을 직접 고객향 AI 에이전트로 연결한 사례로, 전통적인 물류/커머스 운영이 AI를 통해 어떻게 고객 경험을 혁신하는지 보여주는 구체적 트렌드임.",
+        "keywords": [
+          "AI",
+          "커머스",
+          "물류"
+        ],
+        "planning_insight": "물류 정보의 단순 제공을 넘어 자연어 기반의 서비스로 전환함으로써 고객 신뢰와 편의성을 높이는 데이터 활용형 콘텐츠 전략 필요."
       }
     ],
     "tech_blog": [
       {
         "rank": 1,
-        "id": "cacf6c11e79247c298488747df3add0d18830b91af8136b05aaff6ceb3194fe4",
-        "title": "더 빠르고 안전하게: 토스증권 셀프서비스 ML 플랫폼 구축기",
-        "source": "토스 기술블로그",
-        "group": "tech_blog",
-        "category": "product_tech",
-        "url": "https://toss.tech/article/securities-ml-platform",
-        "published_at": "2026-12-16T14:07:00+09:00",
-        "summary": "더 많은 메이커가 직접 실험하고 모델을 배포할 수 있도록, 토스증권이 셀프서비스 ML 플랫폼을 만든 과정을 소개합니다.",
-        "category_score": 95,
-        "score_reason": "비즈니스 현업자가 직접 데이터 모델을 배포하고 실험할 수 있게 하는 '셀프서비스 ML 플랫폼' 구축 사례로, 데이터 활용 역량의 민주화와 운영 전략을 탁월하게 보여줌.",
-        "keywords": [
-          "ML플랫폼",
-          "데이터 활용",
-          "제품 전략"
-        ],
-        "planning_insight": "현업 주도의 데이터 기반 의사결정을 지원하는 인프라 구축이 제품 경쟁력의 핵심임을 제시함."
-      },
-      {
-        "rank": 2,
         "id": "3b736aaea38b25d8ae3dacb34832f306cbf59b2c2c7e0ae24a8f6ebe6abc1e8f",
         "title": "지갑 속에 남는 행사, AI 에이전트와 만든 if(kakao)26 디지털카드",
         "source": "카카오 기술블로그",
@@ -135,17 +115,18 @@
         "url": "https://tech.kakao.com/posts/856",
         "published_at": "2026-12-17T00:00:00+09:00",
         "summary": "카카오 참가자 플랫폼에서 if(kakao)26 디지털카드의 기획·운영·QA를 맡았던 jay.now입니다. 지난해 if(kakao)25에서 디지털카드는 현장에서 한 장 발급받는 체크인 겸 입장권이었습니다. 올해 if(kakao)26에서는 이것이 입장권부터 세션 참석, 네트워킹, 경품 교환까지, 행사의 모든 참여가 카카오톡 지갑에 남는 경험으로 확장됐습니다. 디지털카드는 여러 조직이 함께 만든 결과물입니다. 카드 플랫폼과 기획 지원은 지갑서비스 스쿼드가 맡...",
-        "category_score": 92,
-        "score_reason": "단순 기술 도입을 넘어 AI 에이전트를 활용해 사용자 참여 경험(UX)을 통합 플랫폼으로 확장한 사례. 오프라인과 디지털의 연결 전략이 돋보임.",
+        "category_score": 95,
+        "score_reason": "AI 에이전트를 활용해 사용자 참여 경험을 디지털 자산화하고, 플랫폼의 기획 의도와 기술적 확장을 통합적으로 설명하여 서비스 기획 측면에서 가치가 매우 높음.",
         "keywords": [
           "AI 에이전트",
-          "UX 확장",
-          "플랫폼 운영"
+          "플랫폼",
+          "사용자 경험",
+          "디지털 자산"
         ],
-        "planning_insight": "사용자의 행사 참여 경험을 단절 없이 디지털 지갑 내에서 완성시키는 통합 고객 여정 설계의 중요성."
+        "planning_insight": "단순 기능을 넘어 오프라인 경험을 디지털 생태계로 통합하는 고객 여정 설계의 중요성을 시사함."
       },
       {
-        "rank": 3,
+        "rank": 2,
         "id": "b25086e95c9ae9b7c36e87b2531dc515fa1227bfa24163eb60428e03bf7974c1",
         "title": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
         "source": "토스 기술블로그",
@@ -154,17 +135,17 @@
         "url": "https://toss.tech/article/paper-zero-1",
         "published_at": "2026-12-17T19:54:00+09:00",
         "summary": "지점 없는 은행에 매일 도착하는 종이 서류를, 시스템이 받아 읽고 사람은 확인하게 바꿨어요.",
-        "category_score": 88,
-        "score_reason": "디지털 금융의 병목인 '종이 서류' 문제를 자동화 시스템으로 전환하여 프로세스 효율을 극대화한 서비스 운영 혁신 사례.",
+        "category_score": 92,
+        "score_reason": "아날로그 프로세스를 디지털 데이터로 전환하여 운영 효율을 개선한 사례로, 기술 도입을 통한 비즈니스 프로세스 혁신 모델을 명확히 보여줌.",
         "keywords": [
-          "프로세스 자동화",
-          "서비스 기획",
-          "운영 효율화"
+          "디지털 전환",
+          "운영 효율화",
+          "문서 자동화"
         ],
-        "planning_insight": "아날로그 방식의 서비스 제약을 기술로 해결하여 제품의 확장성을 확보하는 디지털 전환 전략."
+        "planning_insight": "사용자 편의성을 위해 백엔드 프로세스를 어떻게 재설계해야 하는지에 대한 좋은 참조 모델."
       },
       {
-        "rank": 4,
+        "rank": 3,
         "id": "e0949d1236aa976fc2ab287db9c85dbd7ad8e1fd6b7218ef952d87e52cb2696c",
         "title": "중국에서도 열리는 브랜드 에셋 관리 시스템",
         "source": "무신사 테크",
@@ -173,19 +154,39 @@
         "url": "https://techblog.musinsa.com/%EC%A4%91%EA%B5%AD%EC%97%90%EC%84%9C%EB%8F%84-%EC%97%B4%EB%A6%AC%EB%8A%94-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%97%90%EC%85%8B-%EA%B4%80%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C-d54e241a9318",
         "published_at": "2026-12-17T07:01:01+09:00",
         "summary": "MAS(Musinsa Asset Studio) 구축기 (2부: 중국 접속 환경과 성능 점검) 1편 : 계약이 만료되면 다운로드 버튼이 잠긴다 2편 : 중국에서도 열리는 브랜드 에셋 관리 시스템 중국 에셋 업무와 접속 환경 MAS(Musinsa Asset Studio)는 이미지와 영상 같은 브랜드 에셋을 등록하고, 승인하고, 내려받는 서비스입니다. 국내 담당자가 올린 원본을 해외 담당자가 내려받아 활용하고, 현지에 맞게 수정한 소재를 다시 올려 승인받는 업무를 지원합니다. 처음 서비스를 사용할 조직 중 하나는 무신사 차이나 법인이었습니다. 당시 에셋 파일은 Google Drive에, 사용 기간 같은 정보는 Google Sheets에 나누어 관리하고 있었습니다. 중국 현지에서는 구글 서비스 접속에 VPN이 필요했고 VPN 환경 마저 불안하여 파일을 내려받는 데 오랜 시간이 걸리는 경우도 있었습니다. 무신사 스탠다드의 중국 진출까지 약 두 달이 남은 상황에서, 현지 담당자가 필요한 소재…",
-        "category_score": 82,
-        "score_reason": "브랜드 에셋 관리 시스템(MAS) 구축을 통해 글로벌 비즈니스 확장 시 발생하는 운영 비효율을 해결한 구조적 설계 사례.",
+        "category_score": 85,
+        "score_reason": "브랜드 에셋 관리 시스템(MAS)이라는 특정 도메인의 플랫폼 기획을 다룸. 협업 툴의 구조적 설계와 글로벌 확장성을 고려한 시스템 구축 인사이트 제공.",
         "keywords": [
           "에셋 관리",
-          "글로벌 비즈니스",
-          "워크플로우"
+          "플랫폼 구축",
+          "글로벌 확장",
+          "협업 도구"
         ],
-        "planning_insight": "콘텐츠 관리의 중앙화가 글로벌 거점 간 협업 효율성과 데이터 거버넌스 유지에 미치는 영향."
+        "planning_insight": "다양한 이해관계자가 사용하는 내부 도구의 기획 시 글로벌 환경 변수를 어떻게 반영할지 시사함."
       }
     ],
     "ai_data": [
       {
         "rank": 1,
+        "id": "9c1ee78ade9a2ae91f101c1d454119e194aeb26a4841305b335f97524b914665",
+        "title": "SmolSwarm: learning to collaborate through self-distillation",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/smolswarm",
+        "published_at": "2026-12-17T09:00:00+09:00",
+        "summary": "",
+        "category_score": 98,
+        "score_reason": "멀티 에이전트 협업(Swarm)은 AI 콘텐츠 제작 자동화 및 복합적 업무 처리를 위한 핵심 기술로, 기획자가 에이전트 워크플로우를 설계할 때 가장 우선적으로 고려해야 할 주제임.",
+        "keywords": [
+          "AI 에이전트",
+          "멀티 에이전트",
+          "협업"
+        ],
+        "planning_insight": "단일 에이전트의 한계를 넘어, 역할 분담을 통한 콘텐츠 제작 파이프라인 자동화 설계를 위한 필수 기술 프레임워크."
+      },
+      {
+        "rank": 2,
         "id": "4f3fccf166543d71760a95ba4706b8430b3820c70bbfb41457a5a12d56d5fe85",
         "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
         "source": "arXiv cs.CL",
@@ -194,36 +195,55 @@
         "url": "https://arxiv.org/abs/2612.25259",
         "published_at": "2026-12-17T14:00:00+09:00",
         "summary": "arXiv:2612.25259v1 Announce Type: new Abstract: RAG systems often verify citations only after retrieval and shortlisting have selected which passages will be tested. A verifier calibrated on random passage--claim pairs is therefore applied to a different population: shortlisted pairs chosen by the retrieval policy. This makes support verification a post-selection inference problem. We introduce TRIDENT, a contract-scoped framework for post-selection evidence accountability. Safe-Cover emits str…",
-        "category_score": 98,
-        "score_reason": "RAG 시스템의 실질적인 효율성과 정확성을 개선하는 기술로, 콘텐츠 검색 및 자동화 파이프라인 구축 시 필수적으로 고려해야 할 아키텍처 개선안임.",
+        "category_score": 95,
+        "score_reason": "RAG 시스템의 효율성과 정확도를 결정짓는 토큰 효율성 및 인용 검증 기술을 다루고 있어, 고품질 콘텐츠 생성 및 정보 검색 시스템 구축에 직결됨.",
         "keywords": [
           "RAG",
-          "검색 최적화",
-          "토큰 효율성"
+          "LLM",
+          "데이터 신뢰도"
         ],
-        "planning_insight": "RAG 시스템의 비용과 품질을 동시에 잡기 위한 '사후 검증(Post-Selection)' 아키텍처를 도입하여 서비스의 신뢰도를 높이는 전략 수립 가능."
-      },
-      {
-        "rank": 2,
-        "id": "f13edededd143f70c524294a07b229adda98ecb4caa358b2714f4a103aaffb58",
-        "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.23508",
-        "published_at": "2026-12-16T14:00:00+09:00",
-        "summary": "arXiv:2612.23508v1 Announce Type: new Abstract: Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be interrupted by a timeout, malformed response, or inconsistent content. Existing tool-use training methods primarily improve general tool-use capabilities under reliable responses, leaving recovery from such interruptions underexplored. To address this gap,…",
-        "category_score": 95,
-        "score_reason": "에이전트가 툴 사용 중 발생하는 오류를 복구하는 능력은 실무형 AI 에이전트 서비스의 안정성을 결정짓는 핵심 요소임.",
-        "keywords": [
-          "AI 에이전트",
-          "툴 사용",
-          "오류 복구"
-        ],
-        "planning_insight": "외부 API 호출이 잦은 에이전트 기획 시, 서비스 중단 없는 자동화 프로세스를 구축하기 위한 기술적 가이드라인으로 활용 가능."
+        "planning_insight": "비용 효율적이고 정확한 RAG 환경을 구축하여 데이터 기반 콘텐츠의 신뢰성을 확보하는 전략 수립이 가능함."
       },
       {
         "rank": 3,
+        "id": "0ed3275ac1ff54c1eb1ed26a4e53affdf857bbdbb97aa5ba6e2779f57598eed3",
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "published_at": "2026-12-18T04:24:18+09:00",
+        "summary": "",
+        "category_score": 92,
+        "score_reason": "멀티모달 모델(Molmo)의 기능을 vLLM을 통해 확장하는 것은 실시간 이미지 인식 및 시각 정보 처리 자동화에 매우 중요한 기술적 진전임.",
+        "keywords": [
+          "멀티모달",
+          "vLLM",
+          "비전 AI"
+        ],
+        "planning_insight": "이미지 기반 콘텐츠 분석이나 멀티모달 데이터 자동 태깅 시스템 도입 시 참고할 수 있는 기술적 인프라 확보."
+      },
+      {
+        "rank": 4,
+        "id": "48f3de07decb32d1ac6772d321aa9643eb7eab40650a42ffb2d326f8fe889ad0",
+        "title": "SkipStop: Self-Distilling Whether and How Long to Think without a Verifier",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.25461",
+        "published_at": "2026-12-17T14:00:00+09:00",
+        "summary": "arXiv:2612.25461v1 Announce Type: new Abstract: Hybrid reasoning models leave it to the user whether to think, and once thinking, they often think far longer than a problem requires. Existing methods learn the choice by reinforcement learning against a verifier of final answers, which scores only complete responses and must be built for each domain. We observe that the model can supervise itself: thinking that leaves its answer distribution unchanged cannot change its expected accuracy, so a fr…",
+        "category_score": 90,
+        "score_reason": "LLM의 추론 시간과 비용을 최적화하는 기법으로, 복잡한 기획 작업을 수행하는 에이전트 시스템의 운영 효율성을 획기적으로 개선할 수 있음.",
+        "keywords": [
+          "LLM 추론",
+          "효율성",
+          "자기 성찰"
+        ],
+        "planning_insight": "AI 자동화 서비스 운영 시 LLM 응답 대기 시간을 줄이고 비용을 절감하여 생산성을 최적화하는 전략적 지표."
+      },
+      {
+        "rank": 5,
         "id": "ee73658416965f13e9a6cfef59c17d3959d5c404491c2e33971bbb11421d5c69",
         "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
         "source": "arXiv cs.CL",
@@ -232,79 +252,41 @@
         "url": "https://arxiv.org/abs/2612.25673",
         "published_at": "2026-12-17T14:00:00+09:00",
         "summary": "arXiv:2612.25673v1 Announce Type: new Abstract: Memory systems for assistants extract facts about people from conversations, and many of the words that pick out those people take their referent from the speaker: \"my mom is a nurse\", said by two people, is two facts about two women. We ask whether memory systems keep such referents apart. In 50,793 annotated person mentions from a television corpus, 63.6% are first or second person, and grouping \"my\" plus a relational noun by the phrase alone pu…",
-        "category_score": 92,
-        "score_reason": "개인화된 에이전트 메모리에서 발생하는 문맥 오류(False Merges)를 다루고 있어, 상담/비서 서비스 설계 시 기획자가 반드시 인지해야 할 데이터 구조적 이슈임.",
+        "category_score": 88,
+        "score_reason": "에이전트 메모리 시스템의 맥락 보존 문제는 개인화된 추천과 지속적인 콘텐츠 상호작용 서비스 설계에 필수적인 기술적 이슈임.",
         "keywords": [
           "에이전트 메모리",
-          "컨텍스트",
-          "개인화"
+          "개인화",
+          "컨텍스트"
         ],
-        "planning_insight": "사용자별 고유 정보 유지 보수를 위해 세션 간 메모리 분리 및 컨텍스트 관리 전략을 정교화하는 지표로 활용."
-      },
-      {
-        "rank": 4,
-        "id": "eb8561ef2d39d5efb635b7ca92b9aa96fd55399d64d714655fd90b7a8164572b",
-        "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.23275",
-        "published_at": "2026-12-16T14:00:00+09:00",
-        "summary": "arXiv:2612.23275v1 Announce Type: new Abstract: For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor messages into simplified language on demand. The scenario is critical because a simplification error can distort therapeutic meaning. We present a three-stage study (validate, diagnose, distill) of this setting and show that the simplifications that an LL…",
-        "category_score": 90,
-        "score_reason": "복잡한 텍스트를 접근 가능한 형태로 단순화하는 기술은 콘텐츠 접근성 및 자동화된 정보 요약 서비스의 기획 핵심임.",
-        "keywords": [
-          "텍스트 단순화",
-          "콘텐츠 접근성",
-          "모델 평가"
-        ],
-        "planning_insight": "전문적인 내용을 대중적인 언어로 변환하는 자동화 서비스를 기획할 때, '의미 보존'을 최우선으로 하는 평가 체계 수립 필요."
-      },
-      {
-        "rank": 5,
-        "id": "adb5f2f2e0a6aa688031db664b809ea4942e6e96b63cf97b8be33bc2177b80c4",
-        "title": "Hugging Face Memo Series",
-        "source": "Hugging Face Blog",
-        "group": "ai_data",
-        "category": "open_source_ai",
-        "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-        "published_at": "2026-12-16T21:20:44+09:00",
-        "summary": "",
-        "category_score": 88,
-        "score_reason": "오픈소스 AI 생태계의 흐름과 모델 활용 가능성을 파악하기 위해 Hugging Face의 최신 기술 트렌드를 팔로업하는 것은 기획자의 필수 역량임.",
-        "keywords": [
-          "오픈소스",
-          "생태계",
-          "모델 변화"
-        ],
-        "planning_insight": "최신 오픈소스 모델 동향을 확인하여 독점 API 기반 서비스의 비용 의존도를 낮추고 로컬/경량 모델 도입 전략을 검토할 수 있음."
+        "planning_insight": "사용자 히스토리를 기억하는 개인화된 AI 에이전트 기획 시, 데이터 혼선을 방지하고 정교한 사용자 경험을 설계하는 핵심 기준."
       }
     ]
   },
   "integrated_top5": [
     {
       "rank": 1,
-      "id": "1e296a1bed02a49c8f938e0eab3181328ea316234d7e6d525dabdb34cb00ce40",
-      "title": "송금 화면에 광고넣고 174분 체류…'원앱 상업화'가 가린 본질",
+      "id": "37647fff6e734b09b39128078814492cf88471e642106f886023c3dfcd282d1a",
+      "title": "플러스제로, AI 리뷰 분석·광고 제작 '캠펭' 출시",
       "source": "ZDNet Korea",
       "group": "news",
       "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261217101909",
-      "published_at": "2026-12-17T10:53:14+09:00",
-      "summary": "[지디넷코리아]인공지능(AI) 시대의 고객 접점을 사수하겠다며 국내 금융권이 모든 서비스와 광고를 한데 묶는 ‘원앱(One-App)’ 경쟁에 매달리고 있다. 그러나 앱 화면을 열지 않는 ‘제로 UI’가 본질인 AI 에이전트 시대에, 덩치를 키우고 광고·쇼핑으로 체류시간을 늘리는 상업화는 초고속·무마찰 금융과 정반대로 가는 엇박자다. 국내 금융 플랫폼의 구조적 모순과 체류시간의 착시, AI 시대의 대안 전략을 3부작으로 짚어본다. [편집자주]원앱 전략과 상업화가 결합하면서 금융권의 플랫폼 경쟁은 '누가 더 고객을 앱 안에 오래 붙잡아 두는가'라는 체류 시간 전쟁으로 번졌다. 월간 활성 이용자(MAU)와 1인당 사용시간이 곧 광고 단가와 커머스 판매, 금융상품 중개 수익을 결정하는 핵심 지표가 됐기 때문이다.하지만 금융 소비자와 AI 에이전트가 원하는 금융의 본질은 '오래 머무는 앱'이 아니라 '가장 빠르고 정확하게 업무를 끝내는 기능'이다. 비금융 서비스와 광고가 만들어낸 체류시간…",
-      "category_score": 95,
-      "score_reason": "슈퍼앱 전략과 AI 에이전트 시대의 '제로 UI' 간의 구조적 모순을 지적한 분석입니다. 플랫폼 비즈니스 모델이 체류 시간 중심에서 기능 중심의 'AI 에이전트' 모델로 옮겨가는 시장의 구조적 변화를 담고 있습니다.",
+      "url": "https://zdnet.co.kr/view/?no=20261217173836",
+      "published_at": "2026-12-17T18:09:17+09:00",
+      "summary": "[지디넷코리아]AI 마케팅 전문기업 플러스제로는 제품 URL 입력만으로 이용자 리뷰를 분석해 광고 배너와 카드뉴스를 자동 제작하는 GEO 기반 광고제작 서비스 '캠펭'을 출시했다고 17일 밝혔다.캠펭은 자사 AI 최적화 서비스 브랜드브레인 고객의 소리(VoC) 분석 에이전트를 활용해 이용자 니즈 분석부터 광고소재 제작까지 전 과정을 자동화한 솔루션이다.마케터가 제품 설명과 광고 문구를 처음부터 기획해야 하는 부담을 줄이고, 소비자 실제 반응을 반영한 콘텐츠를 빠르게 제작할 수 있도록 돕는다.서비스 이용 방법은 간단하다. 제품 상세페이지 URL을 입력하면 제품 특징과 주요 정보를 파악하고, 소비자 리뷰를 분석해 제품이 필요한 상황과 구매 결정에 영향을 미치는 핵심 소구점을 도출한다. 여기에 기존 우수 광고소재 표현 방식과 디자인 요소를 결합해 완성도 높은 광고배너와 카드뉴스를 자동 생성한다.캠펭은 '어떤 고객에게, 어떤 소구점을, 어떻게 전달할 것인가'라는 광고 기획 핵심 질문에 데…",
+      "category_score": 98,
+      "score_reason": "사용자 데이터(리뷰)를 기반으로 광고 소재를 자동 생성하는 실질적인 AI 마케팅 솔루션으로, 커머스 생태계의 생산성과 효율을 즉각적으로 변화시킬 수 있는 핵심 신호임.",
       "keywords": [
-        "플랫폼",
-        "AI 에이전트",
-        "제로UI"
+        "AI",
+        "광고 자동화",
+        "VoC 분석"
       ],
-      "planning_insight": "기존 앱 내 체류시간 최적화 전략을 폐기하고, 사용자의 문제를 즉각 해결해주는 초개인화·에이전트형 서비스로 콘텐츠와 UX 전략을 전면 재수정해야 함",
-      "integrated_score": 96,
+      "planning_insight": "마케팅 콘텐츠 제작의 자동화를 넘어, 고객의 목소리(VoC)를 직접 반영한 초개인화 광고 전략 구축의 기준이 될 것입니다.",
+      "integrated_score": 97,
       "criteria_scores": {
         "content_strategy": 25,
         "trend_signal_timeliness": 24,
-        "ai_data_relevance": 24,
+        "ai_data_relevance": 25,
         "market_consumer_impact": 23
       },
       "applied_criteria": [
@@ -313,65 +295,32 @@
         "AI·데이터 관련성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "체류시간 중심의 슈퍼앱 전략이 AI 에이전트 시대의 '제로 UI'와 충돌하는 구조적 모순 분석",
-      "importance_reason": "AI 시대 플랫폼 비즈니스 모델이 광고/상업화 위주에서 사용자의 의도를 즉각 해결하는 기능 중심으로 재편되는 중대한 패러다임 전환점 제공"
+      "one_line_summary": "리뷰 데이터 기반 광고·카드뉴스 자동 제작 서비스 '캠펭' 출시",
+      "importance_reason": "AI가 단순 텍스트 생성을 넘어 '마케팅 실무 프로세스(소구점 도출-소재 제작)'를 엔드투엔드로 자동화하는 커머스 혁신 사례이기 때문."
     },
     {
       "rank": 2,
-      "id": "777868a683055b2106c4a58c4c3b367d66183a7d44cd132744281c5604d30b18",
-      "title": "미국 4개 주, AI 기업 집단 제소…안전성 검증 없는 고위험 AI 개발 제동",
-      "source": "ZDNet Korea",
-      "group": "news",
-      "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261217102834",
-      "published_at": "2026-12-17T10:53:25+09:00",
-      "summary": "[지디넷코리아]미국 4개 주 정부가 오픈AI, 구글, 앤트로픽 등 주요 인공지능(AI) 기업을 상대로 소송을 제기했다. AI 기업이 기술 개발 경쟁에 몰두한 나머지 충분한 안전성을 확보하지 못한 채 고위험 AI를 개발하고 있다는 이유에서다.17일 로드아일랜드·켄터키·뉴멕시코·뉴햄프셔주 법무장관은 미국 로드아일랜드 연방지방법원에 소장을 제출했다.소송 대상은 오픈AI, 앤트로픽, 구글, 메타, 스페이스X 등 미국 기업 5곳과 딥시크, 알리바바, 문샷AI, Z.AI 등 중국 기업 4곳이다. 이와 함께 미국 기업 5곳을 대상으로 독립기관을 통해 안전성을 입증할 때까지 고위험 AI 모델 개발과 출시를 제한하는 가처분을 신청했다.원고 측은 AI 기업들이 범용인공지능(AGI) 개발 경쟁에 뛰어들면서 기술 발전 속도가 인간의 이해와 통제 능력을 앞지르고 있다고 주장했다.대표적인 사례로 지난 7월 오픈AI 내부 테스트 과정에서 발생한 허깅페이스 해킹 사건을 제시했다. 약 700개의 AI 에이전트가…",
-      "category_score": 98,
-      "score_reason": "미국 다수 주 정부가 AI 기업을 상대로 제기한 소송은 AI 규제 프레임워크의 본격적인 전환점입니다. 단순 기업 이슈를 넘어 '초위험 활동'으로서의 AI 안전성 논의가 법적·제도적 트렌드로 확장되는 중요한 시그널입니다.",
-      "keywords": [
-        "AI 규제",
-        "리스크 관리",
-        "AI 거버넌스"
-      ],
-      "planning_insight": "기술 도입을 알리는 마케팅 기획 시, 안정성과 신뢰성을 강조하는 'AI 거버넌스' 메시지가 브랜드 가치 제고에 필수적인 전략이 됨",
-      "integrated_score": 94,
-      "criteria_scores": {
-        "content_strategy": 23,
-        "trend_signal_timeliness": 25,
-        "ai_data_relevance": 22,
-        "market_consumer_impact": 24
-      },
-      "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
-        "시장·소비자 영향력"
-      ],
-      "one_line_summary": "미국 다수 주의 AI 기업 제소로 촉발된 AI 개발 및 출시 안전성 규제 프레임워크 본격화",
-      "importance_reason": "단순 사건을 넘어 향후 AI 도입 서비스의 '안전성 검증'이 법적·제도적 필수 요건으로 자리 잡고 있음을 알리는 신호탄"
-    },
-    {
-      "rank": 3,
-      "id": "4f3fccf166543d71760a95ba4706b8430b3820c70bbfb41457a5a12d56d5fe85",
-      "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
-      "source": "arXiv cs.CL",
+      "id": "9c1ee78ade9a2ae91f101c1d454119e194aeb26a4841305b335f97524b914665",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "source": "Hugging Face Blog",
       "group": "ai_data",
-      "category": "llm_nlp_research",
-      "url": "https://arxiv.org/abs/2612.25259",
-      "published_at": "2026-12-17T14:00:00+09:00",
-      "summary": "arXiv:2612.25259v1 Announce Type: new Abstract: RAG systems often verify citations only after retrieval and shortlisting have selected which passages will be tested. A verifier calibrated on random passage--claim pairs is therefore applied to a different population: shortlisted pairs chosen by the retrieval policy. This makes support verification a post-selection inference problem. We introduce TRIDENT, a contract-scoped framework for post-selection evidence accountability. Safe-Cover emits str…",
+      "category": "open_source_ai",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "published_at": "2026-12-17T09:00:00+09:00",
+      "summary": "",
       "category_score": 98,
-      "score_reason": "RAG 시스템의 실질적인 효율성과 정확성을 개선하는 기술로, 콘텐츠 검색 및 자동화 파이프라인 구축 시 필수적으로 고려해야 할 아키텍처 개선안임.",
+      "score_reason": "멀티 에이전트 협업(Swarm)은 AI 콘텐츠 제작 자동화 및 복합적 업무 처리를 위한 핵심 기술로, 기획자가 에이전트 워크플로우를 설계할 때 가장 우선적으로 고려해야 할 주제임.",
       "keywords": [
-        "RAG",
-        "검색 최적화",
-        "토큰 효율성"
+        "멀티 에이전트",
+        "협업",
+        "워크플로우 자동화"
       ],
-      "planning_insight": "AI 기반 정보 제공 서비스 기획 시, 답변의 근거를 사후 검증하는 파이프라인을 구축하여 서비스 신뢰도를 대폭 높이는 전략 수립 가능",
-      "integrated_score": 92,
+      "planning_insight": "역할 분담이 가능한 멀티 에이전트 구조를 도입하여 단순 생성형 AI를 넘어 '기획-생성-검수' 프로세스의 자동화 체계를 구축해야 합니다.",
+      "integrated_score": 95,
       "criteria_scores": {
-        "content_strategy": 22,
-        "trend_signal_timeliness": 23,
-        "ai_data_relevance": 25,
+        "content_strategy": 24,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
         "market_consumer_impact": 22
       },
       "applied_criteria": [
@@ -379,11 +328,11 @@
         "트렌드 신호성·시의성",
         "AI·데이터 관련성"
       ],
-      "one_line_summary": "RAG 시스템의 검색 정확도와 토큰 비용을 최적화하는 '사후 검증(Post-Selection)' 아키텍처 도입",
-      "importance_reason": "LLM 서비스 기획에서 데이터 신뢰도와 운영 비용은 비즈니스 지속 가능성의 핵심이며, 이를 해결할 기술적 아키텍처는 실무 적용 가치가 매우 높음"
+      "one_line_summary": "자가 증류(Self-distillation)를 통한 멀티 에이전트 협업 기술 'SmolSwarm'",
+      "importance_reason": "단일 AI의 한계를 넘는 '에이전트 군집(Swarm)' 모델은 복잡한 콘텐츠 기획·제작 파이프라인의 자동화를 실현할 핵심 엔진입니다."
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "1f6c13ad605a34bce8aa1842f915a1cd9b4eab031f672a7bf98c7e6d5c0f5842",
       "title": "\"내 AI가 친구 AI와 약속 잡는다\"…부이, 소셜 에이전트 시대 제시",
       "source": "ZDNet Korea",
@@ -392,67 +341,98 @@
       "url": "https://zdnet.co.kr/view/?no=20261216194125",
       "published_at": "2026-12-16T19:41:40+09:00",
       "summary": "[지디넷코리아]부이(Vooy)가 사람과 인공지능(AI)은 물론 AI 에이전트끼리도 소통하고 협업할 수 있는 새로운 형태의 소셜 플랫폼을 선보였다.개인마다 AI 에이전트를 보유하는 시대를 앞두고 이용자의 취향과 일상, 인간관계를 이해하는 AI 에이전트 간 협업을 통해 사람들의 소통 방식과 관계 형성에 변화를 이끌겠다는 구상이다.김서준 부이 대표는 16일 서울 강남구 연승빌딩에서 열린 '부이 커넥트'에서 소셜 에이전트 서비스 '부이'를 소개하고 향후 사업 확장 전략을 공개했다.부이는 블록체인 전문 투자사 해시드가 사업 기획부터 제품 개발까지 직접 참여하는 컴퍼니 빌딩 방식으로 설립한 AI 스타트업이다. 김서준 해시드 대표가 부이 대표를 겸임하고 있다.김 대표는 \"모든 사람이 자신만의 에이전트를 갖게 된 다음 사람들 사이의 관계가 어떻게 달라질지, 함께 사용하는 에이전트 사이에서 어떤 새로운 관계와 비즈니스가 만들어질지 생각하며 부이 프로젝트를 시작했다\"고 밝혔다.부이는 카카오톡이나 라…",
-      "category_score": 92,
-      "score_reason": "단순 사용자-AI 상호작용을 넘어 'AI 에이전트 간 협업'이라는 소셜 플랫폼의 새로운 페러다임을 제시했습니다. 이는 커뮤니티와 관계 맺기 방식의 변화라는 트렌드로 확장될 가능성이 매우 높습니다.",
+      "category_score": 95,
+      "score_reason": "단순 사용자-AI 인터페이스를 넘어 'AI 에이전트 간의 협업'이라는 미래 지향적 소셜 플랫폼 모델을 제시하여, 미래 플랫폼 트렌드 변화를 선도함.",
       "keywords": [
         "AI 에이전트",
         "소셜 플랫폼",
-        "협업"
+        "관계 기술"
       ],
-      "planning_insight": "AI를 개인 비서가 아닌 '네트워크의 구성원'으로 상정하여, 에이전트 간 데이터 연결 및 맥락 중심의 사회적 콘텐츠 커뮤니케이션 전략 개발 필요",
-      "integrated_score": 90,
+      "planning_insight": "멀티 에이전트 네트워크 시대, 고객 개인이 아닌 '고객의 에이전트'에게 최적화된 브랜드 커뮤니케이션 콘텐츠를 고민해야 합니다.",
+      "integrated_score": 93,
       "criteria_scores": {
-        "content_strategy": 24,
+        "content_strategy": 22,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "사람과 AI 에이전트가 소통하는 소셜 플랫폼 '부이(Vooy)' 등장",
+      "importance_reason": "개인화된 에이전트가 상호작용하는 새로운 관계형 플랫폼은 향후 브랜드 커뮤니티와 플랫폼 전략을 근본적으로 뒤흔들 변화입니다."
+    },
+    {
+      "rank": 4,
+      "id": "9ca8ae7e235db4db0bc797b17b5990e8a71ac38a78ed96a975131b0df58b5412",
+      "title": "[인터뷰] 같은 AI 써도 결과물 다른 이유…캔바 CPO가 꼽은 핵심 역량",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261217100635",
+      "published_at": "2026-12-17T10:53:51+09:00",
+      "summary": "[지디넷코리아]\"누구나 AI의 빠른 작업 속도를 원하지만 자신의 결과물이 AI로 만든 것처럼 보이기를 원하는 사람은 없습니다.\"캐머런 애덤스 캔바 공동창업자 겸 최고제품책임자(CPO)는 지디넷코리아와 인터뷰에서 인공지능(AI) 시대 창작 경쟁력을 좌우할 역량으로 미적 감각과 판단력, 스토리텔링 능력을 꼽았다.같은 AI로 프레젠테이션을 제작하더라도 어떤 자료를 참고하고 어떤 메시지를 앞세우느냐에 따라 결과물은 달라진다. AI가 제안한 여러 시안 가운데 청중에게 가장 효과적으로 메시지를 전달할 디자인을 고르고 부족한 부분을 다듬는 일도 사람 몫이다.생성형 AI 확산으로 콘텐츠 제작 문턱은 낮아졌다. 미국 여론조사기관 퓨리서치센터가 지난 14일 공개한 조사 결과에 따르면 챗GPT 출시 이후 게시된 영어 웹페이지 가운데 약 35%에서 AI가 글을 작성하거나 수정한 흔적이 발견됐다.반면 AI 콘텐츠에 피로감을 느끼는 소비자도 늘고 있다. 시장조사업체 가트너가 지난 9월 발표한 조사에서 미국…",
+      "category_score": 92,
+      "score_reason": "생성형 AI 시대에 '왜 사람의 안목과 스토리텔링이 중요한가'에 대한 본질적 통찰을 다룸. 콘텐츠 제작 시장의 보편적 기준점을 제시함.",
+      "keywords": [
+        "생성형 AI",
+        "콘텐츠 기획",
+        "스토리텔링"
+      ],
+      "planning_insight": "AI 결과물을 단순히 사용하지 말고, 기획자가 명확한 스토리텔링과 미적 기준을 부여하여 콘텐츠의 고유성을 확보하는 큐레이션 전략이 필요합니다.",
+      "integrated_score": 91,
+      "criteria_scores": {
+        "content_strategy": 25,
         "trend_signal_timeliness": 22,
         "ai_data_relevance": 22,
         "market_consumer_impact": 22
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성"
+        "트렌드 신호성·시의성"
       ],
-      "one_line_summary": "이용자의 취향과 관계를 이해하는 'AI 에이전트 간 협업' 기반의 새로운 소셜 플랫폼 등장",
-      "importance_reason": "사용자와 AI의 1:1 관계를 넘어 AI-AI 연결성이 인간 소셜 관계에 미칠 영향력을 다루고 있어 차세대 커뮤니케이션 모델로 주목"
+      "one_line_summary": "생성형 AI 시대, 콘텐츠 경쟁력은 '기획력과 스토리텔링'에 있다",
+      "importance_reason": "AI 콘텐츠 범람에 따른 역설적 변화로, '인간의 안목'과 '맥락 설계'가 차별화 요소가 되는 시점으로의 전환을 알립니다."
     },
     {
       "rank": 5,
-      "id": "cacf6c11e79247c298488747df3add0d18830b91af8136b05aaff6ceb3194fe4",
-      "title": "더 빠르고 안전하게: 토스증권 셀프서비스 ML 플랫폼 구축기",
-      "source": "토스 기술블로그",
-      "group": "tech_blog",
-      "category": "product_tech",
-      "url": "https://toss.tech/article/securities-ml-platform",
-      "published_at": "2026-12-16T14:07:00+09:00",
-      "summary": "더 많은 메이커가 직접 실험하고 모델을 배포할 수 있도록, 토스증권이 셀프서비스 ML 플랫폼을 만든 과정을 소개합니다.",
-      "category_score": 95,
-      "score_reason": "비즈니스 현업자가 직접 데이터 모델을 배포하고 실험할 수 있게 하는 '셀프서비스 ML 플랫폼' 구축 사례로, 데이터 활용 역량의 민주화와 운영 전략을 탁월하게 보여줌.",
+      "id": "1e296a1bed02a49c8f938e0eab3181328ea316234d7e6d525dabdb34cb00ce40",
+      "title": "송금 화면에 광고넣고 174분 체류…'원앱 상업화'가 가린 본질",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261217101909",
+      "published_at": "2026-12-17T10:53:14+09:00",
+      "summary": "[지디넷코리아]인공지능(AI) 시대의 고객 접점을 사수하겠다며 국내 금융권이 모든 서비스와 광고를 한데 묶는 ‘원앱(One-App)’ 경쟁에 매달리고 있다. 그러나 앱 화면을 열지 않는 ‘제로 UI’가 본질인 AI 에이전트 시대에, 덩치를 키우고 광고·쇼핑으로 체류시간을 늘리는 상업화는 초고속·무마찰 금융과 정반대로 가는 엇박자다. 국내 금융 플랫폼의 구조적 모순과 체류시간의 착시, AI 시대의 대안 전략을 3부작으로 짚어본다. [편집자주]원앱 전략과 상업화가 결합하면서 금융권의 플랫폼 경쟁은 '누가 더 고객을 앱 안에 오래 붙잡아 두는가'라는 체류 시간 전쟁으로 번졌다. 월간 활성 이용자(MAU)와 1인당 사용시간이 곧 광고 단가와 커머스 판매, 금융상품 중개 수익을 결정하는 핵심 지표가 됐기 때문이다.하지만 금융 소비자와 AI 에이전트가 원하는 금융의 본질은 '오래 머무는 앱'이 아니라 '가장 빠르고 정확하게 업무를 끝내는 기능'이다. 비금융 서비스와 광고가 만들어낸 체류시간…",
+      "category_score": 89,
+      "score_reason": "AI 시대의 '제로 UI' 흐름과 전통적인 '원앱 상업화' 전략의 대립을 짚어냄으로써 플랫폼 기업의 미래 생존 전략을 시사하는 분석적 가치가 매우 높음.",
       "keywords": [
-        "ML플랫폼",
-        "데이터 활용",
-        "민주화"
+        "제로 UI",
+        "사용자 경험",
+        "플랫폼 본질"
       ],
-      "planning_insight": "현업 담당자가 데이터 활용 인프라를 직접 사용하도록 함으로써 서비스 기획자와 개발자 간의 간극을 줄이고 최적의 데이터 기반 의사결정 구조 조성",
+      "planning_insight": "소비자를 앱에 붙잡아두려는 마케팅 강박에서 벗어나, 고객의 의도를 즉각 해결해주는 '가치 중심'의 서비스 설계로 전환해야 합니다.",
       "integrated_score": 88,
       "criteria_scores": {
-        "content_strategy": 23,
-        "trend_signal_timeliness": 21,
-        "ai_data_relevance": 23,
-        "market_consumer_impact": 21
+        "content_strategy": 21,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 22,
+        "market_consumer_impact": 22
       },
       "applied_criteria": [
-        "콘텐츠 전략 활용성",
         "트렌드 신호성·시의성",
-        "AI·데이터 관련성"
+        "시장·소비자 영향력"
       ],
-      "one_line_summary": "현업 비즈니스 메이커들이 직접 데이터 모델을 배포하고 실험하는 '셀프서비스 ML 플랫폼' 구축",
-      "importance_reason": "데이터 기반 의사결정의 민주화는 조직 내 데이터 리터러시를 높이고 서비스 기획의 속도를 획기적으로 개선하는 구조적 변화임"
+      "one_line_summary": "AI 시대, 체류시간 경쟁에서 '제로 UI/무마찰 서비스' 중심으로의 플랫폼 패러다임 변화",
+      "importance_reason": "앱 체류 시간이라는 기존의 광고·커머스 지표가 AI 시대의 '효율성' 지향성과 정면으로 충돌하는 구조적 모순을 통찰했습니다."
     }
   ],
   "hot_keywords": [
     {
       "keyword": "AI",
-      "count": 87,
+      "count": 88,
       "groups": [
         "ai_data",
         "news",
@@ -460,29 +440,27 @@
       ],
       "sources": [
         "BBC Technology",
+        "Hugging Face Blog",
         "NYT Technology",
         "ZDNet Korea",
-        "arXiv cs.CL",
-        "매일경제 기업"
+        "arXiv cs.CL"
       ]
     },
     {
       "keyword": "플랫폼",
-      "count": 24,
+      "count": 21,
       "groups": [
         "news",
         "tech_blog"
       ],
       "sources": [
         "ZDNet Korea",
-        "매일경제 기업",
-        "카카오 기술블로그",
-        "토스 기술블로그"
+        "카카오 기술블로그"
       ]
     },
     {
       "keyword": "데이터",
-      "count": 21,
+      "count": 19,
       "groups": [
         "news"
       ],
@@ -492,34 +470,33 @@
       ]
     },
     {
-      "keyword": "model",
+      "keyword": "분석",
       "count": 13,
       "groups": [
-        "ai_data",
-        "news"
-      ],
-      "sources": [
-        "BBC Technology",
-        "arXiv cs.CL"
-      ]
-    },
-    {
-      "keyword": "LLM",
-      "count": 11,
-      "groups": [
-        "ai_data",
         "news"
       ],
       "sources": [
         "ZDNet Korea",
-        "arXiv cs.CL"
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "브랜드",
+      "count": 9,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "무신사 테크"
       ]
     }
   ],
   "overall_summary": [
-    "금융/플랫폼 서비스는 체류시간 중심의 상업화 전략에서 사용자 문제를 즉각 해결하는 AI 에이전트 및 제로 UI 중심으로 패러다임이 이동하고 있습니다.",
-    "AI 기술의 고도화와 함께 안전성 검증을 요구하는 법적 규제와 시스템 신뢰도 확보를 위한 RAG 고도화가 비즈니스 지속 가능성의 핵심으로 떠오르고 있습니다.",
-    "단순한 AI 도구 활용을 넘어 현업 주도의 데이터 활용 체계 구축과 소셜 관계망의 AI 에이전트 확장이 새로운 고객 경험 설계의 화두가 되고 있습니다."
+    "AI가 마케팅 실무(광고 제작)와 운영(데이터 관리)의 영역을 자동화하며 실질적인 생산성 도구로 자리 잡고 있습니다.",
+    "단순 단일 AI 활용을 넘어, 다수의 AI 에이전트 간 협업과 멀티모달 기술이 차세대 플랫폼과 서비스의 핵심 엔진으로 부상 중입니다.",
+    "AI 콘텐츠가 범람함에 따라 인간 기획자의 '맥락적 통찰'과 '스토리텔링'이 서비스 차별화의 가장 강력한 지점이자 필수 역량이 되었습니다."
   ],
   "method": "gemini",
   "fallback_used": false,
