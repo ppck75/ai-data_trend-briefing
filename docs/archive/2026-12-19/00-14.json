@@ -1,0 +1,530 @@
+{
+  "briefing_date": "2026-12-19",
+  "generated_at": "2026-12-19T00:14:58.983915+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 182,
+    "tech_blog": 4,
+    "ai_data": 14
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "eb94bc5f5da38be20fa175563eac86126d337810d960da05ea7ca207cea02bbb",
+        "title": "현대차그룹 '피지컬AI 본색'… GPU 5만장, 로봇·자율주행 맹훈련",
+        "source": "매일경제 기업",
+        "group": "news",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/business/12237944",
+        "published_at": "2026-12-18T17:14:25+09:00",
+        "summary": "현대자동차그룹이 새만금 인공지능(AI) 데이터센터 투자 규모를 10개월 만에 4조원(72%) 넘게 늘렸다. 자율주행차와 로봇 등 피지컬 AI 시대에 대비해 대규모 연산 능력을 확보..",
+        "category_score": 98,
+        "score_reason": "자율주행·로봇 등 '피지컬 AI' 시대로의 산업적 대전환을 상징하는 대규모 투자로, 데이터센터와 결합된 하드웨어 산업의 확장성을 보여주는 핵심 신호임.",
+        "keywords": [
+          "피지컬AI",
+          "데이터센터",
+          "현대차그룹"
+        ],
+        "planning_insight": "피지컬 AI가 가져올 산업별 생산성 혁신과 로봇·모빌리티 생태계 변화에 주목한 기술-인프라 결합 콘텐츠 기획 필요"
+      },
+      {
+        "rank": 2,
+        "id": "a724229818a108302cd2f37bb89c52d28fea9263dfda74ef3d780eb5c511763a",
+        "title": "원앱 만능주의 가고, 에이전트 레일이 온다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261218084409",
+        "published_at": "2026-12-18T10:27:18+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 시대의 고객 접점을 사수하겠다며 국내 금융권이 모든 서비스와 광고를 한데 묶는 ‘원앱(One-App)’ 경쟁에 매달리고 있다. 그러나 앱 화면을 열지 않는 ‘제로 UI’가 본질인 AI 에이전트 시대에, 덩치를 키우고 광고·쇼핑으로 체류시간을 늘리는 상업화는 초고속·무마찰 금융과 정반대로 가는 엇박자다. 국내 금융 플랫폼의 구조적 모순과 체류시간의 착시, AI 시대의 대안 전략을 3부작으로 짚어본다. [편집자주]국내 금융사들이 앱 화면을 키우고 비금융 서비스를 붙이는 '원앱' 경쟁에서 벗어나지 못하는 동안, 글로벌 금융·결제 시장은 이미 화면 밖에서 돈이 오가는 인프라 표준 전쟁에 돌입했다. 고객이 스마트폰 앱을 직접 여는 대신 개인용 AI 비서에게 금융 업무를 지시하는 환경에서는, 얼마나 많은 메뉴를 한 앱에 모아뒀는지가 아니라 '외부 AI 에이전트가 얼마나 안전하고 빠르게 자사 금융 레일을 호출할 수 있는가'가 생존을 좌우할 가능성이 크기 때문이다.…",
+        "category_score": 95,
+        "score_reason": "플랫폼 시장이 '원앱(One-App)' 경쟁에서 벗어나 AI 에이전트 기반의 '제로 UI' 환경으로 이동하는 구조적 변화를 예리하게 짚어낸 분석임.",
+        "keywords": [
+          "AI에이전트",
+          "제로UI",
+          "금융플랫폼"
+        ],
+        "planning_insight": "앱 중심 전략에서 탈피한 'AI 에이전트 서비스' 중심의 새로운 사용자 경험(UX) 전략을 다룬 비즈니스 인사이트 콘텐츠가 유효함."
+      },
+      {
+        "rank": 3,
+        "id": "37647fff6e734b09b39128078814492cf88471e642106f886023c3dfcd282d1a",
+        "title": "플러스제로, AI 리뷰 분석·광고 제작 '캠펭' 출시",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261217173836",
+        "published_at": "2026-12-17T18:09:17+09:00",
+        "summary": "[지디넷코리아]AI 마케팅 전문기업 플러스제로는 제품 URL 입력만으로 이용자 리뷰를 분석해 광고 배너와 카드뉴스를 자동 제작하는 GEO 기반 광고제작 서비스 '캠펭'을 출시했다고 17일 밝혔다.캠펭은 자사 AI 최적화 서비스 브랜드브레인 고객의 소리(VoC) 분석 에이전트를 활용해 이용자 니즈 분석부터 광고소재 제작까지 전 과정을 자동화한 솔루션이다.마케터가 제품 설명과 광고 문구를 처음부터 기획해야 하는 부담을 줄이고, 소비자 실제 반응을 반영한 콘텐츠를 빠르게 제작할 수 있도록 돕는다.서비스 이용 방법은 간단하다. 제품 상세페이지 URL을 입력하면 제품 특징과 주요 정보를 파악하고, 소비자 리뷰를 분석해 제품이 필요한 상황과 구매 결정에 영향을 미치는 핵심 소구점을 도출한다. 여기에 기존 우수 광고소재 표현 방식과 디자인 요소를 결합해 완성도 높은 광고배너와 카드뉴스를 자동 생성한다.캠펭은 '어떤 고객에게, 어떤 소구점을, 어떻게 전달할 것인가'라는 광고 기획 핵심 질문에 데…",
+        "category_score": 92,
+        "score_reason": "AI가 단순한 분석을 넘어 광고 콘텐츠 제작까지 자동화하는 '마케팅 대행의 AI 전환(AX)'을 실질적으로 보여주는 솔루션 사례임.",
+        "keywords": [
+          "AI마케팅",
+          "자동화",
+          "콘텐츠제작"
+        ],
+        "planning_insight": "마케터의 업무 방식이 기획·제작 중심에서 AI 에이전트 관리 및 최적화로 어떻게 이동하고 있는지 가이드형 콘텐츠 제작 가능"
+      },
+      {
+        "rank": 4,
+        "id": "b146fe97e2a1db1c97a886a5fa2c896e54583a849b85a25ad6278d3ef4601897",
+        "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+        "source": "BBC Technology",
+        "group": "news",
+        "category": "global_tech",
+        "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+        "published_at": "2026-12-18T12:17:44+09:00",
+        "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+        "category_score": 89,
+        "score_reason": "AI 기술이 과학적 발견의 속도를 높이는 'AI for Science' 분야의 성과로, 기업과 학계가 AI를 통해 비즈니스 모델을 어떻게 혁신하는지 보여주는 사례임.",
+        "keywords": [
+          "Anthropic",
+          "AI과학",
+          "생명공학"
+        ],
+        "planning_insight": "이 항목은 AI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 5,
+        "id": "a220e805e35281ca26fdbd048988186bb4734250f16ef4e6e9fd9fceb3061f57",
+        "title": "AIDC 생산유발효과 87%가 지역에...연간 6.8조원",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261217194518",
+        "published_at": "2026-12-17T19:45:18+09:00",
+        "summary": "[지디넷코리아]1기가와트(GW) 규모의 AI 데이터센터가 가동되면 생산유발효과의 87% 가량이 유치 지역에 남는다는 분석이 나왔다.한순구 연세대 경제학과 교수는 17일 국회서 열린 토론회에서 윤영진 한양대 교수와 공동 연구한 결과를 공개하며 “AIDC 운영 단계에서는 건설 단계보다 지역에 미치는 효과가 더 컸다”며 “발생하는 경제적 효과의 86~87%가 해당 지역에 남는 것으로 분석됐다”고 밝혔다.이를테면 건설비 22조 8000억원이 들어가는 1GW급 AIDC 한 곳을 지을 때 생산유발효과는 35조 7000억원, 부가가치 유발효과는 14조 2000억원, 세수 유발효과는 2조 5100억원이다.완공 뒤에는 매년 생산 6조 8000억원, 부가가치 3조 8000억원, 세수 4200억원, 고용 5673명의 유발효과가 이어진다.울산에 지으면 동남권에 돌아가는 생산유발효과 비중이 건설 단계 54.34%에서 운영 단계 87.2%로 뛴다. 강원 동해 역시 강원권 비중이 56.22%에서 86.7%로…",
+        "category_score": 88,
+        "score_reason": "AI 데이터센터(AIDC)의 경제적 효과 분석을 통해 단순 인프라 구축을 넘어 지역 경제와 연계된 '사회적 가치' 측면의 트렌드를 제시함.",
+        "keywords": [
+          "AIDC",
+          "경제효과",
+          "인프라"
+        ],
+        "planning_insight": "디지털 인프라(AI)가 실제 물리적 경제 지형을 어떻게 재편하는지에 대한 심층 분석 기획 필요"
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "df6903d26e6171f7821edbfdd110fa987ec7c32e58f9943821c5d8dee10d53dc",
+        "title": "페이퍼 제로 #2: 개발 없이 만드는 접수 화면",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/paper-zero-2",
+        "published_at": "2026-12-18T18:22:00+09:00",
+        "summary": "고객이 종이에 손으로 써서 내던 접수를 앱으로 옮기려고, 노코드 도구 '고객접수메이커'를 만들며 내린 결정을 소개해요.",
+        "category_score": 95,
+        "score_reason": "비즈니스 효율화를 위한 노코드 도구(고객접수메이커) 구축 사례로, 제품 기획 단계에서 생산성을 높이는 전략적 의사결정을 구체적으로 다룸.",
+        "keywords": [
+          "노코드",
+          "UX",
+          "프로덕트 전략"
+        ],
+        "planning_insight": "내부 운영 프로세스를 시스템화하여 비개발 직군의 자율성을 높이는 플랫폼 전략이 서비스 운영 효율에 미치는 영향 확인 가능."
+      },
+      {
+        "rank": 2,
+        "id": "b25086e95c9ae9b7c36e87b2531dc515fa1227bfa24163eb60428e03bf7974c1",
+        "title": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/paper-zero-1",
+        "published_at": "2026-12-17T19:54:00+09:00",
+        "summary": "지점 없는 은행에 매일 도착하는 종이 서류를, 시스템이 받아 읽고 사람은 확인하게 바꿨어요.",
+        "category_score": 92,
+        "score_reason": "아날로그 데이터의 디지털화(OCR 및 자동화 시스템 도입) 과정에서 UX와 백엔드 시스템의 연결 고리를 명확히 제시함.",
+        "keywords": [
+          "디지털 전환",
+          "UX",
+          "데이터 처리"
+        ],
+        "planning_insight": "오프라인 경험을 디지털 환경으로 전이시킬 때 발생하는 리소스 병목을 기술로 해결하는 서비스 설계의 핵심 프레임워크 제공."
+      },
+      {
+        "rank": 3,
+        "id": "bbc7c5115a6066dc7fb303d6842dbd742b80f6682ed571362814f7b19649b436",
+        "title": "뱅크샐러드, 마이데이터로 금융 혜택 찾아주는 ‘2026 머니리포트’ 공개",
+        "source": "뱅크샐러드 기술블로그",
+        "group": "tech_blog",
+        "category": "fintech_data",
+        "url": "https://corp.banksalad.com/blog/news/bs1506/",
+        "published_at": "2026-12-18T09:00:00+09:00",
+        "summary": "-올해 금융 생활을 돌아본다…마이데이터로 자산・부채・소비 등 흐름 한눈에 -올해 할 일 최대 3건 제시…총 65가지의 유형으로 금융 생활 분류 뱅크샐러드(대표 김태훈)가 올해를 돌아보면서 내 돈 관리를 끝낼 수 있는 ‘2026 머니리포트’를 18일 출시한다. 2026 머니리포트는 마이…",
+        "category_score": 88,
+        "score_reason": "마이데이터를 활용해 개인화된 인사이트를 제공하는 콘텐츠 전략. 고객 경험을 데이터 기반으로 세분화하여 리텐션을 유도하는 방식이 돋보임.",
+        "keywords": [
+          "마이데이터",
+          "개인화",
+          "데이터 활용"
+        ],
+        "planning_insight": "데이터 분석 결과물을 단순히 제공하는 것을 넘어, 사용자의 행동을 변화시키는 '액션 아이템'으로 변환하는 콘텐츠 기획의 모범 사례."
+      },
+      {
+        "rank": 4,
+        "id": "8ea562aa332d9c705a8ec9cc75c0dcd2f1000295a6e07243b53935fb92336ed9",
+        "title": "뱅크샐러드, 대출 비교 서비스 고객에 우대금리 제공…고객 금융 부담 완화",
+        "source": "뱅크샐러드 기술블로그",
+        "group": "tech_blog",
+        "category": "fintech_data",
+        "url": "https://corp.banksalad.com/blog/news/bs1505/",
+        "published_at": "2026-12-18T09:00:00+09:00",
+        "summary": "-뱅크샐러드 제휴 금융사와 협업…고객에 우대금리 혜택 제공-연 기준 3524만 원 이자 절감…실질적인 부담 완화 뱅크샐러드가 대출 비교 서비스를 이용 고객에게 우대금리를 제공한다. 제휴 금융사와 협업을 통해 고객의 실질적인 이자 부담을 낮추는 데 기여하고 있다. 뱅크샐러드는 올해 12…",
+        "category_score": 82,
+        "score_reason": "데이터 기반의 제휴 모델 및 고객 혜택 구조 설계 사례. 서비스의 핵심 가치(대출 비교)를 비즈니스 지표와 연결하는 구조를 보여줌.",
+        "keywords": [
+          "플랫폼 전략",
+          "제휴 모델",
+          "고객 경험"
+        ],
+        "planning_insight": "서비스의 기능적 개선이 어떻게 비즈니스 지표(이자 절감액 등)로 환산되어 사용자 경험에 기여하는지 모델링하는 방법론 참고 가능."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "ac2b2ed36591e2354658d789aaa5f78f6459827c1f39cefeb75f5ccf606ec1a2",
+        "title": "AWS Ops Agent for FinOps(미리보기):  사내 전체 비용에 대한 에이전트 기반 분석 서비스",
+        "source": "AWS 한국 블로그",
+        "group": "ai_data",
+        "category": "cloud_data_infra",
+        "url": "https://aws.amazon.com/ko/blogs/korea/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+        "published_at": "2026-12-18T13:22:49+09:00",
+        "summary": "오늘부터 AWS FinOps Agent가 AWS Ops Agent 제품군 중 하나인 AWS Ops Agent for FinOps로 제공됩니다. AWS Ops Agent for FinOps(프리뷰)는 FinOps 팀과 재무 팀을 위해 비용 이상 항목을 조사하고 비용 관련 질문에 답하며 비용 최적화 항목을 추천하고 정기 비용 보고서를 생성합니다. 6월 프리뷰가 출시된 이후 사용자들은 에이전트 스페이스를 1만 5,000개 넘게 생성하고 수십만 건의 […]",
+        "category_score": 98,
+        "score_reason": "실제 비즈니스 운영(FinOps)에 즉시 적용 가능한 에이전트 서비스로, 데이터 분석 및 리포팅 자동화의 핵심 사례를 제시함.",
+        "keywords": [
+          "에이전트",
+          "데이터 분석",
+          "자동화",
+          "운영 효율화"
+        ],
+        "planning_insight": "특정 도메인(재무/비용) 데이터를 에이전트와 결합하여 의사결정을 자동화하는 워크플로우를 기획 및 도입할 때 참고할 최적의 레퍼런스임."
+      },
+      {
+        "rank": 2,
+        "id": "c4e02f84560e0848c59117af287a7b07bd6406b2141d204aa39fb2172145f2bf",
+        "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.27273",
+        "published_at": "2026-12-18T14:00:00+09:00",
+        "summary": "arXiv:2612.27273v1 Announce Type: new Abstract: Unlike chunk-based Retrieval-Augmented Generation (RAG) methods which retrieve information only from text passages, graph-based RAG methods improve their performance through entity-relation graphs. However, existing graph-based RAG methods typically represent graph facts under the Open World Assumption (OWA), where an absent edge (relation) means unknown rather than false. This principle is problematic for many closed corpora including technical m…",
+        "category_score": 95,
+        "score_reason": "기존 텍스트 기반 RAG의 한계를 극복하는 그래프 RAG 기술로, 더 정확하고 맥락 중심적인 콘텐츠 추천 및 검색 시스템 구현에 필수적임.",
+        "keywords": [
+          "RAG",
+          "지식 그래프",
+          "콘텐츠 추천",
+          "데이터 연결"
+        ],
+        "planning_insight": "단순 문서 검색을 넘어 데이터 간의 관계를 구조화하여 제공하므로, 지식 베이스 기반의 고도화된 콘텐츠 추천 엔진 설계에 활용 가능함."
+      },
+      {
+        "rank": 3,
+        "id": "e998abeebf631229f1ad74c5a1fa1e94a6506956ca8c816501e30eee63f4b09b",
+        "title": "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.27329",
+        "published_at": "2026-12-18T14:00:00+09:00",
+        "summary": "arXiv:2612.27329v1 Announce Type: new Abstract: Automatic survey generation is typically cast as multi-document summarization: each paper is compressed into a summary before writing, the relations between papers are never represented, and the survey must be regenerated from scratch whenever the literature moves. We present LiveSurvey, which represents a body of work as a typed relation graph. Its nodes are papers with their key claims, its edges are relations between papers. The graph drives th…",
+        "category_score": 92,
+        "score_reason": "문서 생성 및 업데이트 과정을 자동화하는 'Living Survey' 개념은 트렌드 리포트나 지속적인 콘텐츠 생산 기획에 직접적인 방법론을 제공함.",
+        "keywords": [
+          "자동화",
+          "콘텐츠 생성",
+          "문서 요약",
+          "지속가능한 콘텐츠"
+        ],
+        "planning_insight": "기존의 정적인 콘텐츠 생산 방식을 탈피하여 데이터 변화에 따라 실시간으로 업데이트되는 자동화 콘텐츠 체계 구축에 영감을 줌."
+      },
+      {
+        "rank": 4,
+        "id": "0ed3275ac1ff54c1eb1ed26a4e53affdf857bbdbb97aa5ba6e2779f57598eed3",
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "published_at": "2026-12-18T04:24:18+09:00",
+        "summary": "",
+        "category_score": 88,
+        "score_reason": "멀티모달 모델(Molmo 3)의 활용성을 높이는 세그멘테이션 및 포인팅 기능은 이미지 기반 콘텐츠 제작 자동화 도구 기획에 필수적임.",
+        "keywords": [
+          "멀티모달",
+          "이미지 분석",
+          "콘텐츠 제작",
+          "오픈소스"
+        ],
+        "planning_insight": "시각적 데이터 분석 및 이미지 내 특정 요소 추출 기술을 활용하여 콘텐츠 자동 편집이나 이미지 태깅 자동화 툴 기획에 적용 가능함."
+      },
+      {
+        "rank": 5,
+        "id": "f9b57acb6ee2cd2c349cfa5d389a9de78451488884d5ac3d1ebb3cb03447a8ef",
+        "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.27532",
+        "published_at": "2026-12-18T14:00:00+09:00",
+        "summary": "arXiv:2612.27532v1 Announce Type: new Abstract: In a standard agent loop, context grows continuously as a task progresses. Even with prefix KV caching, repeatedly reading an expanding history incurs steep inference cost. Enlarging the context window only postpones capacity exhaustion, while compressing longer histories into a bounded summary risks losing critical details. Moreover, irrelevant or superseded history can interfere with reasoning, so a longer context does not necessarily improve qu…",
+        "category_score": 85,
+        "score_reason": "에이전트 루프의 컨텍스트 관리 효율성을 다룬 기술로, 복잡한 업무를 수행하는 긴 호흡의 AI 서비스 기획 시 비용 및 성능 최적화에 중요한 인사이트를 제공함.",
+        "keywords": [
+          "에이전트",
+          "LLM",
+          "인프라 최적화",
+          "컨텍스트"
+        ],
+        "planning_insight": "에이전트 기반 서비스의 유지 비용을 절감하면서 긴 대화 맥락을 유지해야 하는 기획적 한계를 극복하는 아키텍처적 고려사항을 학습할 수 있음."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "a724229818a108302cd2f37bb89c52d28fea9263dfda74ef3d780eb5c511763a",
+      "title": "원앱 만능주의 가고, 에이전트 레일이 온다",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261218084409",
+      "published_at": "2026-12-18T10:27:18+09:00",
+      "summary": "[지디넷코리아]인공지능(AI) 시대의 고객 접점을 사수하겠다며 국내 금융권이 모든 서비스와 광고를 한데 묶는 ‘원앱(One-App)’ 경쟁에 매달리고 있다. 그러나 앱 화면을 열지 않는 ‘제로 UI’가 본질인 AI 에이전트 시대에, 덩치를 키우고 광고·쇼핑으로 체류시간을 늘리는 상업화는 초고속·무마찰 금융과 정반대로 가는 엇박자다. 국내 금융 플랫폼의 구조적 모순과 체류시간의 착시, AI 시대의 대안 전략을 3부작으로 짚어본다. [편집자주]국내 금융사들이 앱 화면을 키우고 비금융 서비스를 붙이는 '원앱' 경쟁에서 벗어나지 못하는 동안, 글로벌 금융·결제 시장은 이미 화면 밖에서 돈이 오가는 인프라 표준 전쟁에 돌입했다. 고객이 스마트폰 앱을 직접 여는 대신 개인용 AI 비서에게 금융 업무를 지시하는 환경에서는, 얼마나 많은 메뉴를 한 앱에 모아뒀는지가 아니라 '외부 AI 에이전트가 얼마나 안전하고 빠르게 자사 금융 레일을 호출할 수 있는가'가 생존을 좌우할 가능성이 크기 때문이다.…",
+      "category_score": 95,
+      "score_reason": "플랫폼 시장이 '원앱(One-App)' 경쟁에서 벗어나 AI 에이전트 기반의 '제로 UI' 환경으로 이동하는 구조적 변화를 예리하게 짚어낸 분석임.",
+      "keywords": [
+        "AI에이전트",
+        "제로UI",
+        "플랫폼전략"
+      ],
+      "planning_insight": "사용자 접점을 앱에서 외부 에이전트로 확장하고, '화면'이 아닌 '연결성' 중심의 인터페이스 기획으로 전환 필요",
+      "integrated_score": 96,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "원앱 전략의 종말과 AI 에이전트 기반의 '제로 UI' 환경으로의 패러다임 시프트",
+      "importance_reason": "전통적인 앱 중심 마케팅과 사용자 경험(UX)의 근본적인 변화를 시사하며, 모든 플랫폼 비즈니스의 생존 전략을 재정의함."
+    },
+    {
+      "rank": 2,
+      "id": "ac2b2ed36591e2354658d789aaa5f78f6459827c1f39cefeb75f5ccf606ec1a2",
+      "title": "AWS Ops Agent for FinOps(미리보기):  사내 전체 비용에 대한 에이전트 기반 분석 서비스",
+      "source": "AWS 한국 블로그",
+      "group": "ai_data",
+      "category": "cloud_data_infra",
+      "url": "https://aws.amazon.com/ko/blogs/korea/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+      "published_at": "2026-12-18T13:22:49+09:00",
+      "summary": "오늘부터 AWS FinOps Agent가 AWS Ops Agent 제품군 중 하나인 AWS Ops Agent for FinOps로 제공됩니다. AWS Ops Agent for FinOps(프리뷰)는 FinOps 팀과 재무 팀을 위해 비용 이상 항목을 조사하고 비용 관련 질문에 답하며 비용 최적화 항목을 추천하고 정기 비용 보고서를 생성합니다. 6월 프리뷰가 출시된 이후 사용자들은 에이전트 스페이스를 1만 5,000개 넘게 생성하고 수십만 건의 […]",
+      "category_score": 98,
+      "score_reason": "실제 비즈니스 운영(FinOps)에 즉시 적용 가능한 에이전트 서비스로, 데이터 분석 및 리포팅 자동화의 핵심 사례를 제시함.",
+      "keywords": [
+        "FinOps",
+        "AI에이전트",
+        "운영자동화"
+      ],
+      "planning_insight": "기획자의 의사결정 과정을 보조하는 AI 에이전트 워크플로우를 사내 데이터 분석 환경에 적극 도입하여 운영 효율성 제고",
+      "integrated_score": 94,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 25,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "데이터 기반의 비용 최적화를 자동 수행하는 'FinOps 에이전트'의 실무 적용 확산",
+      "importance_reason": "AI가 단순 생성 업무를 넘어, 기업 운영의 핵심인 데이터 분석 및 의사결정 프로세스에 직접 개입하는 자동화 사례 제시."
+    },
+    {
+      "rank": 3,
+      "id": "37647fff6e734b09b39128078814492cf88471e642106f886023c3dfcd282d1a",
+      "title": "플러스제로, AI 리뷰 분석·광고 제작 '캠펭' 출시",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261217173836",
+      "published_at": "2026-12-17T18:09:17+09:00",
+      "summary": "[지디넷코리아]AI 마케팅 전문기업 플러스제로는 제품 URL 입력만으로 이용자 리뷰를 분석해 광고 배너와 카드뉴스를 자동 제작하는 GEO 기반 광고제작 서비스 '캠펭'을 출시했다고 17일 밝혔다.캠펭은 자사 AI 최적화 서비스 브랜드브레인 고객의 소리(VoC) 분석 에이전트를 활용해 이용자 니즈 분석부터 광고소재 제작까지 전 과정을 자동화한 솔루션이다.마케터가 제품 설명과 광고 문구를 처음부터 기획해야 하는 부담을 줄이고, 소비자 실제 반응을 반영한 콘텐츠를 빠르게 제작할 수 있도록 돕는다.서비스 이용 방법은 간단하다. 제품 상세페이지 URL을 입력하면 제품 특징과 주요 정보를 파악하고, 소비자 리뷰를 분석해 제품이 필요한 상황과 구매 결정에 영향을 미치는 핵심 소구점을 도출한다. 여기에 기존 우수 광고소재 표현 방식과 디자인 요소를 결합해 완성도 높은 광고배너와 카드뉴스를 자동 생성한다.캠펭은 '어떤 고객에게, 어떤 소구점을, 어떻게 전달할 것인가'라는 광고 기획 핵심 질문에 데…",
+      "category_score": 92,
+      "score_reason": "AI가 단순한 분석을 넘어 광고 콘텐츠 제작까지 자동화하는 '마케팅 대행의 AI 전환(AX)'을 실질적으로 보여주는 솔루션 사례임.",
+      "keywords": [
+        "AI마케팅",
+        "콘텐츠제작자동화",
+        "VoC분석"
+      ],
+      "planning_insight": "마케팅 콘텐츠 제작의 '기획 단계'를 데이터 기반으로 표준화하고, AI 에이전트 관리 중심의 팀 구조 재편 기회 확보",
+      "integrated_score": 92,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "리뷰 데이터 분석부터 소재 제작까지 자동화하는 마케팅 AX(AI 전환) 솔루션의 등장",
+      "importance_reason": "실제 마케터의 업무 루틴을 직접적으로 자동화하며 마케팅 콘텐츠의 생산 효율성을 비약적으로 향상시킴."
+    },
+    {
+      "rank": 4,
+      "id": "e998abeebf631229f1ad74c5a1fa1e94a6506956ca8c816501e30eee63f4b09b",
+      "title": "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.27329",
+      "published_at": "2026-12-18T14:00:00+09:00",
+      "summary": "arXiv:2612.27329v1 Announce Type: new Abstract: Automatic survey generation is typically cast as multi-document summarization: each paper is compressed into a summary before writing, the relations between papers are never represented, and the survey must be regenerated from scratch whenever the literature moves. We present LiveSurvey, which represents a body of work as a typed relation graph. Its nodes are papers with their key claims, its edges are relations between papers. The graph drives th…",
+      "category_score": 92,
+      "score_reason": "문서 생성 및 업데이트 과정을 자동화하는 'Living Survey' 개념은 트렌드 리포트나 지속적인 콘텐츠 생산 기획에 직접적인 방법론을 제공함.",
+      "keywords": [
+        "자동화",
+        "LivingSurvey",
+        "콘텐츠갱신"
+      ],
+      "planning_insight": "트렌드 리포트나 지속적인 업데이트가 필요한 콘텐츠를 수동이 아닌 자동화된 지식 그래프 기반으로 운영하는 모델 구축 필요",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 22,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "지식 그래프를 활용한 실시간 업데이트형 콘텐츠 생성 프레임워크",
+      "importance_reason": "정적인 콘텐츠에서 탈피하여 데이터의 변화를 즉각 반영하는 '살아있는 콘텐츠' 생산 모델을 제시함."
+    },
+    {
+      "rank": 5,
+      "id": "eb94bc5f5da38be20fa175563eac86126d337810d960da05ea7ca207cea02bbb",
+      "title": "현대차그룹 '피지컬AI 본색'… GPU 5만장, 로봇·자율주행 맹훈련",
+      "source": "매일경제 기업",
+      "group": "news",
+      "category": "business",
+      "url": "https://www.mk.co.kr/news/business/12237944",
+      "published_at": "2026-12-18T17:14:25+09:00",
+      "summary": "현대자동차그룹이 새만금 인공지능(AI) 데이터센터 투자 규모를 10개월 만에 4조원(72%) 넘게 늘렸다. 자율주행차와 로봇 등 피지컬 AI 시대에 대비해 대규모 연산 능력을 확보..",
+      "category_score": 98,
+      "score_reason": "자율주행·로봇 등 '피지컬 AI' 시대로의 산업적 대전환을 상징하는 대규모 투자로, 데이터센터와 결합된 하드웨어 산업의 확장성을 보여주는 핵심 신호임.",
+      "keywords": [
+        "피지컬AI",
+        "데이터센터",
+        "하드웨어혁신"
+      ],
+      "planning_insight": "피지컬 AI가 가져올 산업별 생산성 변화에 주목한 기술·인프라 결합형 인사이트 콘텐츠 기획",
+      "integrated_score": 89,
+      "criteria_scores": {
+        "content_strategy": 21,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 22,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "대규모 AI 인프라 투자와 결합된 하드웨어 산업의 '피지컬 AI' 대전환",
+      "importance_reason": "AI 기술이 소프트웨어를 넘어 로봇·모빌리티 등 실물 경제로 확장되는 핵심 동향을 보여줌."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 68,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 18,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 16,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업",
+        "뱅크샐러드 기술블로그"
+      ]
+    },
+    {
+      "keyword": "콘텐츠",
+      "count": 13,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea"
+      ]
+    },
+    {
+      "keyword": "브랜드",
+      "count": 12,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "AI 에이전트가 단순 보조를 넘어 서비스 접점(제로 UI)과 업무 워크플로우를 자동화하는 중심으로 이동함",
+    "마케팅·데이터 분석 분야에서 실무적 생산성을 극대화하는 AI 솔루션과 자동화 도구 도입이 가속화됨",
+    "AI 기술이 소프트웨어 연구를 넘어 피지컬 산업(로봇·모빌리티)과의 융합 및 실시간 데이터 관계 구조화로 영역을 확장 중"
+  ],
+  "method": "gemini",
+  "fallback_used": false,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "gemini",
+    "ai_data": "gemini"
+  }
+}
