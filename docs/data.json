@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:17:11.707368+09:00",
+  "updated_at": "2026-12-19T07:00:12.534753+09:00",
   "total_items": 200,
   "items": [
     {
@@ -1929,6 +1929,24 @@
       "planning_insight": ""
     },
     {
+      "id": "84d9fc047d6df470c549d6312661ab122cecf1906467b72abd71dbd4dd757d81",
+      "source": "Hugging Face Blog",
+      "group": "ai_data",
+      "category": "open_source_ai",
+      "icon": "🤗",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "entry_updated_at": "2026-12-18T09:00:00+09:00",
+      "fetched_at": "2026-12-19T07:00:12.423252+09:00",
+      "language": "en",
+      "importance_weight": 0.9,
+      "importance_score": null,
+      "keywords": [],
+      "planning_insight": ""
+    },
+    {
       "id": "bbc7c5115a6066dc7fb303d6842dbd742b80f6682ed571362814f7b19649b436",
       "source": "뱅크샐러드 기술블로그",
       "group": "tech_blog",
@@ -3577,24 +3595,6 @@
       "url": "https://zdnet.co.kr/view/?no=20261217170403",
       "published_at": "2026-12-17T17:04:03+09:00",
       "entry_updated_at": "2026-12-17T17:04:03+09:00",
-      "fetched_at": "2026-12-17T19:17:27.539364+09:00",
-      "language": "ko",
-      "importance_weight": 0.85,
-      "importance_score": null,
-      "keywords": [],
-      "planning_insight": ""
-    },
-    {
-      "id": "c70983a8fa463e3e5adcffadb7271e08a5412d5e3bfc4855981c8178fbb1646d",
-      "source": "ZDNet Korea",
-      "group": "news",
-      "category": "tech_news",
-      "icon": "💻",
-      "title": "SK이노, 1조원 유치하고 중동 의존도 낮춘다…비톨과 맞손",
-      "summary": "[지디넷코리아]SK이노베이션이 100% 자회사인 SK인천석유화학 지분 절반을 세계 최대 독립 에너지 트레이딩 기업 비톨에 매각한다. 약 1조원 현금을 확보하는 동시에 원유 조달처와 석유화학제품 수출 시장을 다변화한다는 구상이다.SK이노베이션은 17일 이사회를 열고 비톨과 SK인천석유화학 지분 50%에 대한 주식매매계약(SPA)을 체결하는 안건을 승인했다고 밝혔다.거래금액은 약 9185억 4400만원(6억 8000만달러)이다. 향후 SK인천석유화학의 경영성과에 따라 SK이노베이션이 추가 대금을 받을 수 있는 조건도 담겼다.양사는 내년 1분기 말 거래를 마무리할 예정이다. 거래가 종결되면 SK이노베이션과 비톨이 각각 지분 50%를 보유하는 공동경영 체제로 전환된다.SK인천석유화학은 수도권 유일 정유·석유화학 기업이다. 원유와 초경질원유 처리시설을 갖추고 휘발유·경유 등 석유제품과 파라자일렌(PX) 등 석유화학제품을 생산한다.비톨은 세계 40여개 거점에서 원유와 석유제품 거래 사업을 운…",
-      "url": "https://zdnet.co.kr/view/?no=20261217170225",
-      "published_at": "2026-12-17T17:02:25+09:00",
-      "entry_updated_at": "2026-12-17T17:02:25+09:00",
       "fetched_at": "2026-12-17T19:17:27.539364+09:00",
       "language": "ko",
       "importance_weight": 0.85,
