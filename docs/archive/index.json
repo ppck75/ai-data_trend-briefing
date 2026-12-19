@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-19T00:15:17.592217+09:00",
+  "updated_at": "2026-12-19T10:31:46.730632+09:00",
   "archives": [
+    {
+      "id": "2026-12-19_10-31",
+      "date": "2026-12-19",
+      "time": "10:31",
+      "label": "2026-12-19 10:31",
+      "generated_at": "2026-12-19T10:31:28.677395+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "플랫폼",
+        "분석",
+        "콘텐츠"
+      ],
+      "integrated_titles": [
+        "원앱 만능주의 가고, 에이전트 레일이 온다",
+        "AWS Ops Agent for FinOps(미리보기):  사내 전체 비용에 대한 에이전트 기반 분석 서비스",
+        "플러스제로, AI 리뷰 분석·광고 제작 '캠펭' 출시",
+        "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+        "페이퍼 제로 #2: 개발 없이 만드는 접수 화면"
+      ],
+      "path_json": "archive/2026-12-19/10-31.json",
+      "path_md": "archive/2026-12-19/10-31.md"
+    },
     {
       "id": "2026-12-19_00-14",
       "date": "2026-12-19",
