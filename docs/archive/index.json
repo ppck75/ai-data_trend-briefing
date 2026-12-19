@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-19T10:31:46.730632+09:00",
+  "updated_at": "2026-12-19T18:32:40.619157+09:00",
   "archives": [
+    {
+      "id": "2026-12-19_17-35",
+      "date": "2026-12-19",
+      "time": "17:35",
+      "label": "2026-12-19 17:35",
+      "generated_at": "2026-12-19T18:32:22.145684+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "플랫폼",
+        "데이터",
+        "콘텐츠",
+        "분석"
+      ],
+      "integrated_titles": [
+        "원앱 만능주의 가고, 에이전트 레일이 온다",
+        "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
+        "현대차그룹, 새만금 AI 데이터센터에 10조원 투입…내년 3월 착공",
+        "플러스제로, AI 리뷰 분석·광고 제작 '캠펭' 출시",
+        "페이퍼 제로 #2: 개발 없이 만드는 접수 화면"
+      ],
+      "path_json": "archive/2026-12-19/17-35.json",
+      "path_md": "archive/2026-12-19/17-35.md"
+    },
     {
       "id": "2026-12-19_10-31",
       "date": "2026-12-19",
