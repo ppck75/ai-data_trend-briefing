@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:55:34.014106+09:00",
+  "updated_at": "2026-12-20T04:43:14.208983+09:00",
   "total_items": 200,
   "items": [
     {
@@ -3099,6 +3099,24 @@
       "planning_insight": ""
     },
     {
+      "id": "d4556aed7612916f280f83b52acb7d917b1afd1f14e3ba5c4673a027b3d500ce",
+      "source": "NYT Technology",
+      "group": "news",
+      "category": "global_tech",
+      "icon": "🗽",
+      "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+      "summary": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+      "published_at": "2026-12-18T01:02:21+09:00",
+      "entry_updated_at": "2026-12-18T01:02:21+09:00",
+      "fetched_at": "2026-12-20T04:43:14.204845+09:00",
+      "language": "en",
+      "importance_weight": 0.85,
+      "importance_score": null,
+      "keywords": [],
+      "planning_insight": ""
+    },
+    {
       "id": "efb23e7b978cb420267fc72d8ccd63f51928131471d0aa19cd1db3e830755cd4",
       "source": "NYT Technology",
       "group": "news",
@@ -3580,24 +3598,6 @@
       "fetched_at": "2026-12-18T01:47:01.032339+09:00",
       "language": "ko",
       "importance_weight": 0.85,
-      "importance_score": null,
-      "keywords": [],
-      "planning_insight": ""
-    },
-    {
-      "id": "6b134326bb68ca466e68b0a7b9d4d3dfd44c7b5fdaf82a0ca5d3feac605d0b20",
-      "source": "BBC Technology",
-      "group": "news",
-      "category": "global_tech",
-      "icon": "🌍",
-      "title": "A company has been hacked and my data has been stolen - what should I do?",
-      "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo",
-      "published_at": "2026-12-17T19:07:16+09:00",
-      "entry_updated_at": "2026-12-17T19:07:16+09:00",
-      "fetched_at": "2026-12-17T19:17:27.589823+09:00",
-      "language": "en",
-      "importance_weight": 0.8,
       "importance_score": null,
       "keywords": [],
       "planning_insight": ""
