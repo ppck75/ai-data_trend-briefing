@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-20T10:19:30.322177+09:00",
+  "updated_at": "2026-12-20T18:40:17.317262+09:00",
   "archives": [
+    {
+      "id": "2026-12-20_17-35",
+      "date": "2026-12-20",
+      "time": "17:35",
+      "label": "2026-12-20 17:35",
+      "generated_at": "2026-12-20T18:39:47.725841+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "플랫폼",
+        "분석",
+        "콘텐츠"
+      ],
+      "integrated_titles": [
+        "원앱 만능주의 가고, 에이전트 레일이 온다",
+        "현대차, 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
+        "AWS Ops Agent for FinOps(미리보기):  사내 전체 비용에 대한 에이전트 기반 분석 서비스",
+        "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
+        "페이퍼 제로 #2: 개발 없이 만드는 접수 화면"
+      ],
+      "path_json": "archive/2026-12-20/17-35.json",
+      "path_md": "archive/2026-12-20/17-35.md"
+    },
     {
       "id": "2026-12-20_10-19",
       "date": "2026-12-20",
