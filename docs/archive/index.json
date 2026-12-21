@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-20T23:45:09.242171+09:00",
+  "updated_at": "2026-12-21T10:30:02.295700+09:00",
   "archives": [
+    {
+      "id": "2026-12-21_10-29",
+      "date": "2026-12-21",
+      "time": "10:29",
+      "label": "2026-12-21 10:29",
+      "generated_at": "2026-12-21T10:29:49.649078+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "플랫폼",
+        "분석",
+        "콘텐츠"
+      ],
+      "integrated_titles": [
+        "현대차, 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
+        "불량 잡던 AI, 이젠 공장 운영까지…제조업 '자율운영' 시대 온다",
+        "AWS Ops Agent for FinOps(미리보기):  사내 전체 비용에 대한 에이전트 기반 분석 서비스",
+        "항공권 일찍 사면 싸다더니…AI가 가격 공식 바꾼다",
+        "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG"
+      ],
+      "path_json": "archive/2026-12-21/10-29.json",
+      "path_md": "archive/2026-12-21/10-29.md"
+    },
     {
       "id": "2026-12-20_23-44",
       "date": "2026-12-20",
