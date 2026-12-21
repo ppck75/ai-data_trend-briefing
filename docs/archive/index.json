@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-21T20:01:22.098313+09:00",
+  "updated_at": "2026-12-22T03:07:23.039955+09:00",
   "archives": [
+    {
+      "id": "2026-12-22_03-07",
+      "date": "2026-12-22",
+      "time": "03:07",
+      "label": "2026-12-22 03:07",
+      "generated_at": "2026-12-22T03:07:18.546621+09:00",
+      "source_total": 200,
+      "method": "fallback",
+      "fallback_used": true,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "플랫폼",
+        "분석",
+        "브랜드"
+      ],
+      "integrated_titles": [
+        "폴라리스오피스, 문서 넘어 AI 영상 시장 진출…힉스필드와 협력",
+        "[ZD브리핑] 'AI 해커' 막는 에이전틱 AI 공개...한국 플랫폼 규제 국제 지수 첫 발표",
+        "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+        "다쏘시스템-한화오션, 조선 특화 AI 공동 개발 추진",
+        "오디언스 엔진을 떠받치는 데이터 인프라"
+      ],
+      "path_json": "archive/2026-12-22/03-07.json",
+      "path_md": "archive/2026-12-22/03-07.md"
+    },
     {
       "id": "2026-12-21_20-01",
       "date": "2026-12-21",
