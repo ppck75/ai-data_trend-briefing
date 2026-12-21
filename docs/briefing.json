@@ -1,16 +1,35 @@
 {
   "briefing_date": "2026-12-21",
-  "generated_at": "2026-12-21T10:29:49.649078+09:00",
+  "generated_at": "2026-12-21T20:01:11.154687+09:00",
   "source_total": 200,
   "category_counts": {
-    "news": 187,
-    "tech_blog": 1,
-    "ai_data": 12
+    "news": 197,
+    "tech_blog": 3,
+    "ai_data": 0
   },
   "category_top5": {
     "news": [
       {
         "rank": 1,
+        "id": "e060e5a7878e1dd87d0abe0a9440e9611e18e1a1a0b2e4809568f7c0d17ea8d3",
+        "title": "고객 대신 전화 거는 AI...통신사 고객센터도 바뀐다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261221151419",
+        "published_at": "2026-12-21T15:26:22+09:00",
+        "summary": "[지디넷코리아]AI 비서가 이용자를 대신해 통신사 고객센터에 전화를 걸고 요금제를 비교하는 시대가 열리면서, 기업도 AI 에이전트를 새로운 고객으로 받아들여야 한다는 주장이 이목을 끈다.21일 SK브로드밴드가 뉴스룸에 공개한 강연 내용에 따르면 이승훈 가천대 경영대학 교수는 “에이전트를 맞이하는 일은 고객센터만의 과제가 아니라 상품·마케팅·IT 부서가 함께 풀어야 할 전사적 과제”라고 밝혔다. SK텔레콤 에이닷의 에이전트콜과 정부 주도의 ‘모두의 AI’가 등장하면서 소비자가 직접 기업에 연락하던 일을 AI가 대신하는 사례가 늘고 있다는 설명이다.이 교수는 고객센터에 AI 비서가 전화를 걸어 가입자의 약정 만료일과 위약금을 묻는 상황을 예로 들었다. 본인 확인을 이유로 대리 상담을 제한할 수는 있지만, 스팸 전화로 보고 통화를 끊으면 그 뒤의 실제 고객까지 놓칠 수 있다는 지적이다. 그는 “AI 비서를 차단하더라도 그 뒤의 고객을 놓치지 않는 실무 체계를 먼저 갖춰야 합니다”라고 강…",
+        "category_score": 98,
+        "score_reason": "AI 에이전트가 고객센터의 역할을 대체하는 현상은 B2C 서비스 구조와 소비자 행동의 근본적인 변화를 예고하는 강력한 트렌드 신호입니다.",
+        "keywords": [
+          "AI 에이전트",
+          "고객 경험",
+          "플랫폼"
+        ],
+        "planning_insight": "단순 고객 응대를 넘어 AI 에이전트와 기업 시스템 간의 상호작용을 지원하는 새로운 마케팅 및 운영 프로세스 설계가 필수적입니다."
+      },
+      {
+        "rank": 2,
         "id": "54d150e4dd78b8c5675e8ec4eacf480f1c79761ad9116667f55376a10f8f9a13",
         "title": "현대차, 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
         "source": "매일경제 기업",
@@ -19,18 +38,18 @@
         "url": "https://www.mk.co.kr/news/business/12238405",
         "published_at": "2026-12-19T17:55:51+09:00",
         "summary": "새만금 AI데이터센터에 10조 베팅 연초 발표보다 투자액 72% 급증 AI로 로봇동작 훈련·신차 충돌실험 전력은 GW급 태양광 설비로 공급현대자동차그룹이 새만금 인공지능(AI) 데..",
-        "category_score": 98,
-        "score_reason": "현대차의 대규모 피지컬 AI 투자와 GPU 인프라 확충은 산업 전반의 자율주행 및 로봇 시장으로의 확장성을 보여주는 강력한 시장 신호임.",
+        "category_score": 95,
+        "score_reason": "제조업과 피지컬 AI의 결합은 단순한 자동화를 넘어 기업의 대규모 인프라 투자와 산업 구조 변화를 수반하는 장기적인 트렌드입니다.",
         "keywords": [
-          "AI",
-          "피지컬AI",
+          "피지컬 AI",
           "로봇",
-          "자율주행"
+          "제조업",
+          "자율운영"
         ],
-        "planning_insight": "제조업의 AI 전환을 넘어, 하드웨어와 소프트웨어가 결합된 '피지컬 AI' 중심의 콘텐츠 및 전략 수립이 필수적임."
+        "planning_insight": "현대차 사례와 같이 데이터 인프라 확보가 경쟁력이 되는 'AI 팩토리' 확산 흐름에 주목하여 산업용 콘텐츠의 전문성을 강화해야 합니다."
       },
       {
-        "rank": 2,
+        "rank": 3,
         "id": "6a5a7befe02637f4a830b9ecc11896c1c9cb178a26ab7af439b74b3c2f2b08af",
         "title": "불량 잡던 AI, 이젠 공장 운영까지…제조업 '자율운영' 시대 온다",
         "source": "ZDNet Korea",
@@ -39,18 +58,17 @@
         "url": "https://zdnet.co.kr/view/?no=20261218193721",
         "published_at": "2026-12-20T14:20:01+09:00",
         "summary": "[지디넷코리아]제조 현장에서 불량품을 찾아내고 설비 이상을 감지하던 인공지능(AI)이 공장 운영 전반으로 역할을 넓히고 있다. 생산공정이 복잡해지고 숙련 인력 확보가 어려워지면서 AI가 실시간 데이터를 분석해 대응 방안까지 판단하는 '자율운영' 기술이 주목받고 있다.20일 업계에 따르면 국내외 제조기업들은 생산계획 수립부터 제조·검사·물류까지 AI로 통합 관리하는 자율운영공장 구축에 속도를 내고 있다. 정부도 관련 기술 확보와 산업 현장 확산을 위한 지원에 나섰다.산업통상부는 지난 14일 열린 '제5차 제조업 AI 대전환(M.AX) 지역 확산 컨퍼런스'에서 내년도 핵심 사업으로 '풀스택 AI 팩토리'를 소개했다. 지난달 발표한 'AI 팩토리 확산전략'에 따라 공장 단위 실증을 거쳐 완전자율운영 기술을 확보한다는 구상이다.산업부가 지원한 AI 팩토리 과제 245개 가운데 성과가 확인된 75개를 분석한 결과 생산성은 36.7% 향상됐다. 불량률과 생산비용은 각각 35.7%, 42.3%…",
-        "category_score": 95,
-        "score_reason": "단순 불량 탐지를 넘어 제조업의 '자율운영'으로 전환되는 트렌드를 명확히 제시하며, 이는 모든 전통 산업군에 확장 가능한 핵심 사례임.",
+        "category_score": 92,
+        "score_reason": "불량 검출 단계를 넘어 공장 운영 전반을 자율화하는 '자율운영공장'은 B2B 시장의 가장 거대한 AX(AI 전환) 지향점입니다.",
         "keywords": [
-          "AI",
           "자율운영",
-          "제조업",
-          "디지털전환"
+          "AX",
+          "산업용 AI"
         ],
-        "planning_insight": "B2B 타겟 콘텐츠로 'AI 도입 효과'를 구체적인 자율운영 시나리오 형태로 기획하여 전문성 확보 가능."
+        "planning_insight": "제조업 내 AI 통합 관리 솔루션의 확산은 데이터 기반 의사결정의 중요성을 높이므로, 관련 기술적 검증과 성공 사례 콘텐츠 수요가 높을 것입니다."
       },
       {
-        "rank": 3,
+        "rank": 4,
         "id": "71603e7a7c3d0a33364f8e4426f8bc6a7fc7eb1cc797ecf856e8f2df416c191f",
         "title": "항공권 일찍 사면 싸다더니…AI가 가격 공식 바꾼다",
         "source": "ZDNet Korea",
@@ -59,55 +77,33 @@
         "url": "https://zdnet.co.kr/view/?no=20261218201152",
         "published_at": "2026-12-20T13:30:01+09:00",
         "summary": "[지디넷코리아]여행을 계획할 때 항공권을 언제 구매해야 가장 저렴할지는 여행객들의 오랜 고민거리다. 통상 출발일보다 일찍 예약하는 것이 유리하다고 알려져 있지만 인공지능(AI)이 항공권 가격 결정에 관여하면서 소비자들의 셈법이 더욱 복잡해지고 있다.항공사들이 AI를 활용해 실시간으로 수요를 예측하고 가격을 조정하면서 출발일이 임박했는데도 오히려 가격이 크게 떨어지는 사례가 나타나고 있다. 항공사들은 AI 도입으로 수익성을 높이는 동시에 소비자에게도 혜택을 제공할 수 있다는 입장이지만, 일각에서는 가격 책정의 불투명성과 개인정보 활용에 대한 우려도 제기된다.최근 로이터통신에 따르면 글로벌 항공사들이 AI 기반 가격 책정 시스템 도입을 확대하고 있다. 일부 항공사는 사람의 개입을 최소화하고 AI가 자율적으로 항공권 가격을 결정하도록 하고 있다.항공사와 기술업체들은 AI를 활용하면 수요 변화에 빠르게 대응하고 빈 좌석을 줄이는 동시에 소비자에게 저렴한 항공권을 제공할 수 있다고 설명한다…",
-        "category_score": 92,
-        "score_reason": "AI가 소비자 가격 결정 구조에 직접 개입함으로써 발생하는 시장의 변화와 정보의 비대칭성을 다루고 있어 소비 행동 변화 측면에서 매우 중요함.",
-        "keywords": [
-          "AI",
-          "소비자행동",
-          "커머스",
-          "가격전략"
-        ],
-        "planning_insight": "알고리즘 기반의 가격 변화를 소비자가 이해하기 쉽게 풀이한 콘텐츠는 높은 신뢰도와 공유 가치를 가짐."
-      },
-      {
-        "rank": 4,
-        "id": "118f1157b3ba15493462356401fb0bca86c51dcca4ea658825ae06e5aaeb553b",
-        "title": "이글루, '자율형 SOC' 구현 에이전틱 AI 플랫폼 시제품 개발",
-        "source": "ZDNet Korea",
-        "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261219224040",
-        "published_at": "2026-12-19T22:40:40+09:00",
-        "summary": "[지디넷코리아]이글루코퍼레이션이 사이버보안 에이전틱 AI 플랫폼 ‘에어 웍스(AiR works)’를 개발하고 사업화에 나선다.인공지능(AI) 기반 보안 운영·분석 플랫폼 기업 이글루코퍼레이션(대표 이득춘)은 한국인터넷진흥원(KISA) ‘2026년 AI 보안 유망기업 육성 지원사업’ 과제를 통해 ‘자율형 보안운영센터(Autonomous SOC, 이하 자율형 SOC) 구현을 위한 에이전틱(Agentic) AI 플랫폼’ 시제품 개발을 마쳤다고 19일 밝혔다.최근 AI를 악용한 사이버 공격이 고도화하고 보안 이벤트가 급증하면서, 수동·규칙 중심의 기존 보안 체계로는 늘어나는 경보와 반복 분석 업무를 감당하기 어려워졌다. 여기에 보안 인력 부족까지 겹치며 보안 현장의 대응 부담이 가중되고 있다. 이에 AI 에이전트가 위협 탐지·분석·판단·대응을 수행하는 ‘에이전틱 SOC(Agentic SOC)’로 보안 운영 방식을 전환할 필요성이 커졌다.이글루코퍼레이션은 이번 과제를 통해 조직에 필요한 A…",
         "category_score": 89,
-        "score_reason": "보안 영역에서 AI 에이전트(Agentic AI)의 도입은 실질적인 비즈니스 효율화 및 자동화로 이어지는 가장 시급한 시장 니즈임.",
+        "score_reason": "AI가 개인화된 가격 결정(Dynamic Pricing)에 개입하며 소비자의 합리적 소비 공식(일찍 살수록 싸다)을 파괴하고 있는 현실은 소비자 행동 트렌드의 중대한 변화입니다.",
         "keywords": [
           "AI",
-          "보안",
-          "에이전틱AI",
-          "자동화"
+          "소비자 행동",
+          "가격 전략"
         ],
-        "planning_insight": "보안 에이전트의 구체적 활용 사례를 통해 기술 난도가 높은 보안 이슈를 일반 기업들이 쉽게 이해하도록 전환 필요."
+        "planning_insight": "알고리즘 기반의 가격 체계가 소비자 경험에 미치는 영향력을 분석하고, 이에 따른 소비자 대응 전략 및 정보성 콘텐츠가 요구됩니다."
       },
       {
         "rank": 5,
-        "id": "c362ceccdeaa924e297e022db74f92ea5b3122ae2fb58158eee80abd783eb2ad",
-        "title": "오픈놀, 6개사와 'AI 컨닝' 방지 공동개발 나선다",
+        "id": "215dab238d100b7741181b0690fa2518c2104f82476382daeda3d69ba2077b08",
+        "title": "폴라리스오피스, 문서 넘어 AI 영상 시장 진출…힉스필드와 협력",
         "source": "ZDNet Korea",
         "group": "news",
         "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261219210857",
-        "published_at": "2026-12-21T10:00:04+09:00",
-        "summary": "[지디넷코리아]오픈놀은 자회사 현대아이티를 비롯해 코스닥 상장사 네이블·시선AI·엑스페릭스, AI 스타트업 유니유니와 'AI 기반 시험 부정행위 탐지·차단 통합 솔루션' 공동개발 업무협약(MOU)을 지난 18일 맺었다. 협약은 오픈놀이 제안해 성사됐다.오픈놀이 주목한 것은 AI 부정행위의 '복합성'이다. 스마트 안경과 초소형 카메라, 생성형 AI가 결합한 부정행위는 본인 확인, 행동, 영상, 무선통신 중 어느 한 곳만 지켜서는 막기 어렵다. 이에 6개사는 역할을 나눴다. 디지털 신원인증은 엑스페릭스, 무선통신 탐지는 네이블, AI 영상분석은 시선AI, 비식별 행동감지는 유니유니가 맡는다. 여기에 오픈놀의 평가·채용 플랫폼 노하우와 자회사 현대아이티의 하드웨어 연구개발 역량, 학교 공급망을 더해 하나로 엮는다.정부도 대응에 속도를 내고 있다. 이 대통령은 지난달 5일 국가·공공기관·각급 학교가 주관하는 모든 시험에서 스마트기기 부정행위를 막을 종합대책 마련을 지시했고, 국무총리는 '…",
+        "url": "https://zdnet.co.kr/view/?no=20261221094214",
+        "published_at": "2026-12-21T09:42:45+09:00",
+        "summary": "[지디넷코리아]폴라리스오피스가 글로벌 인공지능(AI) 영상 플랫폼 기업 힉스필드와 손잡고 국내 기업용 이미지·영상 생성 AI 시장 공략에 나섰다.폴라리스오피스는 힉스필드와 기업용 AI 서비스 사업 확대를 위한 파트너십 계약을 체결했다고 21일 밝혔다.이번 계약에 따라 폴라리스오피스는 국내 기업을 대상으로 힉스필드의 엔터프라이즈 서비스 도입 수요를 발굴하고 고객 유치에 나선다.힉스필드는 광고·마케팅·미디어 등 다양한 산업의 콘텐츠 제작에 활용되는 이미지·영상 생성 AI 플랫폼 기업이다.지난 8월 DST글로벌이 주도하고 골드만삭스 얼터너티브 그로스에쿼티, 미래에셋캐피탈 등이 참여한 4억 달러 규모 시리즈B 투자에서 54억 달러(약 7조 5000억원)의 기업가치를 인정받았다.올해 1월 시리즈A 당시 기업가치인 13억 달러보다 4배 이상 높은 수준이다. 이후 엔비디아와 TCV가 참여한 추가 투자도 유치했다.힉스필드에 따르면 전 세계 238개 국가 및 지역에서 4000만명 이상이 서비스를…",
         "category_score": 86,
-        "score_reason": "생성형 AI가 초래한 사회적 변화 중 하나인 'AI 부정행위'에 대한 기술적 방어 전략으로, 교육 및 채용 플랫폼 산업에 큰 영향을 미치는 트렌드임.",
+        "score_reason": "문서 편집 툴이 영상 생성 AI 시장으로 확장하는 현상은 플랫폼의 기능 확장성이 콘텐츠 제작 생태계에 끼치는 영향을 극명하게 보여줍니다.",
         "keywords": [
-          "AI",
+          "AI 영상 생성",
           "플랫폼",
-          "사회변화",
-          "솔루션"
+          "B2B 솔루션"
         ],
-        "planning_insight": "AI의 역기능과 이를 보완하는 기술적 솔루션을 결합한 콘텐츠는 공공 서비스 및 기업 채용 시장에서 파급력이 큼."
+        "planning_insight": "누구나 쉽게 고품질 영상을 생성하는 시대에는 플랫폼 단위의 AI 결합 서비스가 기업용 콘텐츠 생산 표준이 될 가능성이 높습니다."
       }
     ],
     "tech_blog": [
@@ -122,133 +118,74 @@
         "published_at": "2026-12-18T18:22:00+09:00",
         "summary": "고객이 종이에 손으로 써서 내던 접수를 앱으로 옮기려고, 노코드 도구 '고객접수메이커'를 만들며 내린 결정을 소개해요.",
         "category_score": 95,
-        "score_reason": "단순 기술 구현을 넘어 비즈니스 효율을 높이는 내부 도구(No-code) 구축 과정을 통해 운영 전략과 사용자 접점의 디지털 전환 사례를 구체적으로 제시함.",
+        "score_reason": "서비스 기획의 효율성을 극대화하는 노코드 도구 제작 사례로, 운영 효율화와 제품 전략적 측면에서 가장 높은 가치를 제공함.",
         "keywords": [
-          "No-code",
-          "서비스 기획",
-          "운영 효율화",
-          "UX 개선"
+          "노코드",
+          "제품전략",
+          "운영효율화"
         ],
-        "planning_insight": "반복적인 운영 업무를 자동화하는 내부 도구를 구축함으로써, 개발 리소스 없이도 서비스 요구사항에 유연하게 대응할 수 있는 제품 전략의 유효성을 보여줌."
-      }
-    ],
-    "ai_data": [
-      {
-        "rank": 1,
-        "id": "ac2b2ed36591e2354658d789aaa5f78f6459827c1f39cefeb75f5ccf606ec1a2",
-        "title": "AWS Ops Agent for FinOps(미리보기):  사내 전체 비용에 대한 에이전트 기반 분석 서비스",
-        "source": "AWS 한국 블로그",
-        "group": "ai_data",
-        "category": "cloud_data_infra",
-        "url": "https://aws.amazon.com/ko/blogs/korea/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
-        "published_at": "2026-12-18T13:22:49+09:00",
-        "summary": "오늘부터 AWS FinOps Agent가 AWS Ops Agent 제품군 중 하나인 AWS Ops Agent for FinOps로 제공됩니다. AWS Ops Agent for FinOps(프리뷰)는 FinOps 팀과 재무 팀을 위해 비용 이상 항목을 조사하고 비용 관련 질문에 답하며 비용 최적화 항목을 추천하고 정기 비용 보고서를 생성합니다. 6월 프리뷰가 출시된 이후 사용자들은 에이전트 스페이스를 1만 5,000개 넘게 생성하고 수십만 건의 […]",
-        "category_score": 98,
-        "score_reason": "기업 실무의 에이전트 도입 사례로, 데이터 분석 및 리포트 생성을 자동화하는 실질적인 비즈니스 활용성을 제시함.",
-        "keywords": [
-          "에이전트",
-          "데이터 분석",
-          "자동화"
-        ],
-        "planning_insight": "기획 단계에서 비용 최적화와 리포팅 업무를 자동화하는 에이전트 아키텍처를 벤치마킹하여 사내 생산성 툴에 즉각 도입 가능."
+        "planning_insight": "내부 도구(Internal Tool)를 통해 비즈니스 민첩성을 확보하고, 개발 리소스 없이 서비스 화면을 구성하는 프로덕트 설계 모델을 제시함."
       },
       {
         "rank": 2,
-        "id": "c4e02f84560e0848c59117af287a7b07bd6406b2141d204aa39fb2172145f2bf",
-        "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.27273",
-        "published_at": "2026-12-18T14:00:00+09:00",
-        "summary": "arXiv:2612.27273v1 Announce Type: new Abstract: Unlike chunk-based Retrieval-Augmented Generation (RAG) methods which retrieve information only from text passages, graph-based RAG methods improve their performance through entity-relation graphs. However, existing graph-based RAG methods typically represent graph facts under the Open World Assumption (OWA), where an absent edge (relation) means unknown rather than false. This principle is problematic for many closed corpora including technical m…",
+        "id": "b3f545448efb0f2ae0efe056391387bb1db7c05ffd7f2511451eb91a330310bd",
+        "title": "오디언스 엔진을 떠받치는 데이터 인프라",
+        "source": "무신사 테크",
+        "group": "tech_blog",
+        "category": "fashion_commerce",
+        "url": "https://techblog.musinsa.com/%EC%98%A4%EB%94%94%EC%96%B8%EC%8A%A4-%EC%97%94%EC%A7%84%EC%9D%84-%EB%96%A0%EB%B0%9B%EC%B9%98%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9D%B8%ED%94%84%EB%9D%BC-23c87b953ad7",
+        "published_at": "2026-12-21T07:01:02+09:00",
+        "summary": "ClickHouse Cloud 이관기 1편: MATCH란 무엇인가 2편: MATCH Console & MAI 3편: 통합임베딩으로 개인화 푸시 4편: 캠페인 메타엔진 5편: 오디언스 엔진을 떠받치는 데이터 인프라 안녕하세요. 무신사 Core-E Personalization 팀에서 MATCH의 데이터 인프라를 만드는 데이터 엔지니어 최민영입니다. 이번 글은 셀프호스팅 ClickHouse를 ClickHouse Cloud로 옮긴 이야기입니다. MATCH가 다루는 기본 단위는 오디언스, 곧 같은 조건을 만족하는 유저 묶음입니다. 운영자가 유저 속성과 행동을 조합해 직접 만들기도 하고, 특정 유저와 비슷한 유저를 찾아 만들거나 모델이 구매 가능성이 높은 유저를 골라 만들기도 합니다. 이렇게 만든 오디언스는 광고 타게팅과 개인화에 쓰이고 무신사와 29CM, 글로벌과 오프라인 고객을 정의하는 기준이 됩니다. 서비스에서 특정 유저가 특정 오디언스에 속하는지 물으면 MATCH는 바로 답해야 합니다…",
         "category_score": 92,
-        "score_reason": "RAG의 고도화 방식(그래프 기반)을 다루며, 단순 텍스트 검색을 넘어 지식 구조를 활용한 차세대 검색 품질 개선 기술임.",
+        "score_reason": "사용자 행동 데이터 기반의 개인화 푸시 및 오디언스 타겟팅 엔진 구축 사례로, 마케팅과 데이터 활용 간의 연결 고리가 매우 명확함.",
         "keywords": [
-          "RAG",
-          "지식 그래프",
-          "검색 최적화"
+          "개인화",
+          "데이터인프라",
+          "오디언스"
         ],
-        "planning_insight": "검색 기반 서비스나 추천 시스템 기획 시 단순 임베딩 방식이 아닌 그래프 구조를 활용한 정확도 높은 정보 제공 환경 구축에 활용."
+        "planning_insight": "임베딩과 오디언스 엔진을 결합해 마케팅 자동화의 정교함을 높이는 플랫폼 구축 전략을 보여줌."
       },
       {
         "rank": 3,
-        "id": "e998abeebf631229f1ad74c5a1fa1e94a6506956ca8c816501e30eee63f4b09b",
-        "title": "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.27329",
-        "published_at": "2026-12-18T14:00:00+09:00",
-        "summary": "arXiv:2612.27329v1 Announce Type: new Abstract: Automatic survey generation is typically cast as multi-document summarization: each paper is compressed into a summary before writing, the relations between papers are never represented, and the survey must be regenerated from scratch whenever the literature moves. We present LiveSurvey, which represents a body of work as a typed relation graph. Its nodes are papers with their key claims, its edges are relations between papers. The graph drives th…",
-        "category_score": 89,
-        "score_reason": "문서 업데이트와 정보 자동 생성을 다루는 기술로, 콘텐츠 자동화 워크플로우에 필수적인 기술적 기반임.",
+        "id": "eedaba88db4507e7131f5cb5bcbe3b85b5bda064212c04cc1c350929a83656cb",
+        "title": "누구나 만들 수 있는 데이터 모니터링 시스템 구축기",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%EB%88%84%EA%B5%AC%EB%82%98-%EB%A7%8C%EB%93%A4-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95%EA%B8%B0-140fcdb302bc",
+        "published_at": "2026-12-21T11:34:11+09:00",
+        "summary": "안녕하세요, 데이터가치화팀 레오(Leo.park)예요. 오늘은 데이터 품질이 무엇이고 왜 챙기기 어려운지, 모니터링 시스템을 어떻게 구축했는지, 더 나아가 에이전트를 활용해 쉽게 모니터링을 만들 수 있게 한 과정을 소개해 보려고 해요. 데이터 모니터링을 어떻게 시작해야 할지 고민 중이라면 도움이 될 거라고 생각해요. 지난 9월, iOS 앱 새 버전의 행동 이벤트가 12일 동안 누락되었던 사례를 이야기하면서 시작해 볼게요. 이벤트를 처리하는 파이프라인에서는 아무런 이상이나 오류가 발견되지 않아, 처음에는 문제를 알아차리지 못했어요. 새 버전을 사용하는 이용자가 늘면서 이벤트 수의 차이가 조금씩 벌어졌고, 다른 팀이 배포 전에 데이터를 검증하다가 이벤트가 누락되었다는 걸 알게 됐어요. 발견했을 때는 iOS 이용자 10명 중 3명이 이미 새 버전을 쓰고 있었어요. 이벤트 누락 사례 누락된 걸 모른 채 지나갔다면, 새 버전 이용자의 행동이 빠진 데이터를 그대로 믿고 서비스를 내보냈을 수도…",
+        "category_score": 88,
+        "score_reason": "데이터 누락 사례를 통해 데이터 신뢰성이 서비스 UX와 비즈니스 지표에 미치는 영향을 잘 보여줌.",
         "keywords": [
-          "콘텐츠 자동화",
-          "지식 관리",
-          "LLM"
+          "데이터품질",
+          "모니터링",
+          "데이터거버넌스"
         ],
-        "planning_insight": "주기적으로 업데이트되어야 하는 기업 기술 문서나 시장 리포트를 지속적으로 자동 업데이트하는 시스템 기획에 핵심적임."
-      },
-      {
-        "rank": 4,
-        "id": "f9b57acb6ee2cd2c349cfa5d389a9de78451488884d5ac3d1ebb3cb03447a8ef",
-        "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.27532",
-        "published_at": "2026-12-18T14:00:00+09:00",
-        "summary": "arXiv:2612.27532v1 Announce Type: new Abstract: In a standard agent loop, context grows continuously as a task progresses. Even with prefix KV caching, repeatedly reading an expanding history incurs steep inference cost. Enlarging the context window only postpones capacity exhaustion, while compressing longer histories into a bounded summary risks losing critical details. Moreover, irrelevant or superseded history can interfere with reasoning, so a longer context does not necessarily improve qu…",
-        "category_score": 86,
-        "score_reason": "에이전트 시스템에서 무한히 길어지는 문맥 처리 비용 문제 해결책을 다루며, 복잡한 업무를 수행하는 에이전트 설계 시 필수적인 최적화 기법임.",
-        "keywords": [
-          "에이전트",
-          "인퍼런스 비용",
-          "컨텍스트"
-        ],
-        "planning_insight": "복잡한 사용자 대화나 긴 프로젝트를 처리하는 AI 서비스를 기획할 때, 비용 효율적인 컨텍스트 관리 전략을 수립하는 데 참고 가능."
-      },
-      {
-        "rank": 5,
-        "id": "d35d18350ea834b717c32030effe9d6e5b88e24e1bc9b29890e0dc60a9f7c518",
-        "title": "Streaming Contextual Biasing for On-Device Speech LLMs",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.27663",
-        "published_at": "2026-12-18T14:00:00+09:00",
-        "summary": "arXiv:2612.27663v1 Announce Type: new Abstract: Prompt-based contextual biasing, which gives a speech large language model (speech LLM) a list of relevant names in its prompt, improves automatic speech recognition, but current models are too large and too slow with long lists for devices such as wearables. We bring prompt-based biasing to a small streaming speech LLM through two parallel efforts. For accuracy, biasing supervised fine-tuning (SFT) on lists that mix true entities with many distra…",
-        "category_score": 83,
-        "score_reason": "멀티모달(음성) AI 환경에서의 온디바이스 최적화 및 상황별 편향(Contextual Biasing) 적용 기술로 실사용 UX 개선에 유용.",
-        "keywords": [
-          "멀티모달",
-          "온디바이스 AI",
-          "UX 최적화"
-        ],
-        "planning_insight": "음성 인터페이스를 포함한 모바일/웨어러블 서비스 기획 시, 사용자 맞춤형 반응 속도와 정확도를 높이는 모델 최적화 전략 수립."
+        "planning_insight": "서비스 기획 및 제품 운영 시 필수적인 '데이터 가시성' 확보와 장애 감지 프로세스 설계를 위한 실무적 가이드라인 제공."
       }
-    ]
+    ],
+    "ai_data": []
   },
   "integrated_top5": [
     {
       "rank": 1,
-      "id": "54d150e4dd78b8c5675e8ec4eacf480f1c79761ad9116667f55376a10f8f9a13",
-      "title": "현대차, 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
-      "source": "매일경제 기업",
+      "id": "e060e5a7878e1dd87d0abe0a9440e9611e18e1a1a0b2e4809568f7c0d17ea8d3",
+      "title": "고객 대신 전화 거는 AI...통신사 고객센터도 바뀐다",
+      "source": "ZDNet Korea",
       "group": "news",
-      "category": "business",
-      "url": "https://www.mk.co.kr/news/business/12238405",
-      "published_at": "2026-12-19T17:55:51+09:00",
-      "summary": "새만금 AI데이터센터에 10조 베팅 연초 발표보다 투자액 72% 급증 AI로 로봇동작 훈련·신차 충돌실험 전력은 GW급 태양광 설비로 공급현대자동차그룹이 새만금 인공지능(AI) 데..",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261221151419",
+      "published_at": "2026-12-21T15:26:22+09:00",
+      "summary": "[지디넷코리아]AI 비서가 이용자를 대신해 통신사 고객센터에 전화를 걸고 요금제를 비교하는 시대가 열리면서, 기업도 AI 에이전트를 새로운 고객으로 받아들여야 한다는 주장이 이목을 끈다.21일 SK브로드밴드가 뉴스룸에 공개한 강연 내용에 따르면 이승훈 가천대 경영대학 교수는 “에이전트를 맞이하는 일은 고객센터만의 과제가 아니라 상품·마케팅·IT 부서가 함께 풀어야 할 전사적 과제”라고 밝혔다. SK텔레콤 에이닷의 에이전트콜과 정부 주도의 ‘모두의 AI’가 등장하면서 소비자가 직접 기업에 연락하던 일을 AI가 대신하는 사례가 늘고 있다는 설명이다.이 교수는 고객센터에 AI 비서가 전화를 걸어 가입자의 약정 만료일과 위약금을 묻는 상황을 예로 들었다. 본인 확인을 이유로 대리 상담을 제한할 수는 있지만, 스팸 전화로 보고 통화를 끊으면 그 뒤의 실제 고객까지 놓칠 수 있다는 지적이다. 그는 “AI 비서를 차단하더라도 그 뒤의 고객을 놓치지 않는 실무 체계를 먼저 갖춰야 합니다”라고 강…",
       "category_score": 98,
-      "score_reason": "현대차의 대규모 피지컬 AI 투자와 GPU 인프라 확충은 산업 전반의 자율주행 및 로봇 시장으로의 확장성을 보여주는 강력한 시장 신호임.",
+      "score_reason": "AI 에이전트가 고객센터의 역할을 대체하는 현상은 B2C 서비스 구조와 소비자 행동의 근본적인 변화를 예고하는 강력한 트렌드 신호입니다.",
       "keywords": [
-        "피지컬AI",
-        "자율주행",
-        "인프라 투자"
+        "AI 에이전트",
+        "고객 경험",
+        "비즈니스 프로세스"
       ],
-      "planning_insight": "제조업과 기술력을 결합한 브랜디드 다큐멘터리나, 피지컬 AI가 바꿀 미래 라이프스타일을 다루는 카드뉴스 시리즈 기획 가능.",
+      "planning_insight": "AI 에이전트를 새로운 고객군으로 정의하고, 서비스 이용 단계에서의 상호작용 표준을 설계하는 마케팅·IT 전사적 대응 전략 수립 필요.",
       "integrated_score": 96,
       "criteria_scores": {
         "content_strategy": 24,
@@ -262,11 +199,45 @@
         "AI·데이터 관련성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "현대차의 대규모 피지컬 AI 투자, 하드웨어-소프트웨어 결합의 본격화",
-      "importance_reason": "단순 소프트웨어 AI를 넘어 물리적 환경을 제어하는 '피지컬 AI'로의 산업 패러다임 변화를 상징하는 거대 투자 사례임."
+      "one_line_summary": "AI 비서가 소비자를 대신해 기업과 소통하는 '에이전트 이코노미'의 본격화와 기업 대응 전략",
+      "importance_reason": "소비자와 기업 사이의 중간 매개체로 AI가 등장하며 기존의 고객 응대 및 마케팅 구조가 근본적으로 변화하고 있음."
     },
     {
       "rank": 2,
+      "id": "b3f545448efb0f2ae0efe056391387bb1db7c05ffd7f2511451eb91a330310bd",
+      "title": "오디언스 엔진을 떠받치는 데이터 인프라",
+      "source": "무신사 테크",
+      "group": "tech_blog",
+      "category": "fashion_commerce",
+      "url": "https://techblog.musinsa.com/%EC%98%A4%EB%94%94%EC%96%B8%EC%8A%A4-%EC%97%94%EC%A7%84%EC%9D%84-%EB%96%A0%EB%B0%9B%EC%B9%98%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9D%B8%ED%94%84%EB%9D%BC-23c87b953ad7",
+      "published_at": "2026-12-21T07:01:02+09:00",
+      "summary": "ClickHouse Cloud 이관기 1편: MATCH란 무엇인가 2편: MATCH Console & MAI 3편: 통합임베딩으로 개인화 푸시 4편: 캠페인 메타엔진 5편: 오디언스 엔진을 떠받치는 데이터 인프라 안녕하세요. 무신사 Core-E Personalization 팀에서 MATCH의 데이터 인프라를 만드는 데이터 엔지니어 최민영입니다. 이번 글은 셀프호스팅 ClickHouse를 ClickHouse Cloud로 옮긴 이야기입니다. MATCH가 다루는 기본 단위는 오디언스, 곧 같은 조건을 만족하는 유저 묶음입니다. 운영자가 유저 속성과 행동을 조합해 직접 만들기도 하고, 특정 유저와 비슷한 유저를 찾아 만들거나 모델이 구매 가능성이 높은 유저를 골라 만들기도 합니다. 이렇게 만든 오디언스는 광고 타게팅과 개인화에 쓰이고 무신사와 29CM, 글로벌과 오프라인 고객을 정의하는 기준이 됩니다. 서비스에서 특정 유저가 특정 오디언스에 속하는지 물으면 MATCH는 바로 답해야 합니다…",
+      "category_score": 92,
+      "score_reason": "사용자 행동 데이터 기반의 개인화 푸시 및 오디언스 타겟팅 엔진 구축 사례로, 마케팅과 데이터 활용 간의 연결 고리가 매우 명확함.",
+      "keywords": [
+        "개인화",
+        "데이터 인프라",
+        "오디언스 엔진"
+      ],
+      "planning_insight": "데이터 엔지니어링 역량을 마케팅 캠페인 엔진으로 연결하여 개인화 전략의 효율을 극대화하는 플랫폼 구조 기획 모델 학습 가능.",
+      "integrated_score": 93,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "무신사의 데이터 인프라 혁신을 통한 고도화된 개인화 마케팅 및 오디언스 타겟팅 엔진 구축 사례",
+      "importance_reason": "데이터 기반의 개인화가 단순 추천을 넘어 '오디언스 관리(MATCH)'와 '통합임베딩'으로 진화하는 구체적 방법론을 제시함."
+    },
+    {
+      "rank": 3,
       "id": "6a5a7befe02637f4a830b9ecc11896c1c9cb178a26ab7af439b74b3c2f2b08af",
       "title": "불량 잡던 AI, 이젠 공장 운영까지…제조업 '자율운영' 시대 온다",
       "source": "ZDNet Korea",
@@ -275,17 +246,17 @@
       "url": "https://zdnet.co.kr/view/?no=20261218193721",
       "published_at": "2026-12-20T14:20:01+09:00",
       "summary": "[지디넷코리아]제조 현장에서 불량품을 찾아내고 설비 이상을 감지하던 인공지능(AI)이 공장 운영 전반으로 역할을 넓히고 있다. 생산공정이 복잡해지고 숙련 인력 확보가 어려워지면서 AI가 실시간 데이터를 분석해 대응 방안까지 판단하는 '자율운영' 기술이 주목받고 있다.20일 업계에 따르면 국내외 제조기업들은 생산계획 수립부터 제조·검사·물류까지 AI로 통합 관리하는 자율운영공장 구축에 속도를 내고 있다. 정부도 관련 기술 확보와 산업 현장 확산을 위한 지원에 나섰다.산업통상부는 지난 14일 열린 '제5차 제조업 AI 대전환(M.AX) 지역 확산 컨퍼런스'에서 내년도 핵심 사업으로 '풀스택 AI 팩토리'를 소개했다. 지난달 발표한 'AI 팩토리 확산전략'에 따라 공장 단위 실증을 거쳐 완전자율운영 기술을 확보한다는 구상이다.산업부가 지원한 AI 팩토리 과제 245개 가운데 성과가 확인된 75개를 분석한 결과 생산성은 36.7% 향상됐다. 불량률과 생산비용은 각각 35.7%, 42.3%…",
-      "category_score": 95,
-      "score_reason": "단순 불량 탐지를 넘어 제조업의 '자율운영'으로 전환되는 트렌드를 명확히 제시하며, 이는 모든 전통 산업군에 확장 가능한 핵심 사례임.",
+      "category_score": 92,
+      "score_reason": "불량 검출 단계를 넘어 공장 운영 전반을 자율화하는 '자율운영공장'은 B2B 시장의 가장 거대한 AX(AI 전환) 지향점입니다.",
       "keywords": [
         "자율운영",
-        "AI팩토리",
-        "디지털전환"
+        "AX",
+        "AI 팩토리"
       ],
-      "planning_insight": "AI 도입의 구체적 ROI와 프로세스 효율을 분석한 리포트나 인터랙티브 콘텐츠를 통해 B2B 잠재 고객에게 기술적 신뢰도 제공 가능.",
-      "integrated_score": 94,
+      "planning_insight": "제조 및 산업 솔루션 관련 콘텐츠 제작 시 데이터 신뢰성 확보와 AI 판단 기준의 투명성을 강조하는 전략적 접근이 필요.",
+      "integrated_score": 91,
       "criteria_scores": {
-        "content_strategy": 25,
+        "content_strategy": 22,
         "trend_signal_timeliness": 24,
         "ai_data_relevance": 23,
         "market_consumer_impact": 22
@@ -295,44 +266,44 @@
         "트렌드 신호성·시의성",
         "AI·데이터 관련성"
       ],
-      "one_line_summary": "제조업의 생산 효율을 극대화하는 '자율운영 공장' 트렌드 확산",
-      "importance_reason": "불량 탐지 단계를 지나 공장 전체를 AI가 운영하는 완전 자동화 흐름은 B2B 시장의 핵심 화두가 됨."
+      "one_line_summary": "제조업의 생산성과 효율을 극대화하는 '자율운영공장'으로의 AI 전환(AX) 흐름",
+      "importance_reason": "산업 전반의 AI 대전환(M.AX) 시대를 맞아 데이터가 단순 분석 도구를 넘어 의사결정의 주체로 진화하고 있음을 증명함."
     },
     {
-      "rank": 3,
-      "id": "ac2b2ed36591e2354658d789aaa5f78f6459827c1f39cefeb75f5ccf606ec1a2",
-      "title": "AWS Ops Agent for FinOps(미리보기):  사내 전체 비용에 대한 에이전트 기반 분석 서비스",
-      "source": "AWS 한국 블로그",
-      "group": "ai_data",
-      "category": "cloud_data_infra",
-      "url": "https://aws.amazon.com/ko/blogs/korea/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
-      "published_at": "2026-12-18T13:22:49+09:00",
-      "summary": "오늘부터 AWS FinOps Agent가 AWS Ops Agent 제품군 중 하나인 AWS Ops Agent for FinOps로 제공됩니다. AWS Ops Agent for FinOps(프리뷰)는 FinOps 팀과 재무 팀을 위해 비용 이상 항목을 조사하고 비용 관련 질문에 답하며 비용 최적화 항목을 추천하고 정기 비용 보고서를 생성합니다. 6월 프리뷰가 출시된 이후 사용자들은 에이전트 스페이스를 1만 5,000개 넘게 생성하고 수십만 건의 […]",
-      "category_score": 98,
-      "score_reason": "기업 실무의 에이전트 도입 사례로, 데이터 분석 및 리포트 생성을 자동화하는 실질적인 비즈니스 활용성을 제시함.",
+      "rank": 4,
+      "id": "df6903d26e6171f7821edbfdd110fa987ec7c32e58f9943821c5d8dee10d53dc",
+      "title": "페이퍼 제로 #2: 개발 없이 만드는 접수 화면",
+      "source": "토스 기술블로그",
+      "group": "tech_blog",
+      "category": "product_tech",
+      "url": "https://toss.tech/article/paper-zero-2",
+      "published_at": "2026-12-18T18:22:00+09:00",
+      "summary": "고객이 종이에 손으로 써서 내던 접수를 앱으로 옮기려고, 노코드 도구 '고객접수메이커'를 만들며 내린 결정을 소개해요.",
+      "category_score": 95,
+      "score_reason": "서비스 기획의 효율성을 극대화하는 노코드 도구 제작 사례로, 운영 효율화와 제품 전략적 측면에서 가장 높은 가치를 제공함.",
       "keywords": [
-        "에이전트",
-        "FinOps",
-        "데이터 자동화"
+        "데이터 품질",
+        "모니터링",
+        "데이터 거버넌스"
       ],
-      "planning_insight": "기업 생산성을 높이는 '사내 AI 에이전트 구축 가이드' 또는 실무 자동화 워크플로우를 담은 숏폼 콘텐츠 기획.",
-      "integrated_score": 92,
+      "planning_insight": "기획자 및 PM에게 데이터 가시성 확보는 필수 역량이며, 데이터 품질 관리 프로세스를 사내 표준으로 내재화하기 위한 실무 가이드로 활용.",
+      "integrated_score": 89,
       "criteria_scores": {
-        "content_strategy": 23,
-        "trend_signal_timeliness": 23,
-        "ai_data_relevance": 24,
+        "content_strategy": 24,
+        "trend_signal_timeliness": 21,
+        "ai_data_relevance": 22,
         "market_consumer_impact": 22
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
         "AI·데이터 관련성",
-        "트렌드 신호성·시의성"
+        "시장·소비자 영향력"
       ],
-      "one_line_summary": "재무 데이터 분석까지 담당하는 에이전틱 AI 플랫폼의 실용화",
-      "importance_reason": "AI가 단순한 채팅을 넘어 기업의 비용 최적화 같은 전문 업무를 수행하는 에이전트의 시대로 진입했음을 보여줌."
+      "one_line_summary": "데이터 기반 의사결정의 신뢰성을 지키는 실무적인 데이터 품질 모니터링 시스템 구축 프로세스",
+      "importance_reason": "데이터에 의존한 서비스 기획이 증가할수록, 데이터 누락이나 오류가 비즈니스에 치명적인 영향을 끼침을 보여주는 경고적 사례."
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "71603e7a7c3d0a33364f8e4426f8bc6a7fc7eb1cc797ecf856e8f2df416c191f",
       "title": "항공권 일찍 사면 싸다더니…AI가 가격 공식 바꾼다",
       "source": "ZDNet Korea",
@@ -341,93 +312,63 @@
       "url": "https://zdnet.co.kr/view/?no=20261218201152",
       "published_at": "2026-12-20T13:30:01+09:00",
       "summary": "[지디넷코리아]여행을 계획할 때 항공권을 언제 구매해야 가장 저렴할지는 여행객들의 오랜 고민거리다. 통상 출발일보다 일찍 예약하는 것이 유리하다고 알려져 있지만 인공지능(AI)이 항공권 가격 결정에 관여하면서 소비자들의 셈법이 더욱 복잡해지고 있다.항공사들이 AI를 활용해 실시간으로 수요를 예측하고 가격을 조정하면서 출발일이 임박했는데도 오히려 가격이 크게 떨어지는 사례가 나타나고 있다. 항공사들은 AI 도입으로 수익성을 높이는 동시에 소비자에게도 혜택을 제공할 수 있다는 입장이지만, 일각에서는 가격 책정의 불투명성과 개인정보 활용에 대한 우려도 제기된다.최근 로이터통신에 따르면 글로벌 항공사들이 AI 기반 가격 책정 시스템 도입을 확대하고 있다. 일부 항공사는 사람의 개입을 최소화하고 AI가 자율적으로 항공권 가격을 결정하도록 하고 있다.항공사와 기술업체들은 AI를 활용하면 수요 변화에 빠르게 대응하고 빈 좌석을 줄이는 동시에 소비자에게 저렴한 항공권을 제공할 수 있다고 설명한다…",
-      "category_score": 92,
-      "score_reason": "AI가 소비자 가격 결정 구조에 직접 개입함으로써 발생하는 시장의 변화와 정보의 비대칭성을 다루고 있어 소비 행동 변화 측면에서 매우 중요함.",
+      "category_score": 89,
+      "score_reason": "AI가 개인화된 가격 결정(Dynamic Pricing)에 개입하며 소비자의 합리적 소비 공식(일찍 살수록 싸다)을 파괴하고 있는 현실은 소비자 행동 트렌드의 중대한 변화입니다.",
       "keywords": [
-        "가격전략",
-        "알고리즘",
-        "소비자심리"
+        "AI 가격전략",
+        "소비자 행동",
+        "Dynamic Pricing"
       ],
-      "planning_insight": "AI 알고리즘이 가격을 결정하는 원리를 쉽게 설명하여 소비자의 '똑똑한 소비'를 돕는 콘텐츠로 트래픽 확보 가능.",
-      "integrated_score": 90,
-      "criteria_scores": {
-        "content_strategy": 22,
-        "trend_signal_timeliness": 22,
-        "ai_data_relevance": 23,
-        "market_consumer_impact": 23
-      },
-      "applied_criteria": [
-        "시장·소비자 영향력",
-        "AI·데이터 관련성",
-        "트렌드 신호성·시의성"
-      ],
-      "one_line_summary": "AI의 실시간 가격 결정이 바꾸는 항공권 커머스 시장",
-      "importance_reason": "기술이 소비자 구매 경로와 가격 심리에 직접 개입하여 정보의 비대칭성을 강화하는 시장 변화를 포착함."
-    },
-    {
-      "rank": 5,
-      "id": "c4e02f84560e0848c59117af287a7b07bd6406b2141d204aa39fb2172145f2bf",
-      "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
-      "source": "arXiv cs.CL",
-      "group": "ai_data",
-      "category": "llm_nlp_research",
-      "url": "https://arxiv.org/abs/2612.27273",
-      "published_at": "2026-12-18T14:00:00+09:00",
-      "summary": "arXiv:2612.27273v1 Announce Type: new Abstract: Unlike chunk-based Retrieval-Augmented Generation (RAG) methods which retrieve information only from text passages, graph-based RAG methods improve their performance through entity-relation graphs. However, existing graph-based RAG methods typically represent graph facts under the Open World Assumption (OWA), where an absent edge (relation) means unknown rather than false. This principle is problematic for many closed corpora including technical m…",
-      "category_score": 92,
-      "score_reason": "RAG의 고도화 방식(그래프 기반)을 다루며, 단순 텍스트 검색을 넘어 지식 구조를 활용한 차세대 검색 품질 개선 기술임.",
-      "keywords": [
-        "RAG",
-        "지식그래프",
-        "검색기술"
-      ],
-      "planning_insight": "기술 블로그나 리서치 레터의 심화 주제로 활용하여, 고품질 정보 제공을 추구하는 서비스 기획자들에게 기술 방향성 제시.",
-      "integrated_score": 88,
+      "planning_insight": "알고리즘 가격 전략의 투명성 이슈를 다루는 정보성 콘텐츠 기획 및 소비자 행동 패턴의 변화를 리서치 주제로 발전.",
+      "integrated_score": 87,
       "criteria_scores": {
         "content_strategy": 21,
         "trend_signal_timeliness": 22,
-        "ai_data_relevance": 23,
+        "ai_data_relevance": 22,
         "market_consumer_impact": 22
       },
       "applied_criteria": [
+        "트렌드 신호성·시의성",
         "AI·데이터 관련성",
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성"
+        "시장·소비자 영향력"
       ],
-      "one_line_summary": "지식 그래프 기반 RAG 고도화, AI 정보 검색의 정확도 혁신",
-      "importance_reason": "단순 텍스트 검색을 넘어 데이터 간 관계를 정의하는 지식 그래프는 차세대 AI 서비스의 품질을 좌우하는 기술적 핵심임."
+      "one_line_summary": "AI 기반의 동적 가격 결정(Dynamic Pricing)으로 변화하는 전통적인 소비자 구매 공식",
+      "importance_reason": "데이터 기반의 자동화된 가격 결정이 소비자 경험과 시장 흐름에 어떠한 불확실성과 변화를 주는지 보여주는 좋은 예시."
     }
   ],
   "hot_keywords": [
     {
       "keyword": "AI",
-      "count": 67,
+      "count": 77,
       "groups": [
-        "ai_data",
-        "news"
+        "news",
+        "tech_blog"
       ],
       "sources": [
         "BBC Technology",
         "NYT Technology",
         "ZDNet Korea",
-        "arXiv cs.CL",
-        "매일경제 기업"
+        "매일경제 기업",
+        "무신사 테크"
       ]
     },
     {
       "keyword": "데이터",
-      "count": 30,
+      "count": 38,
       "groups": [
-        "news"
+        "news",
+        "tech_blog"
       ],
       "sources": [
         "ZDNet Korea",
-        "매일경제 기업"
+        "당근 기술블로그",
+        "매일경제 기업",
+        "무신사 테크"
       ]
     },
     {
       "keyword": "플랫폼",
-      "count": 19,
+      "count": 23,
       "groups": [
         "news"
       ],
@@ -437,20 +378,18 @@
     },
     {
       "keyword": "분석",
-      "count": 18,
+      "count": 21,
       "groups": [
-        "ai_data",
         "news"
       ],
       "sources": [
-        "AWS 한국 블로그",
         "ZDNet Korea",
         "매일경제 기업"
       ]
     },
     {
       "keyword": "콘텐츠",
-      "count": 14,
+      "count": 15,
       "groups": [
         "news"
       ],
@@ -460,16 +399,16 @@
     }
   ],
   "overall_summary": [
-    "하드웨어와 AI가 결합된 '피지컬 AI'와 공장 자동화를 넘어선 '자율운영' 기술이 제조업 전반의 혁신을 주도하고 있습니다.",
-    "사무/재무 분야에서는 에이전틱 AI가 실질적인 비용 분석 및 운영 자동화를 담당하며 기업 생산성 도구의 필수 요소로 자리 잡고 있습니다.",
-    "소비자 접점에서는 AI 기반 알고리즘이 가격 체계를 재구성하고 있으며, 검색 서비스는 단순 텍스트 기반에서 지식 그래프 기반의 고도화된 정보 탐색 기술로 빠르게 진화하고 있습니다."
+    "AI 에이전트와 자율운영 기술을 통해 기업의 비즈니스 프로세스 전반이 자동화 및 최적화되는 'AX(AI 전환)'가 가속화되고 있습니다.",
+    "데이터 인프라는 단순 보조 수단을 넘어 고객 타겟팅과 서비스 품질 관리의 핵심 전략 자산으로 자리 잡고 있습니다.",
+    "소비자 경험 측면에서는 AI 알고리즘이 가격 체계와 소통 방식의 규칙을 바꾸고 있어, 이에 대한 기업의 능동적 대응과 윤리적 접근이 요구됩니다."
   ],
   "method": "gemini",
-  "fallback_used": false,
-  "gemini_call_count": 4,
+  "fallback_used": true,
+  "gemini_call_count": 3,
   "category_methods": {
     "news": "gemini",
     "tech_blog": "gemini",
-    "ai_data": "gemini"
+    "ai_data": "fallback"
   }
 }
