@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-22T12:27:37.394553+09:00",
+  "updated_at": "2026-12-22T19:38:36.447596+09:00",
   "archives": [
+    {
+      "id": "2026-12-22_19-38",
+      "date": "2026-12-22",
+      "time": "19:38",
+      "label": "2026-12-22 19:38",
+      "generated_at": "2026-12-22T19:38:23.054162+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "플랫폼",
+        "분석",
+        "소비자"
+      ],
+      "integrated_titles": [
+        "고객 대신 전화 거는 AI...통신사 고객센터도 바뀐다",
+        "오디언스 엔진을 떠받치는 데이터 인프라",
+        "“AI가 코딩하자 신입 자리가 사라졌다”…기술직 채용 29%↓",
+        "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "방송서 AI 생성물 본 시청자 10명 중 6명 \"실제로 착각”"
+      ],
+      "path_json": "archive/2026-12-22/19-38.json",
+      "path_md": "archive/2026-12-22/19-38.md"
+    },
     {
       "id": "2026-12-22_12-35",
       "date": "2026-12-22",
