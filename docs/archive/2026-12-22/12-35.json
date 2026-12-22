@@ -1,0 +1,530 @@
+{
+  "briefing_date": "2026-12-22",
+  "generated_at": "2026-12-22T12:27:24.885083+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 184,
+    "tech_blog": 4,
+    "ai_data": 12
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "e060e5a7878e1dd87d0abe0a9440e9611e18e1a1a0b2e4809568f7c0d17ea8d3",
+        "title": "고객 대신 전화 거는 AI...통신사 고객센터도 바뀐다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261221151419",
+        "published_at": "2026-12-21T15:26:22+09:00",
+        "summary": "[지디넷코리아]AI 비서가 이용자를 대신해 통신사 고객센터에 전화를 걸고 요금제를 비교하는 시대가 열리면서, 기업도 AI 에이전트를 새로운 고객으로 받아들여야 한다는 주장이 이목을 끈다.21일 SK브로드밴드가 뉴스룸에 공개한 강연 내용에 따르면 이승훈 가천대 경영대학 교수는 “에이전트를 맞이하는 일은 고객센터만의 과제가 아니라 상품·마케팅·IT 부서가 함께 풀어야 할 전사적 과제”라고 밝혔다. SK텔레콤 에이닷의 에이전트콜과 정부 주도의 ‘모두의 AI’가 등장하면서 소비자가 직접 기업에 연락하던 일을 AI가 대신하는 사례가 늘고 있다는 설명이다.이 교수는 고객센터에 AI 비서가 전화를 걸어 가입자의 약정 만료일과 위약금을 묻는 상황을 예로 들었다. 본인 확인을 이유로 대리 상담을 제한할 수는 있지만, 스팸 전화로 보고 통화를 끊으면 그 뒤의 실제 고객까지 놓칠 수 있다는 지적이다. 그는 “AI 비서를 차단하더라도 그 뒤의 고객을 놓치지 않는 실무 체계를 먼저 갖춰야 합니다”라고 강…",
+        "category_score": 98,
+        "score_reason": "AI 에이전트가 고객 대신 업무를 처리하는 '에이전틱 AI'의 확산은 소비자 행동 및 기업 운영 모델의 근본적인 변화를 예고하는 핵심 신호임.",
+        "keywords": [
+          "AI 에이전트",
+          "소비자 행동",
+          "디지털 전환"
+        ],
+        "planning_insight": "AI 에이전트를 새로운 고객 페르소나로 설정하고, 기업의 마케팅 및 IT 접점을 에이전트 친화적으로 재설계하는 콘텐츠 전략 필요."
+      },
+      {
+        "rank": 2,
+        "id": "54d150e4dd78b8c5675e8ec4eacf480f1c79761ad9116667f55376a10f8f9a13",
+        "title": "현대차, 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
+        "source": "매일경제 기업",
+        "group": "news",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/business/12238405",
+        "published_at": "2026-12-19T17:55:51+09:00",
+        "summary": "새만금 AI데이터센터에 10조 베팅 연초 발표보다 투자액 72% 급증 AI로 로봇동작 훈련·신차 충돌실험 전력은 GW급 태양광 설비로 공급현대자동차그룹이 새만금 인공지능(AI) 데..",
+        "category_score": 95,
+        "score_reason": "피지컬 AI(로보틱스)에 대한 대규모 투자는 제조업의 AX(AI 전환)가 단순 소프트웨어를 넘어 물리적 현장으로 완전히 이동했음을 보여줌.",
+        "keywords": [
+          "피지컬 AI",
+          "로봇",
+          "제조업 AX"
+        ],
+        "planning_insight": "물리적 공간과 AI의 결합이 산업 생산성을 어떻게 극대화하는지에 대한 기술적 깊이가 있는 B2B 타겟 콘텐츠 개발."
+      },
+      {
+        "rank": 3,
+        "id": "b2ec1054f30665916d43bd154288186c6133174a278eb737918718c0efc4bb50",
+        "title": "“AI가 코딩하자 신입 자리가 사라졌다”…기술직 채용 29%↓",
+        "source": "매일경제 기업",
+        "group": "news",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/society/12239878",
+        "published_at": "2026-12-22T06:28:22+09:00",
+        "summary": "인공지능(AI) 코딩 도구를 도입한 다국적 기업의 기술직 신규 채용이 29% 감소했다는 연구 결과가 나왔다. AI 확산에 따른 고용시장 충격이 기존 직원의 해고보다는 신입 직원의 ..",
+        "category_score": 92,
+        "score_reason": "AI가 고용 시장과 기술직 채용에 실질적인 영향을 미치기 시작했다는 데이터 기반의 분석은 사회·경제적 파급력이 매우 큼.",
+        "keywords": [
+          "AI 고용시장",
+          "기술직",
+          "업무 변화"
+        ],
+        "planning_insight": "AI와 공존하는 노동 환경의 변화를 다루며, 실질적인 직무 역량 강화법을 제안하는 커리어 및 산업 트렌드 콘텐츠 구성."
+      },
+      {
+        "rank": 4,
+        "id": "4e7082a8649f64431ad19491caedfe3bc8fedba8aebde0c35e9695d9f0f13eb7",
+        "title": "'AI 연대' 강조한 구광모 \"과감히 손잡자\"",
+        "source": "매일경제 기업",
+        "group": "news",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/business/12239526",
+        "published_at": "2026-12-21T17:32:28+09:00",
+        "summary": "LG그룹이 인공지능(AI) 시대를 맞아 글로벌 빅테크와의 '연대'를 전면에 내세웠다. 구광모 (주)LG 대표(LG그룹 회장)의 2027년 신년사 영상에 엔비디아와 마이크로소프트(M..",
+        "category_score": 90,
+        "score_reason": "글로벌 빅테크 간의 'AI 연대'는 향후 AI 생태계가 독자 생존이 아닌 오픈 이노베이션과 파트너십 중심으로 재편될 것임을 시사함.",
+        "keywords": [
+          "AI 연대",
+          "빅테크",
+          "협력 전략"
+        ],
+        "planning_insight": "기업들이 AI 경쟁에서 살아남기 위한 전략적 제휴를 어떻게 활용해야 하는지에 대한 경영 전략 관점의 분석 기사화."
+      },
+      {
+        "rank": 5,
+        "id": "0fb160d0cc84e048e27083ee115a836bb0484950b7b944e4841b3f484d059fd0",
+        "title": "“AI 쓰는 직원은 늘었는데, 회사는 왜 그대로일까”... 데이원컴퍼니가 말하는 기업 AX 실패 요인 8가지",
+        "source": "매일경제 기업",
+        "group": "news",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/business/12239219",
+        "published_at": "2026-12-21T14:33:00+09:00",
+        "summary": "단기 성과 평가·담당자 권한 부족 지적 기업별 개선책·90일 실행 가이드 제시직원들이 인공지능(AI)으로 업무 효율을 높여도 기업의 이익 개선으로 이어지지 않는 원인으로 단기 성과..",
+        "category_score": 88,
+        "score_reason": "AI 도입 후에도 기업 이익으로 연결되지 않는 'AX 실패 요인' 분석은 기술 도입기에 있는 많은 기업에게 즉각적인 인사이트를 제공함.",
+        "keywords": [
+          "AX 실패",
+          "기업 경영",
+          "AI ROI"
+        ],
+        "planning_insight": "기술 만능주의에서 벗어나 실질적 성과를 도출하기 위한 '기업형 AI 실행 가이드' 시리즈 콘텐츠로 활용."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "b3f545448efb0f2ae0efe056391387bb1db7c05ffd7f2511451eb91a330310bd",
+        "title": "오디언스 엔진을 떠받치는 데이터 인프라",
+        "source": "무신사 테크",
+        "group": "tech_blog",
+        "category": "fashion_commerce",
+        "url": "https://techblog.musinsa.com/%EC%98%A4%EB%94%94%EC%96%B8%EC%8A%A4-%EC%97%94%EC%A7%84%EC%9D%84-%EB%96%A0%EB%B0%9B%EC%B9%98%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9D%B8%ED%94%84%EB%9D%BC-23c87b953ad7",
+        "published_at": "2026-12-21T07:01:02+09:00",
+        "summary": "ClickHouse Cloud 이관기 1편: MATCH란 무엇인가 2편: MATCH Console & MAI 3편: 통합임베딩으로 개인화 푸시 4편: 캠페인 메타엔진 5편: 오디언스 엔진을 떠받치는 데이터 인프라 안녕하세요. 무신사 Core-E Personalization 팀에서 MATCH의 데이터 인프라를 만드는 데이터 엔지니어 최민영입니다. 이번 글은 셀프호스팅 ClickHouse를 ClickHouse Cloud로 옮긴 이야기입니다. MATCH가 다루는 기본 단위는 오디언스, 곧 같은 조건을 만족하는 유저 묶음입니다. 운영자가 유저 속성과 행동을 조합해 직접 만들기도 하고, 특정 유저와 비슷한 유저를 찾아 만들거나 모델이 구매 가능성이 높은 유저를 골라 만들기도 합니다. 이렇게 만든 오디언스는 광고 타게팅과 개인화에 쓰이고 무신사와 29CM, 글로벌과 오프라인 고객을 정의하는 기준이 됩니다. 서비스에서 특정 유저가 특정 오디언스에 속하는지 물으면 MATCH는 바로 답해야 합니다…",
+        "category_score": 95,
+        "score_reason": "오디언스 엔진을 통한 개인화 푸시 및 캠페인 메타엔진 전략은 서비스 기획 및 마케팅 자동화의 핵심 사례로, 콘텐츠 전략가가 사용자 세그먼트와 데이터 활용 방식을 이해하는 데 매우 뛰어난 인사이트를 제공함.",
+        "keywords": [
+          "개인화",
+          "데이터 인프라",
+          "오디언스",
+          "캠페인"
+        ],
+        "planning_insight": "사용자 행동 기반의 세그먼트 추출과 개인화된 메시징은 콘텐츠 도달률과 전환율을 높이는 핵심 동력임."
+      },
+      {
+        "rank": 2,
+        "id": "4a5f3b946cb092a9e1bd1d49b12b55756304f2c29f757bc72815060e156d47ab",
+        "title": "페이퍼 제로 #3: 팩스로 온 서류도 종이 없이, 받는 순간부터 화면에서 처리까지",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/paper-zero-3",
+        "published_at": "2026-12-21T17:48:00+09:00",
+        "summary": "사람이 팩스함을 열어 서류를 찾던 일을, 팩스가 도착하는 순간 업무 시스템에 등록되도록 바꾸기",
+        "category_score": 90,
+        "score_reason": "업무 프로세스의 디지털 전환(DX)을 통해 비효율을 제거하는 실질적인 서비스 제품 전략을 보여줌. 오프라인과 온라인의 연결 방식을 재설계하는 기획적 관점이 돋보임.",
+        "keywords": [
+          "업무 혁신",
+          "프로세스 개선",
+          "디지털 전환"
+        ],
+        "planning_insight": "사용자 경험(UX) 개선은 인터페이스뿐만 아니라 백엔드 업무 효율화가 뒷받침될 때 완성됨."
+      },
+      {
+        "rank": 3,
+        "id": "eedaba88db4507e7131f5cb5bcbe3b85b5bda064212c04cc1c350929a83656cb",
+        "title": "누구나 만들 수 있는 데이터 모니터링 시스템 구축기",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%EB%88%84%EA%B5%AC%EB%82%98-%EB%A7%8C%EB%93%A4-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95%EA%B8%B0-140fcdb302bc",
+        "published_at": "2026-12-21T11:34:11+09:00",
+        "summary": "안녕하세요, 데이터가치화팀 레오(Leo.park)예요. 오늘은 데이터 품질이 무엇이고 왜 챙기기 어려운지, 모니터링 시스템을 어떻게 구축했는지, 더 나아가 에이전트를 활용해 쉽게 모니터링을 만들 수 있게 한 과정을 소개해 보려고 해요. 데이터 모니터링을 어떻게 시작해야 할지 고민 중이라면 도움이 될 거라고 생각해요. 지난 9월, iOS 앱 새 버전의 행동 이벤트가 12일 동안 누락되었던 사례를 이야기하면서 시작해 볼게요. 이벤트를 처리하는 파이프라인에서는 아무런 이상이나 오류가 발견되지 않아, 처음에는 문제를 알아차리지 못했어요. 새 버전을 사용하는 이용자가 늘면서 이벤트 수의 차이가 조금씩 벌어졌고, 다른 팀이 배포 전에 데이터를 검증하다가 이벤트가 누락되었다는 걸 알게 됐어요. 발견했을 때는 iOS 이용자 10명 중 3명이 이미 새 버전을 쓰고 있었어요. 이벤트 누락 사례 누락된 걸 모른 채 지나갔다면, 새 버전 이용자의 행동이 빠진 데이터를 그대로 믿고 서비스를 내보냈을 수도…",
+        "category_score": 85,
+        "score_reason": "데이터 누락이라는 실제 운영 장애 상황에서 품질 관리를 위한 모니터링 체계를 구축하는 과정을 공유함. 데이터 기반 의사결정의 신뢰도를 확보하려는 실무적 전략이 우수함.",
+        "keywords": [
+          "데이터 품질",
+          "모니터링",
+          "운영 전략"
+        ],
+        "planning_insight": "콘텐츠 성과 측정의 핵심은 이벤트 로그의 정확성이며, 이를 모니터링하는 체계가 기획의 기초가 됨."
+      },
+      {
+        "rank": 4,
+        "id": "2c7175502dead8f213cd3b4f3814bc4428d3653fe1e543643f95103ac93dd21d",
+        "title": "사람 손을 덜 타는 데이터 파이프라인",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/dw-pipeline-automation",
+        "published_at": "2026-12-21T17:08:00+09:00",
+        "summary": "원천이 바뀌고 클러스터가 늘어도 Source yml, Sensor, Airflow 설정을 사람 손 없이 맞춰 두기까지",
+        "category_score": 80,
+        "score_reason": "데이터 파이프라인의 자동화를 통해 생산성을 극대화한 사례. 인적 개입을 최소화하여 서비스 운영 속도를 높이는 플랫폼적 접근 방식을 보여줌.",
+        "keywords": [
+          "데이터 파이프라인",
+          "자동화",
+          "운영 효율화"
+        ],
+        "planning_insight": "시스템 확장성을 고려한 구조 설계는 콘텐츠 배포 및 실험 반복 주기를 단축시키는 필수 요건임."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "370f7043f0f885814e31f316b036d7d7a11475cebb35f0455292701b993a9010",
+        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "published_at": "2026-12-22T02:08:49+09:00",
+        "summary": "",
+        "category_score": 98,
+        "score_reason": "에이전트 기술의 실제 물리 환경(로보틱스) 적용 사례로, 콘텐츠 제작 자동화와 워크플로우 통제에 직접적인 영감을 주는 실용적 기술 변화임.",
+        "keywords": [
+          "에이전트",
+          "자동화",
+          "로보틱스"
+        ],
+        "planning_insight": "단순 텍스트 생성을 넘어 외부 도구를 제어하는 에이전트 설계 방식을 업무 자동화 및 콘텐츠 생성 파이프라인에 이식할 수 있는 모델 제시."
+      },
+      {
+        "rank": 2,
+        "id": "36cb3e3c4ca0ea130bbfd12ded8e5f16cf3eee34caec86814bfa18a8006c84be",
+        "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.30020",
+        "published_at": "2026-12-21T14:00:00+09:00",
+        "summary": "arXiv:2612.30020v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) passes the top k passages of a retrieval pipeline to the LLM that answers. For a multi-hop question, the evidence is complete only when the top k holds every passage of the question's evidence chain. But top-k selection scores each passage on its own, by how well it matches the question. The passage that completes a chain is often linked to the others only through a bridge entity the question never names, so it…",
+        "category_score": 95,
+        "score_reason": "RAG 시스템의 성능을 결정짓는 핵심 요소인 검색 파이프라인(Top-k)의 한계를 극복하는 기술로, 기업 내부 데이터 기반 답변 정확도 개선에 필수적임.",
+        "keywords": [
+          "RAG",
+          "검색",
+          "LLM 최적화"
+        ],
+        "planning_insight": "RAG 기반의 콘텐츠 추천 및 QA 시스템에서 정보 누락 문제를 해결하기 위한 기술적 레퍼런스로 활용 가능."
+      },
+      {
+        "rank": 3,
+        "id": "294617b633cbab600c7b29c844450b89444e9fb5f3750acbb4def70cfd911815",
+        "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "source": "Hugging Face Blog",
+        "group": "ai_data",
+        "category": "open_source_ai",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "published_at": "2026-12-22T03:12:39+09:00",
+        "summary": "",
+        "category_score": 92,
+        "score_reason": "모델의 추론 속도 향상은 콘텐츠 서비스의 사용자 경험(UX)과 직결됨. 온디바이스 환경에서의 성능 개선은 실시간 대화형 서비스 기획에 매우 중요함.",
+        "keywords": [
+          "모델 최적화",
+          "온디바이스 AI",
+          "성능 향상"
+        ],
+        "planning_insight": "LLM 서비스 기획 시 지연 시간(Latency) 문제를 해결하고, 비용 효율적인 실시간 콘텐츠 생성 서비스를 구축할 수 있는 기술적 토대 확보."
+      },
+      {
+        "rank": 4,
+        "id": "acacc108723d03282c46f76c9d17545a250009af368e79a7ad8ebabf94e6dc8e",
+        "title": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.29871",
+        "published_at": "2026-12-21T14:00:00+09:00",
+        "summary": "arXiv:2612.29871v1 Announce Type: new Abstract: Reasoning language models achieve strong accuracy by generating long chain-of-thought (CoT) traces, but these traces dominate inference cost. Prior work reduces this cost using explicit mechanisms such as length penalties, early-exit mechanisms, or distilled shorter traces that constrain output length. In this work, we hypothesize that shorter responses can emerge implicitly from the structure of the training environment by grouping multiple quest…",
+        "category_score": 88,
+        "score_reason": "추론 비용을 최적화하면서도 품질을 유지하는 방법론은 자동화된 콘텐츠 제작 파이프라인에서 대규모 요청을 처리할 때 기획자가 반드시 고려해야 할 효율성 지표임.",
+        "keywords": [
+          "추론 최적화",
+          "LLM",
+          "비용 관리"
+        ],
+        "planning_insight": "장문의 콘텐츠 생성 시 추론 비용을 최소화할 수 있는 전략 수립과 서비스 규모 확장(Scalability) 관점의 기획에 유용."
+      },
+      {
+        "rank": 5,
+        "id": "4c8680c6acee03d87b51c48683b0cc04716102531d59518303e82d962c48e1af",
+        "title": "When Does Reranking Resolve Conflicts in Conversational Memory?",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.30091",
+        "published_at": "2026-12-21T14:00:00+09:00",
+        "summary": "arXiv:2612.30091v1 Announce Type: new Abstract: Conversational memory systems frequently retrieve conflicting reports of past states, yet standard benchmark replays conflate delivering relevant evidence with selecting the report that matches a question's temporal direction. On LongMemEval-S (470 questions), MemReranker-4B raises accepted answers from 287 to 323 over hybrid fusion under a fixed reader and token budget; on 180 native MemConflict questions over full observed histories, it raises b…",
+        "category_score": 85,
+        "score_reason": "대화형 메모리 시스템에서의 정보 충돌 해결은 사용자의 히스토리를 기억하고 개인화된 콘텐츠를 제공하는 추천 엔진 설계에 필수적인 기술임.",
+        "keywords": [
+          "개인화",
+          "대화형 메모리",
+          "RAG"
+        ],
+        "planning_insight": "사용자의 맥락을 유지하고 일관된 콘텐츠 경험을 제공하는 개인화 서비스 구현을 위한 리랭킹(Reranking) 기술 활용 가능."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "e060e5a7878e1dd87d0abe0a9440e9611e18e1a1a0b2e4809568f7c0d17ea8d3",
+      "title": "고객 대신 전화 거는 AI...통신사 고객센터도 바뀐다",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261221151419",
+      "published_at": "2026-12-21T15:26:22+09:00",
+      "summary": "[지디넷코리아]AI 비서가 이용자를 대신해 통신사 고객센터에 전화를 걸고 요금제를 비교하는 시대가 열리면서, 기업도 AI 에이전트를 새로운 고객으로 받아들여야 한다는 주장이 이목을 끈다.21일 SK브로드밴드가 뉴스룸에 공개한 강연 내용에 따르면 이승훈 가천대 경영대학 교수는 “에이전트를 맞이하는 일은 고객센터만의 과제가 아니라 상품·마케팅·IT 부서가 함께 풀어야 할 전사적 과제”라고 밝혔다. SK텔레콤 에이닷의 에이전트콜과 정부 주도의 ‘모두의 AI’가 등장하면서 소비자가 직접 기업에 연락하던 일을 AI가 대신하는 사례가 늘고 있다는 설명이다.이 교수는 고객센터에 AI 비서가 전화를 걸어 가입자의 약정 만료일과 위약금을 묻는 상황을 예로 들었다. 본인 확인을 이유로 대리 상담을 제한할 수는 있지만, 스팸 전화로 보고 통화를 끊으면 그 뒤의 실제 고객까지 놓칠 수 있다는 지적이다. 그는 “AI 비서를 차단하더라도 그 뒤의 고객을 놓치지 않는 실무 체계를 먼저 갖춰야 합니다”라고 강…",
+      "category_score": 98,
+      "score_reason": "AI 에이전트가 고객 대신 업무를 처리하는 '에이전틱 AI'의 확산은 소비자 행동 및 기업 운영 모델의 근본적인 변화를 예고하는 핵심 신호임.",
+      "keywords": [
+        "AI 에이전트",
+        "소비자 행동",
+        "디지털 전환"
+      ],
+      "planning_insight": "AI 에이전트를 새로운 B2C 페르소나로 상정하고, 텍스트/음성 기반의 상담 시나리오를 AI 친화적으로 최적화하는 콘텐츠 및 서비스 전략이 필요함.",
+      "integrated_score": 96,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "AI 비서가 고객을 대신해 기업과 소통하는 '에이전틱 AI' 시대의 도래와 대응 전략",
+      "importance_reason": "소비자가 직접 기업을 찾는 방식에서 AI 에이전트가 대신 처리하는 방식으로 변화함에 따라, 기업의 마케팅 및 운영 접점이 전면적으로 재설계되어야 할 시점임."
+    },
+    {
+      "rank": 2,
+      "id": "b3f545448efb0f2ae0efe056391387bb1db7c05ffd7f2511451eb91a330310bd",
+      "title": "오디언스 엔진을 떠받치는 데이터 인프라",
+      "source": "무신사 테크",
+      "group": "tech_blog",
+      "category": "fashion_commerce",
+      "url": "https://techblog.musinsa.com/%EC%98%A4%EB%94%94%EC%96%B8%EC%8A%A4-%EC%97%94%EC%A7%84%EC%9D%84-%EB%96%A0%EB%B0%9B%EC%B9%98%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9D%B8%ED%94%84%EB%9D%BC-23c87b953ad7",
+      "published_at": "2026-12-21T07:01:02+09:00",
+      "summary": "ClickHouse Cloud 이관기 1편: MATCH란 무엇인가 2편: MATCH Console & MAI 3편: 통합임베딩으로 개인화 푸시 4편: 캠페인 메타엔진 5편: 오디언스 엔진을 떠받치는 데이터 인프라 안녕하세요. 무신사 Core-E Personalization 팀에서 MATCH의 데이터 인프라를 만드는 데이터 엔지니어 최민영입니다. 이번 글은 셀프호스팅 ClickHouse를 ClickHouse Cloud로 옮긴 이야기입니다. MATCH가 다루는 기본 단위는 오디언스, 곧 같은 조건을 만족하는 유저 묶음입니다. 운영자가 유저 속성과 행동을 조합해 직접 만들기도 하고, 특정 유저와 비슷한 유저를 찾아 만들거나 모델이 구매 가능성이 높은 유저를 골라 만들기도 합니다. 이렇게 만든 오디언스는 광고 타게팅과 개인화에 쓰이고 무신사와 29CM, 글로벌과 오프라인 고객을 정의하는 기준이 됩니다. 서비스에서 특정 유저가 특정 오디언스에 속하는지 물으면 MATCH는 바로 답해야 합니다…",
+      "category_score": 95,
+      "score_reason": "오디언스 엔진을 통한 개인화 푸시 및 캠페인 메타엔진 전략은 서비스 기획 및 마케팅 자동화의 핵심 사례로, 콘텐츠 전략가가 사용자 세그먼트와 데이터 활용 방식을 이해하는 데 매우 뛰어난 인사이트를 제공함.",
+      "keywords": [
+        "개인화",
+        "데이터 인프라",
+        "캠페인 자동화"
+      ],
+      "planning_insight": "유저 속성과 행동 데이터를 결합한 '오디언스 중심 콘텐츠 기획'의 레퍼런스로 활용 가능. 고객 행동 기반 자동화 메시징 시스템 구축 시 핵심 지표 설정 기준 제공.",
+      "integrated_score": 94,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "무신사의 오디언스 엔진 사례를 통해 본 데이터 기반 개인화 캠페인 및 인프라 설계 전략",
+      "importance_reason": "개인화 푸시와 마케팅 자동화의 핵심은 데이터 인프라의 정교함에 있으며, 이를 위한 오디언스 세그먼트 전략이 마케팅 성과를 결정짓는 핵심 요소로 자리 잡았음."
+    },
+    {
+      "rank": 3,
+      "id": "54d150e4dd78b8c5675e8ec4eacf480f1c79761ad9116667f55376a10f8f9a13",
+      "title": "현대차, 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
+      "source": "매일경제 기업",
+      "group": "news",
+      "category": "business",
+      "url": "https://www.mk.co.kr/news/business/12238405",
+      "published_at": "2026-12-19T17:55:51+09:00",
+      "summary": "새만금 AI데이터센터에 10조 베팅 연초 발표보다 투자액 72% 급증 AI로 로봇동작 훈련·신차 충돌실험 전력은 GW급 태양광 설비로 공급현대자동차그룹이 새만금 인공지능(AI) 데..",
+      "category_score": 95,
+      "score_reason": "피지컬 AI(로보틱스)에 대한 대규모 투자는 제조업의 AX(AI 전환)가 단순 소프트웨어를 넘어 물리적 현장으로 완전히 이동했음을 보여줌.",
+      "keywords": [
+        "피지컬 AI",
+        "로보틱스",
+        "제조업 AX"
+      ],
+      "planning_insight": "제조/물류 산업 내 AI 적용 사례는 B2B 콘텐츠 마케팅 시 기술적 신뢰도를 확보하는 강력한 콘텐츠 소스가 됨.",
+      "integrated_score": 92,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "제조업의 AI 전환(AX)이 소프트웨어를 넘어 물리적 현장으로 확장되는 '피지컬 AI' 트렌드",
+      "importance_reason": "디지털 세계에 머물던 AI가 자율주행, 로봇 동작 훈련 등 물리적 환경으로 이동함에 따라 제조업 및 물류 시장의 콘텐츠 전략도 기술 중심적 깊이로 확장되어야 함."
+    },
+    {
+      "rank": 4,
+      "id": "36cb3e3c4ca0ea130bbfd12ded8e5f16cf3eee34caec86814bfa18a8006c84be",
+      "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.30020",
+      "published_at": "2026-12-21T14:00:00+09:00",
+      "summary": "arXiv:2612.30020v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) passes the top k passages of a retrieval pipeline to the LLM that answers. For a multi-hop question, the evidence is complete only when the top k holds every passage of the question's evidence chain. But top-k selection scores each passage on its own, by how well it matches the question. The passage that completes a chain is often linked to the others only through a bridge entity the question never names, so it…",
+      "category_score": 95,
+      "score_reason": "RAG 시스템의 성능을 결정짓는 핵심 요소인 검색 파이프라인(Top-k)의 한계를 극복하는 기술로, 기업 내부 데이터 기반 답변 정확도 개선에 필수적임.",
+      "keywords": [
+        "RAG",
+        "LLM 최적화",
+        "검색 파이프라인"
+      ],
+      "planning_insight": "사내 데이터 기반의 QA 시스템이나 콘텐츠 추천 엔진 구축 시, 정보 누락 문제 해결을 위한 데이터 파이프라인 설계 전략으로 적용 가능.",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "RAG 시스템의 검색 성능을 저해하는 Top-k 절단 문제 해결을 위한 기술적 접근법",
+      "importance_reason": "기업 내부 지식을 활용한 AI 콘텐츠 및 챗봇 제작 시 답변의 정확성을 높이기 위해 필수적으로 해결해야 할 기술적 난제임."
+    },
+    {
+      "rank": 5,
+      "id": "b2ec1054f30665916d43bd154288186c6133174a278eb737918718c0efc4bb50",
+      "title": "“AI가 코딩하자 신입 자리가 사라졌다”…기술직 채용 29%↓",
+      "source": "매일경제 기업",
+      "group": "news",
+      "category": "business",
+      "url": "https://www.mk.co.kr/news/society/12239878",
+      "published_at": "2026-12-22T06:28:22+09:00",
+      "summary": "인공지능(AI) 코딩 도구를 도입한 다국적 기업의 기술직 신규 채용이 29% 감소했다는 연구 결과가 나왔다. AI 확산에 따른 고용시장 충격이 기존 직원의 해고보다는 신입 직원의 ..",
+      "category_score": 92,
+      "score_reason": "AI가 고용 시장과 기술직 채용에 실질적인 영향을 미치기 시작했다는 데이터 기반의 분석은 사회·경제적 파급력이 매우 큼.",
+      "keywords": [
+        "AI 고용시장",
+        "직무 변화",
+        "업무 생산성"
+      ],
+      "planning_insight": "AI와 공존하는 시대의 커리어 생존법이나 'AI 협업 업무 가이드'와 같은 실무형 콘텐츠를 기획하는 데 기반 데이터로 활용 가능.",
+      "integrated_score": 88,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 21,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "AI 코딩 도구 도입이 기술직 채용에 미치는 영향과 노동 시장의 변화",
+      "importance_reason": "AI 기술이 실질적으로 고용과 직무에 어떤 영향을 미치는지 보여주는 데이터로, 현재 기업 및 콘텐츠 기획자들에게 가장 현실적인 인사이트를 제공함."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 84,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 34,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그",
+        "매일경제 기업",
+        "무신사 테크",
+        "토스 기술블로그"
+      ]
+    },
+    {
+      "keyword": "분석",
+      "count": 20,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 20,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea"
+      ]
+    },
+    {
+      "keyword": "브랜드",
+      "count": 11,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "AI 기술이 단순한 사무 보조를 넘어 고객 대리인(에이전트)과 물리적 제어(피지컬 AI)의 영역으로 빠르게 확장되고 있습니다.",
+    "데이터 인프라 및 검색 정확도(RAG)를 높이는 기술적 내실 다지기가 마케팅 성과와 직결되는 핵심 동력으로 자리 잡았습니다.",
+    "기업들은 AI 도입으로 인한 직무 변화와 생산성 효율 간의 괴리를 극복하기 위해 실질적인 운영 전략 및 가이드 구축에 집중하고 있습니다."
+  ],
+  "method": "gemini",
+  "fallback_used": false,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "gemini",
+    "ai_data": "gemini"
+  }
+}

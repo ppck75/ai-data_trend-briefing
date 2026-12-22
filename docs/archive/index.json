@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-22T03:07:23.039955+09:00",
+  "updated_at": "2026-12-22T12:27:37.394553+09:00",
   "archives": [
+    {
+      "id": "2026-12-22_12-35",
+      "date": "2026-12-22",
+      "time": "12:35",
+      "label": "2026-12-22 12:35",
+      "generated_at": "2026-12-22T12:27:24.885083+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "분석",
+        "플랫폼",
+        "브랜드"
+      ],
+      "integrated_titles": [
+        "고객 대신 전화 거는 AI...통신사 고객센터도 바뀐다",
+        "오디언스 엔진을 떠받치는 데이터 인프라",
+        "현대차, 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
+        "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+        "“AI가 코딩하자 신입 자리가 사라졌다”…기술직 채용 29%↓"
+      ],
+      "path_json": "archive/2026-12-22/12-35.json",
+      "path_md": "archive/2026-12-22/12-35.md"
+    },
     {
       "id": "2026-12-22_03-07",
       "date": "2026-12-22",
