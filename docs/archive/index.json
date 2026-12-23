@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-23T01:05:22.532790+09:00",
+  "updated_at": "2026-12-23T11:47:08.229622+09:00",
   "archives": [
+    {
+      "id": "2026-12-23_12-35",
+      "date": "2026-12-23",
+      "time": "12:35",
+      "label": "2026-12-23 12:35",
+      "generated_at": "2026-12-23T11:46:53.603107+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "분석",
+        "플랫폼",
+        "model"
+      ],
+      "integrated_titles": [
+        "LGU+, 차량용 AI '익시 드라이빙' 출시…렉스턴에 첫 탑재",
+        "[카드뉴스] 사라졌던 실시간 검색어, 왜 다시 올까요",
+        "페이퍼 제로 #4: 스캐너에 올리면 끝, 버튼 한 번으로 OCR까지",
+        "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "사람 대신 AI 감시 맡겼더니…\"앤트로픽 AI마저 거짓말\""
+      ],
+      "path_json": "archive/2026-12-23/12-35.json",
+      "path_md": "archive/2026-12-23/12-35.md"
+    },
     {
       "id": "2026-12-23_01-04",
       "date": "2026-12-23",
