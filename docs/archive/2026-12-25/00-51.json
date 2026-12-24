@@ -1,0 +1,536 @@
+{
+  "briefing_date": "2026-12-25",
+  "generated_at": "2026-12-25T00:51:33.912164+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 177,
+    "tech_blog": 9,
+    "ai_data": 14
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "32c1fa48c4cdc6eee7316bcccc33529e62ad091b2957fd9ef72a7b3943f5ff0e",
+        "title": "'결제창이 사라진다'…국내 PG, AI에이전트 인프라 전환 시험대",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261223145303",
+        "published_at": "2026-12-23T15:05:59+09:00",
+        "summary": "[지디넷코리아]지난 20여 년간 국내 온라인 상거래의 관문 역할을 해온 전통 전자지급결제대행사(PG) 업계가 구조적 전환점에 섰다. 온라인 결제창 자체를 건너뛰는 ‘AI 에이전트 결제’가 빠르게 현실화하면서 기존 사업 모델의 근간이 흔들리고 있기 때문이다.23일 결제업계에 따르면 글로벌 빅테크를 중심으로 AI가 상품 탐색부터 결제까지 대신 처리하는 ‘에이전트 커머스’ 상용화가 속도를 내고 있다. 오픈AI가 지난달 ‘챗GPT 월렛’을 상용 출시한 데 이어 메타도 미국·유럽 등 68개국에서 결제 기능을 지원하고 있으며, 구글(제미나이)과 앤트로픽(클로드) 역시 결제 연동을 추진 중이다. 글로벌 컨설팅사 맥킨지는 2030년 글로벌 B2C 소매 분야에서만 에이전트 커머스 거래액이 3조~5조 달러(약 5000조원)에 달할 것으로 추산했다.겉으로 보면 국내 PG 시장은 외형 성장을 이어가고 있지만, 수익성의 속살은 위태롭다. 국내 PG 최초로 연간 거래액 50조 원을 돌파한 NHN KCP(2…",
+        "category_score": 98,
+        "score_reason": "결제창이 사라지는 '에이전트 커머스'의 등장은 플랫폼과 커머스 비즈니스 모델을 근본적으로 뒤흔드는 메가 트렌드임.",
+        "keywords": [
+          "AI 에이전트",
+          "커머스",
+          "결제 플랫폼"
+        ],
+        "planning_insight": "UI/UX 중심에서 AI 에이전트 간 API 연결 및 데이터 상호운용성 중심으로 커머스 전략 재설계가 필요함."
+      },
+      {
+        "rank": 2,
+        "id": "fe24692ed57a77b2474d3a5e5cb2abee6ab4e72d16c2671be27955e2c5389c54",
+        "title": "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224084614",
+        "published_at": "2026-12-24T09:04:23+09:00",
+        "summary": "[지디넷코리아]딜리버드코리아가 국내외 거래 데이터·글로벌 이커머스 시장 동향을 분석해 내년 역직구 시장을 이끌 핵심 키워드 'N.E.O.N.'을 선정했다. 밝은 네온사인처럼 글로벌 역직구 시장에서 K-브랜드가 주목해야 할 흐름·성장 기회를 비춘다는 의미다.24일 딜리버드코리아에 따르면, N.E.O.N. 각 글자는 ▲N(New Demand for K-Products, 한국 상품 수요 확대) ▲E(Evolving AI Shopping, AI 쇼핑 확산) ▲O(Opportunities Across New Markets, 해외 판매 시장 다변화) ▲N(Needs-driven Shopping, 소비자 니즈 중심의 쇼핑) 등 네 가지를 뜻한다.한국 상품 수요는 한류 콘텐츠를 넘어 상품·서비스 소비로 확장되고 있다. 한국국제문화교류진흥원의 '2026 해외한류실태조사'에서 해외 한류 경험자의 64.8%가 한국 제품·서비스 구매·이용에 한류 영향을 받는다고 응답했다. 딜리버드코리아의 지난해 연간…",
+        "category_score": 95,
+        "score_reason": "글로벌 역직구 시장의 핵심 키워드(AI 쇼핑, 수요 확대)를 제시하여 이커머스 업계의 실행 가능한 전략적 방향성을 명확히 함.",
+        "keywords": [
+          "역직구",
+          "이커머스",
+          "K-브랜드"
+        ],
+        "planning_insight": "글로벌 시장 타겟팅 시 현지화된 AI 쇼핑 경험과 K-상품 수요를 결합한 데이터 기반 마케팅 최적화가 핵심."
+      },
+      {
+        "rank": 3,
+        "id": "be42a70e06fe680f673ee05ec1ee999d59c87a6d64db9d7e58abb89bf67ce5fd",
+        "title": "AI 에이전트 수십만 개 업무 투입…인공지능 '통제 불능' 우려",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224092116",
+        "published_at": "2026-12-24T09:27:40+09:00",
+        "summary": "[지디넷코리아]앤트로픽, 오픈AI, 구글 딥마인드 등 선도 연구소가 만든 인공지능(AI)을 인간이 통제할 수 있는지에 대한 의문이 커지고 있다. 월스트리트저널(WSJ)은 비영리 단체 모델 평가 및 위협 연구소(METR)의 연구 결과를 인용해 앤트로픽 사내에서 수십만 개의 AI 에이전트가 업무를 수행하며 매일 레딧(Reddit) 사용자들이 올리는 분량만큼 많은 메시지를 게시하고 있다고 23일(현지시간) 보도했다.월스트리트저널은 이 같은 조사 결과가 AI 안전 옹호론자들의 우려를 키우고 있다고 전했다. 인간이 AI 에이전트 군단의 해로운 결정을 막을 실질적 능력이 거의 없는 상태에서 이들을 '보모처럼 돌보고' 있다는 지적이다.주요 AI 연구소는 대규모 자율 멀티 에이전트 시스템에 업무 위임을 늘리고 있다. 이 에이전트들은 코드 작성부터 차세대 AI 모델의 사전 학습 지원, 다른 에이전트 작업 감시까지 수행한다. 일부 독립 연구자가 우려를 표하지만, 글로벌 주도권 경쟁에 뛰어든 개발사들…",
+        "category_score": 92,
+        "score_reason": "수십만 개의 AI 에이전트 투입에 따른 '통제 불능' 이슈는 향후 AI 운영 및 윤리, 규제와 관련해 모든 플랫폼 기업이 직면할 핵심 리스크임.",
+        "keywords": [
+          "AI 에이전트",
+          "AI 거버넌스",
+          "플랫폼 전략"
+        ],
+        "planning_insight": "AI 에이전트 배포 시 모니터링 시스템(Guardrail) 구축과 책임 있는 AI(Responsible AI) 전략이 서비스 안정성의 척도가 될 것."
+      },
+      {
+        "rank": 4,
+        "id": "c2a676593d17083fcf651e82b98f97f40ae46e45fdf0cd8638e4dffc1623d1f0",
+        "title": "'K팝'은 카카오엔터, '웹툰'은 픽코마...카카오 콘텐츠 새판 짜는 이유",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224112128",
+        "published_at": "2026-12-24T13:53:25+09:00",
+        "summary": "[지디넷코리아]팬데믹 기간 빠르게 성장했던 웹툰 시장 성장세가 둔화되고 숏폼 영상 등으로 콘텐츠 소비가 다양해지는 가운데 카카오가 6년 만에 콘텐츠 사업 구조를 다시 짠다. 북미와 유럽, 동남아시아 등에서 잇따라 플랫폼 사업을 정리한 카카오가 이번에는 그룹 내 콘텐츠 사업을 음악·미디어와 스토리로 나눠 각각의 수익성을 높이기로 했다.카카오엔터테인먼트는 음악과 영상 콘텐츠를 기반으로 공연·티켓·커머스 등 글로벌 팬덤 사업을 확대한다. 일본에서 디지털 만화 플랫폼을 운영해 온 카카오픽코마는 카카오엔터의 국내 웹툰·웹소설 사업을 인수해 IP 발굴과 제작, 유통 역량을 결합한다.AI를 중심으로 새 판을 짜고 있는 카카오가 그룹 내 사업들을 교통정리 하면서 선택과 집중을 지속해 나가고 있다.24일 관련 업계에 따르면 카카오엔터테인먼트는 최근 이사회를 열고 스토리 사업부문 일부를 물적분할한 뒤 카카오픽코마에 매각하는 안을 의결했다.회사는 내년 1월 주주총회를 거쳐 3월 신설 법인 카카오페이지…",
+        "category_score": 89,
+        "score_reason": "빅테크 플랫폼이 AI를 중심으로 콘텐츠 IP와 유통 구조를 재편하는 과정은 미디어 플랫폼 산업의 변화를 선도하는 신호탄임.",
+        "keywords": [
+          "카카오",
+          "플랫폼",
+          "IP 비즈니스"
+        ],
+        "planning_insight": "단순 플랫폼 점유율 확보가 아닌, AI 기술을 결합한 IP 발굴과 글로벌 팬덤 수익화 모델로의 전환이 필수적임."
+      },
+      {
+        "rank": 5,
+        "id": "d4d7e2e4d3c8a3e51f4f9a51805ea96021b2c59682068d46789d598a9376b846",
+        "title": "미트박스, AI 영업사원 서비스 확대…대화로 축산물 주문·결제",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224170554",
+        "published_at": "2026-12-24T17:24:52+09:00",
+        "summary": "[지디넷코리아]축산물 유통 플랫폼 미트박스가 인공지능(AI)을 활용해 식당과 정육점 등 사업자 고객의 상품 구매 편의성을 높인다.미트박스글로벌은 AI 기반 영업사원 서비스 ‘AI.M(에임)’을 전체 회원 대상으로 제공한다고 24일 밝혔다.에임은 미트박스가 축적한 축산물 거래 데이터를 바탕으로 상품 검색부터 시세 조회, 가격 비교, 주문 및 결제까지 대화형으로 지원하는 서비스다.이용자가 미트박스 앱이나 PC에서 “삼겹살 시세 보여줘”라고 입력하면 당일 시세와 전일·전주 대비 가격 변동 추이를 확인할 수 있다.기존 거래처에서 받은 영수증 사진을 첨부해 미트박스 상품과 가격을 비교하는 기능도 제공한다. 대화 화면에서 상품을 장바구니에 담고 주문과 결제를 진행하거나 배송 현황을 확인할 수 있다.AI는 축산물의 부위와 등급, 원산지, 냉장·냉동 여부, 배송일, 최소 주문 수량 등 구매 조건을 비교해 제공하며 최종 상품 선택과 주문 여부는 고객이 직접 결정한다.미트박스는 지난 4월 일부 회원…",
+        "category_score": 87,
+        "score_reason": "B2B 축산 플랫폼에서 AI 영업사원을 통한 실시간 대화형 주문·결제 전환은 전통 산업의 AX(AI 전환) 성공 사례로 확장 가능성이 매우 높음.",
+        "keywords": [
+          "B2B 커머스",
+          "AI 에이전트",
+          "디지털 전환"
+        ],
+        "planning_insight": "B2B 영업 현장에서의 데이터 축적과 AI 자동화는 고객 충성도 및 운영 효율성을 극대화하는 강력한 락인(Lock-in) 전략."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "0a81e686d71e2ec8c1e9a23a4eea55afd292ca7f996a0c90b3225d4afbed54bf",
+        "title": "하루 160억 건의 이벤트를 필요한 팀에 실시간으로: Event Bus",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-160%EC%96%B5-%EA%B1%B4%EC%9D%98-%EC%9D%B4%EB%B2%A4%ED%8A%B8%EB%A5%BC-%ED%95%84%EC%9A%94%ED%95%9C-%ED%8C%80%EC%97%90-%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%9C%BC%EB%A1%9C-event-bus-56851bab985a",
+        "published_at": "2026-12-24T11:16:16+09:00",
+        "summary": "AI Generated Image 안녕하세요, 당근 데이터 가치화 팀의 Software Engineer, Data 다니엘레예요. 당근에서는 한국에서만 하루 약 160억 건의 사용자 행동 이벤트가 만들어져요. Event Bus는 이 스트림을 한 번만 읽고, 각 팀이 구독한 이벤트만 골라 팀별 토픽으로 실시간 전달하는 전사 플랫폼이에요. 지금은 10개 이상의 팀에 하루 약 84억 건을 전달하고 있어요. 실시간 이벤트를 쓰기 어려웠던 이유 당근 앱 클라이언트와 서버에서 일어나는 사용자 행동은 KarrotAnalytics라는 이벤트 로그로 하루 약 160억 건씩 쌓여요. 이 로그는 AWS의 나라별 리전에 있는 Kafka(Amazon MSK) 토픽 하나로 모인 뒤 BigQuery에 적재돼요. 실시간으로 로그를 사용하려면 팀마다 이 토픽에 직접 연결해 처리 파이프라인을 만들어야 했어요. 별도의 파이프라인이 없는 팀은 30분마다 중복을 제거해 적재하는 BigQuery 테이블에서만 로그를 확인할…",
+        "category_score": 61,
+        "score_reason": "데이터, 플랫폼, 로그 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "데이터",
+          "플랫폼",
+          "로그",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 데이터, 플랫폼, 로그 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 2,
+        "id": "a23bc55cb0d7d093274cff99bb647ff8a0efc916e2802b0b246ab9d00a767ee6",
+        "title": "AI 에이전트와 함께 한 2026년, D2 연말결산",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/news/8635019",
+        "published_at": "2026-12-24T13:25:33+09:00",
+        "summary": "2026년, NAVER D2를 통해 네이버 개발자 뿐만 아니라 다양한 직군에서 AI와 동료로 함께 일하며 현장에서 마주한 문제와 해결 과정을 어느 해 보다 다양한 시각으로 전달했습니다. 올해의 글 비슷한 질문을 여러번 볼 수 있었습니다. ​ ​ AI가 코드를 쓰고 업무를 대신 수행하는 시대에, 개발자는 무엇을 설계하고 어떻게 결과를 믿을 수 있을까요? ​ 올해 AI는 요청하는 코드만 작성하는데서 멈추지 않았습니다. 장애를 먼저 분석하고, 팀 지식을 찾아 답하고, 코드를 실험하며 테스트를 만들고, 비개발자의 아이디어를 실제 서비스로 만들었습니다. 도구보다는 동료에 가까운 모습이었습니다. 한편 기본기의 비중도 커졌습니다. 대규모 시스템을 안정적으로 운영하는 일, 결과를 검증하는 기준, 오래된 시스템을 안전하게 바꾸는 경험이 그렇습니다. ​ 1. AI가 도구에서 함께 일하는 동료가 됐습니다 ​ 올해 가장 크게 달라진 점은 AI 에이전트가 실험 단계를 넘어 실제 업무와 운영 환경에서 일하…",
+        "category_score": 51,
+        "score_reason": "실험, 분석, AI 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "실험",
+          "분석",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 실험, 분석, AI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 3,
+        "id": "187c3c5ad72fe8bf4f53a4c64455f7f77496d359229a8d55ff6fa6bf0a839d62",
+        "title": "토스증권 데이터 플랫폼 쿠버네티스의 Capacity Engineering",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/data-platform-kubernetes",
+        "published_at": "2026-12-24T13:31:00+09:00",
+        "summary": "필요한 순간에, 필요한 곳에 컴퓨팅 자원을 공급하기",
+        "category_score": 49,
+        "score_reason": "데이터, 플랫폼 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "데이터",
+          "플랫폼"
+        ],
+        "planning_insight": "이 항목은 데이터, 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 4,
+        "id": "c6ec04bc8fc1dba61db7def83f0481b19266fa4f84b1f4a53c396f5800c77f45",
+        "title": "하루 5만 개의 Spark 애플리케이션을 관측하고 최적화하기",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-5%EB%A7%8C-%EA%B0%9C%EC%9D%98-spark-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%EA%B4%80%EC%B8%A1%ED%95%98%EA%B3%A0-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0-16ecf72037a4",
+        "published_at": "2026-12-24T17:29:23+09:00",
+        "summary": "안녕하세요, 당근 데이터가치화팀의 라미예요! 데이터가치화팀에 합류한 뒤 당근의 여러 서비스에서 발생하는 데이터를 BigQuery로 옮기는 데이터 전송 플랫폼인 DT(Data Transfer) Platform 을 주로 개발하고 운영했어요. DT Platform은 Apache Spark를 데이터 전송 엔진으로 사용해요. 새로운 데이터 소스를 연동하는 과정에서 Spark의 실행 구조와 메모리 관리, 데이터 분할 방식 등을 깊이 살펴보게 됐어요. 그러던 중 Spark 애플리케이션 하나가 눈에 띄었어요. 데이터를 처리할 executor가 20개나 할당되어 있었는데 실제로 실행된 task는 하나뿐이었거든요. 데이터는 문제없이 옮겨지고 있었지만, 할당된 코어에 task가 배정되어 있던 시간의 비율은 4%에 불과했어요 . 데이터를 문제없이 옮기고 있다는 사실만으로는 리소스를 효율적으로 사용하고 있는지 알 수 없겠다는 생각이 들었어요. 다른 Spark 애플리케이션에서도 비슷한 문제가 발생하는지 궁…",
+        "category_score": 48,
+        "score_reason": "데이터, 플랫폼 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "데이터",
+          "플랫폼"
+        ],
+        "planning_insight": "이 항목은 데이터, 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      },
+      {
+        "rank": 5,
+        "id": "de4af96a5bc10f303adf811968bc3c4ea744b8ebbcf6a0ac040a2122aff87c94",
+        "title": "16 billion events a day, delivered in real time to the teams that need them: Event Bus",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/16-billion-events-a-day-delivered-in-real-time-to-the-teams-that-need-them-event-bus-e83cc2f9a32e",
+        "published_at": "2026-12-24T11:17:34+09:00",
+        "summary": "AI Generated Image Hi, I’m Daniele, a Software Engineer, Data at Karrot. In Korea alone, Karrot generates about 16 billion user behavior events a day. Event Bus is a company-wide platform that reads this stream once, picks out the events each team has subscribed to, and delivers them to per-team topics in real time. Today it delivers about 8.4 billion events a day to more than ten teams. Why real-time events were hard to get Everything users do in the Karrot app, on both the client and the serv…",
+        "category_score": 40,
+        "score_reason": "AI 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "AI"
+        ],
+        "planning_insight": "이 항목은 AI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "cecb28d39c27a85b6280655fb15a7924b2a7b95ad276c8cad44257e3526171ab",
+        "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.35593",
+        "published_at": "2026-12-23T14:00:00+09:00",
+        "summary": "arXiv:2612.35593v1 Announce Type: new Abstract: Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer u…",
+        "category_score": 95,
+        "score_reason": "실시간 컴퓨터 제어 에이전트(CUA)의 등장은 콘텐츠 제작 자동화의 패러다임을 바꿀 핵심 기술임.",
+        "keywords": [
+          "AI 에이전트",
+          "멀티모달",
+          "자동화"
+        ],
+        "planning_insight": "단순 텍스트 생성을 넘어, 실제 데스크톱 환경에서 도구를 조작하는 에이전트 도입을 통해 복잡한 콘텐츠 운영 워크플로우를 완전히 자동화할 수 있음."
+      },
+      {
+        "rank": 2,
+        "id": "40bb52a437b180d4685e21b726a8c6ac016a85b84b596e55f3f909161e441734",
+        "title": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.35696",
+        "published_at": "2026-12-23T14:00:00+09:00",
+        "summary": "arXiv:2612.35696v1 Announce Type: new Abstract: Function calling is a core capability of large language model (LLM) agents, enabling them to interact with external tools. A key challenge is deciding whether any available tool can fulfill the user request, especially when a tool looks relevant but cannot fulfill it. We investigate post-training for direct function calling and find that supervised fine-tuning (SFT) substantially improves accuracy, with limited further gains from DPO or GRPO. Afte…",
+        "category_score": 92,
+        "score_reason": "LLM 에이전트의 핵심인 'Function Calling' 고도화는 외부 데이터와 서비스 연동을 통한 동적 콘텐츠 생성을 가능하게 함.",
+        "keywords": [
+          "LLM",
+          "Function Calling",
+          "에이전트"
+        ],
+        "planning_insight": "기획자는 LLM이 외부 툴을 얼마나 정확하게 판단하고 호출하는지를 설계함으로써 서비스와 연결된 맞춤형 콘텐츠 생성 로직을 최적화할 수 있음."
+      },
+      {
+        "rank": 3,
+        "id": "479d6e4f20d449dea5ce8e7ea6b3d0bc5288b369af734ee31157efab9908e369",
+        "title": "Can a Contract Extraction System Match or Exceed Frontier Models' Scores at a Small Fraction of the Cost? A Benchmark on Brazilian Portuguese Contracts and Amendments",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.38005",
+        "published_at": "2026-12-24T14:00:00+09:00",
+        "summary": "arXiv:2612.38005v1 Announce Type: new Abstract: Contrix achieved the highest weighted score (90.19%) and the lowest estimated inference cost (USD 0.20) among four systems extracting structured information from Brazilian Portuguese contracts. The three frontier model configurations scored 89.13-89.81% at USD 1.88-4.29 for the same workload. At the reported token rates, Contrix cost 89.6-95.4% less. It also led on strict field accuracy, with 87.73% against 86.52-87.12%. The Contrix Contract Bench…",
+        "category_score": 90,
+        "score_reason": "경량화 모델을 통한 고효율 정보 추출 기법은 비용 효율적인 대량의 데이터 처리/분석 전략의 본보기가 됨.",
+        "keywords": [
+          "데이터 추출",
+          "비용 효율화",
+          "비즈니스 로직"
+        ],
+        "planning_insight": "무조건적인 거대 모델 사용보다 특정 작업에 최적화된 경량 모델 활용이 콘텐츠 추출 및 구조화 서비스 운영에서 압도적인 가성비를 창출함."
+      },
+      {
+        "rank": 4,
+        "id": "0df7f6ec51825e50d8c18b628155c479ceb763112112d4c4758ce86a0a686406",
+        "title": "Generating Data for Evidence-Grounded Scientific Question Answering",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.37856",
+        "published_at": "2026-12-24T14:00:00+09:00",
+        "summary": "arXiv:2612.37856v1 Announce Type: new Abstract: Large Language Models may generate plausible yet unsupported scientific answers when the available evidence is incomplete or insufficient. We introduce a data generation pipeline for evidence-grounded scientific QA. The pipeline generates scientific questions, retrieves supporting passages, assigns question-level groundability for questions, and samples structured reasoning traces and answers which are subsequently filtered through consistency-bas…",
+        "category_score": 88,
+        "score_reason": "증거 기반(Evidence-Grounded) 데이터 생성 파이프라인은 신뢰할 수 있는 RAG 기반 콘텐츠 제작을 위한 필수 인프라임.",
+        "keywords": [
+          "RAG",
+          "데이터 파이프라인",
+          "검증"
+        ],
+        "planning_insight": "할루시네이션을 방지하고 정확한 정보를 제공해야 하는 기획 환경에서 데이터 소싱부터 검증까지 이어지는 파이프라인 구축은 콘텐츠 신뢰도의 핵심임."
+      },
+      {
+        "rank": 5,
+        "id": "b92480328930f1cc337bdb7088ade776cd853aa5bbcb61d8a539470ec4f81d87",
+        "title": "Decision Assistants",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.37771",
+        "published_at": "2026-12-24T14:00:00+09:00",
+        "summary": "arXiv:2612.37771v1 Announce Type: new Abstract: As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, a…",
+        "category_score": 85,
+        "score_reason": "의사결정 보조(Decision Assistants) 모델은 전략적 기획 과정에서 인간의 판단을 돕는 LLM의 새로운 활용 가능성을 제시함.",
+        "keywords": [
+          "의사결정",
+          "AI 전략",
+          "실행 도구"
+        ],
+        "planning_insight": "단순 창작 보조를 넘어, 콘텐츠 전략 수립 시나리오에 따른 기대 효과를 예측하는 에이전트를 도입하여 기획자 개인의 업무 역량을 증폭시킬 수 있음."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "0a81e686d71e2ec8c1e9a23a4eea55afd292ca7f996a0c90b3225d4afbed54bf",
+      "title": "하루 160억 건의 이벤트를 필요한 팀에 실시간으로: Event Bus",
+      "source": "당근 기술블로그",
+      "group": "tech_blog",
+      "category": "community_platform",
+      "url": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-160%EC%96%B5-%EA%B1%B4%EC%9D%98-%EC%9D%B4%EB%B2%A4%ED%8A%B8%EB%A5%BC-%ED%95%84%EC%9A%94%ED%95%9C-%ED%8C%80%EC%97%90-%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%9C%BC%EB%A1%9C-event-bus-56851bab985a",
+      "published_at": "2026-12-24T11:16:16+09:00",
+      "summary": "AI Generated Image 안녕하세요, 당근 데이터 가치화 팀의 Software Engineer, Data 다니엘레예요. 당근에서는 한국에서만 하루 약 160억 건의 사용자 행동 이벤트가 만들어져요. Event Bus는 이 스트림을 한 번만 읽고, 각 팀이 구독한 이벤트만 골라 팀별 토픽으로 실시간 전달하는 전사 플랫폼이에요. 지금은 10개 이상의 팀에 하루 약 84억 건을 전달하고 있어요. 실시간 이벤트를 쓰기 어려웠던 이유 당근 앱 클라이언트와 서버에서 일어나는 사용자 행동은 KarrotAnalytics라는 이벤트 로그로 하루 약 160억 건씩 쌓여요. 이 로그는 AWS의 나라별 리전에 있는 Kafka(Amazon MSK) 토픽 하나로 모인 뒤 BigQuery에 적재돼요. 실시간으로 로그를 사용하려면 팀마다 이 토픽에 직접 연결해 처리 파이프라인을 만들어야 했어요. 별도의 파이프라인이 없는 팀은 30분마다 중복을 제거해 적재하는 BigQuery 테이블에서만 로그를 확인할…",
+      "category_score": 61,
+      "score_reason": "데이터, 플랫폼, 로그 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "데이터",
+        "플랫폼",
+        "로그",
+        "AI"
+      ],
+      "planning_insight": "이 항목은 데이터, 플랫폼, 로그 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 66,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 15,
+        "market_consumer_impact": 12
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "AI Generated Image 안녕하세요, 당근 데이터 가치화 팀의 Software Engineer, Data 다니엘레예요. 당근에서는 한국에서만 하루 약 160억 건의 사용자 행동 이벤트가 만들어져요. Even…",
+      "importance_reason": "데이터, 플랫폼, 로그 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 2,
+      "id": "187c3c5ad72fe8bf4f53a4c64455f7f77496d359229a8d55ff6fa6bf0a839d62",
+      "title": "토스증권 데이터 플랫폼 쿠버네티스의 Capacity Engineering",
+      "source": "토스 기술블로그",
+      "group": "tech_blog",
+      "category": "product_tech",
+      "url": "https://toss.tech/article/data-platform-kubernetes",
+      "published_at": "2026-12-24T13:31:00+09:00",
+      "summary": "필요한 순간에, 필요한 곳에 컴퓨팅 자원을 공급하기",
+      "category_score": 49,
+      "score_reason": "데이터, 플랫폼 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "데이터",
+        "플랫폼"
+      ],
+      "planning_insight": "이 항목은 데이터, 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 62,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 11,
+        "market_consumer_impact": 12
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "필요한 순간에, 필요한 곳에 컴퓨팅 자원을 공급하기",
+      "importance_reason": "데이터, 플랫폼 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 3,
+      "id": "c6ec04bc8fc1dba61db7def83f0481b19266fa4f84b1f4a53c396f5800c77f45",
+      "title": "하루 5만 개의 Spark 애플리케이션을 관측하고 최적화하기",
+      "source": "당근 기술블로그",
+      "group": "tech_blog",
+      "category": "community_platform",
+      "url": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-5%EB%A7%8C-%EA%B0%9C%EC%9D%98-spark-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%EA%B4%80%EC%B8%A1%ED%95%98%EA%B3%A0-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0-16ecf72037a4",
+      "published_at": "2026-12-24T17:29:23+09:00",
+      "summary": "안녕하세요, 당근 데이터가치화팀의 라미예요! 데이터가치화팀에 합류한 뒤 당근의 여러 서비스에서 발생하는 데이터를 BigQuery로 옮기는 데이터 전송 플랫폼인 DT(Data Transfer) Platform 을 주로 개발하고 운영했어요. DT Platform은 Apache Spark를 데이터 전송 엔진으로 사용해요. 새로운 데이터 소스를 연동하는 과정에서 Spark의 실행 구조와 메모리 관리, 데이터 분할 방식 등을 깊이 살펴보게 됐어요. 그러던 중 Spark 애플리케이션 하나가 눈에 띄었어요. 데이터를 처리할 executor가 20개나 할당되어 있었는데 실제로 실행된 task는 하나뿐이었거든요. 데이터는 문제없이 옮겨지고 있었지만, 할당된 코어에 task가 배정되어 있던 시간의 비율은 4%에 불과했어요 . 데이터를 문제없이 옮기고 있다는 사실만으로는 리소스를 효율적으로 사용하고 있는지 알 수 없겠다는 생각이 들었어요. 다른 Spark 애플리케이션에서도 비슷한 문제가 발생하는지 궁…",
+      "category_score": 48,
+      "score_reason": "데이터, 플랫폼 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "데이터",
+        "플랫폼"
+      ],
+      "planning_insight": "이 항목은 데이터, 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 62,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 11,
+        "market_consumer_impact": 12
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "안녕하세요, 당근 데이터가치화팀의 라미예요! 데이터가치화팀에 합류한 뒤 당근의 여러 서비스에서 발생하는 데이터를 BigQuery로 옮기는 데이터 전송 플랫폼인 DT(Data Transfer) Platform 을 주로…",
+      "importance_reason": "데이터, 플랫폼 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 4,
+      "id": "a23bc55cb0d7d093274cff99bb647ff8a0efc916e2802b0b246ab9d00a767ee6",
+      "title": "AI 에이전트와 함께 한 2026년, D2 연말결산",
+      "source": "네이버 D2",
+      "group": "tech_blog",
+      "category": "search_ai",
+      "url": "https://d2.naver.com/news/8635019",
+      "published_at": "2026-12-24T13:25:33+09:00",
+      "summary": "2026년, NAVER D2를 통해 네이버 개발자 뿐만 아니라 다양한 직군에서 AI와 동료로 함께 일하며 현장에서 마주한 문제와 해결 과정을 어느 해 보다 다양한 시각으로 전달했습니다. 올해의 글 비슷한 질문을 여러번 볼 수 있었습니다. ​ ​ AI가 코드를 쓰고 업무를 대신 수행하는 시대에, 개발자는 무엇을 설계하고 어떻게 결과를 믿을 수 있을까요? ​ 올해 AI는 요청하는 코드만 작성하는데서 멈추지 않았습니다. 장애를 먼저 분석하고, 팀 지식을 찾아 답하고, 코드를 실험하며 테스트를 만들고, 비개발자의 아이디어를 실제 서비스로 만들었습니다. 도구보다는 동료에 가까운 모습이었습니다. 한편 기본기의 비중도 커졌습니다. 대규모 시스템을 안정적으로 운영하는 일, 결과를 검증하는 기준, 오래된 시스템을 안전하게 바꾸는 경험이 그렇습니다. ​ 1. AI가 도구에서 함께 일하는 동료가 됐습니다 ​ 올해 가장 크게 달라진 점은 AI 에이전트가 실험 단계를 넘어 실제 업무와 운영 환경에서 일하…",
+      "category_score": 51,
+      "score_reason": "실험, 분석, AI 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+      "keywords": [
+        "실험",
+        "분석",
+        "AI"
+      ],
+      "planning_insight": "이 항목은 실험, 분석, AI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 58,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 11,
+        "market_consumer_impact": 8
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "2026년, NAVER D2를 통해 네이버 개발자 뿐만 아니라 다양한 직군에서 AI와 동료로 함께 일하며 현장에서 마주한 문제와 해결 과정을 어느 해 보다 다양한 시각으로 전달했습니다. 올해의 글 비슷한 질문을 여러…",
+      "importance_reason": "실험, 분석, AI 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    },
+    {
+      "rank": 5,
+      "id": "0df7f6ec51825e50d8c18b628155c479ceb763112112d4c4758ce86a0a686406",
+      "title": "Generating Data for Evidence-Grounded Scientific Question Answering",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.37856",
+      "published_at": "2026-12-24T14:00:00+09:00",
+      "summary": "arXiv:2612.37856v1 Announce Type: new Abstract: Large Language Models may generate plausible yet unsupported scientific answers when the available evidence is incomplete or insufficient. We introduce a data generation pipeline for evidence-grounded scientific QA. The pipeline generates scientific questions, retrieves supporting passages, assigns question-level groundability for questions, and samples structured reasoning traces and answers which are subsequently filtered through consistency-bas…",
+      "category_score": 88,
+      "score_reason": "증거 기반(Evidence-Grounded) 데이터 생성 파이프라인은 신뢰할 수 있는 RAG 기반 콘텐츠 제작을 위한 필수 인프라임.",
+      "keywords": [
+        "RAG",
+        "데이터 파이프라인",
+        "검증"
+      ],
+      "planning_insight": "이 항목은 RAG, 데이터 파이프라인, 검증 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 57,
+      "criteria_scores": {
+        "content_strategy": 10,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 16,
+        "market_consumer_impact": 8
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "arXiv:2612.37856v1 Announce Type: new Abstract: Large Language Models may generate plausible yet unsupported scientific…",
+      "importance_reason": "RAG, 데이터 파이프라인, 검증 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 81,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "네이버 D2"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 24,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그",
+        "매일경제 기업",
+        "토스 기술블로그"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 19,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그",
+        "매일경제 기업",
+        "토스 기술블로그"
+      ]
+    },
+    {
+      "keyword": "콘텐츠",
+      "count": 13,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea"
+      ]
+    },
+    {
+      "keyword": "브랜드",
+      "count": 12,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "오늘 선별된 주요 흐름은 데이터, 플랫폼, AI, 로그, 실험 키워드를 중심으로 나타났습니다.",
+    "통합 Top 5에는 ai_data, tech_blog 그룹의 항목이 반영되었습니다.",
+    "콘텐츠 전략 관점에서는 반복 키워드와 원문을 함께 확인해 후속 리서치 주제로 확장하는 것이 좋습니다."
+  ],
+  "method": "gemini",
+  "fallback_used": true,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "fallback",
+    "ai_data": "gemini"
+  }
+}

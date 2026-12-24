@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-24T19:48:50.441474+09:00",
+  "updated_at": "2026-12-25T00:51:41.082604+09:00",
   "archives": [
+    {
+      "id": "2026-12-25_00-51",
+      "date": "2026-12-25",
+      "time": "00:51",
+      "label": "2026-12-25 00:51",
+      "generated_at": "2026-12-25T00:51:33.912164+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": true,
+      "top_keywords": [
+        "AI",
+        "플랫폼",
+        "데이터",
+        "콘텐츠",
+        "브랜드"
+      ],
+      "integrated_titles": [
+        "하루 160억 건의 이벤트를 필요한 팀에 실시간으로: Event Bus",
+        "토스증권 데이터 플랫폼 쿠버네티스의 Capacity Engineering",
+        "하루 5만 개의 Spark 애플리케이션을 관측하고 최적화하기",
+        "AI 에이전트와 함께 한 2026년, D2 연말결산",
+        "Generating Data for Evidence-Grounded Scientific Question Answering"
+      ],
+      "path_json": "archive/2026-12-25/00-51.json",
+      "path_md": "archive/2026-12-25/00-51.md"
+    },
     {
       "id": "2026-12-24_19-48",
       "date": "2026-12-24",
