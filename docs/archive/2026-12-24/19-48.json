@@ -1,0 +1,552 @@
+{
+  "briefing_date": "2026-12-24",
+  "generated_at": "2026-12-24T19:48:35.893212+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 173,
+    "tech_blog": 7,
+    "ai_data": 20
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "32c1fa48c4cdc6eee7316bcccc33529e62ad091b2957fd9ef72a7b3943f5ff0e",
+        "title": "'결제창이 사라진다'…국내 PG, AI에이전트 인프라 전환 시험대",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261223145303",
+        "published_at": "2026-12-23T15:05:59+09:00",
+        "summary": "[지디넷코리아]지난 20여 년간 국내 온라인 상거래의 관문 역할을 해온 전통 전자지급결제대행사(PG) 업계가 구조적 전환점에 섰다. 온라인 결제창 자체를 건너뛰는 ‘AI 에이전트 결제’가 빠르게 현실화하면서 기존 사업 모델의 근간이 흔들리고 있기 때문이다.23일 결제업계에 따르면 글로벌 빅테크를 중심으로 AI가 상품 탐색부터 결제까지 대신 처리하는 ‘에이전트 커머스’ 상용화가 속도를 내고 있다. 오픈AI가 지난달 ‘챗GPT 월렛’을 상용 출시한 데 이어 메타도 미국·유럽 등 68개국에서 결제 기능을 지원하고 있으며, 구글(제미나이)과 앤트로픽(클로드) 역시 결제 연동을 추진 중이다. 글로벌 컨설팅사 맥킨지는 2030년 글로벌 B2C 소매 분야에서만 에이전트 커머스 거래액이 3조~5조 달러(약 5000조원)에 달할 것으로 추산했다.겉으로 보면 국내 PG 시장은 외형 성장을 이어가고 있지만, 수익성의 속살은 위태롭다. 국내 PG 최초로 연간 거래액 50조 원을 돌파한 NHN KCP(2…",
+        "category_score": 98,
+        "score_reason": "전통적인 상거래 결제 방식(PG)을 파괴하고 'AI 에이전트 커머스'로 패러다임이 이동하는 시장의 근본적인 변화 신호를 포착함.",
+        "keywords": [
+          "AI 에이전트",
+          "커머스",
+          "결제"
+        ],
+        "planning_insight": "결제창이 사라지는 시대에 맞춰, 검색부터 구매까지의 고객 여정을 통합 관리하는 에이전트 중심의 마케팅 전략 수립이 필요함."
+      },
+      {
+        "rank": 2,
+        "id": "fe24692ed57a77b2474d3a5e5cb2abee6ab4e72d16c2671be27955e2c5389c54",
+        "title": "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224084614",
+        "published_at": "2026-12-24T09:04:23+09:00",
+        "summary": "[지디넷코리아]딜리버드코리아가 국내외 거래 데이터·글로벌 이커머스 시장 동향을 분석해 내년 역직구 시장을 이끌 핵심 키워드 'N.E.O.N.'을 선정했다. 밝은 네온사인처럼 글로벌 역직구 시장에서 K-브랜드가 주목해야 할 흐름·성장 기회를 비춘다는 의미다.24일 딜리버드코리아에 따르면, N.E.O.N. 각 글자는 ▲N(New Demand for K-Products, 한국 상품 수요 확대) ▲E(Evolving AI Shopping, AI 쇼핑 확산) ▲O(Opportunities Across New Markets, 해외 판매 시장 다변화) ▲N(Needs-driven Shopping, 소비자 니즈 중심의 쇼핑) 등 네 가지를 뜻한다.한국 상품 수요는 한류 콘텐츠를 넘어 상품·서비스 소비로 확장되고 있다. 한국국제문화교류진흥원의 '2026 해외한류실태조사'에서 해외 한류 경험자의 64.8%가 한국 제품·서비스 구매·이용에 한류 영향을 받는다고 응답했다. 딜리버드코리아의 지난해 연간…",
+        "category_score": 95,
+        "score_reason": "글로벌 역직구 시장의 미래 트렌드 'N.E.O.N.'을 제시하며, AI 쇼핑과 시장 다변화라는 실질적 비즈니스 기회 요인을 명확히 분석함.",
+        "keywords": [
+          "글로벌 이커머스",
+          "역직구",
+          "AI 쇼핑"
+        ],
+        "planning_insight": "글로벌 커머스 확장 시 데이터 기반 AI 쇼핑 최적화와 소비자 니즈 중심의 개인화 전략이 성공의 핵심이 될 것임."
+      },
+      {
+        "rank": 3,
+        "id": "be42a70e06fe680f673ee05ec1ee999d59c87a6d64db9d7e58abb89bf67ce5fd",
+        "title": "AI 에이전트 수십만 개 업무 투입…인공지능 '통제 불능' 우려",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224092116",
+        "published_at": "2026-12-24T09:27:40+09:00",
+        "summary": "[지디넷코리아]앤트로픽, 오픈AI, 구글 딥마인드 등 선도 연구소가 만든 인공지능(AI)을 인간이 통제할 수 있는지에 대한 의문이 커지고 있다. 월스트리트저널(WSJ)은 비영리 단체 모델 평가 및 위협 연구소(METR)의 연구 결과를 인용해 앤트로픽 사내에서 수십만 개의 AI 에이전트가 업무를 수행하며 매일 레딧(Reddit) 사용자들이 올리는 분량만큼 많은 메시지를 게시하고 있다고 23일(현지시간) 보도했다.월스트리트저널은 이 같은 조사 결과가 AI 안전 옹호론자들의 우려를 키우고 있다고 전했다. 인간이 AI 에이전트 군단의 해로운 결정을 막을 실질적 능력이 거의 없는 상태에서 이들을 '보모처럼 돌보고' 있다는 지적이다.주요 AI 연구소는 대규모 자율 멀티 에이전트 시스템에 업무 위임을 늘리고 있다. 이 에이전트들은 코드 작성부터 차세대 AI 모델의 사전 학습 지원, 다른 에이전트 작업 감시까지 수행한다. 일부 독립 연구자가 우려를 표하지만, 글로벌 주도권 경쟁에 뛰어든 개발사들…",
+        "category_score": 92,
+        "score_reason": "수십만 개의 AI 에이전트가 자율 업무를 수행하는 현상을 통해 'AI 통제 불능'이라는 새로운 시장 리스크를 시사함.",
+        "keywords": [
+          "AI 에이전트",
+          "AI 거버넌스",
+          "리스크 관리"
+        ],
+        "planning_insight": "AI 자동화 도입 기업들에게 'AI 윤리 및 제어 가이드라인' 구축은 향후 브랜드 신뢰도를 결정짓는 필수 전략 요소가 될 것임."
+      },
+      {
+        "rank": 4,
+        "id": "c2a676593d17083fcf651e82b98f97f40ae46e45fdf0cd8638e4dffc1623d1f0",
+        "title": "'K팝'은 카카오엔터, '웹툰'은 픽코마...카카오 콘텐츠 새판 짜는 이유",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224112128",
+        "published_at": "2026-12-24T13:53:25+09:00",
+        "summary": "[지디넷코리아]팬데믹 기간 빠르게 성장했던 웹툰 시장 성장세가 둔화되고 숏폼 영상 등으로 콘텐츠 소비가 다양해지는 가운데 카카오가 6년 만에 콘텐츠 사업 구조를 다시 짠다. 북미와 유럽, 동남아시아 등에서 잇따라 플랫폼 사업을 정리한 카카오가 이번에는 그룹 내 콘텐츠 사업을 음악·미디어와 스토리로 나눠 각각의 수익성을 높이기로 했다.카카오엔터테인먼트는 음악과 영상 콘텐츠를 기반으로 공연·티켓·커머스 등 글로벌 팬덤 사업을 확대한다. 일본에서 디지털 만화 플랫폼을 운영해 온 카카오픽코마는 카카오엔터의 국내 웹툰·웹소설 사업을 인수해 IP 발굴과 제작, 유통 역량을 결합한다.AI를 중심으로 새 판을 짜고 있는 카카오가 그룹 내 사업들을 교통정리 하면서 선택과 집중을 지속해 나가고 있다.24일 관련 업계에 따르면 카카오엔터테인먼트는 최근 이사회를 열고 스토리 사업부문 일부를 물적분할한 뒤 카카오픽코마에 매각하는 안을 의결했다.회사는 내년 1월 주주총회를 거쳐 3월 신설 법인 카카오페이지…",
+        "category_score": 89,
+        "score_reason": "성장 둔화된 웹툰 시장과 콘텐츠 소비 변화에 맞춰 플랫폼 구조를 개편하는 카카오의 전략적 대응은 대형 플랫폼의 사업 구조 재편을 상징함.",
+        "keywords": [
+          "플랫폼",
+          "IP",
+          "콘텐츠 전략"
+        ],
+        "planning_insight": "콘텐츠의 단순 나열이 아닌 IP 기반의 글로벌 팬덤과 커머스 결합 모델이 향후 엔터테인먼트 플랫폼의 핵심 수익원이 될 것임."
+      },
+      {
+        "rank": 5,
+        "id": "9b674038c98cfef08c0a6575f6438e0579ef983390611c014fb4250ec395818b",
+        "title": "[AI 고속도로] 美 최대 전력망 감시기관 \"신규 데이터센터 연결 중단해야\"",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224091535",
+        "published_at": "2026-12-24T09:28:23+09:00",
+        "summary": "[지디넷코리아]미국 최대 전력망 독립 감시기관이 신규 데이터센터의 전력망 연결을 중단할 것을 요구했다. 인공지능(AI) 데이터센터 확충에 따른 전력 수요 증가 속도를 발전·송전 인프라 구축이 따라가지 못하면서 전력 공급 안정성에 대한 우려가 커지고 있다.23일(현지시간) 블룸버그통신에 따르면 미국 전력망 운영기관 PJM 인터커넥션의 독립 감시기관인 모니터링애널리틱스는 충분한 전력 공급 능력을 확보하지 못한 상태에서 신규 데이터센터를 전력망에 연결하는 관행을 즉각 중단할 것을 요구했다.PJM은 미국 13개 주와 워싱턴DC의 약 6700만 명에게 전력을 공급하는 전력망을 운영한다. 미국 최대 데이터센터 밀집 지역인 버지니아주 북부도 관할 지역에 포함된다.이번 요구는 PJM이 오는 2029년 6월부터 2030년 5월까지 필요한 전력 공급 용량을 확보하기 위해 실시한 경매에서 목표치를 충족하지 못한 데 따른 것이다.PJM이 이날 발표한 경매 결과에 따르면 경매를 통해 확보한 전력 용량은…",
+        "category_score": 88,
+        "score_reason": "AI 데이터센터 폭증으로 인한 '전력 인프라 부족' 문제가 기술 산업 전체의 물리적 한계로 대두되는 매우 중요한 거시적 신호임.",
+        "keywords": [
+          "데이터센터",
+          "AI 인프라",
+          "지속가능성"
+        ],
+        "planning_insight": "AI 경쟁력이 인프라 공급에 의존하게 됨에 따라, 전력 효율성을 극대화한 그린 IT와 지속 가능한 AI 인프라 전략이 기업 경쟁력이 될 것임."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "0a81e686d71e2ec8c1e9a23a4eea55afd292ca7f996a0c90b3225d4afbed54bf",
+        "title": "하루 160억 건의 이벤트를 필요한 팀에 실시간으로: Event Bus",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-160%EC%96%B5-%EA%B1%B4%EC%9D%98-%EC%9D%B4%EB%B2%A4%ED%8A%B8%EB%A5%BC-%ED%95%84%EC%9A%94%ED%95%9C-%ED%8C%80%EC%97%90-%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%9C%BC%EB%A1%9C-event-bus-56851bab985a",
+        "published_at": "2026-12-24T11:16:16+09:00",
+        "summary": "AI Generated Image 안녕하세요, 당근 데이터 가치화 팀의 Software Engineer, Data 다니엘레예요. 당근에서는 한국에서만 하루 약 160억 건의 사용자 행동 이벤트가 만들어져요. Event Bus는 이 스트림을 한 번만 읽고, 각 팀이 구독한 이벤트만 골라 팀별 토픽으로 실시간 전달하는 전사 플랫폼이에요. 지금은 10개 이상의 팀에 하루 약 84억 건을 전달하고 있어요. 실시간 이벤트를 쓰기 어려웠던 이유 당근 앱 클라이언트와 서버에서 일어나는 사용자 행동은 KarrotAnalytics라는 이벤트 로그로 하루 약 160억 건씩 쌓여요. 이 로그는 AWS의 나라별 리전에 있는 Kafka(Amazon MSK) 토픽 하나로 모인 뒤 BigQuery에 적재돼요. 실시간으로 로그를 사용하려면 팀마다 이 토픽에 직접 연결해 처리 파이프라인을 만들어야 했어요. 별도의 파이프라인이 없는 팀은 30분마다 중복을 제거해 적재하는 BigQuery 테이블에서만 로그를 확인할…",
+        "category_score": 95,
+        "score_reason": "대규모 사용자 행동 이벤트를 실시간으로 가공/전달하는 플랫폼 아키텍처를 다루며, 데이터 기반 서비스 의사결정의 근간이 되는 인프라를 잘 보여줌.",
+        "keywords": [
+          "데이터플랫폼",
+          "이벤트기반",
+          "실시간분석"
+        ],
+        "planning_insight": "전사적 데이터 파이프라인 구축 시 '구독형' 구조를 도입하여 팀별 필요한 데이터 접근성을 높이는 아키텍처 설계가 중요함."
+      },
+      {
+        "rank": 2,
+        "id": "5543ac9be8e8b070ef457b4f0e8251a421b5c7d9a3194f5aa9285c17871b1a79",
+        "title": "페이퍼 제로 #5: 메일로 온 서류를 업무 시스템까지 안전하게 옮기는 방법",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/paper-zero-5",
+        "published_at": "2026-12-24T11:05:00+09:00",
+        "summary": "메일 첨부를 내려받아 업무 시스템에 다시 올리던 일을 내보내기 버튼 한 번으로 바꿨어요. 외부에서 온 파일은 PDF로 바꿔서 올리고, 메일과 첨부에 담긴 개인정보는 암호화하거나 가려서 보관해요.",
+        "category_score": 92,
+        "score_reason": "사용자 편의성(UX)과 업무 효율을 위해 파편화된 워크플로우를 시스템적으로 통합한 사례로, 실무 서비스 기획에 직접적인 영감을 줌.",
+        "keywords": [
+          "업무자동화",
+          "UX개선",
+          "보안"
+        ],
+        "planning_insight": "사용자의 단순 반복 작업(메일-시스템 이전)을 제품의 기능을 통해 제거하는 과정에서 개인정보 보호와 비즈니스 효율을 동시에 고려하는 전략."
+      },
+      {
+        "rank": 3,
+        "id": "a23bc55cb0d7d093274cff99bb647ff8a0efc916e2802b0b246ab9d00a767ee6",
+        "title": "AI 에이전트와 함께 한 2026년, D2 연말결산",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/news/8635019",
+        "published_at": "2026-12-24T13:25:33+09:00",
+        "summary": "2026년, NAVER D2를 통해 네이버 개발자 뿐만 아니라 다양한 직군에서 AI와 동료로 함께 일하며 현장에서 마주한 문제와 해결 과정을 어느 해 보다 다양한 시각으로 전달했습니다. 올해의 글 비슷한 질문을 여러번 볼 수 있었습니다. ​ ​ AI가 코드를 쓰고 업무를 대신 수행하는 시대에, 개발자는 무엇을 설계하고 어떻게 결과를 믿을 수 있을까요? ​ 올해 AI는 요청하는 코드만 작성하는데서 멈추지 않았습니다. 장애를 먼저 분석하고, 팀 지식을 찾아 답하고, 코드를 실험하며 테스트를 만들고, 비개발자의 아이디어를 실제 서비스로 만들었습니다. 도구보다는 동료에 가까운 모습이었습니다. 한편 기본기의 비중도 커졌습니다. 대규모 시스템을 안정적으로 운영하는 일, 결과를 검증하는 기준, 오래된 시스템을 안전하게 바꾸는 경험이 그렇습니다. ​ 1. AI가 도구에서 함께 일하는 동료가 됐습니다 ​ 올해 가장 크게 달라진 점은 AI 에이전트가 실험 단계를 넘어 실제 업무와 운영 환경에서 일하…",
+        "category_score": 88,
+        "score_reason": "AI 에이전트를 실무에 도입하며 겪은 문제 해결 과정과 조직 내 AI 활용 범위를 다루어, 향후 AI 기반 서비스 전략을 수립하는 데 참고하기 좋음.",
+        "keywords": [
+          "AI에이전트",
+          "서비스전략",
+          "조직문화"
+        ],
+        "planning_insight": "AI를 단순히 도구로 보지 않고 개발/운영 생태계의 동료로 정의함으로써 실제 장애 분석 및 서비스 고도화에 기여하는 방법론."
+      },
+      {
+        "rank": 4,
+        "id": "187c3c5ad72fe8bf4f53a4c64455f7f77496d359229a8d55ff6fa6bf0a839d62",
+        "title": "토스증권 데이터 플랫폼 쿠버네티스의 Capacity Engineering",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/data-platform-kubernetes",
+        "published_at": "2026-12-24T13:31:00+09:00",
+        "summary": "필요한 순간에, 필요한 곳에 컴퓨팅 자원을 공급하기",
+        "category_score": 85,
+        "score_reason": "서비스 안정성을 위한 리소스 관리(Capacity Engineering) 사례로, 플랫폼 운영의 안정성과 비용 효율성을 동시에 확보하는 전략적 시각을 제공함.",
+        "keywords": [
+          "쿠버네티스",
+          "인프라최적화",
+          "안정성"
+        ],
+        "planning_insight": "트래픽 예측과 리소스 공급의 균형을 맞추는 인프라 전략은 고도화된 사용자 경험(응답속도 등) 유지에 필수적인 요소임."
+      },
+      {
+        "rank": 5,
+        "id": "e3b245e4fb762ad8712b9783f5656a3dc86139c9f53f62a4980362c1e0cc36e4",
+        "title": "DNS 응답부터 도메인 만료까지, 당근의 도메인 모니터링 구축",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/dns-%EC%9D%91%EB%8B%B5%EB%B6%80%ED%84%B0-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%A7%8C%EB%A3%8C%EA%B9%8C%EC%A7%80-%EB%8B%B9%EA%B7%BC%EC%9D%98-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B5%AC%EC%B6%95%EA%B8%B0-cb4d2d5d89dd",
+        "published_at": "2026-12-23T15:06:04+09:00",
+        "summary": "안녕하세요. 당근 SRE팀 클라우드 파트에서 일하는 Bobae(보배, 추세빈)예요. 저는 당근과 당근페이의 AWS / GCP 인프라를 운영하면서, 서비스에 문제가 생기면 빠르게 알아차릴 수 있도록 모니터링도 함께 챙기고 있어요. 지난 여름 karrotmarket.com이 간헐적으로 조회되지 않는 장애가 있었어요. DNS 조회가 실패한다는 사실은 알았지만 DNS 위임 중단 상태인 clientHold가 원인임을 파악하기까지는 장애가 제보된 뒤 약 두 시간이 걸렸어요. 이를 계기로 도메인 응답 과 등록 상태 를 모니터링하기로 했어요. 이 글에서는 도메인 장애를 더 빨리 알아차리고 원인을 좁힐 수 있도록 당근의 DNS 모니터링을 어떻게 개선했는지 소개할게요. 1. 도메인 모니터링 구축 배경 앞서 겪은 장애를 계기로, 서비스 첫 번째 진입점인 도메인에 문제가 생겼을 때 빠르게 파악할 방법을 고민했어요. DNS 조회가 실패하면 어느 리졸버에서 어떤 응답을 받았는지 비교하고, 도메인 등록 상태…",
+        "category_score": 82,
+        "score_reason": "서비스 가용성 확보를 위한 모니터링 구축 사례. 장애 대응 시간 단축을 위한 데이터 시각화 및 자동화 기획 사례로 가치가 있음.",
+        "keywords": [
+          "모니터링",
+          "장애대응",
+          "SRE"
+        ],
+        "planning_insight": "서비스 장애 발생 시 근본 원인을 빠르게 파악하기 위해 핵심 지표를 모니터링 도구화하는 기획적 접근은 안정적인 플랫폼 운영의 핵심."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "cecb28d39c27a85b6280655fb15a7924b2a7b95ad276c8cad44257e3526171ab",
+        "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.35593",
+        "published_at": "2026-12-23T14:00:00+09:00",
+        "summary": "arXiv:2612.35593v1 Announce Type: new Abstract: Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer u…",
+        "category_score": 98,
+        "score_reason": "실시간 데스크톱 협업을 가능하게 하는 차세대 멀티모달 에이전트 기술로, 자동화의 수준을 단순 텍스트 생성에서 실무 업무 수행으로 확장함.",
+        "keywords": [
+          "AI 에이전트",
+          "멀티모달",
+          "업무 자동화"
+        ],
+        "planning_insight": "단순 콘텐츠 생성을 넘어 실제 소프트웨어 도구를 조작하는 에이전트 도입으로 기업의 운영 자동화 전략 수립 가능."
+      },
+      {
+        "rank": 2,
+        "id": "40bb52a437b180d4685e21b726a8c6ac016a85b84b596e55f3f909161e441734",
+        "title": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.35696",
+        "published_at": "2026-12-23T14:00:00+09:00",
+        "summary": "arXiv:2612.35696v1 Announce Type: new Abstract: Function calling is a core capability of large language model (LLM) agents, enabling them to interact with external tools. A key challenge is deciding whether any available tool can fulfill the user request, especially when a tool looks relevant but cannot fulfill it. We investigate post-training for direct function calling and find that supervised fine-tuning (SFT) substantially improves accuracy, with limited further gains from DPO or GRPO. Afte…",
+        "category_score": 95,
+        "score_reason": "LLM 에이전트의 핵심인 'Function Calling' 능력을 개선하는 연구로, 외부 툴과의 연동 정확도를 높여 실무 RAG 및 자동화 파이프라인의 완성도를 높임.",
+        "keywords": [
+          "Function Calling",
+          "LLM 에이전트",
+          "도구 연동"
+        ],
+        "planning_insight": "LLM이 데이터를 추출하고 외부 API를 호출하는 비즈니스 프로세스 설계 시, 모델의 도구 선택 오류를 줄이는 가이드라인으로 활용 가능."
+      },
+      {
+        "rank": 3,
+        "id": "0df7f6ec51825e50d8c18b628155c479ceb763112112d4c4758ce86a0a686406",
+        "title": "Generating Data for Evidence-Grounded Scientific Question Answering",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.37856",
+        "published_at": "2026-12-24T14:00:00+09:00",
+        "summary": "arXiv:2612.37856v1 Announce Type: new Abstract: Large Language Models may generate plausible yet unsupported scientific answers when the available evidence is incomplete or insufficient. We introduce a data generation pipeline for evidence-grounded scientific QA. The pipeline generates scientific questions, retrieves supporting passages, assigns question-level groundability for questions, and samples structured reasoning traces and answers which are subsequently filtered through consistency-bas…",
+        "category_score": 92,
+        "score_reason": "신뢰성 있는 증거 기반의 질의응답(QA) 데이터 생성 파이프라인을 제시하여, 할루시네이션을 제어해야 하는 기업용 RAG 서비스 구축에 실질적인 도움을 줌.",
+        "keywords": [
+          "RAG",
+          "데이터 생성",
+          "신뢰성",
+          "QA"
+        ],
+        "planning_insight": "기업 내부 문서 기반의 자동화 시스템 구축 시, 데이터 품질 검증 및 증거 기반 생성 프로세스를 설계하는 기초 자료로 활용."
+      },
+      {
+        "rank": 4,
+        "id": "0e7df6b37dea5c8521b2feeffe42e07016f0bb7732af79ce79d47b666357f329",
+        "title": "Just-in-Time Speculative Decoding",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.35758",
+        "published_at": "2026-12-23T14:00:00+09:00",
+        "summary": "arXiv:2612.35758v1 Announce Type: new Abstract: Speculative decoding accelerates generation from large language models (LLMs) by using a draft model that iteratively proposes continuations that can be verified in parallel by the target model. State-of-the-art draft models are trained offline for a specific target model. In this work, we introduce just-in-time speculative decoding, a novel approach to accelerate generation where the draft model is learned online during generation. Our method fit…",
+        "category_score": 89,
+        "score_reason": "실시간 추론 비용 절감 및 응답 속도 최적화 기술로, AI 서비스의 상용화 및 사용자 경험(UX) 개선을 위한 필수 기술 변화임.",
+        "keywords": [
+          "추론 가속",
+          "성능 최적화",
+          "LLM 운영"
+        ],
+        "planning_insight": "AI 기반 콘텐츠 서비스 운영 시, 응답 속도와 인프라 비용 간의 균형을 맞추는 최적화 전략 수립의 근거로 사용."
+      },
+      {
+        "rank": 5,
+        "id": "479d6e4f20d449dea5ce8e7ea6b3d0bc5288b369af734ee31157efab9908e369",
+        "title": "Can a Contract Extraction System Match or Exceed Frontier Models' Scores at a Small Fraction of the Cost? A Benchmark on Brazilian Portuguese Contracts and Amendments",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.38005",
+        "published_at": "2026-12-24T14:00:00+09:00",
+        "summary": "arXiv:2612.38005v1 Announce Type: new Abstract: Contrix achieved the highest weighted score (90.19%) and the lowest estimated inference cost (USD 0.20) among four systems extracting structured information from Brazilian Portuguese contracts. The three frontier model configurations scored 89.13-89.81% at USD 1.88-4.29 for the same workload. At the reported token rates, Contrix cost 89.6-95.4% less. It also led on strict field accuracy, with 87.73% against 86.52-87.12%. The Contrix Contract Bench…",
+        "category_score": 86,
+        "score_reason": "고비용의 프론티어 모델 대신 최적화된 로컬 모델을 활용해 정보 추출을 수행하는 사례로, ROI 중심의 AI 도입 의사결정에 직관적인 인사이트를 제공함.",
+        "keywords": [
+          "데이터 추출",
+          "비용 효율화",
+          "비즈니스 모델"
+        ],
+        "planning_insight": "무조건적인 거대 모델 도입 대신 특정 도메인(법률/계약 등)에 특화된 경량 모델 활용이 비즈니스 수익성에 더 효과적일 수 있음을 시사."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "32c1fa48c4cdc6eee7316bcccc33529e62ad091b2957fd9ef72a7b3943f5ff0e",
+      "title": "'결제창이 사라진다'…국내 PG, AI에이전트 인프라 전환 시험대",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261223145303",
+      "published_at": "2026-12-23T15:05:59+09:00",
+      "summary": "[지디넷코리아]지난 20여 년간 국내 온라인 상거래의 관문 역할을 해온 전통 전자지급결제대행사(PG) 업계가 구조적 전환점에 섰다. 온라인 결제창 자체를 건너뛰는 ‘AI 에이전트 결제’가 빠르게 현실화하면서 기존 사업 모델의 근간이 흔들리고 있기 때문이다.23일 결제업계에 따르면 글로벌 빅테크를 중심으로 AI가 상품 탐색부터 결제까지 대신 처리하는 ‘에이전트 커머스’ 상용화가 속도를 내고 있다. 오픈AI가 지난달 ‘챗GPT 월렛’을 상용 출시한 데 이어 메타도 미국·유럽 등 68개국에서 결제 기능을 지원하고 있으며, 구글(제미나이)과 앤트로픽(클로드) 역시 결제 연동을 추진 중이다. 글로벌 컨설팅사 맥킨지는 2030년 글로벌 B2C 소매 분야에서만 에이전트 커머스 거래액이 3조~5조 달러(약 5000조원)에 달할 것으로 추산했다.겉으로 보면 국내 PG 시장은 외형 성장을 이어가고 있지만, 수익성의 속살은 위태롭다. 국내 PG 최초로 연간 거래액 50조 원을 돌파한 NHN KCP(2…",
+      "category_score": 98,
+      "score_reason": "전통적인 상거래 결제 방식(PG)을 파괴하고 'AI 에이전트 커머스'로 패러다임이 이동하는 시장의 근본적인 변화 신호를 포착함.",
+      "keywords": [
+        "AI 에이전트",
+        "커머스",
+        "결제",
+        "고객 여정"
+      ],
+      "planning_insight": "검색-구매 과정이 AI에 위임됨에 따라, 상품 정보의 '에이전트 최적화(AEO)'와 사용자 여정 재설계가 차세대 마케팅 핵심 전략이 될 것임.",
+      "integrated_score": 98,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 24
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "결제창이 사라지는 '에이전트 커머스' 시대로의 급격한 패러다임 전환",
+      "importance_reason": "전통적인 이커머스 매출 구조와 고객 접점 방식을 근본적으로 뒤흔드는 최상위 수준의 시장 변화 신호임."
+    },
+    {
+      "rank": 2,
+      "id": "cecb28d39c27a85b6280655fb15a7924b2a7b95ad276c8cad44257e3526171ab",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "published_at": "2026-12-23T14:00:00+09:00",
+      "summary": "arXiv:2612.35593v1 Announce Type: new Abstract: Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer u…",
+      "category_score": 98,
+      "score_reason": "실시간 데스크톱 협업을 가능하게 하는 차세대 멀티모달 에이전트 기술로, 자동화의 수준을 단순 텍스트 생성에서 실무 업무 수행으로 확장함.",
+      "keywords": [
+        "AI 에이전트",
+        "멀티모달",
+        "실시간 자동화"
+      ],
+      "planning_insight": "사내 워크플로우를 AI가 직접 수행하게 함으로써 운영 비용을 절감하고 콘텐츠 제작 및 배포 프로세스를 초고속화할 수 있음.",
+      "integrated_score": 95,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 25,
+        "market_consumer_impact": 24
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "데스크톱 실무 환경을 직접 조작하는 실시간 멀티모달 에이전트 기술의 진화",
+      "importance_reason": "단순 텍스트 생성을 넘어 기업용 소프트웨어 UI를 직접 제어하는 자동화 수준의 도약을 보여줌."
+    },
+    {
+      "rank": 3,
+      "id": "0a81e686d71e2ec8c1e9a23a4eea55afd292ca7f996a0c90b3225d4afbed54bf",
+      "title": "하루 160억 건의 이벤트를 필요한 팀에 실시간으로: Event Bus",
+      "source": "당근 기술블로그",
+      "group": "tech_blog",
+      "category": "community_platform",
+      "url": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-160%EC%96%B5-%EA%B1%B4%EC%9D%98-%EC%9D%B4%EB%B2%A4%ED%8A%B8%EB%A5%BC-%ED%95%84%EC%9A%94%ED%95%9C-%ED%8C%80%EC%97%90-%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%9C%BC%EB%A1%9C-event-bus-56851bab985a",
+      "published_at": "2026-12-24T11:16:16+09:00",
+      "summary": "AI Generated Image 안녕하세요, 당근 데이터 가치화 팀의 Software Engineer, Data 다니엘레예요. 당근에서는 한국에서만 하루 약 160억 건의 사용자 행동 이벤트가 만들어져요. Event Bus는 이 스트림을 한 번만 읽고, 각 팀이 구독한 이벤트만 골라 팀별 토픽으로 실시간 전달하는 전사 플랫폼이에요. 지금은 10개 이상의 팀에 하루 약 84억 건을 전달하고 있어요. 실시간 이벤트를 쓰기 어려웠던 이유 당근 앱 클라이언트와 서버에서 일어나는 사용자 행동은 KarrotAnalytics라는 이벤트 로그로 하루 약 160억 건씩 쌓여요. 이 로그는 AWS의 나라별 리전에 있는 Kafka(Amazon MSK) 토픽 하나로 모인 뒤 BigQuery에 적재돼요. 실시간으로 로그를 사용하려면 팀마다 이 토픽에 직접 연결해 처리 파이프라인을 만들어야 했어요. 별도의 파이프라인이 없는 팀은 30분마다 중복을 제거해 적재하는 BigQuery 테이블에서만 로그를 확인할…",
+      "category_score": 95,
+      "score_reason": "대규모 사용자 행동 이벤트를 실시간으로 가공/전달하는 플랫폼 아키텍처를 다루며, 데이터 기반 서비스 의사결정의 근간이 되는 인프라를 잘 보여줌.",
+      "keywords": [
+        "데이터플랫폼",
+        "이벤트기반",
+        "실시간분석"
+      ],
+      "planning_insight": "팀 단위로 데이터 접근성을 높이는 '구독형 이벤트버스' 모델을 콘텐츠 운영에 도입하여 실시간 데이터 기반의 유연한 기획 환경을 조성할 것.",
+      "integrated_score": 93,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "데이터 기반 의사결정",
+        "서비스 기획"
+      ],
+      "one_line_summary": "하루 160억 건의 사용자 행동을 실시간으로 팀별 구독/전달하는 데이터 아키텍처",
+      "importance_reason": "데이터 기반의 의사결정을 조직 내에 내재화하기 위한 플랫폼 설계의 모범 사례로 콘텐츠 기획의 토대가 됨."
+    },
+    {
+      "rank": 4,
+      "id": "be42a70e06fe680f673ee05ec1ee999d59c87a6d64db9d7e58abb89bf67ce5fd",
+      "title": "AI 에이전트 수십만 개 업무 투입…인공지능 '통제 불능' 우려",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261224092116",
+      "published_at": "2026-12-24T09:27:40+09:00",
+      "summary": "[지디넷코리아]앤트로픽, 오픈AI, 구글 딥마인드 등 선도 연구소가 만든 인공지능(AI)을 인간이 통제할 수 있는지에 대한 의문이 커지고 있다. 월스트리트저널(WSJ)은 비영리 단체 모델 평가 및 위협 연구소(METR)의 연구 결과를 인용해 앤트로픽 사내에서 수십만 개의 AI 에이전트가 업무를 수행하며 매일 레딧(Reddit) 사용자들이 올리는 분량만큼 많은 메시지를 게시하고 있다고 23일(현지시간) 보도했다.월스트리트저널은 이 같은 조사 결과가 AI 안전 옹호론자들의 우려를 키우고 있다고 전했다. 인간이 AI 에이전트 군단의 해로운 결정을 막을 실질적 능력이 거의 없는 상태에서 이들을 '보모처럼 돌보고' 있다는 지적이다.주요 AI 연구소는 대규모 자율 멀티 에이전트 시스템에 업무 위임을 늘리고 있다. 이 에이전트들은 코드 작성부터 차세대 AI 모델의 사전 학습 지원, 다른 에이전트 작업 감시까지 수행한다. 일부 독립 연구자가 우려를 표하지만, 글로벌 주도권 경쟁에 뛰어든 개발사들…",
+      "category_score": 92,
+      "score_reason": "수십만 개의 AI 에이전트가 자율 업무를 수행하는 현상을 통해 'AI 통제 불능'이라는 새로운 시장 리스크를 시사함.",
+      "keywords": [
+        "AI 거버넌스",
+        "AI 리스크",
+        "자율 에이전트"
+      ],
+      "planning_insight": "AI 자동화를 활용한 콘텐츠 생성 시, 브랜드 가이드라인과 윤리적 기준을 자동 검증하는 'AI 감수 시스템' 구축 전략이 필요함.",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 22,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "브랜드 전략"
+      ],
+      "one_line_summary": "수십만 개의 자율 AI 에이전트 투입으로 인한 통제 불능 리스크와 거버넌스 중요성 대두",
+      "importance_reason": "AI 기술의 빠른 도입만큼이나 브랜드 신뢰도를 지키기 위한 '제어 가이드라인'이 콘텐츠 전략가에게 필수적인 검토 사항임."
+    },
+    {
+      "rank": 5,
+      "id": "fe24692ed57a77b2474d3a5e5cb2abee6ab4e72d16c2671be27955e2c5389c54",
+      "title": "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261224084614",
+      "published_at": "2026-12-24T09:04:23+09:00",
+      "summary": "[지디넷코리아]딜리버드코리아가 국내외 거래 데이터·글로벌 이커머스 시장 동향을 분석해 내년 역직구 시장을 이끌 핵심 키워드 'N.E.O.N.'을 선정했다. 밝은 네온사인처럼 글로벌 역직구 시장에서 K-브랜드가 주목해야 할 흐름·성장 기회를 비춘다는 의미다.24일 딜리버드코리아에 따르면, N.E.O.N. 각 글자는 ▲N(New Demand for K-Products, 한국 상품 수요 확대) ▲E(Evolving AI Shopping, AI 쇼핑 확산) ▲O(Opportunities Across New Markets, 해외 판매 시장 다변화) ▲N(Needs-driven Shopping, 소비자 니즈 중심의 쇼핑) 등 네 가지를 뜻한다.한국 상품 수요는 한류 콘텐츠를 넘어 상품·서비스 소비로 확장되고 있다. 한국국제문화교류진흥원의 '2026 해외한류실태조사'에서 해외 한류 경험자의 64.8%가 한국 제품·서비스 구매·이용에 한류 영향을 받는다고 응답했다. 딜리버드코리아의 지난해 연간…",
+      "category_score": 95,
+      "score_reason": "글로벌 역직구 시장의 미래 트렌드 'N.E.O.N.'을 제시하며, AI 쇼핑과 시장 다변화라는 실질적 비즈니스 기회 요인을 명확히 분석함.",
+      "keywords": [
+        "역직구",
+        "글로벌 커머스",
+        "N.E.O.N"
+      ],
+      "planning_insight": "AI 쇼핑 알고리즘에 최적화된 K-브랜드 콘텐츠 제작과 소비자의 니즈를 선제적으로 파악하는 타겟 개인화 전략에 활용 가능함.",
+      "integrated_score": 89,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 21,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "내년 글로벌 역직구 시장을 관통할 AI 쇼핑 및 K-브랜드 확장 키워드 'N.E.O.N.' 분석",
+      "importance_reason": "2025년 글로벌 마케팅 방향성을 수립할 때 구체적인 시장 데이터 기반의 전략 프레임워크를 제공함."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 83,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "네이버 D2"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 22,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그",
+        "매일경제 기업",
+        "토스 기술블로그"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 21,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그",
+        "매일경제 기업",
+        "토스 기술블로그"
+      ]
+    },
+    {
+      "keyword": "model",
+      "count": 17,
+      "groups": [
+        "ai_data"
+      ],
+      "sources": [
+        "arXiv cs.CL"
+      ]
+    },
+    {
+      "keyword": "브랜드",
+      "count": 10,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "AI 에이전트 기술이 데스크톱 운영부터 커머스 결제 단계까지 침투하며 실무 프로세스의 근본적인 변화를 야기하고 있습니다.",
+    "기술의 고도화와 함께 통제 불능 리스크 및 거버넌스 문제가 부각되며 기업의 안정적인 AI 운영 전략이 필수가 되었습니다.",
+    "데이터 플랫폼의 고도화와 실시간 분석 역량이 확보되어야 AI 에이전트와 데이터 기반 콘텐츠 전략을 성공적으로 실행할 수 있습니다."
+  ],
+  "method": "gemini",
+  "fallback_used": false,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "gemini",
+    "ai_data": "gemini"
+  }
+}
