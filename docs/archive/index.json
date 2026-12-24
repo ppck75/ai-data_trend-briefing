@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-24T00:57:29.186104+09:00",
+  "updated_at": "2026-12-24T11:52:51.978111+09:00",
   "archives": [
+    {
+      "id": "2026-12-24_12-35",
+      "date": "2026-12-24",
+      "time": "12:35",
+      "label": "2026-12-24 12:35",
+      "generated_at": "2026-12-24T11:52:38.634580+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "플랫폼",
+        "분석",
+        "브랜드"
+      ],
+      "integrated_titles": [
+        "'결제창이 사라진다'…국내 PG, AI에이전트 인프라 전환 시험대",
+        "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+        "AI 에이전트 수십만 개 업무 투입…인공지능 '통제 불능' 우려",
+        "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+        "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’"
+      ],
+      "path_json": "archive/2026-12-24/12-35.json",
+      "path_md": "archive/2026-12-24/12-35.md"
+    },
     {
       "id": "2026-12-24_00-56",
       "date": "2026-12-24",

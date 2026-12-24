@@ -1,0 +1,500 @@
+{
+  "briefing_date": "2026-12-24",
+  "generated_at": "2026-12-24T11:52:38.634580+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 188,
+    "tech_blog": 2,
+    "ai_data": 10
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "32c1fa48c4cdc6eee7316bcccc33529e62ad091b2957fd9ef72a7b3943f5ff0e",
+        "title": "'결제창이 사라진다'…국내 PG, AI에이전트 인프라 전환 시험대",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261223145303",
+        "published_at": "2026-12-23T15:05:59+09:00",
+        "summary": "[지디넷코리아]지난 20여 년간 국내 온라인 상거래의 관문 역할을 해온 전통 전자지급결제대행사(PG) 업계가 구조적 전환점에 섰다. 온라인 결제창 자체를 건너뛰는 ‘AI 에이전트 결제’가 빠르게 현실화하면서 기존 사업 모델의 근간이 흔들리고 있기 때문이다.23일 결제업계에 따르면 글로벌 빅테크를 중심으로 AI가 상품 탐색부터 결제까지 대신 처리하는 ‘에이전트 커머스’ 상용화가 속도를 내고 있다. 오픈AI가 지난달 ‘챗GPT 월렛’을 상용 출시한 데 이어 메타도 미국·유럽 등 68개국에서 결제 기능을 지원하고 있으며, 구글(제미나이)과 앤트로픽(클로드) 역시 결제 연동을 추진 중이다. 글로벌 컨설팅사 맥킨지는 2030년 글로벌 B2C 소매 분야에서만 에이전트 커머스 거래액이 3조~5조 달러(약 5000조원)에 달할 것으로 추산했다.겉으로 보면 국내 PG 시장은 외형 성장을 이어가고 있지만, 수익성의 속살은 위태롭다. 국내 PG 최초로 연간 거래액 50조 원을 돌파한 NHN KCP(2…",
+        "category_score": 98,
+        "score_reason": "AI 에이전트가 결제 및 커머스 결제창을 대체하는 현상은 기존 플랫폼 비즈니스 모델을 근본적으로 뒤흔드는 거대한 시장 변화 신호임.",
+        "keywords": [
+          "AI 에이전트",
+          "커머스",
+          "PG",
+          "플랫폼"
+        ],
+        "planning_insight": "결제 과정이 생략되는 '제로클릭 커머스' 시대에 맞춰, 기업들은 기존 결제 데이터 중심의 CRM을 어떻게 'AI 에이전트 기반 사용자 경험'으로 전환할지 대응 전략이 시급함."
+      },
+      {
+        "rank": 2,
+        "id": "be42a70e06fe680f673ee05ec1ee999d59c87a6d64db9d7e58abb89bf67ce5fd",
+        "title": "AI 에이전트 수십만 개 업무 투입…인공지능 '통제 불능' 우려",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224092116",
+        "published_at": "2026-12-24T09:27:40+09:00",
+        "summary": "[지디넷코리아]앤트로픽, 오픈AI, 구글 딥마인드 등 선도 연구소가 만든 인공지능(AI)을 인간이 통제할 수 있는지에 대한 의문이 커지고 있다. 월스트리트저널(WSJ)은 비영리 단체 모델 평가 및 위협 연구소(METR)의 연구 결과를 인용해 앤트로픽 사내에서 수십만 개의 AI 에이전트가 업무를 수행하며 매일 레딧(Reddit) 사용자들이 올리는 분량만큼 많은 메시지를 게시하고 있다고 23일(현지시간) 보도했다.월스트리트저널은 이 같은 조사 결과가 AI 안전 옹호론자들의 우려를 키우고 있다고 전했다. 인간이 AI 에이전트 군단의 해로운 결정을 막을 실질적 능력이 거의 없는 상태에서 이들을 '보모처럼 돌보고' 있다는 지적이다.주요 AI 연구소는 대규모 자율 멀티 에이전트 시스템에 업무 위임을 늘리고 있다. 이 에이전트들은 코드 작성부터 차세대 AI 모델의 사전 학습 지원, 다른 에이전트 작업 감시까지 수행한다. 일부 독립 연구자가 우려를 표하지만, 글로벌 주도권 경쟁에 뛰어든 개발사들…",
+        "category_score": 95,
+        "score_reason": "수십만 개의 AI 에이전트 투입은 AI 거버넌스와 안전성 문제를 단순한 기술 이슈에서 사회적/실무적 통제 영역으로 확장시키고 있음.",
+        "keywords": [
+          "AI 에이전트",
+          "통제 불능",
+          "AI 안전"
+        ],
+        "planning_insight": "AI 에이전트 도입이 늘어남에 따라 발생할 수 있는 '자동화된 부작용'을 방지하기 위한 가드레일 설계와 브랜드 신뢰성 관리가 콘텐츠의 핵심 차별화 요소가 될 것임."
+      },
+      {
+        "rank": 3,
+        "id": "9b674038c98cfef08c0a6575f6438e0579ef983390611c014fb4250ec395818b",
+        "title": "[AI 고속도로] 美 최대 전력망 감시기관 \"신규 데이터센터 연결 중단해야\"",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224091535",
+        "published_at": "2026-12-24T09:28:23+09:00",
+        "summary": "[지디넷코리아]미국 최대 전력망 독립 감시기관이 신규 데이터센터의 전력망 연결을 중단할 것을 요구했다. 인공지능(AI) 데이터센터 확충에 따른 전력 수요 증가 속도를 발전·송전 인프라 구축이 따라가지 못하면서 전력 공급 안정성에 대한 우려가 커지고 있다.23일(현지시간) 블룸버그통신에 따르면 미국 전력망 운영기관 PJM 인터커넥션의 독립 감시기관인 모니터링애널리틱스는 충분한 전력 공급 능력을 확보하지 못한 상태에서 신규 데이터센터를 전력망에 연결하는 관행을 즉각 중단할 것을 요구했다.PJM은 미국 13개 주와 워싱턴DC의 약 6700만 명에게 전력을 공급하는 전력망을 운영한다. 미국 최대 데이터센터 밀집 지역인 버지니아주 북부도 관할 지역에 포함된다.이번 요구는 PJM이 오는 2029년 6월부터 2030년 5월까지 필요한 전력 공급 용량을 확보하기 위해 실시한 경매에서 목표치를 충족하지 못한 데 따른 것이다.PJM이 이날 발표한 경매 결과에 따르면 경매를 통해 확보한 전력 용량은…",
+        "category_score": 92,
+        "score_reason": "AI 산업의 비약적 성장이 인프라(전력망)라는 물리적 한계에 직면했다는 신호로, 기술 도입 속도를 조절하는 사회적 변수가 됨.",
+        "keywords": [
+          "AI",
+          "데이터센터",
+          "전력",
+          "인프라"
+        ],
+        "planning_insight": "AI 기업들의 데이터센터 건설 반발 이슈는 ESG 경영 및 지역 상생 마케팅과 결합되어야 하며, AI의 지속가능성에 대한 콘텐츠 수요가 증가할 것임."
+      },
+      {
+        "rank": 4,
+        "id": "fe24692ed57a77b2474d3a5e5cb2abee6ab4e72d16c2671be27955e2c5389c54",
+        "title": "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224084614",
+        "published_at": "2026-12-24T09:04:23+09:00",
+        "summary": "[지디넷코리아]딜리버드코리아가 국내외 거래 데이터·글로벌 이커머스 시장 동향을 분석해 내년 역직구 시장을 이끌 핵심 키워드 'N.E.O.N.'을 선정했다. 밝은 네온사인처럼 글로벌 역직구 시장에서 K-브랜드가 주목해야 할 흐름·성장 기회를 비춘다는 의미다.24일 딜리버드코리아에 따르면, N.E.O.N. 각 글자는 ▲N(New Demand for K-Products, 한국 상품 수요 확대) ▲E(Evolving AI Shopping, AI 쇼핑 확산) ▲O(Opportunities Across New Markets, 해외 판매 시장 다변화) ▲N(Needs-driven Shopping, 소비자 니즈 중심의 쇼핑) 등 네 가지를 뜻한다.한국 상품 수요는 한류 콘텐츠를 넘어 상품·서비스 소비로 확장되고 있다. 한국국제문화교류진흥원의 '2026 해외한류실태조사'에서 해외 한류 경험자의 64.8%가 한국 제품·서비스 구매·이용에 한류 영향을 받는다고 응답했다. 딜리버드코리아의 지난해 연간…",
+        "category_score": 89,
+        "score_reason": "내년 K-브랜드의 역직구 시장 변화를 'N.E.O.N.'이라는 키워드로 정의하여, 향후 1년간 유효한 전략적 인사이트를 제공함.",
+        "keywords": [
+          "역직구",
+          "K-브랜드",
+          "AI 쇼핑",
+          "커머스"
+        ],
+        "planning_insight": "글로벌 시장 진출을 희망하는 기업들에게 AI 쇼핑의 확산과 소비자 니즈 중심의 판매 다변화는 필수 체크리스트이며, 이를 토대로 한 타겟팅 전략 수립이 필요함."
+      },
+      {
+        "rank": 5,
+        "id": "e6dc67b32287e43c604065c3b17f92474c88051e8a79c9ebc834705e4b8e0e68",
+        "title": "LGU+, 차량용 AI '익시 드라이빙' 출시…렉스턴에 첫 탑재",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261223092638",
+        "published_at": "2026-12-23T09:29:54+09:00",
+        "summary": "[지디넷코리아]LG유플러스가 운전자와 대화하며 여러 차량 기능을 동시에 제어하는 인공지능(AI) 에이전트로 모빌리티 시장 공략에 나섰다.LG유플러스는 자체 개발한 AI 에이전트 플랫폼을 기반으로 차량용 AI 에이전트 '익시 드라이빙(ixi Driving)'을 출시했다고 23일 밝혔다. 내년 1월 출시 예정인 KG모빌리티(KGM) 신형 렉스턴 PHEV에 처음 탑재된다.익시 드라이빙은 거대언어모델(LLM)을 적용해 운전자 발화 의도를 파악하고 복합 음성 명령을 처리한다. 운전자가 \"아이가 잠들었어. 음악 끄고 길 안내 소리랑 화면 밝기 줄여줘\"라고 말하면 음악을 멈추고 내비게이션 안내 음량과 화면 밝기를 동시에 낮춘다.정해진 명령어를 사용하지 않아도 공조 시스템을 제어하거나 날씨와 뉴스 등 생활 정보를 검색할 수 있다. 어느 좌석에서 말했는지도 구분해 전 좌석에서 음성으로 차량과 인포테인먼트(IVI) 기능을 제어할 수 있다.주행 상황에 따라 정보 전달 방식도 달라진다. 운전 중에는 음…",
+        "category_score": 86,
+        "score_reason": "모빌리티 영역에 LLM 기반 AI 에이전트가 도입되면서, 차량이 단순 이동 수단에서 AI 서비스 플랫폼으로 진화하는 구체적인 실사례임.",
+        "keywords": [
+          "AI 에이전트",
+          "모빌리티",
+          "LLM",
+          "사용자 경험"
+        ],
+        "planning_insight": "복합 음성 명령을 수행하는 AI 드라이빙은 향후 개인 맞춤형 비서 서비스의 연장선상에 있으며, 타 산업으로의 기술 이식 가능성이 매우 높음."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "e3b245e4fb762ad8712b9783f5656a3dc86139c9f53f62a4980362c1e0cc36e4",
+        "title": "DNS 응답부터 도메인 만료까지, 당근의 도메인 모니터링 구축",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/dns-%EC%9D%91%EB%8B%B5%EB%B6%80%ED%84%B0-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%A7%8C%EB%A3%8C%EA%B9%8C%EC%A7%80-%EB%8B%B9%EA%B7%BC%EC%9D%98-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B5%AC%EC%B6%95%EA%B8%B0-cb4d2d5d89dd",
+        "published_at": "2026-12-23T15:06:04+09:00",
+        "summary": "안녕하세요. 당근 SRE팀 클라우드 파트에서 일하는 Bobae(보배, 추세빈)예요. 저는 당근과 당근페이의 AWS / GCP 인프라를 운영하면서, 서비스에 문제가 생기면 빠르게 알아차릴 수 있도록 모니터링도 함께 챙기고 있어요. 지난 여름 karrotmarket.com이 간헐적으로 조회되지 않는 장애가 있었어요. DNS 조회가 실패한다는 사실은 알았지만 DNS 위임 중단 상태인 clientHold가 원인임을 파악하기까지는 장애가 제보된 뒤 약 두 시간이 걸렸어요. 이를 계기로 도메인 응답 과 등록 상태 를 모니터링하기로 했어요. 이 글에서는 도메인 장애를 더 빨리 알아차리고 원인을 좁힐 수 있도록 당근의 DNS 모니터링을 어떻게 개선했는지 소개할게요. 1. 도메인 모니터링 구축 배경 앞서 겪은 장애를 계기로, 서비스 첫 번째 진입점인 도메인에 문제가 생겼을 때 빠르게 파악할 방법을 고민했어요. DNS 조회가 실패하면 어느 리졸버에서 어떤 응답을 받았는지 비교하고, 도메인 등록 상태…",
+        "category_score": 75,
+        "score_reason": "서비스 안정성을 위한 장애 대응 사례로, 도메인 모니터링 체계 구축을 통해 운영 가시성을 확보한 과정을 다룸. 중복 항목 중 한국어 버전이 맥락 파악에 더 용이함.",
+        "keywords": [
+          "SRE",
+          "도메인 모니터링",
+          "운영 전략"
+        ],
+        "planning_insight": "서비스 가용성 확보가 비즈니스 신뢰도와 사용자 경험(UX)의 기본 전제임을 보여주며, 장애 발생 시 원인 규명 시간을 단축하는 모니터링 설계의 중요성을 시사함."
+      },
+      {
+        "rank": 2,
+        "id": "7520a0b02a6544ad9f57c2f4662f6e7a1fa105e9b81604bd91250866dcedc145",
+        "title": "Why Isn’t Our Domain Resolving? Building DNS and RDAP Monitoring at Karrot",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/why-isnt-our-domain-resolving-building-dns-and-rdap-monitoring-at-karrot-65cbe4e46db2",
+        "published_at": "2026-12-23T15:16:31+09:00",
+        "summary": "Hi, I’m Bobae, and I work on the Cloud sub-team of the SRE team at Karrot. I operate and manage the AWS and GCP infrastructure for Karrot and Karrot Pay, and I also look after the monitoring that helps us notice quickly when something goes wrong with our services. This past summer, we had an incident where karrotmarket.com, one of our main public domains, intermittently failed to resolve. Even though we knew that DNS lookups were failing, it took us about two hours after the incident was report…",
+        "category_score": 45,
+        "score_reason": "UI, AI 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "UI",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 UI, AI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "cecb28d39c27a85b6280655fb15a7924b2a7b95ad276c8cad44257e3526171ab",
+        "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.35593",
+        "published_at": "2026-12-23T14:00:00+09:00",
+        "summary": "arXiv:2612.35593v1 Announce Type: new Abstract: Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer u…",
+        "category_score": 95,
+        "score_reason": "실시간 컴퓨터 사용 에이전트(CUA)의 등장은 자동화의 패러다임을 바꿀 핵심 기술로, 기획자가 프로세스 자동화를 설계할 때 필수적으로 고려해야 할 차세대 에이전트 인터페이스입니다.",
+        "keywords": [
+          "에이전트",
+          "컴퓨터 사용",
+          "멀티모달",
+          "자동화"
+        ],
+        "planning_insight": "단순 텍스트 생성을 넘어 실시간으로 UI를 제어하는 에이전트를 콘텐츠 운영 자동화에 도입하여 업무 효율성을 극대화할 수 있음."
+      },
+      {
+        "rank": 2,
+        "id": "40bb52a437b180d4685e21b726a8c6ac016a85b84b596e55f3f909161e441734",
+        "title": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.35696",
+        "published_at": "2026-12-23T14:00:00+09:00",
+        "summary": "arXiv:2612.35696v1 Announce Type: new Abstract: Function calling is a core capability of large language model (LLM) agents, enabling them to interact with external tools. A key challenge is deciding whether any available tool can fulfill the user request, especially when a tool looks relevant but cannot fulfill it. We investigate post-training for direct function calling and find that supervised fine-tuning (SFT) substantially improves accuracy, with limited further gains from DPO or GRPO. Afte…",
+        "category_score": 92,
+        "score_reason": "LLM의 Function Calling 능력 향상은 외부 서비스(데이터베이스, 툴)와 결합한 고도화된 RAG 및 에이전트 서비스 기획의 핵심 토대입니다.",
+        "keywords": [
+          "LLM",
+          "Function Calling",
+          "에이전트",
+          "도구 사용"
+        ],
+        "planning_insight": "LLM이 적절한 툴을 선택하도록 최적화함으로써, 사용자의 니즈에 실시간으로 대응하는 맞춤형 데이터 분석 및 추천 도구 개발이 가능해짐."
+      },
+      {
+        "rank": 3,
+        "id": "cdd8c0792b0b20bba858bc6af2350febb5aaabb7b009a97fa5aaf54c61b416c0",
+        "title": "Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.35812",
+        "published_at": "2026-12-23T14:00:00+09:00",
+        "summary": "arXiv:2612.35812v1 Announce Type: new Abstract: Multilingual LLMs have expanded the reach of useful language technology to hundreds of languages but their effectiveness remains largely defined by the availability of language- and task-specific training data. Addressing training data disparities, a body of recent work utilizes frontier multilingual LLMs (\\textit{teachers}) as generators of synthetic data for language- and task-specific fine-tuning of smaller models (\\textit{students}). However,…",
+        "category_score": 88,
+        "score_reason": "합성 데이터 생성은 콘텐츠 제작의 확장성과 다국어 대응 전략에 있어 매우 중요한 기술적 변화입니다.",
+        "keywords": [
+          "합성 데이터",
+          "데이터셋",
+          "다국어",
+          "콘텐츠 확장"
+        ],
+        "planning_insight": "데이터가 부족한 도메인이나 언어 영역에서 합성 데이터를 통해 고품질 콘텐츠를 자동 생성하고 글로벌 타겟팅을 효율화할 수 있음."
+      },
+      {
+        "rank": 4,
+        "id": "0e7df6b37dea5c8521b2feeffe42e07016f0bb7732af79ce79d47b666357f329",
+        "title": "Just-in-Time Speculative Decoding",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.35758",
+        "published_at": "2026-12-23T14:00:00+09:00",
+        "summary": "arXiv:2612.35758v1 Announce Type: new Abstract: Speculative decoding accelerates generation from large language models (LLMs) by using a draft model that iteratively proposes continuations that can be verified in parallel by the target model. State-of-the-art draft models are trained offline for a specific target model. In this work, we introduce just-in-time speculative decoding, a novel approach to accelerate generation where the draft model is learned online during generation. Our method fit…",
+        "category_score": 85,
+        "score_reason": "Just-in-time 추론 가속화는 대규모 LLM 기반 콘텐츠 서비스를 사용자에게 지연 없이 제공하기 위해 기획자가 알아야 할 운영 최적화 기술입니다.",
+        "keywords": [
+          "추론 최적화",
+          "LLM",
+          "서비스 운영"
+        ],
+        "planning_insight": "실시간 반응이 중요한 챗봇 및 콘텐츠 추천 서비스에서 모델의 응답 속도를 획기적으로 개선하여 사용자 경험(UX)을 향상시킬 수 있음."
+      },
+      {
+        "rank": 5,
+        "id": "04037ea0840436f7771265941dd4378273132c7ed2daa6cafd042b21178d8ef8",
+        "title": "Toward Adaptive Safety Policy Enforcement for Self-Harm Risk in Conversations with Minors",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.35764",
+        "published_at": "2026-12-23T14:00:00+09:00",
+        "summary": "arXiv:2612.35764v1 Announce Type: new Abstract: Products that deploy conversational AI for or around minors face a maintenance gap: youth language, trends, and probing behavior can shift quickly, while retraining, blocklists, and hand-tuned guardrails update over weeks to months. We present a human-supervised framework that semi-automates the maintenance of guardrail policy text, applied here to a proxy for under-18 suicide and self-harm (U18-SSH) risk. To exercise its components we build and r…",
+        "category_score": 82,
+        "score_reason": "안전 정책의 준자동화는 AI 서비스 운영 환경에서 리스크 관리와 가드레일 설계를 담당하는 기획자에게 필수적인 방법론입니다.",
+        "keywords": [
+          "AI 안전",
+          "가드레일",
+          "자동화",
+          "콘텐츠 운영"
+        ],
+        "planning_insight": "빠르게 변화하는 사용자 환경에 맞추어 AI 안전 정책을 준자동화함으로써 지속가능하고 신뢰받는 콘텐츠 플랫폼 운영이 가능함."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "32c1fa48c4cdc6eee7316bcccc33529e62ad091b2957fd9ef72a7b3943f5ff0e",
+      "title": "'결제창이 사라진다'…국내 PG, AI에이전트 인프라 전환 시험대",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261223145303",
+      "published_at": "2026-12-23T15:05:59+09:00",
+      "summary": "[지디넷코리아]지난 20여 년간 국내 온라인 상거래의 관문 역할을 해온 전통 전자지급결제대행사(PG) 업계가 구조적 전환점에 섰다. 온라인 결제창 자체를 건너뛰는 ‘AI 에이전트 결제’가 빠르게 현실화하면서 기존 사업 모델의 근간이 흔들리고 있기 때문이다.23일 결제업계에 따르면 글로벌 빅테크를 중심으로 AI가 상품 탐색부터 결제까지 대신 처리하는 ‘에이전트 커머스’ 상용화가 속도를 내고 있다. 오픈AI가 지난달 ‘챗GPT 월렛’을 상용 출시한 데 이어 메타도 미국·유럽 등 68개국에서 결제 기능을 지원하고 있으며, 구글(제미나이)과 앤트로픽(클로드) 역시 결제 연동을 추진 중이다. 글로벌 컨설팅사 맥킨지는 2030년 글로벌 B2C 소매 분야에서만 에이전트 커머스 거래액이 3조~5조 달러(약 5000조원)에 달할 것으로 추산했다.겉으로 보면 국내 PG 시장은 외형 성장을 이어가고 있지만, 수익성의 속살은 위태롭다. 국내 PG 최초로 연간 거래액 50조 원을 돌파한 NHN KCP(2…",
+      "category_score": 98,
+      "score_reason": "AI 에이전트가 결제 및 커머스 결제창을 대체하는 현상은 기존 플랫폼 비즈니스 모델을 근본적으로 뒤흔드는 거대한 시장 변화 신호임.",
+      "keywords": [
+        "AI 에이전트",
+        "커머스",
+        "제로클릭",
+        "플랫폼 변화"
+      ],
+      "planning_insight": "검색 최적화(SEO)를 넘어 '에이전트 최적화(AEO)' 관점에서 브랜드 정보가 AI에게 어떻게 선택받을지 고민해야 하며, 결제 경험을 넘어선 AI 기반 고객 경험(CX) 전략 수립이 필수적임.",
+      "integrated_score": 96,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "AI 에이전트의 커머스 침투로 인한 '제로클릭' 시대의 도래와 PG 산업의 구조적 전환",
+      "importance_reason": "전통적인 검색·결제 경로가 AI에 의해 우회되는 현상은 모든 콘텐츠 마케터와 서비스 기획자의 KPI 설계 방식을 완전히 바꿀 핵심 신호임."
+    },
+    {
+      "rank": 2,
+      "id": "cecb28d39c27a85b6280655fb15a7924b2a7b95ad276c8cad44257e3526171ab",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "published_at": "2026-12-23T14:00:00+09:00",
+      "summary": "arXiv:2612.35593v1 Announce Type: new Abstract: Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer u…",
+      "category_score": 95,
+      "score_reason": "실시간 컴퓨터 사용 에이전트(CUA)의 등장은 자동화의 패러다임을 바꿀 핵심 기술로, 기획자가 프로세스 자동화를 설계할 때 필수적으로 고려해야 할 차세대 에이전트 인터페이스입니다.",
+      "keywords": [
+        "에이전트",
+        "컴퓨터 사용",
+        "멀티모달",
+        "업무 자동화"
+      ],
+      "planning_insight": "콘텐츠 제작 및 배포, 데이터 대시보드 운영 업무를 AI 에이전트에 위임하는 '오퍼레이션 고도화'를 추진하여 생산성을 극대화할 수 있음.",
+      "integrated_score": 94,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 25,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "실시간 컴퓨터 제어형 멀티모달 에이전트의 등장으로 인한 워크플로우 자동화 패러다임 변화",
+      "importance_reason": "단순 텍스트 생성을 넘어 UI를 직접 조작하는 에이전트는 운영 자동화의 한계를 돌파하는 핵심 기술임."
+    },
+    {
+      "rank": 3,
+      "id": "be42a70e06fe680f673ee05ec1ee999d59c87a6d64db9d7e58abb89bf67ce5fd",
+      "title": "AI 에이전트 수십만 개 업무 투입…인공지능 '통제 불능' 우려",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261224092116",
+      "published_at": "2026-12-24T09:27:40+09:00",
+      "summary": "[지디넷코리아]앤트로픽, 오픈AI, 구글 딥마인드 등 선도 연구소가 만든 인공지능(AI)을 인간이 통제할 수 있는지에 대한 의문이 커지고 있다. 월스트리트저널(WSJ)은 비영리 단체 모델 평가 및 위협 연구소(METR)의 연구 결과를 인용해 앤트로픽 사내에서 수십만 개의 AI 에이전트가 업무를 수행하며 매일 레딧(Reddit) 사용자들이 올리는 분량만큼 많은 메시지를 게시하고 있다고 23일(현지시간) 보도했다.월스트리트저널은 이 같은 조사 결과가 AI 안전 옹호론자들의 우려를 키우고 있다고 전했다. 인간이 AI 에이전트 군단의 해로운 결정을 막을 실질적 능력이 거의 없는 상태에서 이들을 '보모처럼 돌보고' 있다는 지적이다.주요 AI 연구소는 대규모 자율 멀티 에이전트 시스템에 업무 위임을 늘리고 있다. 이 에이전트들은 코드 작성부터 차세대 AI 모델의 사전 학습 지원, 다른 에이전트 작업 감시까지 수행한다. 일부 독립 연구자가 우려를 표하지만, 글로벌 주도권 경쟁에 뛰어든 개발사들…",
+      "category_score": 95,
+      "score_reason": "수십만 개의 AI 에이전트 투입은 AI 거버넌스와 안전성 문제를 단순한 기술 이슈에서 사회적/실무적 통제 영역으로 확장시키고 있음.",
+      "keywords": [
+        "AI 에이전트",
+        "AI 안전",
+        "통제권",
+        "가드레일"
+      ],
+      "planning_insight": "AI 자동화 프로세스 구축 시, 콘텐츠의 유해성과 브랜드 가이드라인 준수를 실시간으로 체크하는 안전 가드레일 설계가 기획의 기본 전제가 되어야 함.",
+      "integrated_score": 92,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "AI 에이전트의 자율적 업무 확장에 따른 거버넌스와 안전성 확보의 중요성 대두",
+      "importance_reason": "AI 활용 규모가 커질수록 실무적 통제권과 안전성 가이드라인은 브랜드 신뢰성을 결정짓는 필수 자산이 됨."
+    },
+    {
+      "rank": 4,
+      "id": "40bb52a437b180d4685e21b726a8c6ac016a85b84b596e55f3f909161e441734",
+      "title": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.35696",
+      "published_at": "2026-12-23T14:00:00+09:00",
+      "summary": "arXiv:2612.35696v1 Announce Type: new Abstract: Function calling is a core capability of large language model (LLM) agents, enabling them to interact with external tools. A key challenge is deciding whether any available tool can fulfill the user request, especially when a tool looks relevant but cannot fulfill it. We investigate post-training for direct function calling and find that supervised fine-tuning (SFT) substantially improves accuracy, with limited further gains from DPO or GRPO. Afte…",
+      "category_score": 92,
+      "score_reason": "LLM의 Function Calling 능력 향상은 외부 서비스(데이터베이스, 툴)와 결합한 고도화된 RAG 및 에이전트 서비스 기획의 핵심 토대입니다.",
+      "keywords": [
+        "LLM",
+        "Function Calling",
+        "RAG",
+        "도구 사용"
+      ],
+      "planning_insight": "사용자 맞춤형 콘텐츠 큐레이션이나 실시간 데이터 분석 서비스 기획 시, LLM이 사내 DB 및 툴을 능숙하게 호출하도록 설계하여 사용자 경험의 질을 개선할 수 있음.",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 21
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "LLM의 툴 사용 능력(Function Calling) 최적화를 통한 서비스 인터랙션 고도화",
+      "importance_reason": "사용자의 질문에 단순 응답하는 것을 넘어, 적절한 툴을 호출해 실제 행동을 유도하는 능력이 대화형 AI의 가치를 결정함."
+    },
+    {
+      "rank": 5,
+      "id": "fe24692ed57a77b2474d3a5e5cb2abee6ab4e72d16c2671be27955e2c5389c54",
+      "title": "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261224084614",
+      "published_at": "2026-12-24T09:04:23+09:00",
+      "summary": "[지디넷코리아]딜리버드코리아가 국내외 거래 데이터·글로벌 이커머스 시장 동향을 분석해 내년 역직구 시장을 이끌 핵심 키워드 'N.E.O.N.'을 선정했다. 밝은 네온사인처럼 글로벌 역직구 시장에서 K-브랜드가 주목해야 할 흐름·성장 기회를 비춘다는 의미다.24일 딜리버드코리아에 따르면, N.E.O.N. 각 글자는 ▲N(New Demand for K-Products, 한국 상품 수요 확대) ▲E(Evolving AI Shopping, AI 쇼핑 확산) ▲O(Opportunities Across New Markets, 해외 판매 시장 다변화) ▲N(Needs-driven Shopping, 소비자 니즈 중심의 쇼핑) 등 네 가지를 뜻한다.한국 상품 수요는 한류 콘텐츠를 넘어 상품·서비스 소비로 확장되고 있다. 한국국제문화교류진흥원의 '2026 해외한류실태조사'에서 해외 한류 경험자의 64.8%가 한국 제품·서비스 구매·이용에 한류 영향을 받는다고 응답했다. 딜리버드코리아의 지난해 연간…",
+      "category_score": 89,
+      "score_reason": "내년 K-브랜드의 역직구 시장 변화를 'N.E.O.N.'이라는 키워드로 정의하여, 향후 1년간 유효한 전략적 인사이트를 제공함.",
+      "keywords": [
+        "역직구",
+        "K-브랜드",
+        "AI 쇼핑",
+        "글로벌 마케팅"
+      ],
+      "planning_insight": "K-콘텐츠 중심의 마케팅을 넘어, AI 쇼핑 환경에서 상품이 노출되고 추천될 수 있도록 하는 메타데이터 정교화 및 타겟 마케팅 전략 수립이 시급함.",
+      "integrated_score": 88,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 21,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "내년 K-브랜드 역직구 시장의 핵심 동인으로 부상한 AI 쇼핑 및 소비자 니즈 기반 판매 전략",
+      "importance_reason": "글로벌 커머스 시장에서 데이터 기반의 니즈 분석과 AI 쇼핑 환경 적응이 필수적임을 명확히 보여주는 산업적 신호."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 75,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "당근 기술블로그"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 25,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 19,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "분석",
+      "count": 14,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "브랜드",
+      "count": 9,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "AI 에이전트 기술이 정보 탐색을 넘어 실질적인 결제와 UI 제어, 업무 위임의 영역으로 빠르게 확장되고 있음.",
+    "기술적 고도화와 함께 통제 불능 리스크에 대비한 안전 가드레일 설계가 실무 기획의 핵심 트렌드로 떠오름.",
+    "글로벌 커머스와 콘텐츠 산업 전반에서 데이터 기반의 에이전트 최적화(AEO)가 마케팅 및 운영 전략의 차별화 요소로 작용할 전망임."
+  ],
+  "method": "gemini",
+  "fallback_used": false,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "gemini",
+    "ai_data": "gemini"
+  }
+}
