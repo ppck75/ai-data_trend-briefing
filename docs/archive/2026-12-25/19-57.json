@@ -1,0 +1,555 @@
+{
+  "briefing_date": "2026-12-25",
+  "generated_at": "2026-12-25T19:57:34.090639+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 173,
+    "tech_blog": 7,
+    "ai_data": 20
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "31b3288b188460ada5ccc172c2c18b5eb7a329496f83bcb2ecfaef3b809ca789",
+        "title": "AI가 SW 시장 잠식한다더니…오히려 성장 빨라졌다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224173233",
+        "published_at": "2026-12-25T08:53:09+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 에이전트가 소프트웨어(SW) 시장을 잠식할 것이라는 우려와 달리 글로벌 SW 산업의 성장세는 오히려 빨라진 것으로 나타났다. AI 확산이 일부 SW 제품 수요를 위협하는 동시에 새로운 서비스와 수익 창출 기회로 이어지면서 산업 전반의 성장 구조도 달라지는 모습이다.25일 소프트웨어정책연구소(SPRi)가 발간한 '사스포칼립스 이후, 에이전틱 AI 기반 SW산업의 성장전략과 시사점' 보고서에 따르면, 북미 주요 SW 기업의 최근 12개월 매출 증가율은 지난해 4분기 13.2%에서 올해 1분기 16.8%, 2분기 18.4%로 높아졌다.시장 전망도 긍정적이다. 글로벌 시장조사업체 가트너는 올해 세계 SW 지출 규모를 약 2115조원으로 예상했으며 새해에도 전년 대비 14.6% 증가할 것으로 내다봤다. 다만 개별 SW 기업의 매출 흐름은 엇갈려 성장 기회가 모든 기업에 고르게 돌아가는 것은 아닌 것으로 분석됐다.올해 초만 해도 시장 분위기는 달랐다. 앤트로픽이…",
+        "category_score": 98,
+        "score_reason": "AI 에이전트가 소프트웨어 시장을 잠식할 것이라는 우려와 달리 오히려 산업 성장을 가속화한다는 데이터 기반 분석은 향후 B2B/B2C 비즈니스 모델 재설계의 핵심 근거가 됨.",
+        "keywords": [
+          "AI 에이전트",
+          "SW 산업",
+          "시장 변화"
+        ],
+        "planning_insight": "단순 업무 자동화를 넘어, AI 에이전트 도입을 통한 새로운 수익 모델 발굴이 기업 생존의 핵심 전략이 될 것임을 시사함."
+      },
+      {
+        "rank": 2,
+        "id": "fe24692ed57a77b2474d3a5e5cb2abee6ab4e72d16c2671be27955e2c5389c54",
+        "title": "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224084614",
+        "published_at": "2026-12-24T09:04:23+09:00",
+        "summary": "[지디넷코리아]딜리버드코리아가 국내외 거래 데이터·글로벌 이커머스 시장 동향을 분석해 내년 역직구 시장을 이끌 핵심 키워드 'N.E.O.N.'을 선정했다. 밝은 네온사인처럼 글로벌 역직구 시장에서 K-브랜드가 주목해야 할 흐름·성장 기회를 비춘다는 의미다.24일 딜리버드코리아에 따르면, N.E.O.N. 각 글자는 ▲N(New Demand for K-Products, 한국 상품 수요 확대) ▲E(Evolving AI Shopping, AI 쇼핑 확산) ▲O(Opportunities Across New Markets, 해외 판매 시장 다변화) ▲N(Needs-driven Shopping, 소비자 니즈 중심의 쇼핑) 등 네 가지를 뜻한다.한국 상품 수요는 한류 콘텐츠를 넘어 상품·서비스 소비로 확장되고 있다. 한국국제문화교류진흥원의 '2026 해외한류실태조사'에서 해외 한류 경험자의 64.8%가 한국 제품·서비스 구매·이용에 한류 영향을 받는다고 응답했다. 딜리버드코리아의 지난해 연간…",
+        "category_score": 95,
+        "score_reason": "글로벌 역직구 시장의 핵심 키워드를 'AI 쇼핑', '소비자 니즈 중심'으로 명확히 정의하여 향후 커머스 전략 수립의 가이드라인 제공.",
+        "keywords": [
+          "커머스",
+          "역직구",
+          "AI 쇼핑"
+        ],
+        "planning_insight": "K-브랜드의 글로벌 진출 시 데이터 기반의 소비자 니즈 파악과 AI 개인화 쇼핑 경험 결합이 필수적임을 강조함."
+      },
+      {
+        "rank": 3,
+        "id": "bd0d86545e1aefdbeb86315ab36b75aae079490eca9a2e020b1807e82d486f58",
+        "title": "\"몰카 촬영 너무 쉽다”…네덜란드, 메타 AI글래스 판매금지",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261225072141",
+        "published_at": "2026-12-25T07:45:01+09:00",
+        "summary": "[지디넷코리아]일반 안경과 구분하기 어렵고 상대방이 촬영 사실을 알아채기도 쉽지 않다는 이유로 네덜란드에서 메타의 AI 스마트글래스 판매가 금지됐다.24일(현지시간) 엔가젯에 따르면 네덜란드 암스테르담 지방법원은 메타의 스마트안경이 광범위한 불법 촬영을 가능하게 해 사생활에 심각한 위협을 초래한다며 자국 내 판매를 즉각 중단하라는 가처분 결정을 내렸다. 네덜란드 거주자가 촬영된 영상의 처리와 AI 모델 학습 활용도 금지했다. 메타가 결정을 이행하지 않으면 내년 1월18일부터 하루 10만 유로(약 1억 4300만원), 최대 1000만유로의 이행강제금을 부과하기로 했다.소송은 네덜란드 소비자협회와 디지털 권리 보호단체 오프리미츠, 파이어월이 메타와 안경 제조사 룩소티카 등을 상대로 제기했다.재판부가 문제 삼은 것은 AI글래스의 디자인과 촬영 사실을 알리는 LED 표시등이다. 일반 안경과 외관상 차이가 크지 않은 데다 영상을 촬영할 때 켜지는 표시등만으로는 상대방이 촬영 사실을 인지하기…",
+        "category_score": 92,
+        "score_reason": "AI 하드웨어(스마트 글래스)의 사생활 침해 논란에 따른 판매 금지는 AI 윤리 및 규제 트렌드가 제품 출시 성공의 핵심 변수임을 입증함.",
+        "keywords": [
+          "AI 하드웨어",
+          "규제",
+          "사생활 보호"
+        ],
+        "planning_insight": "기술 혁신과 소비자 프라이버시 간의 균형이 제품 기획 단계부터 설계되어야 함을 보여주는 중요한 신호."
+      },
+      {
+        "rank": 4,
+        "id": "d4d7e2e4d3c8a3e51f4f9a51805ea96021b2c59682068d46789d598a9376b846",
+        "title": "미트박스, AI 영업사원 서비스 확대…대화로 축산물 주문·결제",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224170554",
+        "published_at": "2026-12-24T17:24:52+09:00",
+        "summary": "[지디넷코리아]축산물 유통 플랫폼 미트박스가 인공지능(AI)을 활용해 식당과 정육점 등 사업자 고객의 상품 구매 편의성을 높인다.미트박스글로벌은 AI 기반 영업사원 서비스 ‘AI.M(에임)’을 전체 회원 대상으로 제공한다고 24일 밝혔다.에임은 미트박스가 축적한 축산물 거래 데이터를 바탕으로 상품 검색부터 시세 조회, 가격 비교, 주문 및 결제까지 대화형으로 지원하는 서비스다.이용자가 미트박스 앱이나 PC에서 “삼겹살 시세 보여줘”라고 입력하면 당일 시세와 전일·전주 대비 가격 변동 추이를 확인할 수 있다.기존 거래처에서 받은 영수증 사진을 첨부해 미트박스 상품과 가격을 비교하는 기능도 제공한다. 대화 화면에서 상품을 장바구니에 담고 주문과 결제를 진행하거나 배송 현황을 확인할 수 있다.AI는 축산물의 부위와 등급, 원산지, 냉장·냉동 여부, 배송일, 최소 주문 수량 등 구매 조건을 비교해 제공하며 최종 상품 선택과 주문 여부는 고객이 직접 결정한다.미트박스는 지난 4월 일부 회원…",
+        "category_score": 90,
+        "score_reason": "기존 유통 플랫폼이 데이터 기반의 'AI 영업사원'을 도입해 주문/결제 프로세스를 대화형으로 전환하는 것은 플랫폼 고도화의 전형적인 성공 사례.",
+        "keywords": [
+          "AI 플랫폼",
+          "커머스",
+          "B2B"
+        ],
+        "planning_insight": "기존 플랫폼 사업자들이 단순 UI를 넘어 '에이전틱 AI'를 통해 고객 접점을 강화하고 데이터를 선점하는 흐름을 포착할 것."
+      },
+      {
+        "rank": 5,
+        "id": "706e23e328005fc380927d51ff1d4172caaec1acee6c2c06519e764575a35547",
+        "title": "춤추던 중국 휴머노이드, 자동차 부품 공장에 취직했다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261225072636",
+        "published_at": "2026-12-25T08:00:02+09:00",
+        "summary": "[지디넷코리아]화려한 춤과 무술 시범으로 세계적인 주목을 받은 중국 휴머노이드 로봇 기업 유니트리가 자동차 부품 생산 현장에 로봇을 투입했다.24일(현지시간) 홍콩 사우스차이나모닝포스트(SCMP)에 따르면 유니트리는 양팔 휴머노이드 로봇 ‘G1-D’를 중국 자동차 부품업체 생산라인에 배치했다.유니트리 휴머노이드가 배치된 공장은 승용차 시트와 머리받침대, 팔걸이 등을 생산하는 업체로 회사명은 공개되지 않았다. G1-D는 생산설비에 부품을 투입하고 가공을 마친 부품을 꺼내 옮기는 작업을 맡으며, 서로 다른 형태의 부품을 다루는 여러 공정에 투입됐다.자동차 부품 공장은 생산 품목에 따라 작업 대상의 모양과 크기가 달라지고 생산라인을 전환할 수 있는 시간도 짧다. 새로운 부품을 생산할 때마다 로봇에 모든 작업을 처음부터 다시 가르쳐야 한다면 생산 효율이 떨어질 수밖에 없다.유니트리는 이를 해결하기 위해 코딩 에이전트와 자체 개발한 피지컬 AI 모델을 결합했다. 우선 작업 순서와 부품 위치…",
+        "category_score": 88,
+        "score_reason": "휴머노이드 로봇이 단순 시연을 넘어 실질적인 자동차 부품 공장에 투입되어 무인화 작업을 수행하는 것은 생산 현장의 AI·로봇 통합이 실질화 단계임을 시사함.",
+        "keywords": [
+          "피지컬 AI",
+          "휴머노이드",
+          "제조업"
+        ],
+        "planning_insight": "현장형 로봇 솔루션이 범용성을 갖추기 시작함에 따라, 향후 제조·물류 분야의 노동 패러다임 변화에 대비한 콘텐츠 전략 필요."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "0a81e686d71e2ec8c1e9a23a4eea55afd292ca7f996a0c90b3225d4afbed54bf",
+        "title": "하루 160억 건의 이벤트를 필요한 팀에 실시간으로: Event Bus",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-160%EC%96%B5-%EA%B1%B4%EC%9D%98-%EC%9D%B4%EB%B2%A4%ED%8A%B8%EB%A5%BC-%ED%95%84%EC%9A%94%ED%95%9C-%ED%8C%80%EC%97%90-%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%9C%BC%EB%A1%9C-event-bus-56851bab985a",
+        "published_at": "2026-12-24T11:16:16+09:00",
+        "summary": "AI Generated Image 안녕하세요, 당근 데이터 가치화 팀의 Software Engineer, Data 다니엘레예요. 당근에서는 한국에서만 하루 약 160억 건의 사용자 행동 이벤트가 만들어져요. Event Bus는 이 스트림을 한 번만 읽고, 각 팀이 구독한 이벤트만 골라 팀별 토픽으로 실시간 전달하는 전사 플랫폼이에요. 지금은 10개 이상의 팀에 하루 약 84억 건을 전달하고 있어요. 실시간 이벤트를 쓰기 어려웠던 이유 당근 앱 클라이언트와 서버에서 일어나는 사용자 행동은 KarrotAnalytics라는 이벤트 로그로 하루 약 160억 건씩 쌓여요. 이 로그는 AWS의 나라별 리전에 있는 Kafka(Amazon MSK) 토픽 하나로 모인 뒤 BigQuery에 적재돼요. 실시간으로 로그를 사용하려면 팀마다 이 토픽에 직접 연결해 처리 파이프라인을 만들어야 했어요. 별도의 파이프라인이 없는 팀은 30분마다 중복을 제거해 적재하는 BigQuery 테이블에서만 로그를 확인할…",
+        "category_score": 95,
+        "score_reason": "대규모 사용자 행동 데이터를 실시간으로 활용하기 위한 전사적 이벤트 버스 아키텍처를 제시하여, 서비스 기획 및 데이터 활용 전략의 핵심 모델을 보여줌.",
+        "keywords": [
+          "데이터플랫폼",
+          "이벤트기반",
+          "실시간분석"
+        ],
+        "planning_insight": "데이터 파이프라인의 효율화가 곧 비즈니스 의사결정의 속도로 직결됨을 시사함. 이벤트 구독 모델을 통해 팀 간의 데이터 독립성과 연동성을 확보하는 구조적 모델링에 참고할 수 있음."
+      },
+      {
+        "rank": 2,
+        "id": "5543ac9be8e8b070ef457b4f0e8251a421b5c7d9a3194f5aa9285c17871b1a79",
+        "title": "페이퍼 제로 #5: 메일로 온 서류를 업무 시스템까지 안전하게 옮기는 방법",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/paper-zero-5",
+        "published_at": "2026-12-24T11:05:00+09:00",
+        "summary": "메일 첨부를 내려받아 업무 시스템에 다시 올리던 일을 내보내기 버튼 한 번으로 바꿨어요. 외부에서 온 파일은 PDF로 바꿔서 올리고, 메일과 첨부에 담긴 개인정보는 암호화하거나 가려서 보관해요.",
+        "category_score": 92,
+        "score_reason": "사용자 편의성(UX)과 업무 효율성을 위해 기존의 파편화된 워크플로우(메일 첨부→다운로드→업로드)를 원클릭 서비스로 혁신한 실질적인 사례임.",
+        "keywords": [
+          "UX개선",
+          "업무자동화",
+          "제품전략"
+        ],
+        "planning_insight": "사용자가 겪는 불편한 '단절 지점'을 식별하고 기술적으로 연결하는 방식이 제품 경쟁력을 높이는 핵심임을 증명함. 프로세스 혁신을 통한 사용자 경험 극대화 사례로 적합함."
+      },
+      {
+        "rank": 3,
+        "id": "a23bc55cb0d7d093274cff99bb647ff8a0efc916e2802b0b246ab9d00a767ee6",
+        "title": "AI 에이전트와 함께 한 2026년, D2 연말결산",
+        "source": "네이버 D2",
+        "group": "tech_blog",
+        "category": "search_ai",
+        "url": "https://d2.naver.com/news/8635019",
+        "published_at": "2026-12-24T13:25:33+09:00",
+        "summary": "2026년, NAVER D2를 통해 네이버 개발자 뿐만 아니라 다양한 직군에서 AI와 동료로 함께 일하며 현장에서 마주한 문제와 해결 과정을 어느 해 보다 다양한 시각으로 전달했습니다. 올해의 글 비슷한 질문을 여러번 볼 수 있었습니다. ​ ​ AI가 코드를 쓰고 업무를 대신 수행하는 시대에, 개발자는 무엇을 설계하고 어떻게 결과를 믿을 수 있을까요? ​ 올해 AI는 요청하는 코드만 작성하는데서 멈추지 않았습니다. 장애를 먼저 분석하고, 팀 지식을 찾아 답하고, 코드를 실험하며 테스트를 만들고, 비개발자의 아이디어를 실제 서비스로 만들었습니다. 도구보다는 동료에 가까운 모습이었습니다. 한편 기본기의 비중도 커졌습니다. 대규모 시스템을 안정적으로 운영하는 일, 결과를 검증하는 기준, 오래된 시스템을 안전하게 바꾸는 경험이 그렇습니다. ​ 1. AI가 도구에서 함께 일하는 동료가 됐습니다 ​ 올해 가장 크게 달라진 점은 AI 에이전트가 실험 단계를 넘어 실제 업무와 운영 환경에서 일하…",
+        "category_score": 88,
+        "score_reason": "AI 에이전트를 도구가 아닌 동료로 규정하며 기술이 비개발자의 아이디어를 실제 서비스로 구현하는 과정에 미치는 영향을 다룸.",
+        "keywords": [
+          "AI에이전트",
+          "제품협업",
+          "조직운영"
+        ],
+        "planning_insight": "AI가 실무자의 작업 방식을 어떻게 재정의하는지 보여줌. 비개발 직군까지 제품 개발에 참여하게 만드는 플랫폼 운영 방식과 AI 활용의 전략적 방향성 제시."
+      },
+      {
+        "rank": 4,
+        "id": "c6ec04bc8fc1dba61db7def83f0481b19266fa4f84b1f4a53c396f5800c77f45",
+        "title": "하루 5만 개의 Spark 애플리케이션을 관측하고 최적화하기",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-5%EB%A7%8C-%EA%B0%9C%EC%9D%98-spark-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%EA%B4%80%EC%B8%A1%ED%95%98%EA%B3%A0-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0-16ecf72037a4",
+        "published_at": "2026-12-24T17:29:23+09:00",
+        "summary": "안녕하세요, 당근 데이터가치화팀의 라미예요! 데이터가치화팀에 합류한 뒤 당근의 여러 서비스에서 발생하는 데이터를 BigQuery로 옮기는 데이터 전송 플랫폼인 DT(Data Transfer) Platform 을 주로 개발하고 운영했어요. DT Platform은 Apache Spark를 데이터 전송 엔진으로 사용해요. 새로운 데이터 소스를 연동하는 과정에서 Spark의 실행 구조와 메모리 관리, 데이터 분할 방식 등을 깊이 살펴보게 됐어요. 그러던 중 Spark 애플리케이션 하나가 눈에 띄었어요. 데이터를 처리할 executor가 20개나 할당되어 있었는데 실제로 실행된 task는 하나뿐이었거든요. 데이터는 문제없이 옮겨지고 있었지만, 할당된 코어에 task가 배정되어 있던 시간의 비율은 4%에 불과했어요 . 데이터를 문제없이 옮기고 있다는 사실만으로는 리소스를 효율적으로 사용하고 있는지 알 수 없겠다는 생각이 들었어요. 다른 Spark 애플리케이션에서도 비슷한 문제가 발생하는지 궁…",
+        "category_score": 85,
+        "score_reason": "데이터 처리 플랫폼의 리소스 최적화 사례로, 단순 운영 효율화를 넘어 시스템 관측성(Observability)이 어떻게 제품 성과 개선으로 이어지는지 보여줌.",
+        "keywords": [
+          "데이터최적화",
+          "리소스관리",
+          "관측성"
+        ],
+        "planning_insight": "비효율적인 자원 할당을 발견하고 정량적으로 개선하는 과정은 서비스 비용 절감 및 데이터 신뢰성 확보 전략의 좋은 참고 자료임."
+      },
+      {
+        "rank": 5,
+        "id": "187c3c5ad72fe8bf4f53a4c64455f7f77496d359229a8d55ff6fa6bf0a839d62",
+        "title": "토스증권 데이터 플랫폼 쿠버네티스의 Capacity Engineering",
+        "source": "토스 기술블로그",
+        "group": "tech_blog",
+        "category": "product_tech",
+        "url": "https://toss.tech/article/data-platform-kubernetes",
+        "published_at": "2026-12-24T13:31:00+09:00",
+        "summary": "필요한 순간에, 필요한 곳에 컴퓨팅 자원을 공급하기",
+        "category_score": 82,
+        "score_reason": "금융 플랫폼에서 필수적인 컴퓨팅 자원 운영 및 'Capacity Engineering'을 다루며, 제품의 안정성과 확장성을 유지하는 전략을 보여줌.",
+        "keywords": [
+          "인프라전략",
+          "용량설계",
+          "서비스안정성"
+        ],
+        "planning_insight": "서비스 성장 속도에 맞춰 인프라를 유연하게 공급하는 모델은 제품의 안정적인 확장을 고민하는 콘텐츠 전략가에게 조직적 운영 인사이트를 제공함."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "b92480328930f1cc337bdb7088ade776cd853aa5bbcb61d8a539470ec4f81d87",
+        "title": "Decision Assistants",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.37771",
+        "published_at": "2026-12-24T14:00:00+09:00",
+        "summary": "arXiv:2612.37771v1 Announce Type: new Abstract: As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, a…",
+        "category_score": 98,
+        "score_reason": "AI 에이전트의 핵심인 '의사결정 보조' 기능을 다루며, 콘텐츠 전략 관점에서 실행(Execution) 단계를 자동화하는 기획적 활용도가 매우 높음.",
+        "keywords": [
+          "AI 에이전트",
+          "의사결정",
+          "자동화"
+        ],
+        "planning_insight": "AI 에이전트가 단순 실행을 넘어 전략적 의사결정을 지원하는 방향으로 진화하고 있습니다. 콘텐츠 기획 단계에서 전략 수립 자동화 도구로 활용 가능합니다."
+      },
+      {
+        "rank": 2,
+        "id": "479d6e4f20d449dea5ce8e7ea6b3d0bc5288b369af734ee31157efab9908e369",
+        "title": "Can a Contract Extraction System Match or Exceed Frontier Models' Scores at a Small Fraction of the Cost? A Benchmark on Brazilian Portuguese Contracts and Amendments",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.38005",
+        "published_at": "2026-12-24T14:00:00+09:00",
+        "summary": "arXiv:2612.38005v1 Announce Type: new Abstract: Contrix achieved the highest weighted score (90.19%) and the lowest estimated inference cost (USD 0.20) among four systems extracting structured information from Brazilian Portuguese contracts. The three frontier model configurations scored 89.13-89.81% at USD 1.88-4.29 for the same workload. At the reported token rates, Contrix cost 89.6-95.4% less. It also led on strict field accuracy, with 87.73% against 86.52-87.12%. The Contrix Contract Bench…",
+        "category_score": 95,
+        "score_reason": "비용 효율적인 특정 도메인 특화 모델이 범용 모델을 능가하는 사례를 제시하여, 데이터 분석 및 추출 업무의 비즈니스 ROI 관점에서 매우 실질적임.",
+        "keywords": [
+          "비용 효율성",
+          "데이터 추출",
+          "특화 모델"
+        ],
+        "planning_insight": "모든 영역에서 거대 모델을 쓰는 것보다, 특정 업무(문서 추출 등)에 최적화된 소형 모델을 구축하는 것이 서비스 운영의 핵심 경쟁력이 됩니다."
+      },
+      {
+        "rank": 3,
+        "id": "0df7f6ec51825e50d8c18b628155c479ceb763112112d4c4758ce86a0a686406",
+        "title": "Generating Data for Evidence-Grounded Scientific Question Answering",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.37856",
+        "published_at": "2026-12-24T14:00:00+09:00",
+        "summary": "arXiv:2612.37856v1 Announce Type: new Abstract: Large Language Models may generate plausible yet unsupported scientific answers when the available evidence is incomplete or insufficient. We introduce a data generation pipeline for evidence-grounded scientific QA. The pipeline generates scientific questions, retrieves supporting passages, assigns question-level groundability for questions, and samples structured reasoning traces and answers which are subsequently filtered through consistency-bas…",
+        "category_score": 92,
+        "score_reason": "RAG(Retrieval-Augmented Generation)의 핵심인 '증거 기반 데이터 생성 파이프라인'을 다루고 있어 콘텐츠 신뢰성 확보에 필수적임.",
+        "keywords": [
+          "RAG",
+          "데이터 생성",
+          "신뢰성"
+        ],
+        "planning_insight": "AI 생성 콘텐츠의 환각(Hallucination)을 제어하고, 근거 있는 데이터를 자동으로 확보하는 파이프라인 구축은 콘텐츠 자동화 기획의 필수 역량입니다."
+      },
+      {
+        "rank": 4,
+        "id": "735402e4ed77c9cbb733b29606a9dd6a840af2e6d4ac07f313917cf13e886dc3",
+        "title": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.39960",
+        "published_at": "2026-12-25T14:00:00+09:00",
+        "summary": "arXiv:2612.39960v1 Announce Type: new Abstract: Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs. Work on quantization, memory management and edge inference has made local models viable, but this work is typically done in isolation with different hardware and test sets, so there is no real comparison of a local system against hosted models under the same set of requests. This p…",
+        "category_score": 89,
+        "score_reason": "로컬 LLM 활용을 통해 프라이버시 문제와 비용 문제를 동시에 해결하며, 보안이 중요한 콘텐츠 분석 환경 구축에 기여함.",
+        "keywords": [
+          "로컬 LLM",
+          "프라이버시",
+          "데이터 분석"
+        ],
+        "planning_insight": "보안이 중요한 민감 데이터를 다루는 기획자에게 로컬 인프라 기반의 AI 분석 환경은 클라우드 API를 대체할 수 있는 중요한 전략적 선택지입니다."
+      },
+      {
+        "rank": 5,
+        "id": "ddca3afe716def19b51316e596ebc94a744a384ebdbbc464566e90cd33cc433a",
+        "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.39779",
+        "published_at": "2026-12-25T14:00:00+09:00",
+        "summary": "arXiv:2612.39779v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers. We present PeerEval, an open toolkit and public leaderboard that ranks LLMs by peer review: every model answers the same questions, every model judges anonymous pairs of answers in both display orders, and the verdicts are aggregated with PRD Peer Rank, which weigh…",
+        "category_score": 86,
+        "score_reason": "LLM 평가의 신뢰성을 높이기 위한 피어 리뷰(Peer Review) 방식은 콘텐츠 평가 시스템 자동화에 직접적인 통찰을 제공함.",
+        "keywords": [
+          "LLM 평가",
+          "리더보드",
+          "품질 관리"
+        ],
+        "planning_insight": "AI 기반 콘텐츠를 지속적으로 검증하고 등급을 매기는 'AI 피어 리뷰' 시스템을 도입하여 콘텐츠 자동화 품질을 상향 평준화할 수 있습니다."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "b92480328930f1cc337bdb7088ade776cd853aa5bbcb61d8a539470ec4f81d87",
+      "title": "Decision Assistants",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.37771",
+      "published_at": "2026-12-24T14:00:00+09:00",
+      "summary": "arXiv:2612.37771v1 Announce Type: new Abstract: As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, a…",
+      "category_score": 98,
+      "score_reason": "AI 에이전트의 핵심인 '의사결정 보조' 기능을 다루며, 콘텐츠 전략 관점에서 실행(Execution) 단계를 자동화하는 기획적 활용도가 매우 높음.",
+      "keywords": [
+        "AI 에이전트",
+        "의사결정",
+        "자동화"
+      ],
+      "planning_insight": "콘텐츠 기획 시 AI를 단순히 초안 작성 도구가 아닌, 데이터 기반의 의사결정 파트너로 활용하여 기획의 논리 구조를 강화할 것.",
+      "integrated_score": 96,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 24
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "AI 에이전트의 역할이 단순 실행을 넘어 전략적 의사결정 보조로 진화 중",
+      "importance_reason": "AI 활용의 패러다임이 '작업 자동화'에서 '전략적 판단 보조'로 이동하고 있음을 보여주는 중요한 신호임."
+    },
+    {
+      "rank": 2,
+      "id": "31b3288b188460ada5ccc172c2c18b5eb7a329496f83bcb2ecfaef3b809ca789",
+      "title": "AI가 SW 시장 잠식한다더니…오히려 성장 빨라졌다",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261224173233",
+      "published_at": "2026-12-25T08:53:09+09:00",
+      "summary": "[지디넷코리아]인공지능(AI) 에이전트가 소프트웨어(SW) 시장을 잠식할 것이라는 우려와 달리 글로벌 SW 산업의 성장세는 오히려 빨라진 것으로 나타났다. AI 확산이 일부 SW 제품 수요를 위협하는 동시에 새로운 서비스와 수익 창출 기회로 이어지면서 산업 전반의 성장 구조도 달라지는 모습이다.25일 소프트웨어정책연구소(SPRi)가 발간한 '사스포칼립스 이후, 에이전틱 AI 기반 SW산업의 성장전략과 시사점' 보고서에 따르면, 북미 주요 SW 기업의 최근 12개월 매출 증가율은 지난해 4분기 13.2%에서 올해 1분기 16.8%, 2분기 18.4%로 높아졌다.시장 전망도 긍정적이다. 글로벌 시장조사업체 가트너는 올해 세계 SW 지출 규모를 약 2115조원으로 예상했으며 새해에도 전년 대비 14.6% 증가할 것으로 내다봤다. 다만 개별 SW 기업의 매출 흐름은 엇갈려 성장 기회가 모든 기업에 고르게 돌아가는 것은 아닌 것으로 분석됐다.올해 초만 해도 시장 분위기는 달랐다. 앤트로픽이…",
+      "category_score": 98,
+      "score_reason": "AI 에이전트가 소프트웨어 시장을 잠식할 것이라는 우려와 달리 오히려 산업 성장을 가속화한다는 데이터 기반 분석은 향후 B2B/B2C 비즈니스 모델 재설계의 핵심 근거가 됨.",
+      "keywords": [
+        "AI 에이전트",
+        "SW 산업",
+        "시장 변화"
+      ],
+      "planning_insight": "AI 확산기에는 기존 서비스의 기능을 보완하는 수준을 넘어, 에이전틱 AI를 내재화한 새로운 비즈니스 모델 발굴이 필수적임.",
+      "integrated_score": 94,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "AI 에이전트 도입이 SW 산업 성장을 가속화한다는 데이터 기반의 시장 재해석",
+      "importance_reason": "AI가 시장을 잠식한다는 공포감을 데이터로 반박하며 성장의 기회로 정의함."
+    },
+    {
+      "rank": 3,
+      "id": "fe24692ed57a77b2474d3a5e5cb2abee6ab4e72d16c2671be27955e2c5389c54",
+      "title": "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261224084614",
+      "published_at": "2026-12-24T09:04:23+09:00",
+      "summary": "[지디넷코리아]딜리버드코리아가 국내외 거래 데이터·글로벌 이커머스 시장 동향을 분석해 내년 역직구 시장을 이끌 핵심 키워드 'N.E.O.N.'을 선정했다. 밝은 네온사인처럼 글로벌 역직구 시장에서 K-브랜드가 주목해야 할 흐름·성장 기회를 비춘다는 의미다.24일 딜리버드코리아에 따르면, N.E.O.N. 각 글자는 ▲N(New Demand for K-Products, 한국 상품 수요 확대) ▲E(Evolving AI Shopping, AI 쇼핑 확산) ▲O(Opportunities Across New Markets, 해외 판매 시장 다변화) ▲N(Needs-driven Shopping, 소비자 니즈 중심의 쇼핑) 등 네 가지를 뜻한다.한국 상품 수요는 한류 콘텐츠를 넘어 상품·서비스 소비로 확장되고 있다. 한국국제문화교류진흥원의 '2026 해외한류실태조사'에서 해외 한류 경험자의 64.8%가 한국 제품·서비스 구매·이용에 한류 영향을 받는다고 응답했다. 딜리버드코리아의 지난해 연간…",
+      "category_score": 95,
+      "score_reason": "글로벌 역직구 시장의 핵심 키워드를 'AI 쇼핑', '소비자 니즈 중심'으로 명확히 정의하여 향후 커머스 전략 수립의 가이드라인 제공.",
+      "keywords": [
+        "커머스",
+        "역직구",
+        "AI 쇼핑"
+      ],
+      "planning_insight": "글로벌 마케팅 콘텐츠 제작 시 단순히 한국의 문화를 알리는 것을 넘어, 데이터 기반의 개인화된 AI 쇼핑 경험을 어떻게 접목할지가 관건임.",
+      "integrated_score": 92,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 22,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "내년 글로벌 역직구 시장의 핵심 동력으로 'AI 쇼핑'과 '소비자 니즈' 선정",
+      "importance_reason": "K-브랜드의 글로벌 진출 전략을 데이터 기반의 명확한 프레임워크(N.E.O.N.)로 정리함."
+    },
+    {
+      "rank": 4,
+      "id": "0a81e686d71e2ec8c1e9a23a4eea55afd292ca7f996a0c90b3225d4afbed54bf",
+      "title": "하루 160억 건의 이벤트를 필요한 팀에 실시간으로: Event Bus",
+      "source": "당근 기술블로그",
+      "group": "tech_blog",
+      "category": "community_platform",
+      "url": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-160%EC%96%B5-%EA%B1%B4%EC%9D%98-%EC%9D%B4%EB%B2%A4%ED%8A%B8%EB%A5%BC-%ED%95%84%EC%9A%94%ED%95%9C-%ED%8C%80%EC%97%90-%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%9C%BC%EB%A1%9C-event-bus-56851bab985a",
+      "published_at": "2026-12-24T11:16:16+09:00",
+      "summary": "AI Generated Image 안녕하세요, 당근 데이터 가치화 팀의 Software Engineer, Data 다니엘레예요. 당근에서는 한국에서만 하루 약 160억 건의 사용자 행동 이벤트가 만들어져요. Event Bus는 이 스트림을 한 번만 읽고, 각 팀이 구독한 이벤트만 골라 팀별 토픽으로 실시간 전달하는 전사 플랫폼이에요. 지금은 10개 이상의 팀에 하루 약 84억 건을 전달하고 있어요. 실시간 이벤트를 쓰기 어려웠던 이유 당근 앱 클라이언트와 서버에서 일어나는 사용자 행동은 KarrotAnalytics라는 이벤트 로그로 하루 약 160억 건씩 쌓여요. 이 로그는 AWS의 나라별 리전에 있는 Kafka(Amazon MSK) 토픽 하나로 모인 뒤 BigQuery에 적재돼요. 실시간으로 로그를 사용하려면 팀마다 이 토픽에 직접 연결해 처리 파이프라인을 만들어야 했어요. 별도의 파이프라인이 없는 팀은 30분마다 중복을 제거해 적재하는 BigQuery 테이블에서만 로그를 확인할…",
+      "category_score": 95,
+      "score_reason": "대규모 사용자 행동 데이터를 실시간으로 활용하기 위한 전사적 이벤트 버스 아키텍처를 제시하여, 서비스 기획 및 데이터 활용 전략의 핵심 모델을 보여줌.",
+      "keywords": [
+        "데이터플랫폼",
+        "이벤트기반",
+        "실시간분석"
+      ],
+      "planning_insight": "데이터 기반 기획을 하려면 데이터팀과의 협업 방식(Event Bus 등)을 개선하여, 기획자가 실시간으로 사용자 피드백을 구독할 수 있는 환경을 구축해야 함.",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "대규모 사용자 행동 데이터를 팀별 실시간 구독 모델로 전환한 당근의 데이터 아키텍처",
+      "importance_reason": "콘텐츠 개인화와 서비스 최적화의 기본인 '실시간 데이터 접근성'을 극대화한 사례."
+    },
+    {
+      "rank": 5,
+      "id": "479d6e4f20d449dea5ce8e7ea6b3d0bc5288b369af734ee31157efab9908e369",
+      "title": "Can a Contract Extraction System Match or Exceed Frontier Models' Scores at a Small Fraction of the Cost? A Benchmark on Brazilian Portuguese Contracts and Amendments",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.38005",
+      "published_at": "2026-12-24T14:00:00+09:00",
+      "summary": "arXiv:2612.38005v1 Announce Type: new Abstract: Contrix achieved the highest weighted score (90.19%) and the lowest estimated inference cost (USD 0.20) among four systems extracting structured information from Brazilian Portuguese contracts. The three frontier model configurations scored 89.13-89.81% at USD 1.88-4.29 for the same workload. At the reported token rates, Contrix cost 89.6-95.4% less. It also led on strict field accuracy, with 87.73% against 86.52-87.12%. The Contrix Contract Bench…",
+      "category_score": 95,
+      "score_reason": "비용 효율적인 특정 도메인 특화 모델이 범용 모델을 능가하는 사례를 제시하여, 데이터 분석 및 추출 업무의 비즈니스 ROI 관점에서 매우 실질적임.",
+      "keywords": [
+        "비용 효율성",
+        "데이터 추출",
+        "특화 모델"
+      ],
+      "planning_insight": "모든 기능을 거대 모델로 해결하려 하기보다, 특정 업무(계약서, 문서 등)에 특화된 경량 모델을 채택하는 것이 기업의 AI ROI를 극대화하는 전략임.",
+      "integrated_score": 89,
+      "criteria_scores": {
+        "content_strategy": 21,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "범용 LLM보다 도메인 특화 모델이 추출 성능과 비용 측면에서 압도적 우위 입증",
+      "importance_reason": "AI 도입의 진입장벽인 비용 문제에 대한 실질적인 솔루션을 제시함."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 90,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "네이버 D2"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 28,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그",
+        "매일경제 기업",
+        "토스 기술블로그"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 23,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그",
+        "매일경제 기업",
+        "토스 기술블로그"
+      ]
+    },
+    {
+      "keyword": "model",
+      "count": 15,
+      "groups": [
+        "ai_data"
+      ],
+      "sources": [
+        "arXiv cs.CL"
+      ]
+    },
+    {
+      "keyword": "콘텐츠",
+      "count": 14,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "AI 에이전트의 발전이 산업 전반의 성장 동력이자 의사결정의 핵심 도구로 정착하고 있습니다.",
+    "기술의 범용성보다는 도메인 최적화와 실시간 데이터 활용 능력(RAG, 이벤트 버스)이 콘텐츠와 제품 경쟁력의 차이를 만들고 있습니다.",
+    "역직구, 커머스 등 소비자 대면 영역에서 AI 개인화 쇼핑 경험은 선택이 아닌 필수 생존 전략으로 부상했습니다."
+  ],
+  "method": "gemini",
+  "fallback_used": false,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "gemini",
+    "ai_data": "gemini"
+  }
+}
