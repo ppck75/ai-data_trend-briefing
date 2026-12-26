@@ -1,6 +1,6 @@
 {
   "briefing_date": "2026-12-26",
-  "generated_at": "2026-12-26T11:32:06.822038+09:00",
+  "generated_at": "2026-12-26T19:29:07.698339+09:00",
   "source_total": 200,
   "category_counts": {
     "news": 173,
@@ -11,46 +11,6 @@
     "news": [
       {
         "rank": 1,
-        "id": "a220a5083e088613c10c7174ede80dac2343a5a3e9454e268a8d087f11af4569",
-        "title": "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
-        "source": "ZDNet Korea",
-        "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261225143351",
-        "published_at": "2026-12-25T18:51:14+09:00",
-        "summary": "[지디넷코리아]기업들이 인공지능(AI)을 활용해 고객 상담을 자동화하는 가운데 미국 캘리포니아주가 소비자의 상담원 연결 권리를 법으로 보장한다. AI 챗봇과의 반복적인 대화에도 문제를 해결하지 못하는 소비자들의 불편을 줄이기 위한 조치다.24일(현지시간) 미국 경제매체 더스트리트에 따르면 캘리포니아주는 내년 1월1일부터 '인간 상담 서비스 권리법(AB 1609)'을 시행한다.이에 따라 기업은 고객이 사람 상담원과의 대화를 요청하면 15분 이내에 연결하거나 1영업일 이내에 상담 일정을 잡도록 성실히 노력해야 한다.적용 대상은 미국 내 연간 총매출이 5억 달러(약 6675억원)를 초과하면서 캘리포니아주 소비자에게 AI 챗봇 상담 서비스를 제공하는 기업이다. 아마존과 월마트, 넷플릭스, 디즈니, 코스트코 등이 포함된다고 외신은 설명했다.기업은 고객에게 AI 챗봇과 대화하고 있다는 사실도 알려야 한다. 상담원 연결 이후에도 한 차례 대기 시간이 15분을 넘지 않고 전체 대기 시간이 1시간…",
-        "category_score": 98,
-        "score_reason": "AI 기술의 급격한 도입에 따른 소비자 권리 보호(인간 상담원 연결 법제화)라는 새로운 규제 트렌드를 제시함. 기술 발전에 따른 플랫폼-소비자 간의 갈등을 보여주는 핵심 신호.",
-        "keywords": [
-          "AI",
-          "규제",
-          "소비자 행동",
-          "플랫폼"
-        ],
-        "planning_insight": "AI 자동화의 한계를 지적하는 '인간성 회복' 담론을 콘텐츠로 기획. 기업의 AI 고객센터 도입 시 고려해야 할 '하이브리드 CS 전략' 제언."
-      },
-      {
-        "rank": 2,
-        "id": "f590943adcdc4f4ac32d4d296714e29e5c2e38a5402dee42a44d78b3f4b37a0a",
-        "title": "韓 공무원이 만든 법령 검색·공문서 처리 도구, 챗GPT 공식 플러그인 등재",
-        "source": "ZDNet Korea",
-        "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261225114738",
-        "published_at": "2026-12-25T12:26:36+09:00",
-        "summary": "[지디넷코리아]공무원이 개발한 법령 검색·공문서 처리 도구가 오픈AI의 챗GPT 공식 플러그인에 등재됐다. 별도 서버 연동 없이 챗GPT에서 국내 법령과 판례를 조회하고 공문서의 오류를 검토할 수 있게 됐다.기존에 필요했던 개발자 설정과 외부 서버 연동 절차도 사라졌다.25일 오픈AI에 따르면 류승인 서울 광진구청 인공지능(AI) 전문관이 개발한 국가법령정보 검색 도구 '법령 MCP(Korean Law Search)'와 공공문서 처리 도구 '코닥(KorDoc)'이 챗GPT 공식 플러그인에 등재됐다.법령 MCP는 AI와 외부 데이터를 연결하는 표준 규격인 모델 컨텍스트 프로토콜(MCP)을 활용해 법제처 국가법령정보센터에서 법령과 판례, 자치법규 등을 직접 조회한다.현행 법령뿐 아니라 특정 시점에 적용된 과거 조문을 확인하거나 AI가 답변에 인용한 법령과 판례의 실재 여부를 검증해 환각 현상에 따른 오류를 줄일 수 있다.코닥은 공문서의 날짜와 금액 표기 오류를 찾아내고 예산 산출식과…",
-        "category_score": 95,
-        "score_reason": "개인(공무원)이 AI 에이전트(MCP)를 활용해 공공 인프라의 효율을 극대화한 사례로, B2B/B2G AI 활용의 실질적인 확장 모델을 제시함.",
-        "keywords": [
-          "AI",
-          "에이전트",
-          "공공서비스",
-          "생산성"
-        ],
-        "planning_insight": "초보자도 가능한 'AI 에이전트 활용 가이드' 또는 공공 부문의 AI DX 혁신 사례를 통한 업무 자동화 트렌드 콘텐츠 구성."
-      },
-      {
-        "rank": 3,
         "id": "fe24692ed57a77b2474d3a5e5cb2abee6ab4e72d16c2671be27955e2c5389c54",
         "title": "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’",
         "source": "ZDNet Korea",
@@ -59,18 +19,78 @@
         "url": "https://zdnet.co.kr/view/?no=20261224084614",
         "published_at": "2026-12-24T09:04:23+09:00",
         "summary": "[지디넷코리아]딜리버드코리아가 국내외 거래 데이터·글로벌 이커머스 시장 동향을 분석해 내년 역직구 시장을 이끌 핵심 키워드 'N.E.O.N.'을 선정했다. 밝은 네온사인처럼 글로벌 역직구 시장에서 K-브랜드가 주목해야 할 흐름·성장 기회를 비춘다는 의미다.24일 딜리버드코리아에 따르면, N.E.O.N. 각 글자는 ▲N(New Demand for K-Products, 한국 상품 수요 확대) ▲E(Evolving AI Shopping, AI 쇼핑 확산) ▲O(Opportunities Across New Markets, 해외 판매 시장 다변화) ▲N(Needs-driven Shopping, 소비자 니즈 중심의 쇼핑) 등 네 가지를 뜻한다.한국 상품 수요는 한류 콘텐츠를 넘어 상품·서비스 소비로 확장되고 있다. 한국국제문화교류진흥원의 '2026 해외한류실태조사'에서 해외 한류 경험자의 64.8%가 한국 제품·서비스 구매·이용에 한류 영향을 받는다고 응답했다. 딜리버드코리아의 지난해 연간…",
-        "category_score": 92,
-        "score_reason": "글로벌 역직구 시장의 핵심 키워드를 'AI 쇼핑', '소비자 니즈'로 정의하며 이커머스 생태계의 내년 방향성을 명확히 함.",
+        "category_score": 96,
+        "score_reason": "AI 쇼핑 확산과 역직구 시장의 데이터 기반 트렌드(N.E.O.N.)를 제시하며 커머스, AI, 글로벌 시장 전략을 아우르는 핵심 인사이트를 포함함.",
         "keywords": [
-          "이커머스",
           "AI 쇼핑",
-          "글로벌",
-          "소비자 트렌드"
+          "커머스",
+          "역직구",
+          "K-브랜드"
         ],
-        "planning_insight": "K-브랜드의 글로벌 진출을 위해 AI가 어떻게 소비자의 니즈를 분석하고 매칭하는지 보여주는 커머스 인사이트 리포트 기획."
+        "planning_insight": "AI 기반 개인화 쇼핑 경험을 통해 글로벌 역직구 시장의 파편화된 수요를 통합하고, 소비자 니즈 중심의 타겟팅 전략 수립이 필수적임."
+      },
+      {
+        "rank": 2,
+        "id": "c2a676593d17083fcf651e82b98f97f40ae46e45fdf0cd8638e4dffc1623d1f0",
+        "title": "'K팝'은 카카오엔터, '웹툰'은 픽코마...카카오 콘텐츠 새판 짜는 이유",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261224112128",
+        "published_at": "2026-12-24T13:53:25+09:00",
+        "summary": "[지디넷코리아]팬데믹 기간 빠르게 성장했던 웹툰 시장 성장세가 둔화되고 숏폼 영상 등으로 콘텐츠 소비가 다양해지는 가운데 카카오가 6년 만에 콘텐츠 사업 구조를 다시 짠다. 북미와 유럽, 동남아시아 등에서 잇따라 플랫폼 사업을 정리한 카카오가 이번에는 그룹 내 콘텐츠 사업을 음악·미디어와 스토리로 나눠 각각의 수익성을 높이기로 했다.카카오엔터테인먼트는 음악과 영상 콘텐츠를 기반으로 공연·티켓·커머스 등 글로벌 팬덤 사업을 확대한다. 일본에서 디지털 만화 플랫폼을 운영해 온 카카오픽코마는 카카오엔터의 국내 웹툰·웹소설 사업을 인수해 IP 발굴과 제작, 유통 역량을 결합한다.AI를 중심으로 새 판을 짜고 있는 카카오가 그룹 내 사업들을 교통정리 하면서 선택과 집중을 지속해 나가고 있다.24일 관련 업계에 따르면 카카오엔터테인먼트는 최근 이사회를 열고 스토리 사업부문 일부를 물적분할한 뒤 카카오픽코마에 매각하는 안을 의결했다.회사는 내년 1월 주주총회를 거쳐 3월 신설 법인 카카오페이지…",
+        "category_score": 94,
+        "score_reason": "콘텐츠 시장의 소비 형태 변화(숏폼 등)에 맞춰 기업이 사업 구조를 대대적으로 개편하는 전략적 움직임은 대형 플랫폼의 향후 비즈니스 모델 변화를 시사함.",
+        "keywords": [
+          "플랫폼",
+          "콘텐츠 전략",
+          "IP",
+          "조직 개편"
+        ],
+        "planning_insight": "IP 발굴부터 유통까지 전 과정의 AI 활용과 미디어-스토리의 결합을 통해 콘텐츠 생태계의 효율성을 극대화하는 플랫폼 구조 설계가 중요해짐."
+      },
+      {
+        "rank": 3,
+        "id": "93fd240994980e1dfc654e0603d75538fda3b996c04cd42c92482c5eae7b6968",
+        "title": "교육용 AI 챗봇, 오히려 공부 방해…\"10대 인지 능력 떨어뜨려\"",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261225163819",
+        "published_at": "2026-12-26T10:16:34+09:00",
+        "summary": "[지디넷코리아]학습을 더 쉽게 만들어주는 것으로 여겨지는 인공지능(AI) 챗봇이 오히려 학생들의 인지 능력에 부정적인 영향을 미칠 수 있다는 연구 결과가 나왔다.IT매체 디지털트렌드는 미국 캘리포니아대학교 샌프란시스코 캠퍼스(UCSF) 제이슨 나가타 교수가 이끄는 연구진이 교육용 AI 챗봇을 사용한 10대 청소년들이 그렇지 않은 청소년들보다 인지 능력 검사에서 현저히 낮은 점수를 받았다는 연구 결과를 보도했다. 해당 연구 결과는 국제학술지 'BMC 메디신(BMC Medicine)'에 게재됐다.이번 연구는 교육용 AI 챗봇 사용이 어휘력과 이해력, 기억력 등 다양한 인지 영역의 저하와 연관될 가능성을 제기한다.연구진은 2022~2024년 진행된 청소년 뇌 인지 발달 연구에 참여한 청소년 780명의 데이터를 분석했다. 이들의 스마트폰 사용 기록을 3주간 추적한 결과, 참가자 5명 중 1명꼴로 AI 챗봇 앱을 사용한 것으로 나타났다.연구진이 인구통계학·사회경제적 요인을 고려해 분석한 결…",
+        "category_score": 92,
+        "score_reason": "AI 기술의 맹목적인 도입이 소비자(특히 10대)의 인지 능력에 미칠 부정적 영향에 주목함. 기술 트렌드와 인간 행동 사이의 균형을 다루는 중요한 비판적 시각임.",
+        "keywords": [
+          "AI",
+          "소비자 행동",
+          "교육",
+          "부작용"
+        ],
+        "planning_insight": "기술의 편의성과 인간 고유의 인지 능력 간의 균형을 고려한 '책임감 있는 AI' 콘텐츠 설계가 브랜드의 신뢰도를 결정하는 핵심 요소가 될 것."
       },
       {
         "rank": 4,
+        "id": "a220a5083e088613c10c7174ede80dac2343a5a3e9454e268a8d087f11af4569",
+        "title": "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261225143351",
+        "published_at": "2026-12-25T18:51:14+09:00",
+        "summary": "[지디넷코리아]기업들이 인공지능(AI)을 활용해 고객 상담을 자동화하는 가운데 미국 캘리포니아주가 소비자의 상담원 연결 권리를 법으로 보장한다. AI 챗봇과의 반복적인 대화에도 문제를 해결하지 못하는 소비자들의 불편을 줄이기 위한 조치다.24일(현지시간) 미국 경제매체 더스트리트에 따르면 캘리포니아주는 내년 1월1일부터 '인간 상담 서비스 권리법(AB 1609)'을 시행한다.이에 따라 기업은 고객이 사람 상담원과의 대화를 요청하면 15분 이내에 연결하거나 1영업일 이내에 상담 일정을 잡도록 성실히 노력해야 한다.적용 대상은 미국 내 연간 총매출이 5억 달러(약 6675억원)를 초과하면서 캘리포니아주 소비자에게 AI 챗봇 상담 서비스를 제공하는 기업이다. 아마존과 월마트, 넷플릭스, 디즈니, 코스트코 등이 포함된다고 외신은 설명했다.기업은 고객에게 AI 챗봇과 대화하고 있다는 사실도 알려야 한다. 상담원 연결 이후에도 한 차례 대기 시간이 15분을 넘지 않고 전체 대기 시간이 1시간…",
+        "category_score": 90,
+        "score_reason": "AI 고객센터 도입이 소비자의 '인간 상담원 연결 권리' 보장 법안이라는 규제 변화로 이어지는 흐름은 플랫폼 비즈니스 운영 전략에 실질적 제약을 줄 수 있음.",
+        "keywords": [
+          "AI 고객센터",
+          "규제",
+          "소비자 권리",
+          "고객 경험"
+        ],
+        "planning_insight": "AI 자동화의 효율성과 고객 서비스의 인간적 접점 사이에서 최적의 하이브리드 운영 모델을 구축하는 것이 고객 유지 전략의 핵심임."
+      },
+      {
+        "rank": 5,
         "id": "9b674038c98cfef08c0a6575f6438e0579ef983390611c014fb4250ec395818b",
         "title": "[AI 고속도로] 美 최대 전력망 감시기관 \"신규 데이터센터 연결 중단해야\"",
         "source": "ZDNet Korea",
@@ -80,34 +100,14 @@
         "published_at": "2026-12-24T09:28:23+09:00",
         "summary": "[지디넷코리아]미국 최대 전력망 독립 감시기관이 신규 데이터센터의 전력망 연결을 중단할 것을 요구했다. 인공지능(AI) 데이터센터 확충에 따른 전력 수요 증가 속도를 발전·송전 인프라 구축이 따라가지 못하면서 전력 공급 안정성에 대한 우려가 커지고 있다.23일(현지시간) 블룸버그통신에 따르면 미국 전력망 운영기관 PJM 인터커넥션의 독립 감시기관인 모니터링애널리틱스는 충분한 전력 공급 능력을 확보하지 못한 상태에서 신규 데이터센터를 전력망에 연결하는 관행을 즉각 중단할 것을 요구했다.PJM은 미국 13개 주와 워싱턴DC의 약 6700만 명에게 전력을 공급하는 전력망을 운영한다. 미국 최대 데이터센터 밀집 지역인 버지니아주 북부도 관할 지역에 포함된다.이번 요구는 PJM이 오는 2029년 6월부터 2030년 5월까지 필요한 전력 공급 용량을 확보하기 위해 실시한 경매에서 목표치를 충족하지 못한 데 따른 것이다.PJM이 이날 발표한 경매 결과에 따르면 경매를 통해 확보한 전력 용량은…",
         "category_score": 89,
-        "score_reason": "AI 모델 고도화의 역설(전력난)을 지적. 인프라의 한계가 산업 전체의 속도를 결정한다는 중요한 거시적 시장 신호임.",
+        "score_reason": "AI 인프라 성장에 따른 전력 부족 문제를 시장 성장의 잠재적 병목으로 포착. 기술 플랫폼의 확장이 물리적 인프라 문제와 직결되는 사회적 트렌드를 보여줌.",
         "keywords": [
-          "AI",
+          "AI 인프라",
           "데이터센터",
-          "에너지",
-          "인프라"
+          "전력망",
+          "지속가능성"
         ],
-        "planning_insight": "AI의 지속가능성에 대한 비판적 시각. '에너지 효율적인 AI 기술' 또는 '전력난이 바꾸는 IT 투자의 우선순위' 다루기."
-      },
-      {
-        "rank": 5,
-        "id": "c2a676593d17083fcf651e82b98f97f40ae46e45fdf0cd8638e4dffc1623d1f0",
-        "title": "'K팝'은 카카오엔터, '웹툰'은 픽코마...카카오 콘텐츠 새판 짜는 이유",
-        "source": "ZDNet Korea",
-        "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261224112128",
-        "published_at": "2026-12-24T13:53:25+09:00",
-        "summary": "[지디넷코리아]팬데믹 기간 빠르게 성장했던 웹툰 시장 성장세가 둔화되고 숏폼 영상 등으로 콘텐츠 소비가 다양해지는 가운데 카카오가 6년 만에 콘텐츠 사업 구조를 다시 짠다. 북미와 유럽, 동남아시아 등에서 잇따라 플랫폼 사업을 정리한 카카오가 이번에는 그룹 내 콘텐츠 사업을 음악·미디어와 스토리로 나눠 각각의 수익성을 높이기로 했다.카카오엔터테인먼트는 음악과 영상 콘텐츠를 기반으로 공연·티켓·커머스 등 글로벌 팬덤 사업을 확대한다. 일본에서 디지털 만화 플랫폼을 운영해 온 카카오픽코마는 카카오엔터의 국내 웹툰·웹소설 사업을 인수해 IP 발굴과 제작, 유통 역량을 결합한다.AI를 중심으로 새 판을 짜고 있는 카카오가 그룹 내 사업들을 교통정리 하면서 선택과 집중을 지속해 나가고 있다.24일 관련 업계에 따르면 카카오엔터테인먼트는 최근 이사회를 열고 스토리 사업부문 일부를 물적분할한 뒤 카카오픽코마에 매각하는 안을 의결했다.회사는 내년 1월 주주총회를 거쳐 3월 신설 법인 카카오페이지…",
-        "category_score": 87,
-        "score_reason": "콘텐츠 시장이 웹툰 단일 장르에서 숏폼/팬덤/커머스로 구조를 다변화하는 기업의 전략적 선택을 잘 보여줌.",
-        "keywords": [
-          "플랫폼",
-          "콘텐츠",
-          "전략",
-          "IP"
-        ],
-        "planning_insight": "플랫폼 기업의 사업 구조 개편이 이용자 경험에 미치는 영향 분석. 콘텐츠와 커머스가 결합되는 미래 플랫폼 모델 제시."
+        "planning_insight": "AI 기술 도입에 따른 에너지 효율화와 비용 최적화가 비즈니스 모델 설계 단계에서 반드시 고려되어야 할 비용 구조의 중심임을 시사함."
       }
     ],
     "tech_blog": [
@@ -122,13 +122,13 @@
         "published_at": "2026-12-24T11:16:16+09:00",
         "summary": "AI Generated Image 안녕하세요, 당근 데이터 가치화 팀의 Software Engineer, Data 다니엘레예요. 당근에서는 한국에서만 하루 약 160억 건의 사용자 행동 이벤트가 만들어져요. Event Bus는 이 스트림을 한 번만 읽고, 각 팀이 구독한 이벤트만 골라 팀별 토픽으로 실시간 전달하는 전사 플랫폼이에요. 지금은 10개 이상의 팀에 하루 약 84억 건을 전달하고 있어요. 실시간 이벤트를 쓰기 어려웠던 이유 당근 앱 클라이언트와 서버에서 일어나는 사용자 행동은 KarrotAnalytics라는 이벤트 로그로 하루 약 160억 건씩 쌓여요. 이 로그는 AWS의 나라별 리전에 있는 Kafka(Amazon MSK) 토픽 하나로 모인 뒤 BigQuery에 적재돼요. 실시간으로 로그를 사용하려면 팀마다 이 토픽에 직접 연결해 처리 파이프라인을 만들어야 했어요. 별도의 파이프라인이 없는 팀은 30분마다 중복을 제거해 적재하는 BigQuery 테이블에서만 로그를 확인할…",
         "category_score": 95,
-        "score_reason": "대규모 사용자 행동 데이터를 실시간으로 가치화하는 파이프라인 설계 전략을 공유하여, 데이터 기반 의사결정이 필요한 기획자에게 높은 실무적 가치를 제공함.",
+        "score_reason": "대규모 사용자 행동 데이터를 기반으로 전사적인 데이터 활용 가치를 극대화하는 플랫폼 구조를 명확히 제시함. 서비스 기획자가 실시간 데이터 파이프라인의 중요성을 이해하는 데 필수적인 인사이트를 제공.",
         "keywords": [
-          "데이터플랫폼",
-          "실시간이벤트",
-          "데이터기반의사결정"
+          "데이터 플랫폼",
+          "실시간 이벤트",
+          "사용자 행동 분석"
         ],
-        "planning_insight": "데이터 스트림을 구독형 모델로 전환하여 전사적 데이터 접근성을 높이는 아키텍처는 제품 고도화의 핵심 기반임."
+        "planning_insight": "데이터를 단일 소스에서 구독형으로 전환하여 조직 전체의 데이터 접근성을 높이는 인프라 전략."
       },
       {
         "rank": 2,
@@ -141,13 +141,13 @@
         "published_at": "2026-12-24T11:05:00+09:00",
         "summary": "메일 첨부를 내려받아 업무 시스템에 다시 올리던 일을 내보내기 버튼 한 번으로 바꿨어요. 외부에서 온 파일은 PDF로 바꿔서 올리고, 메일과 첨부에 담긴 개인정보는 암호화하거나 가려서 보관해요.",
         "category_score": 92,
-        "score_reason": "사용자 편의성(UX)과 업무 자동화(Productivity)를 결합하여 불필요한 단계를 제거하는 제품 개선 사례를 명확히 보여줌.",
+        "score_reason": "복잡한 비효율을 자동화로 개선하여 사용자 경험(UX)과 업무 효율성을 동시에 확보한 구체적인 서비스 개선 사례임. 비즈니스 프로세스 혁신의 좋은 표본.",
         "keywords": [
-          "UX개선",
-          "업무자동화",
-          "제품전략"
+          "업무 자동화",
+          "UX 개선",
+          "보안"
         ],
-        "planning_insight": "사용자가 반복적으로 수행하는 번거로운 프로세스를 단일 액션으로 통합하는 것은 서비스 로열티를 높이는 UX 전략의 정석."
+        "planning_insight": "고객의 페인포인트를 제거하기 위해 내부 시스템 구조를 어떻게 재설계할 것인가에 대한 실무적 방법론."
       },
       {
         "rank": 3,
@@ -160,35 +160,16 @@
         "published_at": "2026-12-24T13:25:33+09:00",
         "summary": "2026년, NAVER D2를 통해 네이버 개발자 뿐만 아니라 다양한 직군에서 AI와 동료로 함께 일하며 현장에서 마주한 문제와 해결 과정을 어느 해 보다 다양한 시각으로 전달했습니다. 올해의 글 비슷한 질문을 여러번 볼 수 있었습니다. ​ ​ AI가 코드를 쓰고 업무를 대신 수행하는 시대에, 개발자는 무엇을 설계하고 어떻게 결과를 믿을 수 있을까요? ​ 올해 AI는 요청하는 코드만 작성하는데서 멈추지 않았습니다. 장애를 먼저 분석하고, 팀 지식을 찾아 답하고, 코드를 실험하며 테스트를 만들고, 비개발자의 아이디어를 실제 서비스로 만들었습니다. 도구보다는 동료에 가까운 모습이었습니다. 한편 기본기의 비중도 커졌습니다. 대규모 시스템을 안정적으로 운영하는 일, 결과를 검증하는 기준, 오래된 시스템을 안전하게 바꾸는 경험이 그렇습니다. ​ 1. AI가 도구에서 함께 일하는 동료가 됐습니다 ​ 올해 가장 크게 달라진 점은 AI 에이전트가 실험 단계를 넘어 실제 업무와 운영 환경에서 일하…",
         "category_score": 88,
-        "score_reason": "AI 기술을 단순 도입하는 것을 넘어 서비스 현업에서 어떻게 도구이자 동료로 활용되는지에 대한 운영적 관점과 철학을 제시함.",
+        "score_reason": "AI가 단순 도구를 넘어 '동료'로서 서비스 기획 및 문제 해결의 주체가 되는 2026년형 제품 운영 전략을 잘 보여줌.",
         "keywords": [
-          "AI에이전트",
-          "운영전략",
-          "협업모델"
+          "AI 에이전트",
+          "제품 전략",
+          "개발 문화"
         ],
-        "planning_insight": "AI 도입의 성패는 도구의 성능보다 현업의 문제를 해결하는 '동료'로서의 역할 정의와 시스템 설계에 있음을 시사함."
+        "planning_insight": "AI 기반 제품 생태계에서 개발자와 기획자가 협업하는 방식과 AI 도구 활용의 구조적 변화."
       },
       {
         "rank": 4,
-        "id": "c6ec04bc8fc1dba61db7def83f0481b19266fa4f84b1f4a53c396f5800c77f45",
-        "title": "하루 5만 개의 Spark 애플리케이션을 관측하고 최적화하기",
-        "source": "당근 기술블로그",
-        "group": "tech_blog",
-        "category": "community_platform",
-        "url": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-5%EB%A7%8C-%EA%B0%9C%EC%9D%98-spark-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%EA%B4%80%EC%B8%A1%ED%95%98%EA%B3%A0-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0-16ecf72037a4",
-        "published_at": "2026-12-24T17:29:23+09:00",
-        "summary": "안녕하세요, 당근 데이터가치화팀의 라미예요! 데이터가치화팀에 합류한 뒤 당근의 여러 서비스에서 발생하는 데이터를 BigQuery로 옮기는 데이터 전송 플랫폼인 DT(Data Transfer) Platform 을 주로 개발하고 운영했어요. DT Platform은 Apache Spark를 데이터 전송 엔진으로 사용해요. 새로운 데이터 소스를 연동하는 과정에서 Spark의 실행 구조와 메모리 관리, 데이터 분할 방식 등을 깊이 살펴보게 됐어요. 그러던 중 Spark 애플리케이션 하나가 눈에 띄었어요. 데이터를 처리할 executor가 20개나 할당되어 있었는데 실제로 실행된 task는 하나뿐이었거든요. 데이터는 문제없이 옮겨지고 있었지만, 할당된 코어에 task가 배정되어 있던 시간의 비율은 4%에 불과했어요 . 데이터를 문제없이 옮기고 있다는 사실만으로는 리소스를 효율적으로 사용하고 있는지 알 수 없겠다는 생각이 들었어요. 다른 Spark 애플리케이션에서도 비슷한 문제가 발생하는지 궁…",
-        "category_score": 85,
-        "score_reason": "대규모 데이터 플랫폼 운영 효율화 과정에서 자원 낭비를 탐지하고 최적화하는 사례를 통해 제품 운영의 생산성 지표 설계 인사이트를 제공함.",
-        "keywords": [
-          "데이터운영",
-          "생산성최적화",
-          "리소스관리"
-        ],
-        "planning_insight": "대규모 서비스일수록 시스템의 효율을 모니터링하는 것 자체가 비용 절감 및 서비스 안정성 확보를 위한 핵심 제품 기획 요소임."
-      },
-      {
-        "rank": 5,
         "id": "187c3c5ad72fe8bf4f53a4c64455f7f77496d359229a8d55ff6fa6bf0a839d62",
         "title": "토스증권 데이터 플랫폼 쿠버네티스의 Capacity Engineering",
         "source": "토스 기술블로그",
@@ -197,14 +178,33 @@
         "url": "https://toss.tech/article/data-platform-kubernetes",
         "published_at": "2026-12-24T13:31:00+09:00",
         "summary": "필요한 순간에, 필요한 곳에 컴퓨팅 자원을 공급하기",
-        "category_score": 82,
-        "score_reason": "컴퓨팅 자원을 유연하게 확보하는 'Capacity Engineering' 관점은 대규모 트래픽을 다루는 서비스 기획자에게 필수적인 인프라/제품 구조 이해도를 높여줌.",
+        "category_score": 85,
+        "score_reason": "서비스 성장에 따른 리소스 최적화 및 안정성 확보를 위한 'Capacity Engineering' 관점을 잘 보여주며, 제품 규모 확장에 따른 전략적 대응을 다룸.",
         "keywords": [
-          "컴퓨팅자원",
-          "쿠버네티스",
-          "인프라전략"
+          "인프라 최적화",
+          "제품 운영",
+          "쿠버네티스"
         ],
-        "planning_insight": "서비스의 확장성(Scalability)은 기획 단계에서부터 인프라 자원의 공급 흐름을 고려해야 안정적인 사용자 경험 제공이 가능함."
+        "planning_insight": "서비스 성장 속도에 맞춰 탄력적인 자원을 배분하는 운영 체계의 중요성."
+      },
+      {
+        "rank": 5,
+        "id": "c6ec04bc8fc1dba61db7def83f0481b19266fa4f84b1f4a53c396f5800c77f45",
+        "title": "하루 5만 개의 Spark 애플리케이션을 관측하고 최적화하기",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-5%EB%A7%8C-%EA%B0%9C%EC%9D%98-spark-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%EA%B4%80%EC%B8%A1%ED%95%98%EA%B3%A0-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0-16ecf72037a4",
+        "published_at": "2026-12-24T17:29:23+09:00",
+        "summary": "안녕하세요, 당근 데이터가치화팀의 라미예요! 데이터가치화팀에 합류한 뒤 당근의 여러 서비스에서 발생하는 데이터를 BigQuery로 옮기는 데이터 전송 플랫폼인 DT(Data Transfer) Platform 을 주로 개발하고 운영했어요. DT Platform은 Apache Spark를 데이터 전송 엔진으로 사용해요. 새로운 데이터 소스를 연동하는 과정에서 Spark의 실행 구조와 메모리 관리, 데이터 분할 방식 등을 깊이 살펴보게 됐어요. 그러던 중 Spark 애플리케이션 하나가 눈에 띄었어요. 데이터를 처리할 executor가 20개나 할당되어 있었는데 실제로 실행된 task는 하나뿐이었거든요. 데이터는 문제없이 옮겨지고 있었지만, 할당된 코어에 task가 배정되어 있던 시간의 비율은 4%에 불과했어요 . 데이터를 문제없이 옮기고 있다는 사실만으로는 리소스를 효율적으로 사용하고 있는지 알 수 없겠다는 생각이 들었어요. 다른 Spark 애플리케이션에서도 비슷한 문제가 발생하는지 궁…",
+        "category_score": 82,
+        "score_reason": "데이터 운영 플랫폼에서 발생하는 비효율을 발견하고 이를 데이터 기반의 관측 가능성(Observability)으로 해결하는 과정을 상세히 다룸.",
+        "keywords": [
+          "데이터 최적화",
+          "운영 효율화",
+          "Spark"
+        ],
+        "planning_insight": "데이터 제품의 비용 구조와 운영 효율성을 모니터링하여 최적의 성능을 도출하는 데이터 거버넌스 사례."
       }
     ],
     "ai_data": [
@@ -218,118 +218,123 @@
         "url": "https://arxiv.org/abs/2612.37771",
         "published_at": "2026-12-24T14:00:00+09:00",
         "summary": "arXiv:2612.37771v1 Announce Type: new Abstract: As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, a…",
-        "category_score": 98,
-        "score_reason": "AI 에이전트의 의사결정 보조 능력은 콘텐츠 기획 자동화 및 전략 수립에 있어 핵심적인 기술임.",
+        "category_score": 48,
+        "score_reason": "agent, agents, model 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
         "keywords": [
-          "AI 에이전트",
-          "의사결정",
-          "자동화"
+          "agent",
+          "agents",
+          "model",
+          "AI"
         ],
-        "planning_insight": "기획자의 업무를 단순 반복에서 의사결정 중심의 전략 업무로 전환하기 위한 에이전트 활용의 청사진을 제시함."
+        "planning_insight": "이 항목은 agent, agents, model 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
       },
       {
         "rank": 2,
-        "id": "479d6e4f20d449dea5ce8e7ea6b3d0bc5288b369af734ee31157efab9908e369",
-        "title": "Can a Contract Extraction System Match or Exceed Frontier Models' Scores at a Small Fraction of the Cost? A Benchmark on Brazilian Portuguese Contracts and Amendments",
+        "id": "8152842fec9479f4bf1339674c54a43fe7485adbcfae2f24f871b546e8717f5b",
+        "title": "HausaPref: Toward LLM Alignment in Hausa with a Native-Speaker Preference Dataset",
         "source": "arXiv cs.CL",
         "group": "ai_data",
         "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.38005",
+        "url": "https://arxiv.org/abs/2612.37883",
         "published_at": "2026-12-24T14:00:00+09:00",
-        "summary": "arXiv:2612.38005v1 Announce Type: new Abstract: Contrix achieved the highest weighted score (90.19%) and the lowest estimated inference cost (USD 0.20) among four systems extracting structured information from Brazilian Portuguese contracts. The three frontier model configurations scored 89.13-89.81% at USD 1.88-4.29 for the same workload. At the reported token rates, Contrix cost 89.6-95.4% less. It also led on strict field accuracy, with 87.73% against 86.52-87.12%. The Contrix Contract Bench…",
-        "category_score": 95,
-        "score_reason": "비용 효율적인 데이터 추출 시스템 구축 사례로, 대규모 콘텐츠 분석 및 자동화 작업 시 실질적인 경제성 분석을 가능하게 함.",
+        "summary": "arXiv:2612.37883v1 Announce Type: new Abstract: Alignment of large language models (LLMs) depends on human preference data, yet almost none exists for African languages. We present HausaPref, a pilot preference dataset for Hausa: 400 everyday prompts in eight categories, each with two responses generated by a Hausa-adapted open model (N-ATLaS) at temperatures 0.5 and 0.8. Six native Hausa speakers judged every pair in randomised order. Agreement was low in round 1 (Fleiss' $\\kappa=0.055$). Afte…",
+        "category_score": 48,
+        "score_reason": "LLM, model, dataset 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
         "keywords": [
-          "데이터 추출",
-          "비용 효율화",
-          "인프라"
+          "LLM",
+          "model",
+          "dataset",
+          "AI"
         ],
-        "planning_insight": "초대형 모델에만 의존하는 방식에서 벗어나, 특정 도메인에 최적화된 저비용 모델로 전환하는 ROI 중심 콘텐츠 분석 전략 수립이 필요함."
+        "planning_insight": "이 항목은 LLM, model, dataset 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
       },
       {
         "rank": 3,
-        "id": "0df7f6ec51825e50d8c18b628155c479ceb763112112d4c4758ce86a0a686406",
-        "title": "Generating Data for Evidence-Grounded Scientific Question Answering",
+        "id": "8744b400f039890bee0c3b8721e783d73446df50213211e456b07ff9f284b62c",
+        "title": "Reasoning in Large Language Models Causes More Utilitarian Judgments",
         "source": "arXiv cs.CL",
         "group": "ai_data",
         "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.37856",
+        "url": "https://arxiv.org/abs/2612.38009",
         "published_at": "2026-12-24T14:00:00+09:00",
-        "summary": "arXiv:2612.37856v1 Announce Type: new Abstract: Large Language Models may generate plausible yet unsupported scientific answers when the available evidence is incomplete or insufficient. We introduce a data generation pipeline for evidence-grounded scientific QA. The pipeline generates scientific questions, retrieves supporting passages, assigns question-level groundability for questions, and samples structured reasoning traces and answers which are subsequently filtered through consistency-bas…",
-        "category_score": 92,
-        "score_reason": "RAG의 핵심인 '근거 기반(Evidence-grounded)' 답변 생성 파이프라인을 다루며, 이는 신뢰도 높은 콘텐츠 제작에 직결됨.",
+        "summary": "arXiv:2612.38009v1 Announce Type: new Abstract: Does the human dual-process finding that reasoning increases utilitarian moral judgment extend to large language models (LLMs)? I ran the 40-item Simpson and Nash (2024) self- and other-sacrificial moral dilemma battery against 136 open-weight LLMs. In one condition, the LLMs generated intermediate thinking tokens before producing their final responses (reasoning). In the other condition, the next-token generation was the final response (intuition…",
+        "category_score": 48,
+        "score_reason": "LLM, model, reasoning 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
         "keywords": [
-          "RAG",
-          "데이터 생성",
-          "신뢰도"
+          "LLM",
+          "model",
+          "reasoning",
+          "AI"
         ],
-        "planning_insight": "환각 현상을 줄이기 위한 데이터 생성 파이프라인 기획은 브랜드 콘텐츠의 신뢰성을 확보하는 자동화 시스템의 핵심이 될 것임."
+        "planning_insight": "이 항목은 LLM, model, reasoning 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
       },
       {
         "rank": 4,
-        "id": "735402e4ed77c9cbb733b29606a9dd6a840af2e6d4ac07f313917cf13e886dc3",
-        "title": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts",
+        "id": "086e338c7089ea297e2261049b1104284589579205f1e95e868ec68ab3cf6fcd",
+        "title": "Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification",
         "source": "arXiv cs.CL",
         "group": "ai_data",
         "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.39960",
-        "published_at": "2026-12-25T14:00:00+09:00",
-        "summary": "arXiv:2612.39960v1 Announce Type: new Abstract: Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs. Work on quantization, memory management and edge inference has made local models viable, but this work is typically done in isolation with different hardware and test sets, so there is no real comparison of a local system against hosted models under the same set of requests. This p…",
-        "category_score": 90,
-        "score_reason": "민감 데이터 처리를 위한 로컬 모델 활용 가능성을 제시하여 사내 보안 콘텐츠 분석에 활용도가 매우 높음.",
+        "url": "https://arxiv.org/abs/2612.37895",
+        "published_at": "2026-12-24T14:00:00+09:00",
+        "summary": "arXiv:2612.37895v1 Announce Type: new Abstract: Verifying LLM-agent claims against fixed evidence typically pairs a sentence selector with a stronger verifier. We ask when a higher selection score actually lowers total verification loss. Across four complementary audits, we show that the answer depends on target labels, selection budgets, execution interface, and prefix caching. Switching the target label reverses selector rankings on identical scores. On the 4,745-sentence prose subset of 426…",
+        "category_score": 46,
+        "score_reason": "LLM, agent, AI 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
         "keywords": [
-          "로컬 LLM",
-          "보안",
-          "추론"
+          "LLM",
+          "agent",
+          "AI"
         ],
-        "planning_insight": "클라우드 비용과 데이터 보안 문제를 해결하는 로컬 AI 인프라 구축은 기업 내 온디바이스 AI 콘텐츠 전략의 시발점이 될 것임."
+        "planning_insight": "이 항목은 LLM, agent, AI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
       },
       {
         "rank": 5,
-        "id": "ddca3afe716def19b51316e596ebc94a744a384ebdbbc464566e90cd33cc433a",
-        "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+        "id": "d9aa2472f7db3fbe89a9917836feb0307371fa6468c5613964f4ccdbd60a6281",
+        "title": "Domain Robust, Fast, And Compact Neural Language Models",
         "source": "arXiv cs.CL",
         "group": "ai_data",
         "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.39779",
+        "url": "https://arxiv.org/abs/2612.39947",
         "published_at": "2026-12-25T14:00:00+09:00",
-        "summary": "arXiv:2612.39779v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers. We present PeerEval, an open toolkit and public leaderboard that ranks LLMs by peer review: every model answers the same questions, every model judges anonymous pairs of answers in both display orders, and the verdicts are aggregated with PRD Peer Rank, which weigh…",
-        "category_score": 88,
-        "score_reason": "LLM 평가의 편향성 문제와 Peer Review 방식은 고품질의 콘텐츠 자동 평가 시스템을 기획하는 데 필수적인 관점을 제공함.",
+        "summary": "arXiv:2612.39947v1 Announce Type: new Abstract: Despite advances in neural language modeling, obtaining a good model on a large scale multi-domain dataset still remains a difficult task. We propose training methods for building neural language models for such a task, which are not only domain robust, but reasonable in model size and fast for evaluation. We combine knowledge distillation from pretrained domain expert language models with the noise contrastive estimation (NCE) loss. Knowledge dis…",
+        "category_score": 45,
+        "score_reason": "model, dataset, evaluation 관련 신호가 있어 ai_data 관점의 트렌드 후보로 볼 수 있습니다.",
         "keywords": [
-          "LLM 평가",
-          "리더보드",
-          "품질 관리"
+          "model",
+          "dataset",
+          "evaluation",
+          "AI"
         ],
-        "planning_insight": "AI가 생성한 콘텐츠의 품질을 자동으로 검증하고 순위를 매기는 다중 모델 기반의 모니터링 체계 기획에 유효함."
+        "planning_insight": "이 항목은 model, dataset, evaluation 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
       }
     ]
   },
   "integrated_top5": [
     {
       "rank": 1,
-      "id": "a220a5083e088613c10c7174ede80dac2343a5a3e9454e268a8d087f11af4569",
-      "title": "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
+      "id": "fe24692ed57a77b2474d3a5e5cb2abee6ab4e72d16c2671be27955e2c5389c54",
+      "title": "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’",
       "source": "ZDNet Korea",
       "group": "news",
       "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261225143351",
-      "published_at": "2026-12-25T18:51:14+09:00",
-      "summary": "[지디넷코리아]기업들이 인공지능(AI)을 활용해 고객 상담을 자동화하는 가운데 미국 캘리포니아주가 소비자의 상담원 연결 권리를 법으로 보장한다. AI 챗봇과의 반복적인 대화에도 문제를 해결하지 못하는 소비자들의 불편을 줄이기 위한 조치다.24일(현지시간) 미국 경제매체 더스트리트에 따르면 캘리포니아주는 내년 1월1일부터 '인간 상담 서비스 권리법(AB 1609)'을 시행한다.이에 따라 기업은 고객이 사람 상담원과의 대화를 요청하면 15분 이내에 연결하거나 1영업일 이내에 상담 일정을 잡도록 성실히 노력해야 한다.적용 대상은 미국 내 연간 총매출이 5억 달러(약 6675억원)를 초과하면서 캘리포니아주 소비자에게 AI 챗봇 상담 서비스를 제공하는 기업이다. 아마존과 월마트, 넷플릭스, 디즈니, 코스트코 등이 포함된다고 외신은 설명했다.기업은 고객에게 AI 챗봇과 대화하고 있다는 사실도 알려야 한다. 상담원 연결 이후에도 한 차례 대기 시간이 15분을 넘지 않고 전체 대기 시간이 1시간…",
-      "category_score": 98,
-      "score_reason": "AI 기술의 급격한 도입에 따른 소비자 권리 보호(인간 상담원 연결 법제화)라는 새로운 규제 트렌드를 제시함. 기술 발전에 따른 플랫폼-소비자 간의 갈등을 보여주는 핵심 신호.",
+      "url": "https://zdnet.co.kr/view/?no=20261224084614",
+      "published_at": "2026-12-24T09:04:23+09:00",
+      "summary": "[지디넷코리아]딜리버드코리아가 국내외 거래 데이터·글로벌 이커머스 시장 동향을 분석해 내년 역직구 시장을 이끌 핵심 키워드 'N.E.O.N.'을 선정했다. 밝은 네온사인처럼 글로벌 역직구 시장에서 K-브랜드가 주목해야 할 흐름·성장 기회를 비춘다는 의미다.24일 딜리버드코리아에 따르면, N.E.O.N. 각 글자는 ▲N(New Demand for K-Products, 한국 상품 수요 확대) ▲E(Evolving AI Shopping, AI 쇼핑 확산) ▲O(Opportunities Across New Markets, 해외 판매 시장 다변화) ▲N(Needs-driven Shopping, 소비자 니즈 중심의 쇼핑) 등 네 가지를 뜻한다.한국 상품 수요는 한류 콘텐츠를 넘어 상품·서비스 소비로 확장되고 있다. 한국국제문화교류진흥원의 '2026 해외한류실태조사'에서 해외 한류 경험자의 64.8%가 한국 제품·서비스 구매·이용에 한류 영향을 받는다고 응답했다. 딜리버드코리아의 지난해 연간…",
+      "category_score": 96,
+      "score_reason": "AI 쇼핑 확산과 역직구 시장의 데이터 기반 트렌드(N.E.O.N.)를 제시하며 커머스, AI, 글로벌 시장 전략을 아우르는 핵심 인사이트를 포함함.",
       "keywords": [
-        "AI 규제",
-        "소비자 권리",
-        "하이브리드 CS"
+        "AI 쇼핑",
+        "역직구",
+        "K-브랜드",
+        "데이터 분석"
       ],
-      "planning_insight": "단순 자동화 효율성 홍보를 넘어, '고객이 원할 때 사람과 대화할 수 있는 권리'를 보장하는 것을 서비스 브랜드 가치로 내세우는 역발상 콘텐츠 전략이 필요함.",
+      "planning_insight": "N.E.O.N. 키워드를 활용해 K-브랜드의 글로벌 진출 로드맵을 제안하는 리포트 및 인사이트 콘텐츠 기획 가능.",
       "integrated_score": 96,
       "criteria_scores": {
         "content_strategy": 24,
         "trend_signal_timeliness": 25,
-        "ai_data_relevance": 23,
-        "market_consumer_impact": 24
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
@@ -337,44 +342,11 @@
         "AI·데이터 관련성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "美 캘리포니아, AI 챗봇 상담 중 '인간 상담원 연결 권리' 법제화",
-      "importance_reason": "기술 중심의 AI 도입에서 사용자 경험(UX) 중심의 'AI-휴먼 하이브리드'로의 전환이 규제 수준에서 구체화되고 있음."
+      "one_line_summary": "내년 역직구 시장을 관통할 핵심 전략 키워드 'N.E.O.N.' 발표",
+      "importance_reason": "AI와 데이터 기반으로 향후 글로벌 커머스 시장의 명확한 방향성을 제시함."
     },
     {
       "rank": 2,
-      "id": "b92480328930f1cc337bdb7088ade776cd853aa5bbcb61d8a539470ec4f81d87",
-      "title": "Decision Assistants",
-      "source": "arXiv cs.CL",
-      "group": "ai_data",
-      "category": "llm_nlp_research",
-      "url": "https://arxiv.org/abs/2612.37771",
-      "published_at": "2026-12-24T14:00:00+09:00",
-      "summary": "arXiv:2612.37771v1 Announce Type: new Abstract: As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, a…",
-      "category_score": 98,
-      "score_reason": "AI 에이전트의 의사결정 보조 능력은 콘텐츠 기획 자동화 및 전략 수립에 있어 핵심적인 기술임.",
-      "keywords": [
-        "AI 에이전트",
-        "의사결정 보조",
-        "자동화"
-      ],
-      "planning_insight": "기획자의 업무를 '콘텐츠 생산'에서 'AI의 의사결정 경로를 설계하고 결과를 검증하는 관리자'로 전환하는 에이전트 협업 가이드라인 기획 가능.",
-      "integrated_score": 94,
-      "criteria_scores": {
-        "content_strategy": 25,
-        "trend_signal_timeliness": 23,
-        "ai_data_relevance": 24,
-        "market_consumer_impact": 22
-      },
-      "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성"
-      ],
-      "one_line_summary": "AI 에이전트의 차세대 과제: 정보 전달을 넘어선 '의사결정 보조(Decision Assistants)'",
-      "importance_reason": "생성형 AI가 단순한 텍스트 생성 도구를 지나 인간의 의사결정 결과를 예측하고 시뮬레이션하는 전략적 파트너로 진화하고 있음."
-    },
-    {
-      "rank": 3,
       "id": "0a81e686d71e2ec8c1e9a23a4eea55afd292ca7f996a0c90b3225d4afbed54bf",
       "title": "하루 160억 건의 이벤트를 필요한 팀에 실시간으로: Event Bus",
       "source": "당근 기술블로그",
@@ -384,99 +356,132 @@
       "published_at": "2026-12-24T11:16:16+09:00",
       "summary": "AI Generated Image 안녕하세요, 당근 데이터 가치화 팀의 Software Engineer, Data 다니엘레예요. 당근에서는 한국에서만 하루 약 160억 건의 사용자 행동 이벤트가 만들어져요. Event Bus는 이 스트림을 한 번만 읽고, 각 팀이 구독한 이벤트만 골라 팀별 토픽으로 실시간 전달하는 전사 플랫폼이에요. 지금은 10개 이상의 팀에 하루 약 84억 건을 전달하고 있어요. 실시간 이벤트를 쓰기 어려웠던 이유 당근 앱 클라이언트와 서버에서 일어나는 사용자 행동은 KarrotAnalytics라는 이벤트 로그로 하루 약 160억 건씩 쌓여요. 이 로그는 AWS의 나라별 리전에 있는 Kafka(Amazon MSK) 토픽 하나로 모인 뒤 BigQuery에 적재돼요. 실시간으로 로그를 사용하려면 팀마다 이 토픽에 직접 연결해 처리 파이프라인을 만들어야 했어요. 별도의 파이프라인이 없는 팀은 30분마다 중복을 제거해 적재하는 BigQuery 테이블에서만 로그를 확인할…",
       "category_score": 95,
-      "score_reason": "대규모 사용자 행동 데이터를 실시간으로 가치화하는 파이프라인 설계 전략을 공유하여, 데이터 기반 의사결정이 필요한 기획자에게 높은 실무적 가치를 제공함.",
+      "score_reason": "대규모 사용자 행동 데이터를 기반으로 전사적인 데이터 활용 가치를 극대화하는 플랫폼 구조를 명확히 제시함. 서비스 기획자가 실시간 데이터 파이프라인의 중요성을 이해하는 데 필수적인 인사이트를 제공.",
       "keywords": [
         "데이터 플랫폼",
         "실시간 이벤트",
-        "구독형 아키텍처"
+        "데이터 거버넌스"
       ],
-      "planning_insight": "데이터 기반 콘텐츠 성과 측정 및 개인화 마케팅 파이프라인을 구축할 때, 실시간 데이터 스트리밍 아키텍처가 어떻게 의사결정 속도를 높이는지 벤치마킹할 수 있음.",
-      "integrated_score": 92,
+      "planning_insight": "데이터 조직 구축이나 기술적 효율성을 주제로 한 기술 리포트 또는 개발 문화 중심의 브랜디드 콘텐츠 소재로 최적.",
+      "integrated_score": 95,
       "criteria_scores": {
-        "content_strategy": 23,
-        "trend_signal_timeliness": 22,
-        "ai_data_relevance": 24,
+        "content_strategy": 24,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 25,
         "market_consumer_impact": 23
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
-        "AI·데이터 관련성",
-        "시장·소비자 영향력"
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
       ],
-      "one_line_summary": "당근, 하루 160억 건 이벤트를 실시간으로 전달하는 'Event Bus' 구축",
-      "importance_reason": "초대규모 사용자 행동 데이터를 실시간으로 가치화하여 팀별로 필요한 데이터를 즉각 제공하는 데이터 민주화 사례."
+      "one_line_summary": "하루 160억 건의 사용자 행동 데이터를 실시간 처리하는 당근의 데이터 아키텍처",
+      "importance_reason": "데이터 기반 의사결정의 효율성을 극대화하는 실무 기술 블로그로, 서비스 기획 및 데이터 활용의 정석을 보여줌."
     },
     {
-      "rank": 4,
-      "id": "fe24692ed57a77b2474d3a5e5cb2abee6ab4e72d16c2671be27955e2c5389c54",
-      "title": "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’",
+      "rank": 3,
+      "id": "c2a676593d17083fcf651e82b98f97f40ae46e45fdf0cd8638e4dffc1623d1f0",
+      "title": "'K팝'은 카카오엔터, '웹툰'은 픽코마...카카오 콘텐츠 새판 짜는 이유",
       "source": "ZDNet Korea",
       "group": "news",
       "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261224084614",
-      "published_at": "2026-12-24T09:04:23+09:00",
-      "summary": "[지디넷코리아]딜리버드코리아가 국내외 거래 데이터·글로벌 이커머스 시장 동향을 분석해 내년 역직구 시장을 이끌 핵심 키워드 'N.E.O.N.'을 선정했다. 밝은 네온사인처럼 글로벌 역직구 시장에서 K-브랜드가 주목해야 할 흐름·성장 기회를 비춘다는 의미다.24일 딜리버드코리아에 따르면, N.E.O.N. 각 글자는 ▲N(New Demand for K-Products, 한국 상품 수요 확대) ▲E(Evolving AI Shopping, AI 쇼핑 확산) ▲O(Opportunities Across New Markets, 해외 판매 시장 다변화) ▲N(Needs-driven Shopping, 소비자 니즈 중심의 쇼핑) 등 네 가지를 뜻한다.한국 상품 수요는 한류 콘텐츠를 넘어 상품·서비스 소비로 확장되고 있다. 한국국제문화교류진흥원의 '2026 해외한류실태조사'에서 해외 한류 경험자의 64.8%가 한국 제품·서비스 구매·이용에 한류 영향을 받는다고 응답했다. 딜리버드코리아의 지난해 연간…",
-      "category_score": 92,
-      "score_reason": "글로벌 역직구 시장의 핵심 키워드를 'AI 쇼핑', '소비자 니즈'로 정의하며 이커머스 생태계의 내년 방향성을 명확히 함.",
+      "url": "https://zdnet.co.kr/view/?no=20261224112128",
+      "published_at": "2026-12-24T13:53:25+09:00",
+      "summary": "[지디넷코리아]팬데믹 기간 빠르게 성장했던 웹툰 시장 성장세가 둔화되고 숏폼 영상 등으로 콘텐츠 소비가 다양해지는 가운데 카카오가 6년 만에 콘텐츠 사업 구조를 다시 짠다. 북미와 유럽, 동남아시아 등에서 잇따라 플랫폼 사업을 정리한 카카오가 이번에는 그룹 내 콘텐츠 사업을 음악·미디어와 스토리로 나눠 각각의 수익성을 높이기로 했다.카카오엔터테인먼트는 음악과 영상 콘텐츠를 기반으로 공연·티켓·커머스 등 글로벌 팬덤 사업을 확대한다. 일본에서 디지털 만화 플랫폼을 운영해 온 카카오픽코마는 카카오엔터의 국내 웹툰·웹소설 사업을 인수해 IP 발굴과 제작, 유통 역량을 결합한다.AI를 중심으로 새 판을 짜고 있는 카카오가 그룹 내 사업들을 교통정리 하면서 선택과 집중을 지속해 나가고 있다.24일 관련 업계에 따르면 카카오엔터테인먼트는 최근 이사회를 열고 스토리 사업부문 일부를 물적분할한 뒤 카카오픽코마에 매각하는 안을 의결했다.회사는 내년 1월 주주총회를 거쳐 3월 신설 법인 카카오페이지…",
+      "category_score": 94,
+      "score_reason": "콘텐츠 시장의 소비 형태 변화(숏폼 등)에 맞춰 기업이 사업 구조를 대대적으로 개편하는 전략적 움직임은 대형 플랫폼의 향후 비즈니스 모델 변화를 시사함.",
       "keywords": [
-        "K-브랜드",
-        "AI 쇼핑",
-        "글로벌 역직구"
+        "플랫폼 전략",
+        "콘텐츠 IP",
+        "조직 개편"
       ],
-      "planning_insight": "데이터 트렌드를 반영한 '글로벌 소비 트렌드 리포트' 카드뉴스 발행 및 K-브랜드의 AI 활용 마케팅 성공 사례를 콘텐츠화하여 기업 대상 제언 가능.",
-      "integrated_score": 90,
+      "planning_insight": "플랫폼 비즈니스 모델 변화를 분석하는 카드뉴스나 업계 종사자를 위한 심층 산업 분석 콘텐츠로 확장 용이.",
+      "integrated_score": 94,
       "criteria_scores": {
-        "content_strategy": 24,
-        "trend_signal_timeliness": 22,
-        "ai_data_relevance": 21,
-        "market_consumer_impact": 23
+        "content_strategy": 25,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 22,
+        "market_consumer_impact": 24
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
         "트렌드 신호성·시의성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "내년 K-역직구 키워드 'N.E.O.N.', 데이터 기반 AI 쇼핑이 핵심",
-      "importance_reason": "한류 콘텐츠 파워가 직접적인 소비(커머스)로 전환되는 과정에서 AI 매칭 기술이 필수 요소로 자리 잡음."
+      "one_line_summary": "콘텐츠 소비 변화에 따른 카카오의 미디어-스토리 사업 구조 재편",
+      "importance_reason": "대형 플랫폼이 시장 변화를 읽고 어떻게 조직과 모델을 수정하는지 보여주는 전략적 인사이트임."
+    },
+    {
+      "rank": 4,
+      "id": "93fd240994980e1dfc654e0603d75538fda3b996c04cd42c92482c5eae7b6968",
+      "title": "교육용 AI 챗봇, 오히려 공부 방해…\"10대 인지 능력 떨어뜨려\"",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261225163819",
+      "published_at": "2026-12-26T10:16:34+09:00",
+      "summary": "[지디넷코리아]학습을 더 쉽게 만들어주는 것으로 여겨지는 인공지능(AI) 챗봇이 오히려 학생들의 인지 능력에 부정적인 영향을 미칠 수 있다는 연구 결과가 나왔다.IT매체 디지털트렌드는 미국 캘리포니아대학교 샌프란시스코 캠퍼스(UCSF) 제이슨 나가타 교수가 이끄는 연구진이 교육용 AI 챗봇을 사용한 10대 청소년들이 그렇지 않은 청소년들보다 인지 능력 검사에서 현저히 낮은 점수를 받았다는 연구 결과를 보도했다. 해당 연구 결과는 국제학술지 'BMC 메디신(BMC Medicine)'에 게재됐다.이번 연구는 교육용 AI 챗봇 사용이 어휘력과 이해력, 기억력 등 다양한 인지 영역의 저하와 연관될 가능성을 제기한다.연구진은 2022~2024년 진행된 청소년 뇌 인지 발달 연구에 참여한 청소년 780명의 데이터를 분석했다. 이들의 스마트폰 사용 기록을 3주간 추적한 결과, 참가자 5명 중 1명꼴로 AI 챗봇 앱을 사용한 것으로 나타났다.연구진이 인구통계학·사회경제적 요인을 고려해 분석한 결…",
+      "category_score": 92,
+      "score_reason": "AI 기술의 맹목적인 도입이 소비자(특히 10대)의 인지 능력에 미칠 부정적 영향에 주목함. 기술 트렌드와 인간 행동 사이의 균형을 다루는 중요한 비판적 시각임.",
+      "keywords": [
+        "AI 부작용",
+        "인지 능력",
+        "책임감 있는 AI"
+      ],
+      "planning_insight": "'책임감 있는 AI' 캠페인이나 AI 기술과 공존하는 건강한 라이프스타일을 제안하는 기획 콘텐츠에 활용.",
+      "integrated_score": 92,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "교육용 AI 챗봇의 과도한 사용이 10대 인지 능력에 미치는 부정적 영향 연구",
+      "importance_reason": "AI 도입의 당위성뿐만 아니라 사회적·윤리적 측면을 고려해야 하는 시대적 경고를 담고 있음."
     },
     {
       "rank": 5,
-      "id": "479d6e4f20d449dea5ce8e7ea6b3d0bc5288b369af734ee31157efab9908e369",
-      "title": "Can a Contract Extraction System Match or Exceed Frontier Models' Scores at a Small Fraction of the Cost? A Benchmark on Brazilian Portuguese Contracts and Amendments",
-      "source": "arXiv cs.CL",
-      "group": "ai_data",
-      "category": "llm_nlp_research",
-      "url": "https://arxiv.org/abs/2612.38005",
-      "published_at": "2026-12-24T14:00:00+09:00",
-      "summary": "arXiv:2612.38005v1 Announce Type: new Abstract: Contrix achieved the highest weighted score (90.19%) and the lowest estimated inference cost (USD 0.20) among four systems extracting structured information from Brazilian Portuguese contracts. The three frontier model configurations scored 89.13-89.81% at USD 1.88-4.29 for the same workload. At the reported token rates, Contrix cost 89.6-95.4% less. It also led on strict field accuracy, with 87.73% against 86.52-87.12%. The Contrix Contract Bench…",
-      "category_score": 95,
-      "score_reason": "비용 효율적인 데이터 추출 시스템 구축 사례로, 대규모 콘텐츠 분석 및 자동화 작업 시 실질적인 경제성 분석을 가능하게 함.",
+      "id": "a220a5083e088613c10c7174ede80dac2343a5a3e9454e268a8d087f11af4569",
+      "title": "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261225143351",
+      "published_at": "2026-12-25T18:51:14+09:00",
+      "summary": "[지디넷코리아]기업들이 인공지능(AI)을 활용해 고객 상담을 자동화하는 가운데 미국 캘리포니아주가 소비자의 상담원 연결 권리를 법으로 보장한다. AI 챗봇과의 반복적인 대화에도 문제를 해결하지 못하는 소비자들의 불편을 줄이기 위한 조치다.24일(현지시간) 미국 경제매체 더스트리트에 따르면 캘리포니아주는 내년 1월1일부터 '인간 상담 서비스 권리법(AB 1609)'을 시행한다.이에 따라 기업은 고객이 사람 상담원과의 대화를 요청하면 15분 이내에 연결하거나 1영업일 이내에 상담 일정을 잡도록 성실히 노력해야 한다.적용 대상은 미국 내 연간 총매출이 5억 달러(약 6675억원)를 초과하면서 캘리포니아주 소비자에게 AI 챗봇 상담 서비스를 제공하는 기업이다. 아마존과 월마트, 넷플릭스, 디즈니, 코스트코 등이 포함된다고 외신은 설명했다.기업은 고객에게 AI 챗봇과 대화하고 있다는 사실도 알려야 한다. 상담원 연결 이후에도 한 차례 대기 시간이 15분을 넘지 않고 전체 대기 시간이 1시간…",
+      "category_score": 90,
+      "score_reason": "AI 고객센터 도입이 소비자의 '인간 상담원 연결 권리' 보장 법안이라는 규제 변화로 이어지는 흐름은 플랫폼 비즈니스 운영 전략에 실질적 제약을 줄 수 있음.",
       "keywords": [
-        "비용 효율화",
-        "도메인 특화 모델",
-        "ROI"
+        "AI 고객센터",
+        "규제",
+        "하이브리드 운영"
       ],
-      "planning_insight": "기업이 AI 도입 시 직면하는 '비용 대 효율' 문제를 해결하는 기술적 대안을 제시하여, 실무적인 AI 프로젝트 비용 관리 리포트로 기획 가능.",
-      "integrated_score": 88,
+      "planning_insight": "기업이 AI 도입 시 고려해야 할 CX(고객 경험) 관리 전략 가이드라인 작성에 유용한 실무적 인사이트.",
+      "integrated_score": 90,
       "criteria_scores": {
         "content_strategy": 22,
-        "trend_signal_timeliness": 20,
-        "ai_data_relevance": 24,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 23,
         "market_consumer_impact": 22
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
-        "AI·데이터 관련성",
-        "시장·소비자 영향력"
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
       ],
-      "one_line_summary": "범용 모델보다 비용 효율적인 '특화 모델' 기반 데이터 추출 시스템 등장",
-      "importance_reason": "AI 콘텐츠 및 데이터 처리 비용이 사업 성패를 가르는 가운데, 고성능 범용 모델 의존도를 낮추는 비용 최적화 트렌드를 제시함."
+      "one_line_summary": "美 캘리포니아주, AI 챗봇 한계 보완을 위한 '인간 상담원 연결 권리법' 시행",
+      "importance_reason": "AI 자동화의 흐름 속에서 규제와 고객 경험이 어떻게 충돌하고 조정되는지 보여주는 시의성 높은 이슈."
     }
   ],
   "hot_keywords": [
     {
       "keyword": "AI",
-      "count": 90,
+      "count": 88,
       "groups": [
         "ai_data",
         "news",
@@ -541,16 +546,16 @@
     }
   ],
   "overall_summary": [
-    "AI 기술이 도구적 효율성을 넘어 소비자 권리 보호(규제)와 인간의 의사결정을 보조하는 수준으로 정교해지고 있습니다.",
-    "데이터 플랫폼의 고도화가 서비스의 핵심 경쟁력이 되며, 실시간 데이터 파이프라인과 효율적인 비용 모델 구축이 기업의 생존 전략이 되고 있습니다.",
-    "K-커머스 등 서비스 시장에서는 AI가 소비자의 니즈를 정밀 타겟팅하는 필수 인프라로 자리 잡으며 콘텐츠와 결합된 성장이 예고됩니다."
+    "AI 기반의 비즈니스 효율화와 자동화가 고도화되면서, 이를 뒷받침할 데이터 인프라와 조직 구조의 개편이 필수적으로 요구되고 있습니다.",
+    "기술의 도입뿐만 아니라, AI가 인간 인지 능력과 사회적 인프라(전력, 상담 인력)에 미치는 영향에 대한 비판적 검토가 중요해지고 있습니다.",
+    "글로벌 커머스부터 플랫폼 IP까지, 데이터 분석을 통해 시장을 읽고 소비자 접점에서 최적의 경험을 설계하는 것이 내년 콘텐츠 전략의 핵심 과제입니다."
   ],
   "method": "gemini",
-  "fallback_used": false,
+  "fallback_used": true,
   "gemini_call_count": 4,
   "category_methods": {
     "news": "gemini",
     "tech_blog": "gemini",
-    "ai_data": "gemini"
+    "ai_data": "fallback"
   }
 }
