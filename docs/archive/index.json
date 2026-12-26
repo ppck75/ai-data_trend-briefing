@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-26T00:55:32.825603+09:00",
+  "updated_at": "2026-12-26T11:32:27.870283+09:00",
   "archives": [
+    {
+      "id": "2026-12-26_12-35",
+      "date": "2026-12-26",
+      "time": "12:35",
+      "label": "2026-12-26 12:35",
+      "generated_at": "2026-12-26T11:32:06.822038+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "플랫폼",
+        "데이터",
+        "model",
+        "콘텐츠"
+      ],
+      "integrated_titles": [
+        "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
+        "Decision Assistants",
+        "하루 160억 건의 이벤트를 필요한 팀에 실시간으로: Event Bus",
+        "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’",
+        "Can a Contract Extraction System Match or Exceed Frontier Models' Scores at a Small Fraction of the Cost? A Benchmark on Brazilian Portuguese Contracts and Amendments"
+      ],
+      "path_json": "archive/2026-12-26/12-35.json",
+      "path_md": "archive/2026-12-26/12-35.md"
+    },
     {
       "id": "2026-12-26_00-55",
       "date": "2026-12-26",
