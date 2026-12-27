@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:10:58.489756+09:00",
+  "updated_at": "2026-12-27T22:00:56.568513+09:00",
   "total_items": 200,
   "items": [
     {
@@ -3477,6 +3477,24 @@
       "planning_insight": ""
     },
     {
+      "id": "a23bc55cb0d7d093274cff99bb647ff8a0efc916e2802b0b246ab9d00a767ee6",
+      "source": "네이버 D2",
+      "group": "tech_blog",
+      "category": "search_ai",
+      "icon": "🟢",
+      "title": "AI 에이전트와 함께 한 2026년, D2 연말결산",
+      "summary": "2026년, NAVER D2를 통해 네이버 개발자 뿐만 아니라 다양한 직군에서 AI와 동료로 함께 일하며 현장에서 마주한 문제와 해결 과정을 어느 해 보다 다양한 시각으로 전달했습니다. 올해의 글 비슷한 질문을 여러번 볼 수 있었습니다. ​ ​ AI가 코드를 쓰고 업무를 대신 수행하는 시대에, 개발자는 무엇을 설계하고 어떻게 결과를 믿을 수 있을까요? ​ 올해 AI는 요청하는 코드만 작성하는데서 멈추지 않았습니다. 장애를 먼저 분석하고, 팀 지식을 찾아 답하고, 코드를 실험하며 테스트를 만들고, 비개발자의 아이디어를 실제 서비스로 만들었습니다. 도구보다는 동료에 가까운 모습이었습니다. 한편 기본기의 비중도 커졌습니다. 대규모 시스템을 안정적으로 운영하는 일, 결과를 검증하는 기준, 오래된 시스템을 안전하게 바꾸는 경험이 그렇습니다. ​ 1. AI가 도구에서 함께 일하는 동료가 됐습니다 ​ 올해 가장 크게 달라진 점은 AI 에이전트가 실험 단계를 넘어 실제 업무와 운영 환경에서 일하…",
+      "url": "https://d2.naver.com/news/8635019",
+      "published_at": "2026-12-24T16:14:16+09:00",
+      "entry_updated_at": "2026-12-24T16:14:16+09:00",
+      "fetched_at": "2026-12-27T22:00:51.021420+09:00",
+      "language": "ko",
+      "importance_weight": 0.9,
+      "importance_score": null,
+      "keywords": [],
+      "planning_insight": ""
+    },
+    {
       "id": "26915fac226d7f37be278ffa366199e9d74623ef2cb19dd95c642bd301be6b3d",
       "source": "매일경제 기업",
       "group": "news",
@@ -3578,24 +3596,6 @@
       "published_at": "2026-12-24T15:37:58+09:00",
       "entry_updated_at": "2026-12-24T15:37:58+09:00",
       "fetched_at": "2026-12-24T16:41:12.501375+09:00",
-      "language": "ko",
-      "importance_weight": 0.85,
-      "importance_score": null,
-      "keywords": [],
-      "planning_insight": ""
-    },
-    {
-      "id": "82cf0a291c047fd89fbbde96c2f301456f76d1879687e59788a1f52fa06f7f65",
-      "source": "매일경제 기업",
-      "group": "news",
-      "category": "business",
-      "icon": "🏢",
-      "title": "“성수동 거리 깨끗이” … 한진·한진 브리온, 플로깅 구슬땀",
-      "summary": "선수단·한진 임직원 성수동 골목 정화 마우스 대신 집게 들고 도심 쓰레기 수거 네이밍 스폰서십 넘어 사회공헌으로 연대 ‘러브 커넥트’ 캠페인 통해 상생 가치 실천(주)한진(이하 한..",
-      "url": "https://www.mk.co.kr/news/business/12242319",
-      "published_at": "2026-12-24T15:28:47+09:00",
-      "entry_updated_at": "2026-12-24T15:28:47+09:00",
-      "fetched_at": "2026-12-24T16:41:11.630960+09:00",
       "language": "ko",
       "importance_weight": 0.85,
       "importance_score": null,
