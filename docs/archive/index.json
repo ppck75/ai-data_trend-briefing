@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-27T10:48:16.541852+09:00",
+  "updated_at": "2026-12-27T19:38:03.239632+09:00",
   "archives": [
+    {
+      "id": "2026-12-27_19-37",
+      "date": "2026-12-27",
+      "time": "19:37",
+      "label": "2026-12-27 19:37",
+      "generated_at": "2026-12-27T19:37:46.974476+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "플랫폼",
+        "데이터",
+        "분석",
+        "콘텐츠"
+      ],
+      "integrated_titles": [
+        "\"근처 CU에 머랭롤 있어\"…챗GPT로 재고 찾는다",
+        "삼성·LG·현대, CES 2027서 휴머노이드 격돌",
+        "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+        "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
+        "\"기존 IDE는 사라지고 있다\"…젯브레인, 26년간 이어온 개발환경 전면 개편"
+      ],
+      "path_json": "archive/2026-12-27/19-37.json",
+      "path_md": "archive/2026-12-27/19-37.md"
+    },
     {
       "id": "2026-12-27_10-47",
       "date": "2026-12-27",

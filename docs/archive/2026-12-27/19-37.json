@@ -1,0 +1,493 @@
+{
+  "briefing_date": "2026-12-27",
+  "generated_at": "2026-12-27T19:37:46.974476+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 188,
+    "tech_blog": 2,
+    "ai_data": 10
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "1742a2192bb4b2997ad89c670fdd80958855119d9832624aa0337f69ff8089f6",
+        "title": "\"근처 CU에 머랭롤 있어\"…챗GPT로 재고 찾는다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261227090900",
+        "published_at": "2026-12-27T09:10:32+09:00",
+        "summary": "[지디넷코리아]CU가 챗GPT와 클로드 등 외부 AI 서비스에서 상품을 추천받고 매장 재고를 확인할 수 있는 기능을 도입했다. 자체 앱을 직접 실행해 검색하던 정보를 AI와의 대화로 찾고, 구매 단계에서는 포켓CU로 이동하는 방식이다.CU는 이달부터 챗GPT·클로드·카카오툴즈에 상품과 행사, 점포, 재고 정보를 연결한 ‘포켓CU MCP’를 제공하고 있다고 27일 밝혔다.MCP는 AI가 외부 서비스의 데이터와 기능을 사용할 수 있도록 연결하는 표준 기술이다. CU는 이를 활용해 포켓CU에서 제공하던 각종 쇼핑 정보를 외부 AI 플랫폼에서도 이용할 수 있도록 했다.고객은 각 AI 플랫폼의 앱·도구·플러그인 등 메뉴에서 ‘포켓CU’를 검색하고 연결해 대화 중 사용할 수 있다. 이후 상품명을 정확히 알지 못하더라도 예산이나 취향, 구매 목적을 설명해 조건에 맞는 상품을 찾을 수 있다.가령 점심으로 먹을 5000원대 도시락을 요청하면 가격과 이미지가 포함된 상품 정보를 제공한다. 인기 디저…",
+        "category_score": 98,
+        "score_reason": "AI 플랫폼(챗GPT/클로드)과 실물 커머스(재고 확인)를 MCP 기술로 연결하여 소비자 경험을 실질적으로 혁신한 사례로, 플랫폼 비즈니스의 미래형 모델을 제시함.",
+        "keywords": [
+          "AI",
+          "플랫폼",
+          "커머스",
+          "MCP"
+        ],
+        "planning_insight": "AI가 단순 챗봇을 넘어 검색과 구매의 게이트웨이 역할을 수행함에 따라, 'AI 생태계 내 노출'이 새로운 검색엔진최적화(SEO) 전략이 될 것임."
+      },
+      {
+        "rank": 2,
+        "id": "32a89077c1b47bbfc959cdc45b8ef99f04e6c6d3d59bf3858a9cc322413467b8",
+        "title": "삼성·LG·현대, CES 2027서 휴머노이드 격돌",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261226193224",
+        "published_at": "2026-12-27T09:06:13+09:00",
+        "summary": "[지디넷코리아]삼성전자, LG전자, 현대차그룹이 내년 초 열리는 'CES 2027'에서 휴머노이드 전략을 공개한다. 구체적인 사업 계획을 발표하면서 휴머노이드 시장에서 경쟁이 본격화될 것으로 예상된다.27일 업계에 따르면 삼성전자는 다음 달 초 열리는 CES 2027에서 미국 라스베이거스 베네시안 캠퍼스 내 윈 호텔에 단독 전시관을 마련하고 인공지능(AI) 전략을 발표한다. 발표는 로봇경험(RX)사업추진실장을 겸임하는 노태문 대표이사 사장이 맡는다. 삼성전자는 지난 7월 노 사장 직속으로 휴머노이드 사업을 전담하는 RX실을 신설했다.이번 발표의 핵심은 삼성전자가 자체 개발한 첫 휴머노이드 로봇이다. 삼성전자는 HR(Human Reference)과 HE(Humanoid Extreme) 두 가지 모델을 공개한다. HE는 소형·고자유도 연구용 모델이다. HR은 사람 크기의 제조용 로봇으로, 2027년 하반기부터 가전과 반도체 생산라인에 시범 투입될 것으로 관측된다.삼성전자는 이번 전시에…",
+        "category_score": 95,
+        "score_reason": "대기업(삼성, LG, 현대)들이 휴머노이드를 차세대 AI 인프라로 정의하고 CES에서 본격 경쟁을 예고함. 피지컬 AI로의 시장 이동을 보여주는 핵심 신호.",
+        "keywords": [
+          "AI",
+          "휴머노이드",
+          "피지컬 AI",
+          "CES 2027"
+        ],
+        "planning_insight": "소프트웨어 AI를 넘어 물리적 환경에서 작동하는 AI가 서비스와 산업의 표준이 될 것이며, 관련 로봇 콘텐츠 및 사용성 담론 준비가 필요함."
+      },
+      {
+        "rank": 3,
+        "id": "a220a5083e088613c10c7174ede80dac2343a5a3e9454e268a8d087f11af4569",
+        "title": "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261225143351",
+        "published_at": "2026-12-25T18:51:14+09:00",
+        "summary": "[지디넷코리아]기업들이 인공지능(AI)을 활용해 고객 상담을 자동화하는 가운데 미국 캘리포니아주가 소비자의 상담원 연결 권리를 법으로 보장한다. AI 챗봇과의 반복적인 대화에도 문제를 해결하지 못하는 소비자들의 불편을 줄이기 위한 조치다.24일(현지시간) 미국 경제매체 더스트리트에 따르면 캘리포니아주는 내년 1월1일부터 '인간 상담 서비스 권리법(AB 1609)'을 시행한다.이에 따라 기업은 고객이 사람 상담원과의 대화를 요청하면 15분 이내에 연결하거나 1영업일 이내에 상담 일정을 잡도록 성실히 노력해야 한다.적용 대상은 미국 내 연간 총매출이 5억 달러(약 6675억원)를 초과하면서 캘리포니아주 소비자에게 AI 챗봇 상담 서비스를 제공하는 기업이다. 아마존과 월마트, 넷플릭스, 디즈니, 코스트코 등이 포함된다고 외신은 설명했다.기업은 고객에게 AI 챗봇과 대화하고 있다는 사실도 알려야 한다. 상담원 연결 이후에도 한 차례 대기 시간이 15분을 넘지 않고 전체 대기 시간이 1시간…",
+        "category_score": 92,
+        "score_reason": "AI 고객센터 도입 확산에 따른 반작용으로 '인간 연결 권리법'이 제정됨. AI 기술 확산과 규제가 공존하는 사회적 변화를 상징적으로 보여줌.",
+        "keywords": [
+          "AI",
+          "고객센터",
+          "규제",
+          "소비자 권리"
+        ],
+        "planning_insight": "자동화는 효율을 높이지만 '인간 터치'가 프리미엄 가치로 재평가되는 현상을 반영. AI 서비스 설계 시 '인간 연결 통로'를 UX 요소로 반드시 포함해야 함."
+      },
+      {
+        "rank": 4,
+        "id": "3c555193e0d41bc3725df6f27421243a3b83cd0d1eddf58fca25f6b67260c450",
+        "title": "\"기존 IDE는 사라지고 있다\"…젯브레인, 26년간 이어온 개발환경 전면 개편",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261226122144",
+        "published_at": "2026-12-27T09:09:42+09:00",
+        "summary": "[지디넷코리아]젯브레인이 인공지능(AI) 코딩 에이전트 확산에 따라 26년간 이어온 통합개발환경(IDE) 전략을 전면 개편한다. AI가 코드 작성부터 테스트, 오류 수정까지 수행하면서 개발자의 역할이 직접 코드를 작성하는 데서 여러 AI 에이전트에 업무를 지시하고 결과를 검증하는 방향으로 바뀌고 있기 때문이다. 젯브레인는 지난 15일 공식 블로그를 통해 내년 초 차세대 개발환경 '젯브레인즈 포커스(Focus)'의 얼리 액세스 프로그램(EAP)을 시작하고 기존 IDE 개발 역량을 단계적으로 포커스에 집중한다고 밝혔다. 젯브레인는 \"대부분의 사람이 생각하는 형태의 IDE는 사라지고 있다\"며 \"AI 에이전트가 점점 더 많은 코드를 작성하는 상황에서 자사 IDE가 어떤 역할을 해야 할지 고민하게 됐다\"고 설명했다. 이에 젯브레인는 개별 프로젝트의 코드 작성과 분석에 초점을 맞췄던 기존 IDE를 여러 프로젝트와 AI 에이전트의 작업을 동시에 관리할 수 있는 환경으로 재편한다. 포커스에서는…",
+        "category_score": 89,
+        "score_reason": "개발 도구(IDE)가 '코딩'에서 '에이전트 지시'로 변화함. 이는 생성형 AI가 생산성 도구를 근본적으로 해체하고 재조립하는 과정임을 시사함.",
+        "keywords": [
+          "AI 에이전트",
+          "개발 도구",
+          "IDE",
+          "생산성"
+        ],
+        "planning_insight": "업무 방식이 '직접 수행'에서 '기획 및 결과 검증'으로 전환됨에 따라, 산업 전반의 직무 역량 재정의가 필요함."
+      },
+      {
+        "rank": 5,
+        "id": "b056630cbd545d172419c32cffa9c141c6ad6e3fc2fdf564f7fc544ac88f6e20",
+        "title": "LG전자 기업용 AI홈 솔루션 … 美이어 韓·유럽시장 공략나서",
+        "source": "매일경제 기업",
+        "group": "news",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/business/12243666",
+        "published_at": "2026-12-27T16:55:01+09:00",
+        "summary": "LG전자가 가정 내 가전제품 제어를 넘어 건물 전체를 관리하는 인공지능(AI) 홈 플랫폼 사업을 본격 확대한다. LG전자는 기업 간 거래(B2B) 전용 AI홈 솔루션 'LG 씽큐 ..",
+        "category_score": 86,
+        "score_reason": "가전 제품 제어를 넘어 건물 통합 관리 솔루션(B2B AI홈)으로 비즈니스 모델을 확장한 사례. AI가 인프라 및 에너지 관리와 결합하는 트렌드를 반영.",
+        "keywords": [
+          "AI홈",
+          "B2B",
+          "플랫폼",
+          "IoT"
+        ],
+        "planning_insight": "AI의 적용 범위가 개인 기기에서 커뮤니티/건물 단위로 확장됨. 스마트홈이 데이터 기반 에너지 효율 비즈니스로 진화하고 있음."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "c6ec04bc8fc1dba61db7def83f0481b19266fa4f84b1f4a53c396f5800c77f45",
+        "title": "하루 5만 개의 Spark 애플리케이션을 관측하고 최적화하기",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-5%EB%A7%8C-%EA%B0%9C%EC%9D%98-spark-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%EA%B4%80%EC%B8%A1%ED%95%98%EA%B3%A0-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0-16ecf72037a4",
+        "published_at": "2026-12-24T17:29:23+09:00",
+        "summary": "안녕하세요, 당근 데이터가치화팀의 라미예요! 데이터가치화팀에 합류한 뒤 당근의 여러 서비스에서 발생하는 데이터를 BigQuery로 옮기는 데이터 전송 플랫폼인 DT(Data Transfer) Platform 을 주로 개발하고 운영했어요. DT Platform은 Apache Spark를 데이터 전송 엔진으로 사용해요. 새로운 데이터 소스를 연동하는 과정에서 Spark의 실행 구조와 메모리 관리, 데이터 분할 방식 등을 깊이 살펴보게 됐어요. 그러던 중 Spark 애플리케이션 하나가 눈에 띄었어요. 데이터를 처리할 executor가 20개나 할당되어 있었는데 실제로 실행된 task는 하나뿐이었거든요. 데이터는 문제없이 옮겨지고 있었지만, 할당된 코어에 task가 배정되어 있던 시간의 비율은 4%에 불과했어요 . 데이터를 문제없이 옮기고 있다는 사실만으로는 리소스를 효율적으로 사용하고 있는지 알 수 없겠다는 생각이 들었어요. 다른 Spark 애플리케이션에서도 비슷한 문제가 발생하는지 궁…",
+        "category_score": 75,
+        "score_reason": "대규모 데이터 플랫폼의 운영 최적화 사례를 다루고 있으며, 서비스 데이터 파이프라인의 효율성이 서비스 기획 단계에서 어떻게 데이터 활용 가치를 극대화할 수 있는지 보여줌.",
+        "keywords": [
+          "데이터 플랫폼",
+          "Spark",
+          "운영 효율화"
+        ],
+        "planning_insight": "서비스 데이터 분석을 위한 파이프라인 최적화는 의사결정의 속도와 정확성을 높이는 핵심 인프라 전략임."
+      },
+      {
+        "rank": 2,
+        "id": "5a8a7f88ef14f86a8d38c46220c4e5322f972e42ecda96db39e8430a3152c0ee",
+        "title": "How We Monitor and Optimize 50,000 Spark Applications a Day",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/how-we-monitor-and-optimize-50-000-spark-applications-a-day-8d8cce79f2e7",
+        "published_at": "2026-12-24T17:29:56+09:00",
+        "summary": "Hi, I’m Rami from the Data Value Creation team at Karrot! Since joining the team, I’ve spent most of my time developing and operating DT (Data Transfer) Platform , which uses Apache Spark to move data from Karrot’s various services into BigQuery. As I added support for new data sources, I took a closer look at how Spark runs tasks, manages memory, and partitions data. One application caught my eye. It had 20 executors, yet it ran a single task. The transfer succeeded, but that one task accounte…",
+        "category_score": 22,
+        "score_reason": "최근 수집 항목 중 출처 가중치와 최신성을 기준으로 선별되었습니다.",
+        "keywords": [],
+        "planning_insight": "콘텐츠 전략가 관점에서 시장 변화 신호인지 후속 확인할 필요가 있습니다."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "ddca3afe716def19b51316e596ebc94a744a384ebdbbc464566e90cd33cc433a",
+        "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.39779",
+        "published_at": "2026-12-25T14:00:00+09:00",
+        "summary": "arXiv:2612.39779v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers. We present PeerEval, an open toolkit and public leaderboard that ranks LLMs by peer review: every model answers the same questions, every model judges anonymous pairs of answers in both display orders, and the verdicts are aggregated with PRD Peer Rank, which weigh…",
+        "category_score": 95,
+        "score_reason": "LLM 평가의 신뢰성 문제는 기업의 AI 도입 시 가장 중요한 이슈이며, 상호 평가(Peer Review) 방식은 자동화된 평가 시스템 구축의 핵심 표준이 될 가능성이 높음.",
+        "keywords": [
+          "LLM",
+          "평가 시스템",
+          "거버넌스"
+        ],
+        "planning_insight": "내부적으로 LLM 기반 서비스를 구축할 때, 고품질 답변을 확보하기 위한 '모델 평가 파이프라인' 구축의 필수 레퍼런스로 활용 가능."
+      },
+      {
+        "rank": 2,
+        "id": "fd2bd5149117ed4055796d32475ee68521e5d036408f48a64dfa6fc09db8492e",
+        "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.39825",
+        "published_at": "2026-12-25T14:00:00+09:00",
+        "summary": "arXiv:2612.39825v1 Announce Type: new Abstract: AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and one battery with the model that answers. We present HandyMem, an on-device memory with no LLM calls on its write path: it stores raw turns, resolves relative dates with rules, reranks retrieved turns…",
+        "category_score": 92,
+        "score_reason": "에이전트의 핵심인 '개인화된 기억(Memory)'을 엣지 디바이스에서 처리하여 프라이버시를 보호하는 기술로, 사용자 맞춤형 콘텐츠 경험 설계에 필수적임.",
+        "keywords": [
+          "에이전트",
+          "온디바이스 AI",
+          "개인화"
+        ],
+        "planning_insight": "사용자의 과거 맥락을 기억하는 서비스 기획 시, 클라우드 의존도를 낮추고 데이터 보안을 강화하는 효율적인 아키텍처 수립의 기반이 됨."
+      },
+      {
+        "rank": 3,
+        "id": "4d2675af532b06bf821ed938c40ddc0a95d3baf4ee9ef19de614e68463bcd478",
+        "title": "ALET: Evaluating When and How to Call Tools in Turkish Conversations",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.39880",
+        "published_at": "2026-12-25T14:00:00+09:00",
+        "summary": "arXiv:2612.39880v1 Announce Type: new Abstract: ALET evaluates when and how language models call tools in 100 human-authored Turkish conversations covering 11 domains. We analyze 13,720 predictions from 28 configurations and 4,410 predictions from nine repeated runs. The primary Decision score excludes post-result stops, retaining 298 action decisions. On the 17-entry Turkish Function Calling Leaderboard (TFCL), Gemma-4-26B-A4B-it leads at 90.94%, but its 1.01-point advantage over Nemotron has…",
+        "category_score": 90,
+        "score_reason": "LLM이 도구(Tool)를 사용하는 능력은 자동화 에이전트의 핵심 역량임. Tool Use 평가 프레임워크는 업무 자동화 서비스 설계 시 성능 지표로 매우 유용함.",
+        "keywords": [
+          "에이전트",
+          "Tool Use",
+          "자동화"
+        ],
+        "planning_insight": "복잡한 워크플로우를 자동화하는 AI 에이전트를 기획할 때, 도구 호출 정확도를 측정하고 최적화하는 전략적 지표로 활용할 수 있음."
+      },
+      {
+        "rank": 4,
+        "id": "b2eb3dca6bf96b3c424c189814d42a8a573b7be5ea924ddb0a23dbd75c1e7f95",
+        "title": "Grounded Entity-Attribute-Value Extraction from Operational Documents",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.39997",
+        "published_at": "2026-12-25T14:00:00+09:00",
+        "summary": "arXiv:2612.39997v1 Announce Type: new Abstract: Extracting reusable entity-attribute-value (EAV) records from operational documents requires locating the relevant text, associating the fields correctly, and avoiding extraction from passages that make no claim. We evaluate an encoder-based pipeline with a fine-tuned span highlighter, four grouping methods, and an optional classifier for rejecting nonclaim passages, on human-annotated technical documentation for a commercial cloud computing servi…",
+        "category_score": 88,
+        "score_reason": "기업 내 방대한 비정형 문서에서 정형 데이터(EAV)를 추출하는 기술은 기업 콘텐츠의 자산화 및 검색 엔진 최적화에 직결됨.",
+        "keywords": [
+          "데이터 추출",
+          "RAG",
+          "데이터 자산화"
+        ],
+        "planning_insight": "기업 내 사내 문서를 기반으로 한 RAG 서비스 고도화 시, 단순 텍스트 검색을 넘어 구조화된 데이터 기반의 정교한 답변 추출 시스템을 설계하는 데 활용 가능."
+      },
+      {
+        "rank": 5,
+        "id": "735402e4ed77c9cbb733b29606a9dd6a840af2e6d4ac07f313917cf13e886dc3",
+        "title": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.39960",
+        "published_at": "2026-12-25T14:00:00+09:00",
+        "summary": "arXiv:2612.39960v1 Announce Type: new Abstract: Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs. Work on quantization, memory management and edge inference has made local models viable, but this work is typically done in isolation with different hardware and test sets, so there is no real comparison of a local system against hosted models under the same set of requests. This p…",
+        "category_score": 85,
+        "score_reason": "로컬 LLM 활용 능력은 보안이 중요한 기업 환경에서 클라우드 비용을 절감하고 실시간 성능을 확보할 수 있는 실용적인 대안을 제시함.",
+        "keywords": [
+          "로컬 LLM",
+          "비용 최적화",
+          "보안"
+        ],
+        "planning_insight": "보안 이슈로 인해 API 기반 LLM 사용이 제한적인 환경에서, 온프레미스/로컬 모델 도입을 통해 콘텐츠 자동화 솔루션을 구축하는 의사결정의 근거가 됨."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "1742a2192bb4b2997ad89c670fdd80958855119d9832624aa0337f69ff8089f6",
+      "title": "\"근처 CU에 머랭롤 있어\"…챗GPT로 재고 찾는다",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261227090900",
+      "published_at": "2026-12-27T09:10:32+09:00",
+      "summary": "[지디넷코리아]CU가 챗GPT와 클로드 등 외부 AI 서비스에서 상품을 추천받고 매장 재고를 확인할 수 있는 기능을 도입했다. 자체 앱을 직접 실행해 검색하던 정보를 AI와의 대화로 찾고, 구매 단계에서는 포켓CU로 이동하는 방식이다.CU는 이달부터 챗GPT·클로드·카카오툴즈에 상품과 행사, 점포, 재고 정보를 연결한 ‘포켓CU MCP’를 제공하고 있다고 27일 밝혔다.MCP는 AI가 외부 서비스의 데이터와 기능을 사용할 수 있도록 연결하는 표준 기술이다. CU는 이를 활용해 포켓CU에서 제공하던 각종 쇼핑 정보를 외부 AI 플랫폼에서도 이용할 수 있도록 했다.고객은 각 AI 플랫폼의 앱·도구·플러그인 등 메뉴에서 ‘포켓CU’를 검색하고 연결해 대화 중 사용할 수 있다. 이후 상품명을 정확히 알지 못하더라도 예산이나 취향, 구매 목적을 설명해 조건에 맞는 상품을 찾을 수 있다.가령 점심으로 먹을 5000원대 도시락을 요청하면 가격과 이미지가 포함된 상품 정보를 제공한다. 인기 디저…",
+      "category_score": 98,
+      "score_reason": "AI 플랫폼(챗GPT/클로드)과 실물 커머스(재고 확인)를 MCP 기술로 연결하여 소비자 경험을 실질적으로 혁신한 사례로, 플랫폼 비즈니스의 미래형 모델을 제시함.",
+      "keywords": [
+        "MCP",
+        "커머스",
+        "AI 게이트웨이"
+      ],
+      "planning_insight": "검색엔진최적화(SEO)를 넘어, 외부 AI 에이전트 내부에 우리 브랜드 데이터를 주입하는 'AI 에이전트 최적화(AAO)' 전략 수립이 필수적임",
+      "integrated_score": 96,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "CU, 챗GPT/클로드 내 '포켓CU MCP' 연동으로 AI 대화형 쇼핑 경험 구현",
+      "importance_reason": "AI가 단순 챗봇을 넘어 실물 경제(재고, 구매)와 직접 연결되는 'Action 기반 AI 플랫폼'으로 진화하고 있음을 보여주는 대표 사례"
+    },
+    {
+      "rank": 2,
+      "id": "32a89077c1b47bbfc959cdc45b8ef99f04e6c6d3d59bf3858a9cc322413467b8",
+      "title": "삼성·LG·현대, CES 2027서 휴머노이드 격돌",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261226193224",
+      "published_at": "2026-12-27T09:06:13+09:00",
+      "summary": "[지디넷코리아]삼성전자, LG전자, 현대차그룹이 내년 초 열리는 'CES 2027'에서 휴머노이드 전략을 공개한다. 구체적인 사업 계획을 발표하면서 휴머노이드 시장에서 경쟁이 본격화될 것으로 예상된다.27일 업계에 따르면 삼성전자는 다음 달 초 열리는 CES 2027에서 미국 라스베이거스 베네시안 캠퍼스 내 윈 호텔에 단독 전시관을 마련하고 인공지능(AI) 전략을 발표한다. 발표는 로봇경험(RX)사업추진실장을 겸임하는 노태문 대표이사 사장이 맡는다. 삼성전자는 지난 7월 노 사장 직속으로 휴머노이드 사업을 전담하는 RX실을 신설했다.이번 발표의 핵심은 삼성전자가 자체 개발한 첫 휴머노이드 로봇이다. 삼성전자는 HR(Human Reference)과 HE(Humanoid Extreme) 두 가지 모델을 공개한다. HE는 소형·고자유도 연구용 모델이다. HR은 사람 크기의 제조용 로봇으로, 2027년 하반기부터 가전과 반도체 생산라인에 시범 투입될 것으로 관측된다.삼성전자는 이번 전시에…",
+      "category_score": 95,
+      "score_reason": "대기업(삼성, LG, 현대)들이 휴머노이드를 차세대 AI 인프라로 정의하고 CES에서 본격 경쟁을 예고함. 피지컬 AI로의 시장 이동을 보여주는 핵심 신호.",
+      "keywords": [
+        "휴머노이드",
+        "피지컬 AI",
+        "CES 2027"
+      ],
+      "planning_insight": "로봇 기반 AI 서비스가 일상화될 미래를 대비해, 가상 비서의 페르소나 설계와 물리적 상호작용을 고려한 콘텐츠 제작 가이드라인 선제적 준비 필요",
+      "integrated_score": 93,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "삼성·LG·현대차, CES 2027서 휴머노이드 전략 공개하며 '피지컬 AI' 경쟁 본격화",
+      "importance_reason": "AI의 영역이 디지털을 넘어 물리적 공간으로 확장되는 흐름은 차세대 하드웨어 및 서비스 기획의 핵심 표준이 될 것임"
+    },
+    {
+      "rank": 3,
+      "id": "ddca3afe716def19b51316e596ebc94a744a384ebdbbc464566e90cd33cc433a",
+      "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.39779",
+      "published_at": "2026-12-25T14:00:00+09:00",
+      "summary": "arXiv:2612.39779v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers. We present PeerEval, an open toolkit and public leaderboard that ranks LLMs by peer review: every model answers the same questions, every model judges anonymous pairs of answers in both display orders, and the verdicts are aggregated with PRD Peer Rank, which weigh…",
+      "category_score": 95,
+      "score_reason": "LLM 평가의 신뢰성 문제는 기업의 AI 도입 시 가장 중요한 이슈이며, 상호 평가(Peer Review) 방식은 자동화된 평가 시스템 구축의 핵심 표준이 될 가능성이 높음.",
+      "keywords": [
+        "LLM 평가",
+        "상호 평가",
+        "거버넌스"
+      ],
+      "planning_insight": "내부 LLM 활용 시 벤치마킹을 넘어 자체적인 모델 평가 파이프라인(Self-Evaluation)을 구축하여 서비스 품질의 일관성 확보 필요",
+      "integrated_score": 91,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "LLM 성능 평가를 위한 오픈 툴킷 'PeerEval' 공개, 모델 간 상호 평가(Peer Review) 모델 확산",
+      "importance_reason": "AI 콘텐츠의 품질 관리가 기업의 브랜드 신뢰도와 직결되는 상황에서, 객관적인 평가 지표 구축은 비즈니스 데이터 전략의 기초"
+    },
+    {
+      "rank": 4,
+      "id": "a220a5083e088613c10c7174ede80dac2343a5a3e9454e268a8d087f11af4569",
+      "title": "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261225143351",
+      "published_at": "2026-12-25T18:51:14+09:00",
+      "summary": "[지디넷코리아]기업들이 인공지능(AI)을 활용해 고객 상담을 자동화하는 가운데 미국 캘리포니아주가 소비자의 상담원 연결 권리를 법으로 보장한다. AI 챗봇과의 반복적인 대화에도 문제를 해결하지 못하는 소비자들의 불편을 줄이기 위한 조치다.24일(현지시간) 미국 경제매체 더스트리트에 따르면 캘리포니아주는 내년 1월1일부터 '인간 상담 서비스 권리법(AB 1609)'을 시행한다.이에 따라 기업은 고객이 사람 상담원과의 대화를 요청하면 15분 이내에 연결하거나 1영업일 이내에 상담 일정을 잡도록 성실히 노력해야 한다.적용 대상은 미국 내 연간 총매출이 5억 달러(약 6675억원)를 초과하면서 캘리포니아주 소비자에게 AI 챗봇 상담 서비스를 제공하는 기업이다. 아마존과 월마트, 넷플릭스, 디즈니, 코스트코 등이 포함된다고 외신은 설명했다.기업은 고객에게 AI 챗봇과 대화하고 있다는 사실도 알려야 한다. 상담원 연결 이후에도 한 차례 대기 시간이 15분을 넘지 않고 전체 대기 시간이 1시간…",
+      "category_score": 92,
+      "score_reason": "AI 고객센터 도입 확산에 따른 반작용으로 '인간 연결 권리법'이 제정됨. AI 기술 확산과 규제가 공존하는 사회적 변화를 상징적으로 보여줌.",
+      "keywords": [
+        "인간 상담 권리법",
+        "AI 규제",
+        "UX 디자인"
+      ],
+      "planning_insight": "AI 자동화 서비스 설계 시 '인간 상담원으로의 원활한 전환'을 UX의 필수 구성요소(Fall-back UI/UX)로 통합해야 함",
+      "integrated_score": 89,
+      "criteria_scores": {
+        "content_strategy": 21,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "美 캘리포니아 '인간 상담 서비스 권리법' 시행, AI 고객센터의 인간 연결성 의무화",
+      "importance_reason": "효율을 극대화하는 자동화 기술 뒤에 항상 '인간 연결 통로'를 배치해야 하는 규제 흐름은 향후 전 세계 서비스 표준이 될 가능성 농후"
+    },
+    {
+      "rank": 5,
+      "id": "3c555193e0d41bc3725df6f27421243a3b83cd0d1eddf58fca25f6b67260c450",
+      "title": "\"기존 IDE는 사라지고 있다\"…젯브레인, 26년간 이어온 개발환경 전면 개편",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261226122144",
+      "published_at": "2026-12-27T09:09:42+09:00",
+      "summary": "[지디넷코리아]젯브레인이 인공지능(AI) 코딩 에이전트 확산에 따라 26년간 이어온 통합개발환경(IDE) 전략을 전면 개편한다. AI가 코드 작성부터 테스트, 오류 수정까지 수행하면서 개발자의 역할이 직접 코드를 작성하는 데서 여러 AI 에이전트에 업무를 지시하고 결과를 검증하는 방향으로 바뀌고 있기 때문이다. 젯브레인는 지난 15일 공식 블로그를 통해 내년 초 차세대 개발환경 '젯브레인즈 포커스(Focus)'의 얼리 액세스 프로그램(EAP)을 시작하고 기존 IDE 개발 역량을 단계적으로 포커스에 집중한다고 밝혔다. 젯브레인는 \"대부분의 사람이 생각하는 형태의 IDE는 사라지고 있다\"며 \"AI 에이전트가 점점 더 많은 코드를 작성하는 상황에서 자사 IDE가 어떤 역할을 해야 할지 고민하게 됐다\"고 설명했다. 이에 젯브레인는 개별 프로젝트의 코드 작성과 분석에 초점을 맞췄던 기존 IDE를 여러 프로젝트와 AI 에이전트의 작업을 동시에 관리할 수 있는 환경으로 재편한다. 포커스에서는…",
+      "category_score": 89,
+      "score_reason": "개발 도구(IDE)가 '코딩'에서 '에이전트 지시'로 변화함. 이는 생성형 AI가 생산성 도구를 근본적으로 해체하고 재조립하는 과정임을 시사함.",
+      "keywords": [
+        "AI 에이전트",
+        "개발 도구",
+        "업무 재정의"
+      ],
+      "planning_insight": "콘텐츠 제작자 또한 단순 '제작'을 넘어 '에이전트에게 가이드를 내리고 최종 품질을 검수하는 에디터'로의 역할 변화를 준비해야 함",
+      "integrated_score": 88,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 22,
+        "market_consumer_impact": 21
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "젯브레인(JetBrains), 기존 IDE를 AI 에이전트 관리 중심의 '포커스'로 개편",
+      "importance_reason": "도구 자체가 '직접 제작'에서 '관리/검증'으로 이동하는 현상은 직무 교육 및 업무 생산성 솔루션 기획의 근간을 흔드는 강력한 신호"
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 86,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 24,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 23,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "분석",
+      "count": 17,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "콘텐츠",
+      "count": 11,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "AI는 이제 단순 정보 제공을 넘어 실물 커머스와 연동된 '액션 플랫폼'으로 진화하고 있습니다.",
+    "자동화 기술이 고도화됨에 따라 규제 측면에서 '인간 상담 권리' 확보와 같은 소비자 보호 기조가 공존하고 있습니다.",
+    "생성형 AI와 에이전트 기술이 개발·제작 환경을 근본적으로 해체하고 있어, 역할 정의와 품질 평가 전략이 비즈니스의 승패를 결정할 것입니다."
+  ],
+  "method": "gemini",
+  "fallback_used": false,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "gemini",
+    "ai_data": "gemini"
+  }
+}
