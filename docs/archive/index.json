@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-29T20:29:34.127916+09:00",
+  "updated_at": "2026-12-30T01:43:29.107017+09:00",
   "archives": [
+    {
+      "id": "2026-12-30_01-43",
+      "date": "2026-12-30",
+      "time": "01:43",
+      "label": "2026-12-30 01:43",
+      "generated_at": "2026-12-30T01:43:13.154552+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "플랫폼",
+        "콘텐츠",
+        "브랜드"
+      ],
+      "integrated_titles": [
+        "베일 벗은 카카오 AI 비서 ‘하츠’…베타테스트 순차 진행",
+        "행동만 알던 공간이 처음 보는 검색어를 읽기까지",
+        "아임웹-피클, AI 비서 기반 자사몰 쇼핑 연동 협력",
+        "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+        "글로벌 크리에이터들 \"롱폼 콘텐츠 가치 다시 커진다\""
+      ],
+      "path_json": "archive/2026-12-30/01-43.json",
+      "path_md": "archive/2026-12-30/01-43.md"
+    },
     {
       "id": "2026-12-29_20-29",
       "date": "2026-12-29",
