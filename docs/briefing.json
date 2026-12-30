@@ -1,6 +1,6 @@
 {
   "briefing_date": "2026-12-30",
-  "generated_at": "2026-12-30T01:43:13.154552+09:00",
+  "generated_at": "2026-12-30T11:55:34.236413+09:00",
   "source_total": 200,
   "category_counts": {
     "news": 188,
@@ -20,13 +20,13 @@
         "published_at": "2026-12-29T18:28:56+09:00",
         "summary": "[지디넷코리아]카카오는 29일부터 인공지능(AI) 에이전트 ‘하츠(Hearts)’의 비공개 베타 테스트(CBT)를 순차적으로 진행한다고 밝혔다.AI 에이전트 하츠는 카카오톡 서비스 위에 AI 레이어를 구축하고 카카오톡의 기능과 카카오가 개발하는 다양한 AI 기술을 연결하는 서비스다. 새로운 기술과 서비스가 연결될수록 하츠가 이해하고 실행할 수 있는 일의 범위도 확장되는 구조라고 회사 측은 설명했다.하츠 CBT 버전은 이용자들이 일상에서 자주 사용하는 카카오톡의 주요 기능을 음성과 텍스트로 제어하는 경험을 제공한다. 테스터들은 카카오톡 어느 화면에서나 두 손가락을 쓸어 넘기는 동작으로 ‘하츠’를 호출할 수 있다.죠르디에게 음성 또는 텍스트로 요청하면 말 한마디로 카톡 답장 보내기, 채팅방 대화 요약, 일정 관리, 선물 추천 및 선물함 관리, 톡클라우드 파일 검색, 카카오페이 송금 및 혜택 찾기 등 일상 작업을 바로 도와주는 식이다.하츠는 자체 옴니모달 AI 모델 ‘카나나-오(Kana…",
         "category_score": 98,
-        "score_reason": "카카오톡이라는 거대 플랫폼에 AI 에이전트 '하츠'를 레이어드한 것은 플랫폼 경쟁력의 핵심인 '접점'을 강화하는 고도의 시장 전략임.",
+        "score_reason": "국내 최대 플랫폼 카카오가 'AI 에이전트'로의 전환을 공식화하며 하츠(Hearts)를 공개함. 단순 기능을 넘어 서비스 전반의 레이어를 AI로 재편하는 전략으로 플랫폼 비즈니스 모델의 핵심적인 변화 신호를 보여줌.",
         "keywords": [
           "AI",
           "플랫폼",
-          "카카오"
+          "AI 에이전트"
         ],
-        "planning_insight": "기존 서비스에 AI 에이전트를 결합해 사용자의 일상 동선을 점유하는 전략이 핵심. 범용 플랫폼의 AI 전환 표준 모델로 분석 필요."
+        "planning_insight": "플랫폼의 '앱' 중심 설계에서 'AI 에이전트' 중심의 UX로 이동하는 흐름을 포착. 카카오톡 기반의 에이전트가 어떻게 사용자 접점을 점유하는지 추적하여 커머스 및 광고 결합 전략 도출 필요."
       },
       {
         "rank": 2,
@@ -39,32 +39,32 @@
         "published_at": "2026-12-29T17:57:37+09:00",
         "summary": "[지디넷코리아]아임웹이 개인용 AI 에이전트 기업 피클과 파트너십을 체결해 브랜드 자사몰·피클 연동을 추진한다. 29일 아임웹에 따르면, 피클은 식당·병원 예약부터 전화 통화 대행, 상품 구매 등 일상 업무를 대신 처리하는 AI 비서다. 피클 측은 지난 10월 국내 베타 서비스를 내놓은 지 약 2개월 만인 이달 초 월간 활성 이용자 수(MAU) 100만명을 넘어섰다고 설명했다.양사 협력 골자는 피클이 아임웹 기반 자사몰에서 ▲상품 탐색 ▲장바구니 담기 ▲주문서 작성 세 단계를 대신 진행하고, 이용자가 휴대폰에서 최종 결제를 승인하는 쇼핑 과정을 지원하는 것이다. 첫 연동은 스킨케어 브랜드 토리든이 내년 1월 공식 자사몰을 아임웹으로 이전하는 시점에 맞춰 추진한다. 예를 들어 이용자가 피클에 “흡수가 빠른 수분 세럼을 찾아줘”라고 요청하면 토리든 상품이 추천 후보에 들어갈 수 있다. 양사는 추후 적용 브랜드·지원 범위를 단계적으로 넓혀 갈 계획이다.이번 연동이 브랜드에 주는 이점은…",
         "category_score": 95,
-        "score_reason": "AI 에이전트가 쇼핑의 탐색부터 결제 승인까지 지원하는 것은 커머스 업계의 '결제 전환율'을 혁신하는 실질적인 변화 신호임.",
+        "score_reason": "AI 에이전트와 커머스 플랫폼(아임웹)의 실질적인 연동 사례. 상품 탐색부터 주문까지 AI가 수행하는 단계적 구매 여정 변화를 보여주며 광고/커머스 시장에 강력한 영향을 미침.",
         "keywords": [
-          "AI 에이전트",
+          "AI",
           "커머스",
-          "쇼핑"
+          "에이전트"
         ],
-        "planning_insight": "쇼핑의 복잡한 단계를 AI가 단축시킴. 자사몰 중심의 AI 쇼핑 에이전트 도입은 내년 이커머스 콘텐츠의 핵심 경쟁력이 될 것."
+        "planning_insight": "쇼핑의 주도권이 검색에서 에이전트로 이동함에 따라, AI 에이전트 최적화(AEO, Agent Engine Optimization)가 차세대 광고 성과지표로 부상할 것임."
       },
       {
         "rank": 3,
-        "id": "99e3b95b202bda32ae26802db90933385cbbb12380c1a739933c7a67936c7ba8",
-        "title": "현장 파고든 AI…유통업계, 새해엔 활용 범위 더 넓힌다",
+        "id": "ac6684f1caa4bcb31e9430f0615da3f8f4e54d0d2051c2162abf28580789e565",
+        "title": "올해 한국인이 많이 쓴 앱, 챗GPT가 10위…월평균 2,395만 명",
         "source": "ZDNet Korea",
         "group": "news",
         "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261222154511",
-        "published_at": "2026-12-28T13:07:47+09:00",
-        "summary": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·모빌리티·유통·금융 등 전 영역은 스스로 일하는 'AI 에이전트'와 온디바이스 AI를 중심으로 비즈니스 모델을 재설계했다. 16개 분야별 올해 성과와 과제를 정리하고, 본격적인 AX 시대를 맞아 정미년(丁未年) 글로벌 주도권을 거머쥘 우리 ICT 산업의 내일을 전망한다. [편집자주]올해 유통업계는 인공지능(AI) 활용 범위를 고객 상담과 상품 추천에서 상품기획, 영업, 점포 운영 등 핵심 업무로 넓혔다. 일부 기업에서는 업무시간 단축과 결품 감소, 주문 증가 등 가시적인 성과도 나타났다.새해에는 AI 서비스 고도화와 함께 적용 범위도 더욱 넓어질 전망이다. 백화점은 고객 맞춤형 쇼핑 서비스를 강화하고 영업 전략 수립에도 AI를 활용한다. 편의점은 빠르게 변화하는 소비 트…",
+        "url": "https://zdnet.co.kr/view/?no=20261229212329",
+        "published_at": "2026-12-29T21:23:29+09:00",
+        "summary": "[지디넷코리아]챗GPT가 올해 한국인이 가장 많이 사용한 앱 10위에 새로 들어왔다. 앱과 결제 데이터 분석 솔루션 와이즈앱 리테일은 12월 29일 2026년 한국인이 가장 많이, 오래, 자주 사용한 앱을 조사한 결과를 발표했다. 한국인 안드로이드와 iOS 스마트폰 사용자를 표본 조사해 앱별 사용자 수와 사용시간, 실행횟수를 추정한 자료다. 챗GPT의 2026년 1~11월 월평균 사용자는 2,395만 명으로, 조사 모집단인 스마트폰 사용자 5,139만 명의 약 46.6%다.목차챗GPT 2,395만 명, 배달의민족 제치고 10위AI 캐릭터 채팅 제타, 사용시간 71억 분으로 7위유튜브 1,163억 분, 2위 인스타그램의 3.4배카카오톡 664억 회, 인스타그램의 3.6배한 번 실행할 때 유튜브 7.5분, 카카오톡 28초조사 방법과 수치 해석의 전제챗GPT 2,395만 명, 배달의민족 제치고 10위챗GPT는 배달의민족을 제치고 사용자 수 10위에 올랐다. 상위 10개 앱 가운데 생성형…",
         "category_score": 92,
-        "score_reason": "유통업계가 AI를 상담용이 아닌 상품 기획과 영업 등 핵심 업무로 확장하는 것은 단순 기술 도입을 넘어선 비즈니스 모델의 근본적 전환임.",
+        "score_reason": "챗GPT가 한국 앱 사용 순위 10위에 진입한 데이터는 소비자 행동의 근본적인 변화를 시사함. 단순 기술을 넘어 일상의 필수 도구로 AI가 자리 잡았음을 입증함.",
         "keywords": [
           "AI",
-          "유통",
-          "비즈니스 모델"
+          "소비자 행동",
+          "플랫폼"
         ],
-        "planning_insight": "산업 전반의 'AX(AI 전환)' 실체를 유통 데이터를 통해 추적. 기업이 AI를 내재화할 때 발생하는 콘텐츠 기획 방식의 변화를 다룰 필요가 있음."
+        "planning_insight": "사용자들의 AI 체류 시간이 증가함에 따라 기존 검색 광고 기반의 마케팅 전략을 AI 대화형 맥락 광고로 전환하는 전략적 유연성이 필요함."
       },
       {
         "rank": 4,
@@ -77,32 +77,32 @@
         "published_at": "2026-12-29T16:58:01+09:00",
         "summary": "[지디넷코리아]올해 들어 짧은 영상인 '숏폼'에서 긴 길이의 '롱폼'으로 콘텐츠 제작의 무게 중심이 옮겨가는 흐름이 포착됐다. 글로벌 크리에이터들은 이런 흐름을 반기며 뷰티 콘텐츠를 제작할 때 제품과 성분에 대한 제대로 된 인지 능력이 경쟁력이 될 것이라고 전망했다.누리하우스와 서울경제진흥원(SBA)은 29일 서울 동대문디자인플라자(DDP)에서 K브랜드의 해외 진출을 지원하는 ‘2026 서울콘 소스서울(이하 소스 서울)’을 개최했다. 소스서울은 세계가 보고, 사고, 따라 하는 것들의 출발점인 ‘소스’가 서울이라는 의미를 담았다.주관사인 누리하우스는 2020년 설립된 글로벌 크리에이터 마케팅·커머스 기업이다. 2023년 글로벌 크리에이터 커뮤니티 플랫폼 ‘누리하우스’를 출시해 150여 개국 300만 명의 크리에이터가 브랜드 캠페인에 참여하고 숏폼 콘텐츠·라이브커머스를 제작할 수 있도록 지원했다.행사 첫날인 이날 컨퍼런스홀에서는 전 세계에서 온 크리에이터가 모인 가운데 글로벌 크리에이…",
         "category_score": 89,
-        "score_reason": "숏폼 중심의 콘텐츠 생태계에서 롱폼의 가치가 재평가받는 흐름은 광고 및 플랫폼 광고 매출 모델 변화를 예고함.",
+        "score_reason": "숏폼에서 롱폼으로의 콘텐츠 가치 재평가 흐름 포착. AI 기반 생성형 콘텐츠가 쏟아지는 시점에 소비자들의 깊이 있는 정보(인지 능력)를 요구하는 반작용적 트렌드 신호임.",
         "keywords": [
-          "롱폼 콘텐츠",
-          "크리에이터",
-          "플랫폼"
+          "콘텐츠",
+          "트렌드",
+          "커머스"
         ],
-        "planning_insight": "숏폼 피로도에 따른 롱폼의 귀환은 광고 콘텐츠의 정보 밀도와 스토리텔링이 다시 중요해짐을 의미함. 고관여 제품 마케팅 전략 재설정 필요."
+        "planning_insight": "AI가 생성한 저품질 양산형 숏폼에 피로를 느낀 사용자들이 롱폼의 전문성에 집중하고 있음. 콘텐츠 전략 수립 시 '깊이 있는 큐레이션'과 '제품 전문 지식'을 결합한 롱폼 영상에 집중할 것."
       },
       {
         "rank": 5,
-        "id": "6e5d9dbdb64a03997f3174dd18e862a1b96bb2f1dd4b79562697d22fe5b01a0b",
-        "title": "[카드뉴스] AI가 일자리가 아니라 성장의 계단을 지운다",
-        "source": "ZDNet Korea",
+        "id": "36a7964a9789ff859ed63dc84290deaaf0bc53ccec66edc3edd955c7ac859436",
+        "title": "“가족 같은 직원들, 쉽게 해고 안 한다”…그만큼 신규 채용 문 닫는 기업들",
+        "source": "매일경제 기업",
         "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261228101721",
-        "published_at": "2026-12-29T10:59:11+09:00",
-        "summary": "[지디넷코리아]안녕하세요, AMEET 기자입니다. AI가 쉬운 일을 척척 해버리면 새내기는 어디서 일을 배워야 할까요? 에스엘즈라는 회사가 낡은 공장의 설계 그림인 도면을 AI로 되살리는 실증을 마쳤는데, 작업 시간이 무려 92%나 줄었다고 해요. 반가운 소식이지만 걱정도 따라와요. 자전거를 처음 배울 때 보조바퀴가 필요하듯, 신입에게는 간단한 반복 업무가 연습 기회였거든요. 이런 일을 AI가 대신하면 경험을 쌓을 길이 좁아지고, 결국 실력 있는 일꾼이 부족해질 수 있어요. 게다가 사람에게는 AI 결과를 확인해 책임지고 결정하는 일이나, 심하게 따지는 손님을 상대하는 일처럼 까다로운 일만 몰릴지도 모른다는 우려도 나와요.다만 모든 일터가 그렇다고 말하기엔 아직 일러요. 92%는 공장 설계라는 한 분야에서 나온 결과이고, 다른 곳에서도 신입 자리가 사라지는지 보여줄 자료는 부족하거든요.그래서 AI 사용법만 익힐 게 아니라, 선생님이 숙제를 검사하듯 AI의 답에서 틀린 곳을 찾고 직접…",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/business/12244888",
+        "published_at": "2026-12-29T10:39:50+09:00",
+        "summary": "코딩 대체에 초급 개발자 수요 급감 데이터센터 붐에 건설업 고용 늘어인공지능(AI) 확산이 대규모 해고보다는 신규 채용 축소로 이어지고 있다. AI가 코딩 등 일부 업무를 대체하면..",
         "category_score": 86,
-        "score_reason": "AI가 신입의 학습 기회인 반복 업무를 대체함에 따라 발생하는 '성장의 계단 삭제' 현상은 미래 인적 자원 및 노동 구조의 핵심 트렌드임.",
+        "score_reason": "AI 확산이 고용 시장(채용)에 미치는 실질적인 영향을 데이터와 함께 분석함. 이는 단순 기술 도입을 넘어 기업의 채용 전략과 인적 자원 관리 트렌드를 재편하는 신호임.",
         "keywords": [
           "AI",
-          "노동 구조",
-          "성장"
+          "기업 문화",
+          "채용"
         ],
-        "planning_insight": "AI와 인간의 협업 방식에 대한 철학적 질문. '기술적 생산성'이 '인적 경험'을 압도하는 시장 변화 신호를 포착하여 콘텐츠화."
+        "planning_insight": "AI 업무 자동화로 인해 인재 채용 기준이 '기초 코딩'에서 'AI 협업 역량'으로 변모 중. 기업향 마케팅이나 솔루션 제안 시 'AI를 활용한 생산성 향상'을 핵심 소구점으로 활용해야 함."
       }
     ],
     "tech_blog": [
@@ -117,14 +117,14 @@
         "published_at": "2026-12-29T07:01:01+09:00",
         "summary": "통합임베딩의 RotatE 전환과 언어모델 공동 학습 안녕하세요. 무신사 Core-E Personalization 팀에서 개인화 모델을 개발하고 있는 오승모, 이석범입니다. 이전 글 에서는 통합임베딩을 소개했습니다. 상품 조회, 좋아요, 구매, 브랜드 탐색처럼 서비스 곳곳에 흩어져 있던 유저 행동을 하나의 공간에서 학습한 표현입니다. 앱푸시와 추천을 비롯한 여러 서비스가 이 표현을 함께 쓰기 때문에 통합임베딩을 개선하면 이들 서비스의 성능도 함께 좋아집니다. 지난 글 끝에는 과제도 하나 남겼습니다. 검색 키워드처럼 행동 그래프에 들어 있지 않은 텍스트를 임베딩 공간에서 어떻게 다룰 수 있을까요? 이번 글에서는 그 뒤에 진행한 두 가지 작업을 소개합니다. 먼저 임베딩 모델을 TransE에서 RotatE로 바꿨고, 그다음 언어모델을 결합해 검색어도 같은 공간에서 표현할 수 있게 했습니다. 이렇게 언어모델을 결합한 임베딩의 성능은 검색 결과 페이지 상단에 보여 줄 배너를 고르는 실험으로…",
         "category_score": 95,
-        "score_reason": "유저의 행동 데이터와 검색 텍스트 데이터를 통합 임베딩 공간으로 결합하는 고도화된 개인화 추천 전략을 다룸. 서비스 기획 측면에서 데이터 간 연결성을 확보하여 추천 정확도를 높이는 실무적인 모델링 구조를 보여줌.",
+        "score_reason": "유저 행동 데이터와 검색어를 통합 임베딩 공간에서 처리하는 고도화된 개인화 전략을 다룸. 추천 시스템 성능 향상을 위한 모델 설계 관점이 명확하며 실제 서비스 기획에 직접적인 시사점을 제공함.",
         "keywords": [
           "개인화",
           "임베딩",
-          "추천 알고리즘",
-          "데이터 통합"
+          "검색",
+          "추천 시스템"
         ],
-        "planning_insight": "흩어진 서비스 데이터(행동 로그+텍스트)를 하나의 벡터 공간으로 통합하여 파편화된 서비스 경험을 일관된 개인화 맥락으로 연결하는 전략이 핵심임."
+        "planning_insight": "분산된 유저 행동 데이터를 통합 모델로 관리하여 검색과 추천의 일관된 사용자 경험을 설계하는 데이터 전략이 핵심임."
       },
       {
         "rank": 2,
@@ -137,38 +137,19 @@
         "published_at": "2026-12-28T14:32:00+09:00",
         "summary": "담당자가 서류를 한 장씩 읽고 입력하던 값을 OCR이 미리 채워 주도록, 모델부터 운영 구조까지 직접 만든 과정을 소개해요.",
         "category_score": 90,
-        "score_reason": "반복적인 단순 업무(데이터 입력)를 OCR 모델을 도입하여 자동화함으로써, 운영 효율성과 사용자 경험을 동시에 개선한 실질적인 제품 기획 사례임.",
+        "score_reason": "단순 기술 도입을 넘어 운영 효율화와 사용자 경험 개선(입력 간소화)을 위한 OCR 적용 사례를 다룸. 제품의 운영 구조 및 서비스 개선 전략이 돋보임.",
         "keywords": [
           "OCR",
-          "자동화",
           "운영 효율화",
-          "UX 개선"
+          "UX 개선",
+          "프로세스 혁신"
         ],
-        "planning_insight": "기존의 물리적 업무 흐름을 디지털 전환할 때, 기술 도입을 통해 병목 지점을 제거하고 사용자의 입력을 최소화하는 '페이퍼 제로' 제품 철학을 참고할 필요가 있음."
+        "planning_insight": "기술을 통해 수동 프로세스를 자동화하여 사용자 인지 부하를 줄이고 데이터 입력 품질을 높이는 제품 설계 방향을 보여줌."
       }
     ],
     "ai_data": [
       {
         "rank": 1,
-        "id": "cd58b52c4a4ccb23e41da88df31a442e9832f75c8c055fff3d5c69dfd797cd3e",
-        "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.41495",
-        "published_at": "2026-12-29T14:00:00+09:00",
-        "summary": "arXiv:2612.41495v1 Announce Type: new Abstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. Can LLM agents make these decisions effectively? We introduce AutoResearch-SQL to study this process from literature review through model evaluation. We evaluate proposals from 13 LLMs and compare six agents that train Gemma 4 12B under a budget of 384 GPU-hours per run. We measure tra…",
-        "category_score": 95,
-        "score_reason": "LLM 에이전트가 복잡한 연구 및 의사결정 과정을 자동화하는 방법론을 다루고 있어, 데이터 분석 자동화 기획에 직접적인 시사점을 제공함.",
-        "keywords": [
-          "LLM 에이전트",
-          "데이터 분석 자동화",
-          "의사결정 프로세스"
-        ],
-        "planning_insight": "단순 작업 자동화를 넘어 연구/기획 프로세스 자체를 에이전트화하는 'AutoResearch' 모델을 도입하여 콘텐츠 전략 수립의 효율성을 극대화할 수 있음."
-      },
-      {
-        "rank": 2,
         "id": "cff3ecc00ae4dba1c84cd6095ac6c937224522a47b19fc1f5d5b0d34e11ca8a0",
         "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
         "source": "arXiv cs.CL",
@@ -177,14 +158,33 @@
         "url": "https://arxiv.org/abs/2612.41716",
         "published_at": "2026-12-29T14:00:00+09:00",
         "summary": "arXiv:2612.41716v1 Announce Type: new Abstract: Coding systems equipped with modern coding harnesses can delegate work to subagents. However, during task execution, developers have little visibility into whether delegation occurs or whether dividing the work actually saves time or money. We introduce Solo or Spawn (SoS), a small benchmark for evaluating delegation decisions across fifteen continuous integration (CI) repair tasks. We compare the strategies chosen by eight coding systems with two…",
-        "category_score": 92,
-        "score_reason": "복잡한 업무를 하위 에이전트에게 위임(Delegation)하는 시스템의 효율성을 검증함. 멀티 에이전트 협업 체계 구축 시 핵심적인 판단 기준이 됨.",
+        "category_score": 95,
+        "score_reason": "에이전트의 효율적 작업 분담과 위임은 AI 자동화 파이프라인 구축의 핵심입니다. 실무자의 업무 효율을 위한 '언제 에이전트에게 일을 맡길 것인가'에 대한 판단 기준을 제공합니다.",
         "keywords": [
           "AI 에이전트",
-          "작업 위임",
-          "협업 자동화"
+          "워크플로우 자동화",
+          "생산성"
         ],
-        "planning_insight": "콘텐츠 제작 파이프라인에서 복잡도를 분산시키는 멀티 에이전트 구조 설계 시, 비용과 시간 효율을 실시간으로 추적하는 평가 시스템이 필수적임."
+        "planning_insight": "AI 자동화 프로젝트 기획 시, 비용과 시간 효율을 극대화하기 위한 에이전트 간 업무 위임(Delegation) 설계 가이드로 활용 가능합니다."
+      },
+      {
+        "rank": 2,
+        "id": "cd58b52c4a4ccb23e41da88df31a442e9832f75c8c055fff3d5c69dfd797cd3e",
+        "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.41495",
+        "published_at": "2026-12-29T14:00:00+09:00",
+        "summary": "arXiv:2612.41495v1 Announce Type: new Abstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. Can LLM agents make these decisions effectively? We introduce AutoResearch-SQL to study this process from literature review through model evaluation. We evaluate proposals from 13 LLMs and compare six agents that train Gemma 4 12B under a budget of 384 GPU-hours per run. We measure tra…",
+        "category_score": 92,
+        "score_reason": "데이터 분석 및 SQL 기반의 자동화 흐름과 직결됩니다. 모델 개선 과정을 에이전트화하여 연구/기획 프로세스를 자동화하는 유망한 방법론입니다.",
+        "keywords": [
+          "Text-to-SQL",
+          "데이터 분석",
+          "AI 에이전트"
+        ],
+        "planning_insight": "데이터 기반의 의사결정 프로세스를 자동화할 때, 모델 자체의 개선 과정을 에이전트에게 맡겨 반복적인 튜닝 시간을 획기적으로 줄이는 전략을 세울 수 있습니다."
       },
       {
         "rank": 3,
@@ -197,13 +197,13 @@
         "published_at": "2026-12-29T14:00:00+09:00",
         "summary": "arXiv:2612.41622v1 Announce Type: new Abstract: Aligning language models to multiple human preferences is essential for serving diverse user needs, as real-world applications often require balancing objectives such as helpfulness, safety, sentiment, and task performance. We study training-free max-min alignment, where existing expert models, each optimized for a different preference dimension, are leveraged at decoding time to generate responses that balance these objectives, especially the wor…",
         "category_score": 88,
-        "score_reason": "복수 목표(가독성, 안전성, 정서 등)를 동시에 최적화하는 디코딩 기술은 고품질의 콘텐츠 자동 생성에 필수적인 기법임.",
+        "score_reason": "콘텐츠 제작 시 안전성, 유머, 타겟 맞춤형 어조 등 다중 목표를 동시에 만족시켜야 하는 실무 환경에 매우 중요한 기술입니다.",
         "keywords": [
           "LLM 정렬",
-          "콘텐츠 품질 관리",
-          "멀티 오브젝티브"
+          "멀티오브젝티브",
+          "콘텐츠 최적화"
         ],
-        "planning_insight": "생성형 AI를 통한 콘텐츠 자동화 시, 특정 톤앤매너(감성)와 안전성을 동시에 확보하기 위한 훈련 없는 최적화 기술로 활용 가능함."
+        "planning_insight": "다양한 페르소나를 가진 콘텐츠를 생성할 때, 추가 학습 없이 전문가 모델들을 결합하여 원하는 톤앤매너를 유지하는 효율적인 프롬프트/디코딩 전략에 활용하세요."
       },
       {
         "rank": 4,
@@ -216,13 +216,13 @@
         "published_at": "2026-12-29T14:00:00+09:00",
         "summary": "arXiv:2612.41598v1 Announce Type: new Abstract: Predicting offensiveness is inherently subjective: what one annotator finds offensive, another may not. Demographics have been tested as predictors of this variability with mixed success, and cross-cultural studies further link offensiveness to annotators' moral values. We test whether annotators' profiles help LMs predict individual offensiveness judgments, evaluating four prompt conditions (no profile, demographics, moral profile, both) at three…",
         "category_score": 85,
-        "score_reason": "AI 콘텐츠 필터링이나 추천 시스템에서 주관적인 판단(불쾌감 등)을 사용자 프로파일과 연결하는 방식은 개인화 전략의 핵심 요소임.",
+        "score_reason": "콘텐츠 필터링 및 모더레이션 자동화의 정확도를 높이는 연구입니다. 주관적인 판단을 AI로 자동화할 때 사용자 프로파일을 어떻게 적용할지 알려줍니다.",
         "keywords": [
-          "개인화 추천",
-          "AI 윤리",
-          "사용자 데이터"
+          "콘텐츠 모더레이션",
+          "데이터 주관성",
+          "AI 윤리"
         ],
-        "planning_insight": "단일 필터링 규칙이 아닌 사용자의 도덕적 프로파일과 맥락을 고려한 추천 엔진을 설계하여 콘텐츠 서비스의 신뢰도와 만족도를 제고할 수 있음."
+        "planning_insight": "글로벌 콘텐츠 운영 시 타겟 독자의 가치관에 따른 민감도 조절을 AI 모더레이션 로직에 반영하여 오탐율을 줄이는 데 기여할 수 있습니다."
       },
       {
         "rank": 5,
@@ -235,13 +235,13 @@
         "published_at": "2026-12-29T14:00:00+09:00",
         "summary": "arXiv:2612.41478v1 Announce Type: new Abstract: Automatic speech recognition (ASR) works better for some speakers than for others, yet evaluations often pool non-native English speakers into one group or focus on a single accent. We investigate accent bias in English ASR across South and Southeast Asia. We evaluate and compare four systems, two open-source (Vosk and Meta) and two closed-source (Apple and Wispr), on 326 speakers reading the same passage, comprising 236 non-native speakers from s…",
         "category_score": 82,
-        "score_reason": "글로벌 콘텐츠 서비스에서 ASR(자동 음성 인식)의 억양 편향 문제를 다루고 있어, 다국어 콘텐츠 자동화 기획 시 고려해야 할 중요 기술적 리스크를 제시함.",
+        "score_reason": "ASR 기술의 지역적 편향성을 다루는 글로, 다국어/다문화 타겟 콘텐츠 서비스를 기획하는 기획자에게 필수적인 데이터 인식을 제공합니다.",
         "keywords": [
-          "AI 편향성",
-          "글로벌 서비스",
-          "음성 인식"
+          "ASR",
+          "음성 기술",
+          "데이터 편향성"
         ],
-        "planning_insight": "다양한 지역의 화자를 대상으로 한 AI 콘텐츠 서비스 런칭 시, 기술적 오류 가능성을 데이터셋 구축 및 품질 보증 단계에서 반드시 반영해야 함."
+        "planning_insight": "음성 기반 서비스나 자동 자막 생성 자동화 시스템을 기획할 때, 특정 언어권의 억양이나 특수성에 따른 성능 저하를 방지하기 위한 기술적 검토사항으로 참고해야 합니다."
       }
     ]
   },
@@ -257,13 +257,13 @@
       "published_at": "2026-12-29T18:28:56+09:00",
       "summary": "[지디넷코리아]카카오는 29일부터 인공지능(AI) 에이전트 ‘하츠(Hearts)’의 비공개 베타 테스트(CBT)를 순차적으로 진행한다고 밝혔다.AI 에이전트 하츠는 카카오톡 서비스 위에 AI 레이어를 구축하고 카카오톡의 기능과 카카오가 개발하는 다양한 AI 기술을 연결하는 서비스다. 새로운 기술과 서비스가 연결될수록 하츠가 이해하고 실행할 수 있는 일의 범위도 확장되는 구조라고 회사 측은 설명했다.하츠 CBT 버전은 이용자들이 일상에서 자주 사용하는 카카오톡의 주요 기능을 음성과 텍스트로 제어하는 경험을 제공한다. 테스터들은 카카오톡 어느 화면에서나 두 손가락을 쓸어 넘기는 동작으로 ‘하츠’를 호출할 수 있다.죠르디에게 음성 또는 텍스트로 요청하면 말 한마디로 카톡 답장 보내기, 채팅방 대화 요약, 일정 관리, 선물 추천 및 선물함 관리, 톡클라우드 파일 검색, 카카오페이 송금 및 혜택 찾기 등 일상 작업을 바로 도와주는 식이다.하츠는 자체 옴니모달 AI 모델 ‘카나나-오(Kana…",
       "category_score": 98,
-      "score_reason": "카카오톡이라는 거대 플랫폼에 AI 에이전트 '하츠'를 레이어드한 것은 플랫폼 경쟁력의 핵심인 '접점'을 강화하는 고도의 시장 전략임.",
+      "score_reason": "국내 최대 플랫폼 카카오가 'AI 에이전트'로의 전환을 공식화하며 하츠(Hearts)를 공개함. 단순 기능을 넘어 서비스 전반의 레이어를 AI로 재편하는 전략으로 플랫폼 비즈니스 모델의 핵심적인 변화 신호를 보여줌.",
       "keywords": [
         "AI 에이전트",
         "플랫폼",
         "사용자 경험"
       ],
-      "planning_insight": "서비스 기획 시 사용자 동선을 파괴하지 않고 AI 기능을 덧입히는 '레이어링 전략'을 벤치마킹하여 플랫폼 내 체류 시간을 늘리는 콘텐츠 설계를 고려해야 함.",
+      "planning_insight": "기존 앱 내 기능 중심의 콘텐츠 배포 방식에서 벗어나, 에이전트가 호출될 수 있는 맥락(Intent) 기반의 콘텐츠 최적화(AEO) 준비가 필수적임.",
       "integrated_score": 96,
       "criteria_scores": {
         "content_strategy": 24,
@@ -277,44 +277,11 @@
         "AI·데이터 관련성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "카카오톡의 AI 에이전트 '하츠' 도입을 통한 일상 접점의 AI 레이어화 시도",
-      "importance_reason": "범용 메신저 플랫폼이 AI 에이전트를 결합해 사용자의 일상 업무(요약, 송금, 일정 등)를 내재화하는 모델은 향후 모든 B2C 서비스의 표준이 될 핵심 신호임."
+      "one_line_summary": "카카오가 자사 플랫폼에 AI 에이전트 ‘하츠’를 도입하며 앱 중심에서 AI 에이전트 기반 UX로의 전환을 공식화함.",
+      "importance_reason": "국내 최대 플랫폼의 에이전트 전환은 단순 기능 추가를 넘어 소비자 행동 패턴과 마케팅 접점을 완전히 재편할 핵심 신호임."
     },
     {
       "rank": 2,
-      "id": "ca8fbf2906f6e921963c31f8d73e0ddec95fa3129c8659118b494480a851c5c3",
-      "title": "행동만 알던 공간이 처음 보는 검색어를 읽기까지",
-      "source": "무신사 테크",
-      "group": "tech_blog",
-      "category": "fashion_commerce",
-      "url": "https://techblog.musinsa.com/%ED%96%89%EB%8F%99%EB%A7%8C-%EC%95%8C%EB%8D%98-%EA%B3%B5%EA%B0%84%EC%9D%B4-%EC%B2%98%EC%9D%8C-%EB%B3%B4%EB%8A%94-%EA%B2%80%EC%83%89%EC%96%B4%EB%A5%BC-%EC%9D%BD%EA%B8%B0%EA%B9%8C%EC%A7%80-dd34de5abd86",
-      "published_at": "2026-12-29T07:01:01+09:00",
-      "summary": "통합임베딩의 RotatE 전환과 언어모델 공동 학습 안녕하세요. 무신사 Core-E Personalization 팀에서 개인화 모델을 개발하고 있는 오승모, 이석범입니다. 이전 글 에서는 통합임베딩을 소개했습니다. 상품 조회, 좋아요, 구매, 브랜드 탐색처럼 서비스 곳곳에 흩어져 있던 유저 행동을 하나의 공간에서 학습한 표현입니다. 앱푸시와 추천을 비롯한 여러 서비스가 이 표현을 함께 쓰기 때문에 통합임베딩을 개선하면 이들 서비스의 성능도 함께 좋아집니다. 지난 글 끝에는 과제도 하나 남겼습니다. 검색 키워드처럼 행동 그래프에 들어 있지 않은 텍스트를 임베딩 공간에서 어떻게 다룰 수 있을까요? 이번 글에서는 그 뒤에 진행한 두 가지 작업을 소개합니다. 먼저 임베딩 모델을 TransE에서 RotatE로 바꿨고, 그다음 언어모델을 결합해 검색어도 같은 공간에서 표현할 수 있게 했습니다. 이렇게 언어모델을 결합한 임베딩의 성능은 검색 결과 페이지 상단에 보여 줄 배너를 고르는 실험으로…",
-      "category_score": 95,
-      "score_reason": "유저의 행동 데이터와 검색 텍스트 데이터를 통합 임베딩 공간으로 결합하는 고도화된 개인화 추천 전략을 다룸. 서비스 기획 측면에서 데이터 간 연결성을 확보하여 추천 정확도를 높이는 실무적인 모델링 구조를 보여줌.",
-      "keywords": [
-        "개인화",
-        "임베딩",
-        "데이터 통합"
-      ],
-      "planning_insight": "콘텐츠 추천 전략 수립 시, 유저의 클릭 데이터와 텍스트 기반의 검색 의도를 동일 선상에서 분석하는 벡터 데이터 최적화 기법을 도입하여 개인화 타겟팅을 고도화할 것.",
-      "integrated_score": 94,
-      "criteria_scores": {
-        "content_strategy": 23,
-        "trend_signal_timeliness": 23,
-        "ai_data_relevance": 25,
-        "market_consumer_impact": 23
-      },
-      "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성"
-      ],
-      "one_line_summary": "행동 로그와 검색 텍스트를 통합 임베딩으로 결합한 무신사의 개인화 전략",
-      "importance_reason": "파편화된 사용자 데이터(행동 vs 검색어)를 하나의 벡터 공간으로 통합해 추천의 정교함을 높이는 기술적 시도는 데이터 기반 의사결정의 실무적 정점임."
-    },
-    {
-      "rank": 3,
       "id": "1c07e5da05183ee8ee773ef5f9f266cc6b402b5b14483c427551b264854e895f",
       "title": "아임웹-피클, AI 비서 기반 자사몰 쇼핑 연동 협력",
       "source": "ZDNet Korea",
@@ -324,63 +291,64 @@
       "published_at": "2026-12-29T17:57:37+09:00",
       "summary": "[지디넷코리아]아임웹이 개인용 AI 에이전트 기업 피클과 파트너십을 체결해 브랜드 자사몰·피클 연동을 추진한다. 29일 아임웹에 따르면, 피클은 식당·병원 예약부터 전화 통화 대행, 상품 구매 등 일상 업무를 대신 처리하는 AI 비서다. 피클 측은 지난 10월 국내 베타 서비스를 내놓은 지 약 2개월 만인 이달 초 월간 활성 이용자 수(MAU) 100만명을 넘어섰다고 설명했다.양사 협력 골자는 피클이 아임웹 기반 자사몰에서 ▲상품 탐색 ▲장바구니 담기 ▲주문서 작성 세 단계를 대신 진행하고, 이용자가 휴대폰에서 최종 결제를 승인하는 쇼핑 과정을 지원하는 것이다. 첫 연동은 스킨케어 브랜드 토리든이 내년 1월 공식 자사몰을 아임웹으로 이전하는 시점에 맞춰 추진한다. 예를 들어 이용자가 피클에 “흡수가 빠른 수분 세럼을 찾아줘”라고 요청하면 토리든 상품이 추천 후보에 들어갈 수 있다. 양사는 추후 적용 브랜드·지원 범위를 단계적으로 넓혀 갈 계획이다.이번 연동이 브랜드에 주는 이점은…",
       "category_score": 95,
-      "score_reason": "AI 에이전트가 쇼핑의 탐색부터 결제 승인까지 지원하는 것은 커머스 업계의 '결제 전환율'을 혁신하는 실질적인 변화 신호임.",
+      "score_reason": "AI 에이전트와 커머스 플랫폼(아임웹)의 실질적인 연동 사례. 상품 탐색부터 주문까지 AI가 수행하는 단계적 구매 여정 변화를 보여주며 광고/커머스 시장에 강력한 영향을 미침.",
       "keywords": [
-        "AI 커머스",
-        "쇼핑 에이전트",
-        "전환율"
+        "AI 에이전트",
+        "커머스",
+        "구매 여정"
       ],
-      "planning_insight": "내년 이커머스 콘텐츠는 단순 상품 소개를 넘어, AI 에이전트가 이해하기 쉬운 구조화된 상품 정보와 메타 데이터를 제공하는 쪽으로 기획되어야 함.",
-      "integrated_score": 92,
+      "planning_insight": "브랜드 자사몰 기획 시 AI 에이전트가 상품 정보를 효율적으로 읽고 추천할 수 있도록 '에이전트 친화적 상품 데이터 구조'를 갖추는 것이 중요함.",
+      "integrated_score": 94,
       "criteria_scores": {
-        "content_strategy": 24,
-        "trend_signal_timeliness": 22,
-        "ai_data_relevance": 23,
+        "content_strategy": 23,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 24,
         "market_consumer_impact": 23
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
-        "시장·소비자 영향력",
-        "AI·데이터 관련성"
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
       ],
-      "one_line_summary": "AI 비서와 자사몰 쇼핑 프로세스 연동을 통한 커머스 결제 전환 과정의 단축",
-      "importance_reason": "쇼핑의 탐색부터 결제 승인까지 AI가 지원하는 구조는 이커머스 콘텐츠의 역할을 '정보 전달'에서 '실질적 구매 전환'으로 급격히 이동시킴."
+      "one_line_summary": "아임웹과 피클의 협력으로 AI 에이전트가 자사몰 내 상품 탐색부터 주문까지 대행하는 쇼핑 구매 여정의 자동화 구현.",
+      "importance_reason": "쇼핑의 주도권이 검색에서 AI 비서로 이동하고 있음을 보여주는 실질적인 비즈니스 모델 변화 사례임."
     },
     {
-      "rank": 4,
-      "id": "cd58b52c4a4ccb23e41da88df31a442e9832f75c8c055fff3d5c69dfd797cd3e",
-      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
-      "source": "arXiv cs.CL",
-      "group": "ai_data",
-      "category": "llm_nlp_research",
-      "url": "https://arxiv.org/abs/2612.41495",
-      "published_at": "2026-12-29T14:00:00+09:00",
-      "summary": "arXiv:2612.41495v1 Announce Type: new Abstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. Can LLM agents make these decisions effectively? We introduce AutoResearch-SQL to study this process from literature review through model evaluation. We evaluate proposals from 13 LLMs and compare six agents that train Gemma 4 12B under a budget of 384 GPU-hours per run. We measure tra…",
+      "rank": 3,
+      "id": "ca8fbf2906f6e921963c31f8d73e0ddec95fa3129c8659118b494480a851c5c3",
+      "title": "행동만 알던 공간이 처음 보는 검색어를 읽기까지",
+      "source": "무신사 테크",
+      "group": "tech_blog",
+      "category": "fashion_commerce",
+      "url": "https://techblog.musinsa.com/%ED%96%89%EB%8F%99%EB%A7%8C-%EC%95%8C%EB%8D%98-%EA%B3%B5%EA%B0%84%EC%9D%B4-%EC%B2%98%EC%9D%8C-%EB%B3%B4%EB%8A%94-%EA%B2%80%EC%83%89%EC%96%B4%EB%A5%BC-%EC%9D%BD%EA%B8%B0%EA%B9%8C%EC%A7%80-dd34de5abd86",
+      "published_at": "2026-12-29T07:01:01+09:00",
+      "summary": "통합임베딩의 RotatE 전환과 언어모델 공동 학습 안녕하세요. 무신사 Core-E Personalization 팀에서 개인화 모델을 개발하고 있는 오승모, 이석범입니다. 이전 글 에서는 통합임베딩을 소개했습니다. 상품 조회, 좋아요, 구매, 브랜드 탐색처럼 서비스 곳곳에 흩어져 있던 유저 행동을 하나의 공간에서 학습한 표현입니다. 앱푸시와 추천을 비롯한 여러 서비스가 이 표현을 함께 쓰기 때문에 통합임베딩을 개선하면 이들 서비스의 성능도 함께 좋아집니다. 지난 글 끝에는 과제도 하나 남겼습니다. 검색 키워드처럼 행동 그래프에 들어 있지 않은 텍스트를 임베딩 공간에서 어떻게 다룰 수 있을까요? 이번 글에서는 그 뒤에 진행한 두 가지 작업을 소개합니다. 먼저 임베딩 모델을 TransE에서 RotatE로 바꿨고, 그다음 언어모델을 결합해 검색어도 같은 공간에서 표현할 수 있게 했습니다. 이렇게 언어모델을 결합한 임베딩의 성능은 검색 결과 페이지 상단에 보여 줄 배너를 고르는 실험으로…",
       "category_score": 95,
-      "score_reason": "LLM 에이전트가 복잡한 연구 및 의사결정 과정을 자동화하는 방법론을 다루고 있어, 데이터 분석 자동화 기획에 직접적인 시사점을 제공함.",
+      "score_reason": "유저 행동 데이터와 검색어를 통합 임베딩 공간에서 처리하는 고도화된 개인화 전략을 다룸. 추천 시스템 성능 향상을 위한 모델 설계 관점이 명확하며 실제 서비스 기획에 직접적인 시사점을 제공함.",
       "keywords": [
-        "LLM 에이전트",
-        "데이터 분석 자동화",
-        "의사결정 프로세스"
+        "임베딩",
+        "개인화",
+        "검색엔진"
       ],
-      "planning_insight": "기획자 스스로가 '데이터 분석 에이전트'를 활용해 가설 검증과 데이터 피드백 루프를 단축하는 'AI 기반 기획 파이프라인'을 즉시 구축할 필요가 있음.",
-      "integrated_score": 89,
+      "planning_insight": "파편화된 사용자 로그를 통합 분석하여 고객의 검색 의도와 구매 행동 간의 거리를 좁히는 데이터 인프라 구축의 중요성을 확인할 수 있음.",
+      "integrated_score": 93,
       "criteria_scores": {
-        "content_strategy": 23,
-        "trend_signal_timeliness": 21,
+        "content_strategy": 22,
+        "trend_signal_timeliness": 23,
         "ai_data_relevance": 25,
-        "market_consumer_impact": 20
+        "market_consumer_impact": 23
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
-        "AI·데이터 관련성",
-        "트렌드 신호성·시의성"
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
       ],
-      "one_line_summary": "연구 및 분석 과정을 자동화하는 AutoResearch-SQL 모델 기반의 의사결정 에이전트",
-      "importance_reason": "단순 작업 자동화를 넘어 전략 기획자가 수행하는 리서치와 모델 평가 프로세스 자체를 에이전트화하는 방식은 향후 기획자의 업무 방식을 완전히 뒤바꿀 것."
+      "one_line_summary": "무신사가 유저 행동 데이터와 검색 텍스트를 하나의 임베딩 공간에서 학습시켜 통합 개인화 추천 성능을 고도화함.",
+      "importance_reason": "분산된 데이터를 통합 모델로 관리하는 방식은 고도화된 개인화 서비스 기획의 정석을 보여줌."
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "aba6bdcfaad4ab578cbe4708e80c838eea33f297a222e896a18154e5d5a475e5",
       "title": "글로벌 크리에이터들 \"롱폼 콘텐츠 가치 다시 커진다\"",
       "source": "ZDNet Korea",
@@ -390,53 +358,74 @@
       "published_at": "2026-12-29T16:58:01+09:00",
       "summary": "[지디넷코리아]올해 들어 짧은 영상인 '숏폼'에서 긴 길이의 '롱폼'으로 콘텐츠 제작의 무게 중심이 옮겨가는 흐름이 포착됐다. 글로벌 크리에이터들은 이런 흐름을 반기며 뷰티 콘텐츠를 제작할 때 제품과 성분에 대한 제대로 된 인지 능력이 경쟁력이 될 것이라고 전망했다.누리하우스와 서울경제진흥원(SBA)은 29일 서울 동대문디자인플라자(DDP)에서 K브랜드의 해외 진출을 지원하는 ‘2026 서울콘 소스서울(이하 소스 서울)’을 개최했다. 소스서울은 세계가 보고, 사고, 따라 하는 것들의 출발점인 ‘소스’가 서울이라는 의미를 담았다.주관사인 누리하우스는 2020년 설립된 글로벌 크리에이터 마케팅·커머스 기업이다. 2023년 글로벌 크리에이터 커뮤니티 플랫폼 ‘누리하우스’를 출시해 150여 개국 300만 명의 크리에이터가 브랜드 캠페인에 참여하고 숏폼 콘텐츠·라이브커머스를 제작할 수 있도록 지원했다.행사 첫날인 이날 컨퍼런스홀에서는 전 세계에서 온 크리에이터가 모인 가운데 글로벌 크리에이…",
       "category_score": 89,
-      "score_reason": "숏폼 중심의 콘텐츠 생태계에서 롱폼의 가치가 재평가받는 흐름은 광고 및 플랫폼 광고 매출 모델 변화를 예고함.",
+      "score_reason": "숏폼에서 롱폼으로의 콘텐츠 가치 재평가 흐름 포착. AI 기반 생성형 콘텐츠가 쏟아지는 시점에 소비자들의 깊이 있는 정보(인지 능력)를 요구하는 반작용적 트렌드 신호임.",
       "keywords": [
         "롱폼 콘텐츠",
-        "크리에이터 이코노미",
-        "콘텐츠 가치"
+        "콘텐츠 전략",
+        "전문성"
       ],
-      "planning_insight": "숏폼으로 유입시키고 롱폼으로 신뢰를 쌓는 하이브리드 콘텐츠 포트폴리오 전략을 재설정하고, 전문 지식이 담긴 롱폼 콘텐츠의 가치를 강화할 것.",
-      "integrated_score": 87,
+      "planning_insight": "숏폼은 확산(Reach)용으로, 롱폼은 신뢰(Trust) 및 브랜딩용으로 활용하는 하이브리드 콘텐츠 전략이 경쟁력 확보의 핵심임.",
+      "integrated_score": 89,
       "criteria_scores": {
         "content_strategy": 25,
         "trend_signal_timeliness": 22,
-        "ai_data_relevance": 18,
+        "ai_data_relevance": 20,
         "market_consumer_impact": 22
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
-        "시장·소비자 영향력",
-        "트렌드 신호성·시의성"
+        "트렌드 신호성·시의성",
+        "시장·소비자 영향력"
       ],
-      "one_line_summary": "숏폼 피로도 증가에 따른 롱폼 콘텐츠의 귀환과 정보 밀도의 중요성 재부각",
-      "importance_reason": "숏폼 중심의 휘발성 콘텐츠 흐름이 롱폼의 전문성과 스토리텔링으로 회귀하는 흐름은 콘텐츠 마케터에게 정보 밀도(Density) 전략 재수립을 요구함."
+      "one_line_summary": "AI 생성 콘텐츠 범람에 따른 반작용으로 깊이 있는 정보를 제공하는 '롱폼 콘텐츠'의 가치가 재평가됨.",
+      "importance_reason": "기술 트렌드와는 별개로 사용자들이 느끼는 '콘텐츠 피로도'와 본질적 정보 추구 욕구를 반영한 시장 신호임."
+    },
+    {
+      "rank": 5,
+      "id": "cff3ecc00ae4dba1c84cd6095ac6c937224522a47b19fc1f5d5b0d34e11ca8a0",
+      "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.41716",
+      "published_at": "2026-12-29T14:00:00+09:00",
+      "summary": "arXiv:2612.41716v1 Announce Type: new Abstract: Coding systems equipped with modern coding harnesses can delegate work to subagents. However, during task execution, developers have little visibility into whether delegation occurs or whether dividing the work actually saves time or money. We introduce Solo or Spawn (SoS), a small benchmark for evaluating delegation decisions across fifteen continuous integration (CI) repair tasks. We compare the strategies chosen by eight coding systems with two…",
+      "category_score": 95,
+      "score_reason": "에이전트의 효율적 작업 분담과 위임은 AI 자동화 파이프라인 구축의 핵심입니다. 실무자의 업무 효율을 위한 '언제 에이전트에게 일을 맡길 것인가'에 대한 판단 기준을 제공합니다.",
+      "keywords": [
+        "AI 에이전트",
+        "업무 자동화",
+        "워크플로우"
+      ],
+      "planning_insight": "AI 업무 자동화 도입 시 '전체 프로세스를 에이전트에게 맡기는 것'보다 '어떤 단계에서 인간이 개입하고 어떤 단계를 위임할지' 결정하는 설계 능력이 더 중요해짐.",
+      "integrated_score": 88,
+      "criteria_scores": {
+        "content_strategy": 20,
+        "trend_signal_timeliness": 21,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "AI 코딩 에이전트의 효율적 작업 분담과 위임(Delegation) 판단 기준을 제안하는 연구.",
+      "importance_reason": "에이전트가 복잡한 업무를 스스로 나눌 수 있느냐는 AI 자동화 프로젝트 성공의 성패를 좌우하는 핵심 기술 이슈임."
     }
   ],
   "hot_keywords": [
     {
       "keyword": "AI",
-      "count": 71,
+      "count": 67,
       "groups": [
         "ai_data",
         "news"
       ],
       "sources": [
         "BBC Technology",
-        "NYT Technology",
         "ZDNet Korea",
         "arXiv cs.CL",
-        "매일경제 기업"
-      ]
-    },
-    {
-      "keyword": "데이터",
-      "count": 21,
-      "groups": [
-        "news"
-      ],
-      "sources": [
-        "ZDNet Korea",
         "매일경제 기업"
       ]
     },
@@ -452,8 +441,8 @@
       ]
     },
     {
-      "keyword": "콘텐츠",
-      "count": 15,
+      "keyword": "데이터",
+      "count": 20,
       "groups": [
         "news"
       ],
@@ -463,23 +452,32 @@
       ]
     },
     {
-      "keyword": "브랜드",
+      "keyword": "분석",
       "count": 14,
       "groups": [
-        "news",
-        "tech_blog"
+        "news"
       ],
       "sources": [
         "ZDNet Korea",
-        "매일경제 기업",
-        "무신사 테크"
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "콘텐츠",
+      "count": 14,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
       ]
     }
   ],
   "overall_summary": [
-    "AI 에이전트가 일상적 플랫폼(카카오톡)과 쇼핑몰 등 실질적인 산업 현장에 진입하며 인터페이스 대전환이 가속화되고 있음.",
-    "데이터 기반 추천 고도화를 위해 행동 로그와 검색 텍스트를 하나의 벡터 공간으로 통합하는 등 기술적 연결성이 실무적 경쟁력으로 직결되는 추세임.",
-    "숏폼에 대한 피로도 증가로 롱폼 콘텐츠의 정보 밀도가 다시 주목받고 있으며, 기획자 업무 또한 AI 에이전트를 활용한 자동화 리서치 모델로 진화하고 있음."
+    "AI 에이전트가 일상의 비서에서 쇼핑 및 업무 대행자로 진화하며 서비스 인터페이스의 패러다임이 바뀌고 있습니다.",
+    "데이터 모델링 측면에서는 행동 데이터와 텍스트를 통합 관리하여 추천 정확도를 높이는 방식이 기술적 표준이 되고 있습니다.",
+    "콘텐츠 시장은 AI 양산형 콘텐츠에 대한 피로감으로 인해, 역설적으로 깊이 있는 롱폼 콘텐츠의 전문성이 다시 주목받고 있습니다."
   ],
   "method": "gemini",
   "fallback_used": false,
