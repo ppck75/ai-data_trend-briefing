@@ -1,54 +1,91 @@
 {
-  "briefing_date": "2026-12-30",
-  "generated_at": "2026-12-30T20:05:39.640715+09:00",
+  "briefing_date": "2026-12-31",
+  "generated_at": "2026-12-31T01:25:55.539471+09:00",
   "source_total": 200,
   "category_counts": {
-    "news": 179,
-    "tech_blog": 1,
+    "news": 178,
+    "tech_blog": 2,
     "ai_data": 20
   },
   "category_top5": {
     "news": [
       {
         "rank": 1,
-        "id": "3a0bdcacabd83982e4ab55f7162c93da9141dd5c0372264b6088002b3f19459e",
-        "title": "‘20조 핀테크 공룡’ 무산…공정위, 네이버파이낸셜·두나무 결합 불허",
-        "source": "매일경제 기업",
-        "group": "news",
-        "category": "business",
-        "url": "https://www.mk.co.kr/news/stock/12245908",
-        "published_at": "2026-12-30T12:00:00+09:00",
-        "summary": "조건부 승인 아닌 결합 금지 결정 “1위 플랫폼간 결합 땐 경쟁사 배제” 원화 스테이블코인 시장 선점 우려도국내 1위 간편결제 사업자 네이버파이낸셜과 1위 가상자산거래소 업비트 운..",
-        "category_score": 98,
-        "score_reason": "국내 1위 플랫폼 간의 결합 불허는 빅테크 플랫폼 독과점 규제의 상징적 사건으로, 향후 플랫폼 기업들의 M&A 전략 및 시장 진입 방식에 중대한 변화를 예고하는 신호탄임.",
-        "keywords": [
-          "플랫폼",
-          "독과점",
-          "시장 변화"
-        ],
-        "planning_insight": "플랫폼 기업의 수직적 확장 전략이 제동 걸림에 따라, 자체 서비스 강화(Build) 위주의 성장 전략으로의 전환 필요성 강조."
-      },
-      {
-        "rank": 2,
-        "id": "349b6af93ed238da17407b7c8d8d8ce21837c74c4eaf45f9b6f95b416a67b035",
-        "title": "AI 비서 앱 주간 사용자 피클 314만 명…버드 2.6배로 90만 명",
+        "id": "3ccdb3024ead4c93a969bffd084f94b83d1415ee58c01ec91c9ba71d213f0674",
+        "title": "세계 최상위 AI 개발 나선다…정부 4조6450억원 출자",
         "source": "ZDNet Korea",
         "group": "news",
         "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261228214327",
-        "published_at": "2026-12-28T21:43:27+09:00",
-        "summary": "[지디넷코리아]AI 에이전트 앱 '피클'의 한 주 사용자가 처음으로 300만 명을 넘었다. 앱과 결제 데이터 분석 솔루션 와이즈앱 리테일이 한국인 안드로이드와 iOS 스마트폰 사용자를 표본 조사한 자료를 보면, 피클의 12월 21~27일 주간 사용자는 314만 1,670명이었다. 메타의 '뮤즈'가 172만 7,001명, '에이닷올 - 모두의 AI'가 119만 7,384명으로 뒤를 이었다. 네이버의 '버드 - AI 얼리버드'는 90만 628명으로 한 주 사이 약 2.6배가 됐다.목차피클, 한 주 새 46만 명 늘어 314만 명네이버 버드 90만 명, 이음큐브 47만 명메타 뮤즈 22% 증가한 173만 명에이닷올 119만 명, 하루 평균은 24만 명으로 줄어클로드 듀엣만 9.6% 감소한 32만 명조사 방법과 수치 해석의 전제피클, 한 주 새 46만 명 늘어 314만 명피클의 주간 사용자는 12월 14~20일 268만 1,973명에서 12월 21~27일 314만 1,670명으로 45만…",
-        "category_score": 95,
-        "score_reason": "AI 에이전트 서비스(피클 등)의 주간 이용자 수가 수백만 명 단위로 급증하는 것은 소비자가 단순 챗봇을 넘어 '대행' 서비스를 체감하기 시작했다는 강력한 트렌드 지표임.",
+        "url": "https://zdnet.co.kr/view/?no=20261230120531",
+        "published_at": "2026-12-30T16:00:01+09:00",
+        "summary": "[지디넷코리아]정부가 새해 4조6450억원을 출자해 미국과 중국의 최상위 인공지능(AI) 모델에 맞설 프론티어 AI 기업을 출범시킨다. 민간이 경영권을 갖고 정부가 대규모 투자에 따른 위험을 분담하는 방식이다. 민간 출자금을 합치면 2030년까지 최소 9조2900억원 규모의 투자가 이뤄질 전망이다.배경훈 부총리 겸 과학기술정보통신부 장관은 30일 정부서울청사에서 제17회 과학기술관계장관회의를 주재하고 “해외 AI에 대한 과도한 의존의 위험이 점차 가시화되는 만큼, 내년은 독자적인 AI·과학기술 역량 확보가 더욱 중요해지는 해가 될 것”이라고 밝혔다.이날 회의에서는 ‘프론티어AI 사업 추진계획안’을 비롯해 정부 그래픽처리장치(GPU) 배분계획, 제3차 전자정부 기본계획, K-문샷 AI 과학자 로드맵 등 7개 안건이 논의됐다.정부는 이달 말부터 새해 3월까지 공모를 진행해 민간 컨소시엄 한 곳을 선정하고 7월 프론티어 AI 기업을 출범시킨다는 목표다.정부가 대규모 출자에 나서는 배경에…",
+        "category_score": 98,
+        "score_reason": "국가 차원의 대규모 AI 인프라 및 프론티어 AI 모델 육성 전략으로, 향후 국내 IT 산업 전반의 기술 표준과 생태계 방향성을 결정짓는 가장 핵심적인 시장 변화 신호임.",
         "keywords": [
-          "AI 에이전트",
-          "소비자 행동",
-          "플랫폼"
+          "AI",
+          "국가 전략",
+          "인프라"
         ],
-        "planning_insight": "AI가 단순 질문 응답을 넘어 실무와 커머스 결제까지 수행하는 'Agentic AI' 시대의 소비자 경험 설계가 핵심 경쟁력으로 부상."
+        "planning_insight": "정부 주도의 프론티어 AI 모델 개발 사업과 연계된 오픈 API 활용 및 국산 AI 서비스 연동 전략 수립 필요."
+      },
+      {
+        "rank": 2,
+        "id": "52460854118978f90ac25bf73a79a85b87ec83af46130046ece8c9972eaf2c1b",
+        "title": "공정위, 네이버파이낸셜·두나무 기업결합 불허…\"시장 1위 사업자로 독과점 우려\"",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261230110307",
+        "published_at": "2026-12-30T12:00:01+09:00",
+        "summary": "[지디넷코리아]공정거래위원회가 네이버파이낸셜과 두나무 기업결합을 불허했다. 국내 간편결제와 가상자산 거래소 시장 1위 사업자가 결합할 경우 기존 시장에서 독점적 지위가 강화된다는 우려에서다.공정위는 네이버파이낸셜이 두나무 주식 전부를 취득하는 기업결합에 대해 금지 조치를 부과하기로 결정했다고 30일 밝혔다.앞서 네이버파이낸셜은 지난해 11월 28일 공정위에 기업결합을 신고했다. 포괄적 주식교환을 통해 두나무 주식 전부를 취득하고 두나무 주주에게 기존 주식 1주당 네이버파이낸셜 주식 약 2.54주를 지급하는 방식이다. 양사는 내년 3월 31일 주식교환·이전을 진행할 예정이었다.공정위는 두 회사 기업결합이 ▲온라인 간편결제 ▲디지털자산거래소 ▲온라인 검색포털 ▲온라인 광고 ▲온라인 쇼핑 ▲금융 마이데이터 ▲비상장주식 중개거래 ▲원화 스테이블코인 발행 등 8개 시장에서 경쟁을 실질적으로 제한할 우려가 있다고 판단했다.공정위는 이번 기업결합이 각 시장에서 지배적 지위를 확보한 플랫폼 사업…",
+        "category_score": 95,
+        "score_reason": "국내 빅테크 플랫폼(네이버)의 금융/자산 시장 진출이 규제 문턱에 막힌 사건으로, 플랫폼 비즈니스의 독과점 규제 기조가 AI와 핀테크 결합 전략에 미칠 영향을 보여주는 중대 사례임.",
+        "keywords": [
+          "플랫폼",
+          "금융",
+          "규제"
+        ],
+        "planning_insight": "플랫폼 간 결합이 제한됨에 따라 단독 AI 서비스 고도화 및 서비스형 소프트웨어(SaaS) 중심의 점진적 확장 전략으로 전환 권장."
       },
       {
         "rank": 3,
+        "id": "a82b8ae0dd23497c1e6c25e6f6029e2084c70ae25fcce787fc210e7652f8648e",
+        "title": "2030년 '세계 최고 AI민주정부' 목표…행안부,민원·행정업무 전반 AI 도입",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261230173005",
+        "published_at": "2026-12-30T17:32:04+09:00",
+        "summary": "[지디넷코리아]정부가 2030년까지 국민이 신청하지 않아도 인공지능(AI)이 필요한 복지 혜택을 찾아 제공하고 공무원의 반복적인 행정업무를 대신 수행하는 AI민주정부 구현에 나선다.기존 디지털플랫폼정부에서 축적한 데이터와 인프라를 기반으로 대국민 서비스와 공무원의 업무 방식, 국민의 정책 참여 과정까지 행정 전반을 AI 중심으로 혁신한다는 전략이다.30일 행정안전부(이하 행안부) '제3차 전자정부 기본계획'을 발표했다. '세계 최고의 AI민주정부 실현'을 비전으로 친절한 정부, 함께하는 정부, 유능한 정부 등 3대 전략과 인적·제도·운영·성장 등 4대 기반에 걸쳐 총 82개 과제를 추진한다.행안부는 공공서비스 검색·신청, 행정정보 고지·알림, 혜택 조회 등을 정부24로 통합하고 AI 기반 민원 서비스 연계를 1500종으로 확대한다.사전에 동의한 국민에게는 자격 요건 충족 시 복지 혜택을 자동으로 신청하는 서비스를 제공한다. 영업신고와 사업자등록처럼 여러 기관에 별도로 신청해야 했던…",
+        "category_score": 92,
+        "score_reason": "행정 전반에 AI를 도입하는 'AI 민주정부' 구현 계획은 B2G 시장에서의 대규모 AI 도입 및 데이터 활용 표준화가 본격화됨을 시사함.",
+        "keywords": [
+          "AI",
+          "공공",
+          "행정 혁신"
+        ],
+        "planning_insight": "공공 데이터와 결합된 개인 맞춤형 AI 서비스 개발이 가능한 시장이 열림. 공공 부문 AX 연계 비즈니스 모델 발굴 적기."
+      },
+      {
+        "rank": 4,
+        "id": "1c07e5da05183ee8ee773ef5f9f266cc6b402b5b14483c427551b264854e895f",
+        "title": "아임웹-피클, AI 비서 기반 자사몰 쇼핑 연동 협력",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261229175737",
+        "published_at": "2026-12-29T17:57:37+09:00",
+        "summary": "[지디넷코리아]아임웹이 개인용 AI 에이전트 기업 피클과 파트너십을 체결해 브랜드 자사몰·피클 연동을 추진한다. 29일 아임웹에 따르면, 피클은 식당·병원 예약부터 전화 통화 대행, 상품 구매 등 일상 업무를 대신 처리하는 AI 비서다. 피클 측은 지난 10월 국내 베타 서비스를 내놓은 지 약 2개월 만인 이달 초 월간 활성 이용자 수(MAU) 100만명을 넘어섰다고 설명했다.양사 협력 골자는 피클이 아임웹 기반 자사몰에서 ▲상품 탐색 ▲장바구니 담기 ▲주문서 작성 세 단계를 대신 진행하고, 이용자가 휴대폰에서 최종 결제를 승인하는 쇼핑 과정을 지원하는 것이다. 첫 연동은 스킨케어 브랜드 토리든이 내년 1월 공식 자사몰을 아임웹으로 이전하는 시점에 맞춰 추진한다. 예를 들어 이용자가 피클에 “흡수가 빠른 수분 세럼을 찾아줘”라고 요청하면 토리든 상품이 추천 후보에 들어갈 수 있다. 양사는 추후 적용 브랜드·지원 범위를 단계적으로 넓혀 갈 계획이다.이번 연동이 브랜드에 주는 이점은…",
+        "category_score": 89,
+        "score_reason": "커머스 플랫폼(아임웹)과 AI 비서(피클)의 결합은 소비자 경험이 단순 검색/구매에서 'AI 대행(Agent)' 모델로 전환되는 구체적이고 현장감 있는 커머스 트렌드임.",
+        "keywords": [
+          "커머스",
+          "AI 에이전트"
+        ],
+        "planning_insight": "사용자가 직접 결제하지 않아도 되는 '에이전트 중심의 자동화 구매' 환경에 대비한 UI/UX 최적화 및 에이전트 친화적인 마케팅 전략 수립."
+      },
+      {
+        "rank": 5,
         "id": "fc11bdfbc92085ef4f32c3bc30f89aaceee747ab14efaef0d61d07dc42fb856d",
         "title": "AI 비서가 대신하는 결제…TTA, 보안 표준 만든다",
         "source": "ZDNet Korea",
@@ -57,75 +94,55 @@
         "url": "https://zdnet.co.kr/view/?no=20261230115219",
         "published_at": "2026-12-30T11:52:19+09:00",
         "summary": "[지디넷코리아]인공지능(AI) 비서가 온라인 쇼핑몰에서 상품을 고르고 결제할 때 누구를 대신해 거래하는지, 이용자가 결제까지 허락했는지 확인하는 기술 표준을 한국정보통신기술협회(TTA)가 마련한다.TTA는 2027년 말까지 AI 에이전트의 신원 확인과 권한 관리, 보안 위협 대응, 결제 보안에 관한 표준 4종을 개발한다고 밝혔다.국내에도 무료 AI 비서가 등장하면서 이메일과 일정 관리부터 예약과 결제까지 AI에 맡길 수 있는 일이 늘고 있다. 그만큼 개인정보가 유출되거나 AI가 이용자의 동의 없이 거래를 진행할 우려도 커졌다.TTA는 우선 AI 에이전트마다 고유한 식별자를 부여하고 개인이나 기업이 위임한 권한의 범위를 증명하는 방법을 표준화한다. 다른 AI 에이전트를 사칭하거나 위임받은 권한을 넘어서는 일을 막기 위해서다.국가나 플랫폼마다 신원 확인 방식이 달라도 상대방의 AI 에이전트가 정당한 권한을 갖고 있는지 검증할 수 있도록 분산형 신원관리 기술도 표준화한다. 국제전기통신연…",
-        "category_score": 92,
-        "score_reason": "AI 결제 비서의 표준화 움직임은 AI 기술이 일상적 커머스 결제 프로세스에 본격적으로 침투하고 있음을 반증하며, 보안 표준 설정은 대규모 시장 안착을 위한 필수 인프라임.",
+        "category_score": 86,
+        "score_reason": "AI 에이전트의 권한 및 결제 보안 기술 표준화 논의는 AI의 비즈니스 실용화 단계에서 반드시 해결해야 할 핵심 과제이자 향후 규제 및 서비스 신뢰도의 척도가 될 이슈임.",
         "keywords": [
           "AI",
-          "커머스",
-          "보안"
+          "보안",
+          "기술 표준"
         ],
-        "planning_insight": "AI 자동 결제 활성화에 대비해 이용자의 신뢰(Trust)를 확보할 수 있는 AI 가이드라인과 결제 사용자 인터페이스(UI) 최적화 필요."
-      },
-      {
-        "rank": 4,
-        "id": "8c44e6aac41fe884367952835095a0a93c01217db3f827a7818874e946a1a820",
-        "title": "문체부 2027년 7대 사회문화 흐름 전망…온라인 빅데이터 5억여 건 분석",
-        "source": "ZDNet Korea",
-        "group": "news",
-        "category": "tech_news",
-        "url": "https://zdnet.co.kr/view/?no=20261228174725",
-        "published_at": "2026-12-28T17:47:25+09:00",
-        "summary": "[지디넷코리아]인공지능(AI) 활용이 일상화되면서 기술 자체보다 인간의 판단력과 전문성이 더욱 중요해지고 있다는 분석이 나왔다. 소비와 여가에서는 개인의 취향과 직접 경험을 중시하는 경향이 강해지고, 한국 문화에 대한 관심도 콘텐츠를 넘어 음식과 골목 등 생활문화 전반으로 확대되고 있다.문화체육관광부는 올해 1월부터 11월까지 온라인에서 수집한 빅데이터 약 5억100만 건을 분석해 '2027년 7대 사회문화 트렌드'를 발표했다고 28일 밝혔다.이번 분석은 뉴스와 사회관계망서비스(SNS), 온라인 커뮤니티, 영상 플랫폼 등에서 수집한 자료를 대상으로 진행됐다. 문체부는 사회문화적 변화와 관련된 키워드 881개를 선정하고 핵심어 간 의미와 연관성을 분석해 주요 흐름을 도출했다.분석 결과를 종합한 내년도 사회문화 트렌드의 주제는 '변화하는 세계, 다시 쓰는 삶의 기준(K-Society)'이다. 문체부는 AI 시대 인간의 역할 변화와 개인 취향 중심의 소비, 인간관계 변화, 가족과 돌봄,…",
-        "category_score": 90,
-        "score_reason": "문체부의 대규모 데이터 기반 2027년 트렌드 분석은 기술 발전과 인간 고유의 가치 판단이 공존하는 시장 변화를 시사하며, 단순 유행이 아닌 사회 전반의 구조적 변화를 담고 있음.",
-        "keywords": [
-          "빅데이터",
-          "시장 트렌드",
-          "소비자 변화"
-        ],
-        "planning_insight": "기술 중심적 콘텐츠에서 인간의 취향, 전문성, 직접 경험을 강조하는 콘텐츠로의 전환이 필요한 시점."
-      },
-      {
-        "rank": 5,
-        "id": "a6cef68d9d5e428db4267491e068b9e3351c661ede5d522be2854669b437e9b7",
-        "title": "해고 없는 日마저…기업 31% “AI로 인력 감축”",
-        "source": "매일경제 기업",
-        "group": "news",
-        "category": "business",
-        "url": "https://www.mk.co.kr/news/world/12245917",
-        "published_at": "2026-12-30T12:15:09+09:00",
-        "summary": "사무·관리직 1순위 타깃 비싼 토큰 이용료는 부담일본 주요 기업의 3분의 1 가까이가 인공지능(AI) 활용을 계기로 향후 5년 내 인력을 줄이는 방향을 검토하고 있는 것으로 나타났..",
-        "category_score": 88,
-        "score_reason": "기업 31%가 AI 도입에 따른 인력 감축을 검토한다는 것은 노동 시장과 생산성 모델의 급격한 변화를 의미하며, 이는 산업 전반의 고용 및 교육 콘텐츠에 큰 영향을 미칠 것임.",
-        "keywords": [
-          "AI",
-          "시장 변화",
-          "고용"
-        ],
-        "planning_insight": "AI 협업 기술 및 리스킬링(Reskilling) 콘텐츠에 대한 기업 B2B 니즈가 급증할 것으로 예상됨."
+        "planning_insight": "향후 AI 결제 도입 시 신원 인증 및 데이터 권한 관리 체계를 선제적으로 도입하여 서비스 신뢰도 확보 전략 필요."
       }
     ],
     "tech_blog": [
       {
         "rank": 1,
-        "id": "ca8fbf2906f6e921963c31f8d73e0ddec95fa3129c8659118b494480a851c5c3",
-        "title": "행동만 알던 공간이 처음 보는 검색어를 읽기까지",
-        "source": "무신사 테크",
+        "id": "ed055c787a2e654b91bf8f3a3fdb56178f6bd821b7084aab642c85d4fd5be3a6",
+        "title": "잘 돌고 있다면서요? 당근의 MySQL CDC 재구축기",
+        "source": "당근 기술블로그",
         "group": "tech_blog",
-        "category": "fashion_commerce",
-        "url": "https://techblog.musinsa.com/%ED%96%89%EB%8F%99%EB%A7%8C-%EC%95%8C%EB%8D%98-%EA%B3%B5%EA%B0%84%EC%9D%B4-%EC%B2%98%EC%9D%8C-%EB%B3%B4%EB%8A%94-%EA%B2%80%EC%83%89%EC%96%B4%EB%A5%BC-%EC%9D%BD%EA%B8%B0%EA%B9%8C%EC%A7%80-dd34de5abd86",
-        "published_at": "2026-12-29T07:01:01+09:00",
-        "summary": "통합임베딩의 RotatE 전환과 언어모델 공동 학습 안녕하세요. 무신사 Core-E Personalization 팀에서 개인화 모델을 개발하고 있는 오승모, 이석범입니다. 이전 글 에서는 통합임베딩을 소개했습니다. 상품 조회, 좋아요, 구매, 브랜드 탐색처럼 서비스 곳곳에 흩어져 있던 유저 행동을 하나의 공간에서 학습한 표현입니다. 앱푸시와 추천을 비롯한 여러 서비스가 이 표현을 함께 쓰기 때문에 통합임베딩을 개선하면 이들 서비스의 성능도 함께 좋아집니다. 지난 글 끝에는 과제도 하나 남겼습니다. 검색 키워드처럼 행동 그래프에 들어 있지 않은 텍스트를 임베딩 공간에서 어떻게 다룰 수 있을까요? 이번 글에서는 그 뒤에 진행한 두 가지 작업을 소개합니다. 먼저 임베딩 모델을 TransE에서 RotatE로 바꿨고, 그다음 언어모델을 결합해 검색어도 같은 공간에서 표현할 수 있게 했습니다. 이렇게 언어모델을 결합한 임베딩의 성능은 검색 결과 페이지 상단에 보여 줄 배너를 고르는 실험으로…",
-        "category_score": 95,
-        "score_reason": "사용자 행동 데이터와 검색 키워드(텍스트)를 통합 임베딩 공간에 매핑하여 추천 정확도를 개선한 사례로, 데이터 활용 전략과 기술적 구현이 서비스 기획에 직결됨.",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%EC%9E%98-%EB%8F%8C%EA%B3%A0-%EC%9E%88%EB%8B%A4%EB%A9%B4%EC%84%9C%EC%9A%94-%EB%8B%B9%EA%B7%BC%EC%9D%98-mysql-cdc-%EC%9E%AC%EA%B5%AC%EC%B6%95%EA%B8%B0-e16cd7abe752",
+        "published_at": "2026-12-30T18:24:20+09:00",
+        "summary": "AI Generated Image 안녕하세요, 당근 데이터 가치화 팀의 Software Engineer, Data 다니엘레예요. 작년에 MongoDB CDC 구축기 를 썼는데, 올해는 MySQL CDC를 Flink 기반으로 재구축했어요. 계기는 반복되던 장애였어요. 예를 들어 올해 9월에는 광고 DB에서 테이블 하나의 구조가 바뀌었는데, 그 변경을 따라가지 못한 MySQL CDC가 멈추면서 같은 DB의 다른 테이블까지 모두 갱신이 멈췄어요. CDC는 이 장애처럼 예상하지 못한 변수 하나로도 쉽게 고장 나는 섬세한 파이프라인이에요. 그래서 재구축하는 동안 시행착오를 많이 거쳤는데, 그중 가장 까다로웠던 건 잡이 멈추는 문제가 아니라 멈추지 않고 잘못된 데이터가 흘러들어오는 문제였어요. 파이프라인이 잘 돌고 있다는 것과 데이터가 정확하다는 것은 다른 이야기예요. 이 글에서는 Flink CDC 안에서 잡이 실패하지 않은 채 데이터가 달라지는 순간들과, 그렇게 모은 변경 내역을 BigQu…",
+        "category_score": 72,
+        "score_reason": "데이터 파이프라인의 안정성이 서비스 데이터의 정합성과 실시간 추천/검색 경험에 직결되는 핵심 인프라임을 설명함. 동일 콘텐츠의 영문 버전 대비 상세한 기술적 맥락을 포함하고 있음.",
         "keywords": [
-          "추천",
-          "개인화",
-          "검색",
-          "임베딩",
-          "데이터 전략"
+          "데이터 파이프라인",
+          "CDC",
+          "MySQL",
+          "Flink",
+          "안정성"
         ],
-        "planning_insight": "파편화된 사용자 행동 데이터를 통합 모델로 관리할 경우, 추천과 검색이 상호보완적으로 최적화되는 '데이터 선순환 구조'를 구축할 수 있음."
+        "planning_insight": "서비스 데이터 실시간 동기화 이슈는 사용자 경험(UX)과 직결되므로, 데이터 유실 없는 데이터 전략 구축이 비즈니스 연속성의 핵심임을 재확인."
+      },
+      {
+        "rank": 2,
+        "id": "23dace3efcac426355b64f771bb55c3b070e841b5b857548c6edb485f6aa5d25",
+        "title": "“But the Job Is Running Fine”: Rebuilding MySQL CDC at Karrot",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/but-the-job-is-running-fine-rebuilding-mysql-cdc-at-karrot-9f75b8105a8c",
+        "published_at": "2026-12-30T18:25:01+09:00",
+        "summary": "AI Generated Image Hi, I’m Daniele, a Software Engineer, Data on the Data Value team at Karrot. Last year I wrote about how we built CDC for MongoDB . This year we rebuilt our MySQL CDC pipeline on Flink. What pushed us to rebuild it was a string of recurring outages. In September, for example, someone changed the schema of a single table in our ads database. Our MySQL CDC couldn’t handle the change and stopped, and every other table in that database stopped updating along with it. As that outa…",
+        "category_score": 45,
+        "score_reason": "UI, AI 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "UI",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 UI, AI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
       }
     ],
     "ai_data": [
@@ -140,35 +157,16 @@
         "published_at": "2026-12-30T14:00:00+09:00",
         "summary": "arXiv:2612.45639v1 Announce Type: new Abstract: Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability. We study cross-model prompt adaptation: given a prompt program validated on a source model, produce a target-model prompt that preserves a semantic contract and an interface contract under bounded regression risk. We propose a governed, hierarchical ad…",
         "category_score": 98,
-        "score_reason": "LLM 도입 시 가장 큰 걸림돌인 '모델별 프롬프트 최적화 및 이식' 문제를 다루며, 실무 기획자가 겪는 모델 변경에 따른 프롬프트 대응 전략을 제시함.",
+        "score_reason": "LLM 모델 업데이트에 따른 프롬프트 파편화 문제를 해결하는 '프롬프트 적응 프레임워크' 제안. 기획자의 운영 효율화와 직결됨.",
         "keywords": [
-          "LLM",
           "프롬프트 엔지니어링",
-          "모델 이식성"
+          "LLM 운영",
+          "모델 호환성"
         ],
-        "planning_insight": "멀티 모델 환경에서 콘텐츠 자동화 파이프라인을 구축할 때 표준화된 프롬프트 관리 체계가 필수적임을 시사함."
+        "planning_insight": "기반 모델 교체 시 발생하는 시스템 중단 리스크를 최소화하고, 다중 모델 환경에서 콘텐츠 일관성을 유지하는 자동화 체계 구축 전략 필요."
       },
       {
         "rank": 2,
-        "id": "29b2d6cdbcd8541585742af1e2e028f77f1063c380afa1041078ccd14537dea9",
-        "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.45641",
-        "published_at": "2026-12-30T14:00:00+09:00",
-        "summary": "arXiv:2612.45641v1 Announce Type: new Abstract: Teams that build LLM agents change prompts, tools, and models constantly, and often judge a change by running a benchmark once before and once after. We measure how often that judgment is wrong. On $\\tau$-bench 2.0 retail, we ran an agent, an unchanged copy of it, and 13 realistic changes 10 times each, and repeated most of the study on a second, open-weight model: 28,500 graded conversations in all. With a 2-point threshold, a single before/after…",
-        "category_score": 95,
-        "score_reason": "LLM 에이전트 개발 시 흔히 범하는 '단일 실행 기반 테스트'의 오류를 지적. 자동화된 워크플로우의 안정성을 평가하는 실무적인 가이드라인을 제공함.",
-        "keywords": [
-          "LLM 에이전트",
-          "테스트 자동화",
-          "평가 프레임워크"
-        ],
-        "planning_insight": "에이전트 기반 콘텐츠 자동화 시스템 구축 시, 단순 테스트를 넘어 다회차 평가 시스템을 도입해야 실패율을 줄일 수 있음."
-      },
-      {
-        "rank": 3,
         "id": "da3b7b0ab2dd0649aff7dbc5035f82dce36dd8a3757d2cac0e657c8a117fb5ab",
         "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
         "source": "arXiv cs.CL",
@@ -177,17 +175,55 @@
         "url": "https://arxiv.org/abs/2612.45621",
         "published_at": "2026-12-30T14:00:00+09:00",
         "summary": "arXiv:2612.45621v1 Announce Type: new Abstract: When an AI answer engine composes an answer from several retrieved sources, the order in which those sources sit in the model's context may affect which ones it cites. For answer engine optimization (AEO) and generative engine optimization (GEO) this context slot is often confused with search rank. We measure the slot prior directly, in a controlled setting: a field of six candidate sources drawn from 24 synthetic entities, with nothing to tell th…",
-        "category_score": 92,
-        "score_reason": "RAG 시스템과 AI 검색 엔진 최적화(AEO/GEO)에서 문맥(Context) 슬롯의 배치가 결과에 미치는 영향을 규명하여 콘텐츠 생성 기획에 실질적 도움을 줌.",
+        "category_score": 95,
+        "score_reason": "AEO(Answer Engine Optimization)와 GEO 환경에서 컨텍스트 슬롯 순서가 결과에 미치는 영향 분석. 검색 및 생성형 콘텐츠 전략의 핵심.",
         "keywords": [
-          "RAG",
           "AEO",
-          "콘텐츠 전략"
+          "GEO",
+          "콘텐츠 최적화"
         ],
-        "planning_insight": "AI 검색 엔진에 노출되는 콘텐츠를 최적화할 때 정보의 입력 순서와 우선순위가 답변 품질에 미치는 영향을 고려한 'AI 친화적 문서 구조' 설계가 필요함."
+        "planning_insight": "검색 결과 상단 노출뿐만 아니라, AI가 답변 생성 시 참조하는 소스의 배치 전략(Slot Priority)을 고려한 콘텐츠 설계가 필수적임."
+      },
+      {
+        "rank": 3,
+        "id": "29b2d6cdbcd8541585742af1e2e028f77f1063c380afa1041078ccd14537dea9",
+        "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.45641",
+        "published_at": "2026-12-30T14:00:00+09:00",
+        "summary": "arXiv:2612.45641v1 Announce Type: new Abstract: Teams that build LLM agents change prompts, tools, and models constantly, and often judge a change by running a benchmark once before and once after. We measure how often that judgment is wrong. On $\\tau$-bench 2.0 retail, we ran an agent, an unchanged copy of it, and 13 realistic changes 10 times each, and repeated most of the study on a second, open-weight model: 28,500 graded conversations in all. With a 2-point threshold, a single before/after…",
+        "category_score": 92,
+        "score_reason": "LLM 에이전트의 변경 사항 평가 시 단일 런(Single-Run) 테스트의 위험성 경고. 에이전트 기반 서비스 도입 기획자에게 필수적인 품질 관리 방법론.",
+        "keywords": [
+          "AI 에이전트",
+          "테스트 자동화",
+          "품질 관리"
+        ],
+        "planning_insight": "에이전트 서비스 배포 전, 단순 테스트가 아닌 다회 반복 평가 기반의 신뢰성 검증 파이프라인 도입이 안정적인 운영의 핵심."
       },
       {
         "rank": 4,
+        "id": "cff3ecc00ae4dba1c84cd6095ac6c937224522a47b19fc1f5d5b0d34e11ca8a0",
+        "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.41716",
+        "published_at": "2026-12-29T14:00:00+09:00",
+        "summary": "arXiv:2612.41716v1 Announce Type: new Abstract: Coding systems equipped with modern coding harnesses can delegate work to subagents. However, during task execution, developers have little visibility into whether delegation occurs or whether dividing the work actually saves time or money. We introduce Solo or Spawn (SoS), a small benchmark for evaluating delegation decisions across fifteen continuous integration (CI) repair tasks. We compare the strategies chosen by eight coding systems with two…",
+        "category_score": 89,
+        "score_reason": "코딩 에이전트의 업무 위임(Delegation) 효율성 평가. 에이전트를 활용한 자동화 워크플로우 설계 시 자원 최적화 기준 제시.",
+        "keywords": [
+          "에이전트 워크플로우",
+          "업무 자동화",
+          "효율성"
+        ],
+        "planning_insight": "복잡한 자동화 작업 시 에이전트가 단독 수행하는 것보다 하위 에이전트로 위임하는 것이 비용/시간 효율이 높은지 판단하는 구조적 설계가 중요함."
+      },
+      {
+        "rank": 5,
         "id": "a19bc60a7d0c68cc76ed427385528793a25d519661c13c00e62b5a2530245758",
         "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
         "source": "arXiv cs.CL",
@@ -196,94 +232,75 @@
         "url": "https://arxiv.org/abs/2612.45573",
         "published_at": "2026-12-30T14:00:00+09:00",
         "summary": "arXiv:2612.45573v1 Announce Type: new Abstract: KV-cache memory is a major bottleneck for long-context LLM inference. Most existing KV-cache compression methods assign a fixed cache budget to all requests, resulting in either overallocation, which wastes KV cache, or underallocation, which can cause degradation in the task performance score, a.k.a. the task score. We present BRACE-KV, a framework that selects a cache budget for each request while controlling the probability of KV-cache underall…",
-        "category_score": 88,
-        "score_reason": "긴 컨텍스트(Long-context) 처리 시 발생하는 KV-캐시 최적화 문제를 다룸. 비용 효율적인 대규모 콘텐츠 처리 아키텍처 구성을 위해 필수적인 지식임.",
-        "keywords": [
-          "LLM 추론",
-          "비용 최적화",
-          "KV-캐시"
-        ],
-        "planning_insight": "대량의 문서 분석이나 장편 콘텐츠 생성 서비스를 기획할 때, API 비용과 성능의 균형을 맞추기 위한 기술적 이해도가 경쟁력으로 직결됨."
-      },
-      {
-        "rank": 5,
-        "id": "cd58b52c4a4ccb23e41da88df31a442e9832f75c8c055fff3d5c69dfd797cd3e",
-        "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.41495",
-        "published_at": "2026-12-29T14:00:00+09:00",
-        "summary": "arXiv:2612.41495v1 Announce Type: new Abstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. Can LLM agents make these decisions effectively? We introduce AutoResearch-SQL to study this process from literature review through model evaluation. We evaluate proposals from 13 LLMs and compare six agents that train Gemma 4 12B under a budget of 384 GPU-hours per run. We measure tra…",
         "category_score": 85,
-        "score_reason": "연구 및 데이터 추출 프로세스에 AI 에이전트를 도입하여 성능을 개선하는 모델을 제시. 데이터 기반의 콘텐츠 기획 프로세스 자동화 가능성을 보여줌.",
+        "score_reason": "LLM 인퍼런스의 병목인 KV-Cache의 효율적 압축 방안 제시. 고비용 대규모 AI 시스템의 운영 효율성을 높일 수 있는 기술적 인사이트.",
         "keywords": [
-          "AI 에이전트",
-          "데이터 분석 자동화",
-          "Text-to-SQL"
+          "KV-Cache",
+          "모델 추론",
+          "인프라 최적화"
         ],
-        "planning_insight": "복잡한 데이터 분석과 문헌 조사가 필요한 콘텐츠 제작 시, AI 에이전트를 활용해 의사결정 과정을 자동화하고 리서치 효율을 획기적으로 높일 수 있음."
+        "planning_insight": "대규모 긴 컨텍스트(Long-context) 콘텐츠 처리 시, 정확도 손실 없이 인프라 비용을 절감하는 캐시 최적화 도입은 서비스 수익성 개선의 기회임."
       }
     ]
   },
   "integrated_top5": [
     {
       "rank": 1,
-      "id": "349b6af93ed238da17407b7c8d8d8ce21837c74c4eaf45f9b6f95b416a67b035",
-      "title": "AI 비서 앱 주간 사용자 피클 314만 명…버드 2.6배로 90만 명",
+      "id": "1c07e5da05183ee8ee773ef5f9f266cc6b402b5b14483c427551b264854e895f",
+      "title": "아임웹-피클, AI 비서 기반 자사몰 쇼핑 연동 협력",
       "source": "ZDNet Korea",
       "group": "news",
       "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261228214327",
-      "published_at": "2026-12-28T21:43:27+09:00",
-      "summary": "[지디넷코리아]AI 에이전트 앱 '피클'의 한 주 사용자가 처음으로 300만 명을 넘었다. 앱과 결제 데이터 분석 솔루션 와이즈앱 리테일이 한국인 안드로이드와 iOS 스마트폰 사용자를 표본 조사한 자료를 보면, 피클의 12월 21~27일 주간 사용자는 314만 1,670명이었다. 메타의 '뮤즈'가 172만 7,001명, '에이닷올 - 모두의 AI'가 119만 7,384명으로 뒤를 이었다. 네이버의 '버드 - AI 얼리버드'는 90만 628명으로 한 주 사이 약 2.6배가 됐다.목차피클, 한 주 새 46만 명 늘어 314만 명네이버 버드 90만 명, 이음큐브 47만 명메타 뮤즈 22% 증가한 173만 명에이닷올 119만 명, 하루 평균은 24만 명으로 줄어클로드 듀엣만 9.6% 감소한 32만 명조사 방법과 수치 해석의 전제피클, 한 주 새 46만 명 늘어 314만 명피클의 주간 사용자는 12월 14~20일 268만 1,973명에서 12월 21~27일 314만 1,670명으로 45만…",
-      "category_score": 95,
-      "score_reason": "AI 에이전트 서비스(피클 등)의 주간 이용자 수가 수백만 명 단위로 급증하는 것은 소비자가 단순 챗봇을 넘어 '대행' 서비스를 체감하기 시작했다는 강력한 트렌드 지표임.",
+      "url": "https://zdnet.co.kr/view/?no=20261229175737",
+      "published_at": "2026-12-29T17:57:37+09:00",
+      "summary": "[지디넷코리아]아임웹이 개인용 AI 에이전트 기업 피클과 파트너십을 체결해 브랜드 자사몰·피클 연동을 추진한다. 29일 아임웹에 따르면, 피클은 식당·병원 예약부터 전화 통화 대행, 상품 구매 등 일상 업무를 대신 처리하는 AI 비서다. 피클 측은 지난 10월 국내 베타 서비스를 내놓은 지 약 2개월 만인 이달 초 월간 활성 이용자 수(MAU) 100만명을 넘어섰다고 설명했다.양사 협력 골자는 피클이 아임웹 기반 자사몰에서 ▲상품 탐색 ▲장바구니 담기 ▲주문서 작성 세 단계를 대신 진행하고, 이용자가 휴대폰에서 최종 결제를 승인하는 쇼핑 과정을 지원하는 것이다. 첫 연동은 스킨케어 브랜드 토리든이 내년 1월 공식 자사몰을 아임웹으로 이전하는 시점에 맞춰 추진한다. 예를 들어 이용자가 피클에 “흡수가 빠른 수분 세럼을 찾아줘”라고 요청하면 토리든 상품이 추천 후보에 들어갈 수 있다. 양사는 추후 적용 브랜드·지원 범위를 단계적으로 넓혀 갈 계획이다.이번 연동이 브랜드에 주는 이점은…",
+      "category_score": 89,
+      "score_reason": "커머스 플랫폼(아임웹)과 AI 비서(피클)의 결합은 소비자 경험이 단순 검색/구매에서 'AI 대행(Agent)' 모델로 전환되는 구체적이고 현장감 있는 커머스 트렌드임.",
       "keywords": [
         "AI 에이전트",
-        "소비자 행동",
-        "플랫폼"
+        "커머스",
+        "구매 자동화"
       ],
-      "planning_insight": "AI가 결제 및 실행을 주도하는 'Agentic AI' 시대에 맞춰, 콘텐츠의 최종 목적지를 단순 정보 전달이 아닌 '실행 가능한 액션'으로 설계해야 함.",
+      "planning_insight": "AI 에이전트가 쇼핑 경로를 점유함에 따라, 소비자와의 직접적인 접점보다는 에이전트가 선호하는 데이터 구조와 추천 최적화가 필수적인 전략이 됨.",
       "integrated_score": 96,
       "criteria_scores": {
-        "content_strategy": 24,
-        "trend_signal_timeliness": 25,
-        "ai_data_relevance": 25,
-        "market_consumer_impact": 22
+        "content_strategy": 25,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 24
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
         "트렌드 신호성·시의성",
-        "AI·데이터 관련성"
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
       ],
-      "one_line_summary": "AI 에이전트 앱의 주간 사용자 급증, 단순 챗봇에서 실무 대행 서비스로의 소비자 경험 변화",
-      "importance_reason": "수백만 단위의 이용자 증가세는 AI가 단순 답변 도구를 넘어 실질적인 업무·커머스 대행자로 진화했음을 입증하는 강력한 지표임."
+      "one_line_summary": "커머스 플랫폼과 AI 비서 연동을 통한 '에이전트 중심 구매'의 본격화",
+      "importance_reason": "사용자 경험이 검색에서 '대행(Action)'으로 이동하고 있으며, 이는 브랜드의 마케팅·판매 방식의 근본적 변화를 예고함."
     },
     {
       "rank": 2,
-      "id": "ca8fbf2906f6e921963c31f8d73e0ddec95fa3129c8659118b494480a851c5c3",
-      "title": "행동만 알던 공간이 처음 보는 검색어를 읽기까지",
-      "source": "무신사 테크",
-      "group": "tech_blog",
-      "category": "fashion_commerce",
-      "url": "https://techblog.musinsa.com/%ED%96%89%EB%8F%99%EB%A7%8C-%EC%95%8C%EB%8D%98-%EA%B3%B5%EA%B0%84%EC%9D%B4-%EC%B2%98%EC%9D%8C-%EB%B3%B4%EB%8A%94-%EA%B2%80%EC%83%89%EC%96%B4%EB%A5%BC-%EC%9D%BD%EA%B8%B0%EA%B9%8C%EC%A7%80-dd34de5abd86",
-      "published_at": "2026-12-29T07:01:01+09:00",
-      "summary": "통합임베딩의 RotatE 전환과 언어모델 공동 학습 안녕하세요. 무신사 Core-E Personalization 팀에서 개인화 모델을 개발하고 있는 오승모, 이석범입니다. 이전 글 에서는 통합임베딩을 소개했습니다. 상품 조회, 좋아요, 구매, 브랜드 탐색처럼 서비스 곳곳에 흩어져 있던 유저 행동을 하나의 공간에서 학습한 표현입니다. 앱푸시와 추천을 비롯한 여러 서비스가 이 표현을 함께 쓰기 때문에 통합임베딩을 개선하면 이들 서비스의 성능도 함께 좋아집니다. 지난 글 끝에는 과제도 하나 남겼습니다. 검색 키워드처럼 행동 그래프에 들어 있지 않은 텍스트를 임베딩 공간에서 어떻게 다룰 수 있을까요? 이번 글에서는 그 뒤에 진행한 두 가지 작업을 소개합니다. 먼저 임베딩 모델을 TransE에서 RotatE로 바꿨고, 그다음 언어모델을 결합해 검색어도 같은 공간에서 표현할 수 있게 했습니다. 이렇게 언어모델을 결합한 임베딩의 성능은 검색 결과 페이지 상단에 보여 줄 배너를 고르는 실험으로…",
-      "category_score": 95,
-      "score_reason": "사용자 행동 데이터와 검색 키워드(텍스트)를 통합 임베딩 공간에 매핑하여 추천 정확도를 개선한 사례로, 데이터 활용 전략과 기술적 구현이 서비스 기획에 직결됨.",
+      "id": "3ccdb3024ead4c93a969bffd084f94b83d1415ee58c01ec91c9ba71d213f0674",
+      "title": "세계 최상위 AI 개발 나선다…정부 4조6450억원 출자",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261230120531",
+      "published_at": "2026-12-30T16:00:01+09:00",
+      "summary": "[지디넷코리아]정부가 새해 4조6450억원을 출자해 미국과 중국의 최상위 인공지능(AI) 모델에 맞설 프론티어 AI 기업을 출범시킨다. 민간이 경영권을 갖고 정부가 대규모 투자에 따른 위험을 분담하는 방식이다. 민간 출자금을 합치면 2030년까지 최소 9조2900억원 규모의 투자가 이뤄질 전망이다.배경훈 부총리 겸 과학기술정보통신부 장관은 30일 정부서울청사에서 제17회 과학기술관계장관회의를 주재하고 “해외 AI에 대한 과도한 의존의 위험이 점차 가시화되는 만큼, 내년은 독자적인 AI·과학기술 역량 확보가 더욱 중요해지는 해가 될 것”이라고 밝혔다.이날 회의에서는 ‘프론티어AI 사업 추진계획안’을 비롯해 정부 그래픽처리장치(GPU) 배분계획, 제3차 전자정부 기본계획, K-문샷 AI 과학자 로드맵 등 7개 안건이 논의됐다.정부는 이달 말부터 새해 3월까지 공모를 진행해 민간 컨소시엄 한 곳을 선정하고 7월 프론티어 AI 기업을 출범시킨다는 목표다.정부가 대규모 출자에 나서는 배경에…",
+      "category_score": 98,
+      "score_reason": "국가 차원의 대규모 AI 인프라 및 프론티어 AI 모델 육성 전략으로, 향후 국내 IT 산업 전반의 기술 표준과 생태계 방향성을 결정짓는 가장 핵심적인 시장 변화 신호임.",
       "keywords": [
-        "추천",
-        "개인화",
-        "데이터 전략",
-        "임베딩"
+        "프론티어 AI",
+        "국가 전략",
+        "인프라"
       ],
-      "planning_insight": "파편화된 유저 데이터를 단일 모델로 통합하여 검색과 추천의 선순환을 만드는 기술적 시도가 커머스 및 콘텐츠 UX의 성패를 좌우함.",
+      "planning_insight": "정부의 AI 인프라 확충에 맞춰 오픈 API 활용 및 국산 프론티어 모델 기반의 서비스 연동 로드맵 선제 확보 필요.",
       "integrated_score": 94,
       "criteria_scores": {
-        "content_strategy": 25,
-        "trend_signal_timeliness": 23,
-        "ai_data_relevance": 23,
+        "content_strategy": 22,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
         "market_consumer_impact": 23
       },
       "applied_criteria": [
@@ -292,43 +309,11 @@
         "AI·데이터 관련성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "행동 데이터와 검색어의 통합 임베딩을 통한 추천 최적화 기술 사례",
-      "importance_reason": "비정형 텍스트(검색어)와 정형 행동 데이터를 동일 공간에서 처리하는 기술은 플랫폼의 개인화 경쟁력을 결정짓는 핵심 데이터 전략임."
+      "one_line_summary": "정부 주도의 대규모 프론티어 AI 투자로 인한 국내 AI 생태계의 패러다임 전환",
+      "importance_reason": "기술 표준과 인프라 접근성이 국가 정책에 의해 재편되므로, 향후 비즈니스 모델의 기술적 의존도와 방향성을 결정짓는 핵심 신호임."
     },
     {
       "rank": 3,
-      "id": "29b2d6cdbcd8541585742af1e2e028f77f1063c380afa1041078ccd14537dea9",
-      "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
-      "source": "arXiv cs.CL",
-      "group": "ai_data",
-      "category": "llm_nlp_research",
-      "url": "https://arxiv.org/abs/2612.45641",
-      "published_at": "2026-12-30T14:00:00+09:00",
-      "summary": "arXiv:2612.45641v1 Announce Type: new Abstract: Teams that build LLM agents change prompts, tools, and models constantly, and often judge a change by running a benchmark once before and once after. We measure how often that judgment is wrong. On $\\tau$-bench 2.0 retail, we ran an agent, an unchanged copy of it, and 13 realistic changes 10 times each, and repeated most of the study on a second, open-weight model: 28,500 graded conversations in all. With a 2-point threshold, a single before/after…",
-      "category_score": 95,
-      "score_reason": "LLM 에이전트 개발 시 흔히 범하는 '단일 실행 기반 테스트'의 오류를 지적. 자동화된 워크플로우의 안정성을 평가하는 실무적인 가이드라인을 제공함.",
-      "keywords": [
-        "LLM 에이전트",
-        "테스트 자동화",
-        "평가 프레임워크"
-      ],
-      "planning_insight": "에이전트 도입 기획 시, 단순 결과물 확인을 넘어 다회차 평가 시스템을 갖추는 것이 서비스의 장기적인 안정성을 보장함.",
-      "integrated_score": 91,
-      "criteria_scores": {
-        "content_strategy": 22,
-        "trend_signal_timeliness": 23,
-        "ai_data_relevance": 24,
-        "market_consumer_impact": 22
-      },
-      "applied_criteria": [
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성"
-      ],
-      "one_line_summary": "단일 실행 기반 테스트의 한계 지적 및 LLM 에이전트 다회차 평가 프레임워크 필요성 제기",
-      "importance_reason": "AI 기반 자동화 시스템 구축 시 잦은 모델·프롬프트 변경에 따른 안정성 확보는 실무 콘텐츠 자동화의 신뢰성과 직결됨."
-    },
-    {
-      "rank": 4,
       "id": "da3b7b0ab2dd0649aff7dbc5035f82dce36dd8a3757d2cac0e657c8a117fb5ab",
       "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
       "source": "arXiv cs.CL",
@@ -337,106 +322,134 @@
       "url": "https://arxiv.org/abs/2612.45621",
       "published_at": "2026-12-30T14:00:00+09:00",
       "summary": "arXiv:2612.45621v1 Announce Type: new Abstract: When an AI answer engine composes an answer from several retrieved sources, the order in which those sources sit in the model's context may affect which ones it cites. For answer engine optimization (AEO) and generative engine optimization (GEO) this context slot is often confused with search rank. We measure the slot prior directly, in a controlled setting: a field of six candidate sources drawn from 24 synthetic entities, with nothing to tell th…",
-      "category_score": 92,
-      "score_reason": "RAG 시스템과 AI 검색 엔진 최적화(AEO/GEO)에서 문맥(Context) 슬롯의 배치가 결과에 미치는 영향을 규명하여 콘텐츠 생성 기획에 실질적 도움을 줌.",
+      "category_score": 95,
+      "score_reason": "AEO(Answer Engine Optimization)와 GEO 환경에서 컨텍스트 슬롯 순서가 결과에 미치는 영향 분석. 검색 및 생성형 콘텐츠 전략의 핵심.",
       "keywords": [
-        "RAG",
         "AEO",
+        "GEO",
         "콘텐츠 전략"
       ],
-      "planning_insight": "AI 에이전트나 검색 엔진에 최적화된 콘텐츠를 제작할 때, 정보의 계층적 구조와 입력을 전략적으로 배치하는 'AI 친화적 글쓰기'가 필요함.",
-      "integrated_score": 89,
+      "planning_insight": "검색 결과의 순위뿐만 아니라, AI 모델의 컨텍스트 내에서 우리 콘텐츠가 우선적으로 고려될 수 있도록 정보를 구조화하는 'AI 친화적 콘텐츠 설계' 도입.",
+      "integrated_score": 92,
       "criteria_scores": {
         "content_strategy": 24,
-        "trend_signal_timeliness": 22,
-        "ai_data_relevance": 22,
-        "market_consumer_impact": 21
-      },
-      "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "AI·데이터 관련성"
-      ],
-      "one_line_summary": "AI 답변 엔진에서의 정보 배치(Context-Slot)가 인용률에 미치는 영향 분석",
-      "importance_reason": "AI 검색 최적화(AEO) 시대에 콘텐츠의 내부 구조와 배치 전략은 마케팅 채널 전략의 핵심으로 급부상 중."
-    },
-    {
-      "rank": 5,
-      "id": "8c44e6aac41fe884367952835095a0a93c01217db3f827a7818874e946a1a820",
-      "title": "문체부 2027년 7대 사회문화 흐름 전망…온라인 빅데이터 5억여 건 분석",
-      "source": "ZDNet Korea",
-      "group": "news",
-      "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261228174725",
-      "published_at": "2026-12-28T17:47:25+09:00",
-      "summary": "[지디넷코리아]인공지능(AI) 활용이 일상화되면서 기술 자체보다 인간의 판단력과 전문성이 더욱 중요해지고 있다는 분석이 나왔다. 소비와 여가에서는 개인의 취향과 직접 경험을 중시하는 경향이 강해지고, 한국 문화에 대한 관심도 콘텐츠를 넘어 음식과 골목 등 생활문화 전반으로 확대되고 있다.문화체육관광부는 올해 1월부터 11월까지 온라인에서 수집한 빅데이터 약 5억100만 건을 분석해 '2027년 7대 사회문화 트렌드'를 발표했다고 28일 밝혔다.이번 분석은 뉴스와 사회관계망서비스(SNS), 온라인 커뮤니티, 영상 플랫폼 등에서 수집한 자료를 대상으로 진행됐다. 문체부는 사회문화적 변화와 관련된 키워드 881개를 선정하고 핵심어 간 의미와 연관성을 분석해 주요 흐름을 도출했다.분석 결과를 종합한 내년도 사회문화 트렌드의 주제는 '변화하는 세계, 다시 쓰는 삶의 기준(K-Society)'이다. 문체부는 AI 시대 인간의 역할 변화와 개인 취향 중심의 소비, 인간관계 변화, 가족과 돌봄,…",
-      "category_score": 90,
-      "score_reason": "문체부의 대규모 데이터 기반 2027년 트렌드 분석은 기술 발전과 인간 고유의 가치 판단이 공존하는 시장 변화를 시사하며, 단순 유행이 아닌 사회 전반의 구조적 변화를 담고 있음.",
-      "keywords": [
-        "빅데이터",
-        "시장 트렌드",
-        "소비자 변화"
-      ],
-      "planning_insight": "콘텐츠 기획 시 기술 적용과 더불어 인간의 경험, 전문성, 취향을 어떻게 결합할 것인가가 브랜드 팬덤 형성의 핵심이 될 것임.",
-      "integrated_score": 87,
-      "criteria_scores": {
-        "content_strategy": 23,
-        "trend_signal_timeliness": 22,
-        "ai_data_relevance": 20,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 23,
         "market_consumer_impact": 22
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
-        "시장·소비자 영향력"
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
       ],
-      "one_line_summary": "AI 시대, 기술보다 인간의 판단력과 취향을 중시하는 2027 사회문화 트렌드 전망",
-      "importance_reason": "기술 가속화 속에서 오히려 인간 고유의 가치가 재평가받는 구조적 변화를 담고 있어 전략 기획의 토대를 제공함."
+      "one_line_summary": "AI가 답변 생성 시 참조하는 소스 배치(Slot)가 노출에 미치는 영향 분석",
+      "importance_reason": "전통적인 검색엔진 최적화(SEO)를 넘어, 생성형 검색 환경에서의 콘텐츠 가시성 확보를 위한 기술적 가이드라인을 제시함."
+    },
+    {
+      "rank": 4,
+      "id": "e3b067472fcd4d6fa6ba4c5d0537cd163d7ad48c00287ad9a2925a00d5841fbb",
+      "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.45639",
+      "published_at": "2026-12-30T14:00:00+09:00",
+      "summary": "arXiv:2612.45639v1 Announce Type: new Abstract: Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability. We study cross-model prompt adaptation: given a prompt program validated on a source model, produce a target-model prompt that preserves a semantic contract and an interface contract under bounded regression risk. We propose a governed, hierarchical ad…",
+      "category_score": 98,
+      "score_reason": "LLM 모델 업데이트에 따른 프롬프트 파편화 문제를 해결하는 '프롬프트 적응 프레임워크' 제안. 기획자의 운영 효율화와 직결됨.",
+      "keywords": [
+        "프롬프트 엔지니어링",
+        "모델 호환성",
+        "운영 효율화"
+      ],
+      "planning_insight": "다중 모델(Multi-model) 환경에서 프롬프트 시스템의 일관성을 유지하는 자동화 도구를 구축하여 운영 공수 절감 및 품질 리스크 관리.",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "기반 모델 업데이트에 대응하는 프롬프트 최적화 및 적응 프레임워크",
+      "importance_reason": "다양한 모델을 활용하는 운영 환경에서 특정 모델 종속성을 극복하고 일관된 콘텐츠 품질을 유지하는 기술적 해결책임."
+    },
+    {
+      "rank": 5,
+      "id": "29b2d6cdbcd8541585742af1e2e028f77f1063c380afa1041078ccd14537dea9",
+      "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.45641",
+      "published_at": "2026-12-30T14:00:00+09:00",
+      "summary": "arXiv:2612.45641v1 Announce Type: new Abstract: Teams that build LLM agents change prompts, tools, and models constantly, and often judge a change by running a benchmark once before and once after. We measure how often that judgment is wrong. On $\\tau$-bench 2.0 retail, we ran an agent, an unchanged copy of it, and 13 realistic changes 10 times each, and repeated most of the study on a second, open-weight model: 28,500 graded conversations in all. With a 2-point threshold, a single before/after…",
+      "category_score": 92,
+      "score_reason": "LLM 에이전트의 변경 사항 평가 시 단일 런(Single-Run) 테스트의 위험성 경고. 에이전트 기반 서비스 도입 기획자에게 필수적인 품질 관리 방법론.",
+      "keywords": [
+        "AI 에이전트",
+        "평가 방법론",
+        "품질 관리"
+      ],
+      "planning_insight": "단순 배포 중심의 기획에서 벗어나, 에이전트의 로직 변화를 다각도로 평가하는 반복적인 '품질 검증 파이프라인'을 기획 프로세스에 포함.",
+      "integrated_score": 88,
+      "criteria_scores": {
+        "content_strategy": 21,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 21
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "LLM 에이전트 서비스 배포 시 단일 테스트의 위험성과 반복 평가 기반 검증 중요성",
+      "importance_reason": "AI 서비스를 기획하고 배포하는 과정에서 가장 빈번하게 발생하는 품질 오판을 방지할 구체적 방법론을 제시함."
     }
   ],
   "hot_keywords": [
     {
       "keyword": "AI",
-      "count": 70,
+      "count": 76,
       "groups": [
         "ai_data",
-        "news"
+        "news",
+        "tech_blog"
       ],
       "sources": [
         "BBC Technology",
+        "NYT Technology",
         "ZDNet Korea",
         "arXiv cs.CL",
+        "당근 기술블로그"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 21,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
         "매일경제 기업"
       ]
     },
     {
       "keyword": "데이터",
-      "count": 20,
+      "count": 19,
       "groups": [
-        "news"
+        "news",
+        "tech_blog"
       ],
       "sources": [
         "ZDNet Korea",
-        "매일경제 기업"
-      ]
-    },
-    {
-      "keyword": "플랫폼",
-      "count": 20,
-      "groups": [
-        "news"
-      ],
-      "sources": [
-        "ZDNet Korea",
-        "매일경제 기업"
-      ]
-    },
-    {
-      "keyword": "분석",
-      "count": 16,
-      "groups": [
-        "news"
-      ],
-      "sources": [
-        "ZDNet Korea",
+        "당근 기술블로그",
         "매일경제 기업"
       ]
     },
@@ -451,12 +464,23 @@
         "NYT Technology",
         "arXiv cs.CL"
       ]
+    },
+    {
+      "keyword": "분석",
+      "count": 12,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
     }
   ],
   "overall_summary": [
-    "소비자의 AI 에이전트 실사용이 폭발적으로 증가하며 서비스가 단순 응답에서 실질적인 행동 대행 단계로 진입했습니다.",
-    "기술의 복잡성이 커짐에 따라 이를 최적화하고 평가하는 표준화된 모델과 프레임워크 구축이 실무의 핵심 경쟁력이 되었습니다.",
-    "AI가 일상화될수록 인간의 고유한 취향과 판단력을 강조하는 콘텐츠 전략이 시장 점유를 위해 필수적인 요소로 주목받고 있습니다."
+    "AI 에이전트의 실생활 커머스 침투와 결제 보안 표준화가 가속화되면서, 서비스 중심의 '행동하는 AI'로 시장이 재편되고 있습니다.",
+    "정부의 대규모 프론티어 AI 육성 정책과 더불어, 기술적으로는 모델 종속성을 줄이고 AEO/GEO 기반의 콘텐츠 가시성을 확보하는 방향으로 전략적 무게중심이 이동 중입니다.",
+    "이제는 단순히 LLM을 도입하는 단계를 넘어, 반복적인 에이전트 품질 평가와 인프라 최적화 등 '운영 효율성'이 비즈니스의 승패를 가르는 핵심 요소로 부상했습니다."
   ],
   "method": "gemini",
   "fallback_used": false,
