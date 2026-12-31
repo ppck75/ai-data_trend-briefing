@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-31T20:26:07.013326+09:00",
+  "updated_at": "2027-01-01T01:40:02.023127+09:00",
   "archives": [
+    {
+      "id": "2027-01-01_01-39",
+      "date": "2027-01-01",
+      "time": "01:39",
+      "label": "2027-01-01 01:39",
+      "generated_at": "2027-01-01T01:39:46.654803+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "데이터",
+        "플랫폼",
+        "model",
+        "소비자"
+      ],
+      "integrated_titles": [
+        "NIA, 내년 12대 AI·디지털 트렌드 제시…AI 에이전트가 일과 일상 바꾼다",
+        "美 캘리포니아, 16세 미만 SNS 맞춤 추천·자동재생 금지",
+        "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+        "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+        "요기요 앱 안 켜도 음식 주문…AI 에이전트 '피클'과 맞손"
+      ],
+      "path_json": "archive/2027-01-01/01-39.json",
+      "path_md": "archive/2027-01-01/01-39.md"
+    },
     {
       "id": "2026-12-31_20-25",
       "date": "2026-12-31",
