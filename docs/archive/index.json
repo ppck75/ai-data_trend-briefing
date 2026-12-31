@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-31T01:26:08.381740+09:00",
+  "updated_at": "2026-12-31T11:57:57.747177+09:00",
   "archives": [
+    {
+      "id": "2026-12-31_12-35",
+      "date": "2026-12-31",
+      "time": "12:35",
+      "label": "2026-12-31 12:35",
+      "generated_at": "2026-12-31T11:57:35.952599+09:00",
+      "source_total": 200,
+      "method": "gemini",
+      "fallback_used": false,
+      "top_keywords": [
+        "AI",
+        "플랫폼",
+        "데이터",
+        "model",
+        "UI"
+      ],
+      "integrated_titles": [
+        "베일 벗은 카카오 AI 비서 ‘하츠’…베타테스트 순차 진행",
+        "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+        "AI 비서가 대신하는 결제…TTA, 보안 표준 만든다",
+        "A Framework for Prompt Optimization and Translation Across Foundation Models",
+        "세계 최상위 AI 개발 나선다…정부 4조6450억원 출자"
+      ],
+      "path_json": "archive/2026-12-31/12-35.json",
+      "path_md": "archive/2026-12-31/12-35.md"
+    },
     {
       "id": "2026-12-31_01-25",
       "date": "2026-12-31",

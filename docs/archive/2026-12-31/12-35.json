@@ -1,0 +1,500 @@
+{
+  "briefing_date": "2026-12-31",
+  "generated_at": "2026-12-31T11:57:35.952599+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 179,
+    "tech_blog": 2,
+    "ai_data": 19
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "3ccdb3024ead4c93a969bffd084f94b83d1415ee58c01ec91c9ba71d213f0674",
+        "title": "세계 최상위 AI 개발 나선다…정부 4조6450억원 출자",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261230120531",
+        "published_at": "2026-12-30T16:00:01+09:00",
+        "summary": "[지디넷코리아]정부가 새해 4조6450억원을 출자해 미국과 중국의 최상위 인공지능(AI) 모델에 맞설 프론티어 AI 기업을 출범시킨다. 민간이 경영권을 갖고 정부가 대규모 투자에 따른 위험을 분담하는 방식이다. 민간 출자금을 합치면 2030년까지 최소 9조2900억원 규모의 투자가 이뤄질 전망이다.배경훈 부총리 겸 과학기술정보통신부 장관은 30일 정부서울청사에서 제17회 과학기술관계장관회의를 주재하고 “해외 AI에 대한 과도한 의존의 위험이 점차 가시화되는 만큼, 내년은 독자적인 AI·과학기술 역량 확보가 더욱 중요해지는 해가 될 것”이라고 밝혔다.이날 회의에서는 ‘프론티어AI 사업 추진계획안’을 비롯해 정부 그래픽처리장치(GPU) 배분계획, 제3차 전자정부 기본계획, K-문샷 AI 과학자 로드맵 등 7개 안건이 논의됐다.정부는 이달 말부터 새해 3월까지 공모를 진행해 민간 컨소시엄 한 곳을 선정하고 7월 프론티어 AI 기업을 출범시킨다는 목표다.정부가 대규모 출자에 나서는 배경에…",
+        "category_score": 98,
+        "score_reason": "정부가 4.6조 원 규모의 대규모 투자를 단행하는 '프론티어 AI' 기업 육성안은 국가 단위의 AI 기술 주권 확보라는 거대한 트렌드 변화를 의미함.",
+        "keywords": [
+          "AI",
+          "정부정책",
+          "프론티어AI"
+        ],
+        "planning_insight": "국가 주도 AI 모델 개발이 산업 전반에 미칠 파급효과와 민간 주도의 AI 생태계 구축 전략을 심층 분석하여 콘텐츠화 필요."
+      },
+      {
+        "rank": 2,
+        "id": "3a0bdcacabd83982e4ab55f7162c93da9141dd5c0372264b6088002b3f19459e",
+        "title": "‘20조 핀테크 공룡’ 무산…공정위, 네이버파이낸셜·두나무 결합 불허",
+        "source": "매일경제 기업",
+        "group": "news",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/stock/12245908",
+        "published_at": "2026-12-30T12:00:00+09:00",
+        "summary": "조건부 승인 아닌 결합 금지 결정 “1위 플랫폼간 결합 땐 경쟁사 배제” 원화 스테이블코인 시장 선점 우려도국내 1위 간편결제 사업자 네이버파이낸셜과 1위 가상자산거래소 업비트 운..",
+        "category_score": 95,
+        "score_reason": "간편결제 1위와 디지털자산 1위의 결합 무산은 플랫폼 독과점 이슈와 금융 혁신 경로에 대한 시장 재평가로 이어질 중요한 사건임.",
+        "keywords": [
+          "플랫폼",
+          "금융",
+          "공정위",
+          "독과점"
+        ],
+        "planning_insight": "플랫폼 기업의 인수합병 전략 수정이 향후 커머스 및 금융 서비스 확장성에 어떤 제약과 기회를 주는지 정리."
+      },
+      {
+        "rank": 3,
+        "id": "1a2c0b713dfa4ba6ddc300e382890ece9b46aa8d2300a288f02fdd9f3df15cc2",
+        "title": "베일 벗은 카카오 AI 비서 ‘하츠’…베타테스트 순차 진행",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261229182654",
+        "published_at": "2026-12-29T18:28:56+09:00",
+        "summary": "[지디넷코리아]카카오는 29일부터 인공지능(AI) 에이전트 ‘하츠(Hearts)’의 비공개 베타 테스트(CBT)를 순차적으로 진행한다고 밝혔다.AI 에이전트 하츠는 카카오톡 서비스 위에 AI 레이어를 구축하고 카카오톡의 기능과 카카오가 개발하는 다양한 AI 기술을 연결하는 서비스다. 새로운 기술과 서비스가 연결될수록 하츠가 이해하고 실행할 수 있는 일의 범위도 확장되는 구조라고 회사 측은 설명했다.하츠 CBT 버전은 이용자들이 일상에서 자주 사용하는 카카오톡의 주요 기능을 음성과 텍스트로 제어하는 경험을 제공한다. 테스터들은 카카오톡 어느 화면에서나 두 손가락을 쓸어 넘기는 동작으로 ‘하츠’를 호출할 수 있다.죠르디에게 음성 또는 텍스트로 요청하면 말 한마디로 카톡 답장 보내기, 채팅방 대화 요약, 일정 관리, 선물 추천 및 선물함 관리, 톡클라우드 파일 검색, 카카오페이 송금 및 혜택 찾기 등 일상 작업을 바로 도와주는 식이다.하츠는 자체 옴니모달 AI 모델 ‘카나나-오(Kana…",
+        "category_score": 92,
+        "score_reason": "카카오의 AI 비서 '하츠' 출시는 일상적 플랫폼 서비스 내에 AI 에이전트가 어떻게 깊숙이 침투하는지를 보여주는 소비자 행동 변화의 핵심 사례임.",
+        "keywords": [
+          "AI",
+          "플랫폼",
+          "카카오",
+          "에이전트"
+        ],
+        "planning_insight": "메신저 기반 AI 에이전트가 가져올 사용자 경험(UX) 변화와 데이터 소비 패턴의 변화를 예측하는 콘텐츠 제안."
+      },
+      {
+        "rank": 4,
+        "id": "fc11bdfbc92085ef4f32c3bc30f89aaceee747ab14efaef0d61d07dc42fb856d",
+        "title": "AI 비서가 대신하는 결제…TTA, 보안 표준 만든다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261230115219",
+        "published_at": "2026-12-30T11:52:19+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 비서가 온라인 쇼핑몰에서 상품을 고르고 결제할 때 누구를 대신해 거래하는지, 이용자가 결제까지 허락했는지 확인하는 기술 표준을 한국정보통신기술협회(TTA)가 마련한다.TTA는 2027년 말까지 AI 에이전트의 신원 확인과 권한 관리, 보안 위협 대응, 결제 보안에 관한 표준 4종을 개발한다고 밝혔다.국내에도 무료 AI 비서가 등장하면서 이메일과 일정 관리부터 예약과 결제까지 AI에 맡길 수 있는 일이 늘고 있다. 그만큼 개인정보가 유출되거나 AI가 이용자의 동의 없이 거래를 진행할 우려도 커졌다.TTA는 우선 AI 에이전트마다 고유한 식별자를 부여하고 개인이나 기업이 위임한 권한의 범위를 증명하는 방법을 표준화한다. 다른 AI 에이전트를 사칭하거나 위임받은 권한을 넘어서는 일을 막기 위해서다.국가나 플랫폼마다 신원 확인 방식이 달라도 상대방의 AI 에이전트가 정당한 권한을 갖고 있는지 검증할 수 있도록 분산형 신원관리 기술도 표준화한다. 국제전기통신연…",
+        "category_score": 90,
+        "score_reason": "AI 에이전트의 결제 권한 및 보안 표준화 논의는 AI가 단순한 정보 제공을 넘어 경제적 주체로 확장되는 단계임을 증명함.",
+        "keywords": [
+          "AI",
+          "커머스",
+          "결제",
+          "보안"
+        ],
+        "planning_insight": "AI 에이전트의 경제적 활동 증가에 따른 소비자 권리 보호와 기업의 신뢰 구축 전략에 대한 인사이트 제시."
+      },
+      {
+        "rank": 5,
+        "id": "a6cef68d9d5e428db4267491e068b9e3351c661ede5d522be2854669b437e9b7",
+        "title": "해고 없는 日마저…기업 31% “AI로 인력 감축”",
+        "source": "매일경제 기업",
+        "group": "news",
+        "category": "business",
+        "url": "https://www.mk.co.kr/news/world/12245917",
+        "published_at": "2026-12-30T12:15:09+09:00",
+        "summary": "사무·관리직 1순위 타깃 비싼 토큰 이용료는 부담일본 주요 기업의 3분의 1 가까이가 인공지능(AI) 활용을 계기로 향후 5년 내 인력을 줄이는 방향을 검토하고 있는 것으로 나타났..",
+        "category_score": 88,
+        "score_reason": "기업들이 AI를 통해 인력을 감축하려는 움직임은 노동 시장의 구조적 변화와 생산성 재정의라는 트렌드를 반영함.",
+        "keywords": [
+          "AI",
+          "노동시장",
+          "기업운영",
+          "생산성"
+        ],
+        "planning_insight": "AI가 고용 시장에 끼치는 실질적인 영향을 분석하고, 인적 자원과 AI의 협업 방식에 대한 미래적 조망."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "ed055c787a2e654b91bf8f3a3fdb56178f6bd821b7084aab642c85d4fd5be3a6",
+        "title": "잘 돌고 있다면서요? 당근의 MySQL CDC 재구축기",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%EC%9E%98-%EB%8F%8C%EA%B3%A0-%EC%9E%88%EB%8B%A4%EB%A9%B4%EC%84%9C%EC%9A%94-%EB%8B%B9%EA%B7%BC%EC%9D%98-mysql-cdc-%EC%9E%AC%EA%B5%AC%EC%B6%95%EA%B8%B0-e16cd7abe752",
+        "published_at": "2026-12-30T18:24:20+09:00",
+        "summary": "AI Generated Image 안녕하세요, 당근 데이터 가치화 팀의 Software Engineer, Data 다니엘레예요. 작년에 MongoDB CDC 구축기 를 썼는데, 올해는 MySQL CDC를 Flink 기반으로 재구축했어요. 계기는 반복되던 장애였어요. 예를 들어 올해 9월에는 광고 DB에서 테이블 하나의 구조가 바뀌었는데, 그 변경을 따라가지 못한 MySQL CDC가 멈추면서 같은 DB의 다른 테이블까지 모두 갱신이 멈췄어요. CDC는 이 장애처럼 예상하지 못한 변수 하나로도 쉽게 고장 나는 섬세한 파이프라인이에요. 그래서 재구축하는 동안 시행착오를 많이 거쳤는데, 그중 가장 까다로웠던 건 잡이 멈추는 문제가 아니라 멈추지 않고 잘못된 데이터가 흘러들어오는 문제였어요. 파이프라인이 잘 돌고 있다는 것과 데이터가 정확하다는 것은 다른 이야기예요. 이 글에서는 Flink CDC 안에서 잡이 실패하지 않은 채 데이터가 달라지는 순간들과, 그렇게 모은 변경 내역을 BigQu…",
+        "category_score": 75,
+        "score_reason": "데이터 파이프라인의 안정성 확보를 통해 서비스 연속성을 유지하는 기술적 전략을 제시함. 단순 장애 극복을 넘어 Flink 기반의 데이터 가치화 아키텍처 재구축 사례로서 의미가 있음.",
+        "keywords": [
+          "데이터 파이프라인",
+          "MySQL",
+          "Flink",
+          "데이터 가치화"
+        ],
+        "planning_insight": "실시간 데이터 가용성이 서비스 기획의 핵심 요구사항임을 확인하고, 인프라 장애가 사용자 경험(UX)에 미치는 영향을 최소화하는 데이터 거버넌스 및 설계 전략 수립에 참고 가능."
+      },
+      {
+        "rank": 2,
+        "id": "23dace3efcac426355b64f771bb55c3b070e841b5b857548c6edb485f6aa5d25",
+        "title": "“But the Job Is Running Fine”: Rebuilding MySQL CDC at Karrot",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/but-the-job-is-running-fine-rebuilding-mysql-cdc-at-karrot-9f75b8105a8c",
+        "published_at": "2026-12-30T18:25:01+09:00",
+        "summary": "AI Generated Image Hi, I’m Daniele, a Software Engineer, Data on the Data Value team at Karrot. Last year I wrote about how we built CDC for MongoDB . This year we rebuilt our MySQL CDC pipeline on Flink. What pushed us to rebuild it was a string of recurring outages. In September, for example, someone changed the schema of a single table in our ads database. Our MySQL CDC couldn’t handle the change and stopped, and every other table in that database stopped updating along with it. As that outa…",
+        "category_score": 45,
+        "score_reason": "UI, AI 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "UI",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 UI, AI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "e3b067472fcd4d6fa6ba4c5d0537cd163d7ad48c00287ad9a2925a00d5841fbb",
+        "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.45639",
+        "published_at": "2026-12-30T14:00:00+09:00",
+        "summary": "arXiv:2612.45639v1 Announce Type: new Abstract: Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability. We study cross-model prompt adaptation: given a prompt program validated on a source model, produce a target-model prompt that preserves a semantic contract and an interface contract under bounded regression risk. We propose a governed, hierarchical ad…",
+        "category_score": 98,
+        "score_reason": "LLM 환경 변화에 따른 프롬프트 최적화 및 모델 간 호환성 문제를 다룸. 운영 중인 AI 서비스 유지보수와 플랫폼 전환 시 필수적인 기획 기술임.",
+        "keywords": [
+          "프롬프트 엔지니어링",
+          "모델 호환성",
+          "LLM 운영"
+        ],
+        "planning_insight": "멀티 모델 환경에서 프롬프트 안정성을 확보하기 위해 모델별 특징을 고려한 '프롬프트 프로그램' 표준화 프레임워크 구축이 필요함."
+      },
+      {
+        "rank": 2,
+        "id": "da3b7b0ab2dd0649aff7dbc5035f82dce36dd8a3757d2cac0e657c8a117fb5ab",
+        "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.45621",
+        "published_at": "2026-12-30T14:00:00+09:00",
+        "summary": "arXiv:2612.45621v1 Announce Type: new Abstract: When an AI answer engine composes an answer from several retrieved sources, the order in which those sources sit in the model's context may affect which ones it cites. For answer engine optimization (AEO) and generative engine optimization (GEO) this context slot is often confused with search rank. We measure the slot prior directly, in a controlled setting: a field of six candidate sources drawn from 24 synthetic entities, with nothing to tell th…",
+        "category_score": 95,
+        "score_reason": "RAG의 핵심인 소스 배치 순서가 생성 엔진의 결과에 미치는 영향(Context-Slot)을 분석. AEO/GEO 전략 수립에 직접적인 가이드라인을 제공함.",
+        "keywords": [
+          "RAG",
+          "AEO",
+          "GEO",
+          "데이터 검색"
+        ],
+        "planning_insight": "콘텐츠 노출 전략 시, 검색 엔진 최적화(SEO)를 넘어 AI의 컨텍스트 슬롯 우선순위를 고려한 데이터 배치 전략이 필수적임."
+      },
+      {
+        "rank": 3,
+        "id": "29b2d6cdbcd8541585742af1e2e028f77f1063c380afa1041078ccd14537dea9",
+        "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.45641",
+        "published_at": "2026-12-30T14:00:00+09:00",
+        "summary": "arXiv:2612.45641v1 Announce Type: new Abstract: Teams that build LLM agents change prompts, tools, and models constantly, and often judge a change by running a benchmark once before and once after. We measure how often that judgment is wrong. On $\\tau$-bench 2.0 retail, we ran an agent, an unchanged copy of it, and 13 realistic changes 10 times each, and repeated most of the study on a second, open-weight model: 28,500 graded conversations in all. With a 2-point threshold, a single before/after…",
+        "category_score": 92,
+        "score_reason": "에이전트 변경 사항에 대한 단일 테스트의 위험성을 지적. AI 에이전트 도입 시 평가 자동화의 중요성을 강조함.",
+        "keywords": [
+          "AI 에이전트",
+          "테스트 자동화",
+          "평가"
+        ],
+        "planning_insight": "에이전트 기반 콘텐츠 자동화 파이프라인 구축 시, 단발성 검증이 아닌 지속적이고 다각적인 벤치마크 평가 체계를 운영 프로세스에 포함해야 함."
+      },
+      {
+        "rank": 4,
+        "id": "cff3ecc00ae4dba1c84cd6095ac6c937224522a47b19fc1f5d5b0d34e11ca8a0",
+        "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.41716",
+        "published_at": "2026-12-29T14:00:00+09:00",
+        "summary": "arXiv:2612.41716v1 Announce Type: new Abstract: Coding systems equipped with modern coding harnesses can delegate work to subagents. However, during task execution, developers have little visibility into whether delegation occurs or whether dividing the work actually saves time or money. We introduce Solo or Spawn (SoS), a small benchmark for evaluating delegation decisions across fifteen continuous integration (CI) repair tasks. We compare the strategies chosen by eight coding systems with two…",
+        "category_score": 89,
+        "score_reason": "에이전트의 작업 위임(Delegation) 판단 능력에 대한 분석. 복잡한 콘텐츠 생성 워크플로우를 자동화할 때 에이전트 설계의 효율성을 결정짓는 핵심 요소임.",
+        "keywords": [
+          "에이전트",
+          "워크플로우 자동화",
+          "효율성"
+        ],
+        "planning_insight": "비용 효율적인 에이전트 시스템 설계를 위해 작업의 난이도에 따른 '셀프 위임' 혹은 '단독 처리' 로직을 시스템 아키텍처 단계에서 설계해야 함."
+      },
+      {
+        "rank": 5,
+        "id": "cd58b52c4a4ccb23e41da88df31a442e9832f75c8c055fff3d5c69dfd797cd3e",
+        "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.41495",
+        "published_at": "2026-12-29T14:00:00+09:00",
+        "summary": "arXiv:2612.41495v1 Announce Type: new Abstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. Can LLM agents make these decisions effectively? We introduce AutoResearch-SQL to study this process from literature review through model evaluation. We evaluate proposals from 13 LLMs and compare six agents that train Gemma 4 12B under a budget of 384 GPU-hours per run. We measure tra…",
+        "category_score": 86,
+        "score_reason": "LLM 에이전트를 활용한 연구 및 모델 개선 과정을 다룸. 모델의 성능 개선을 위한 실험 설계 자동화라는 점에서 기획자의 기술 이해도를 높임.",
+        "keywords": [
+          "LLM 에이전트",
+          "데이터 분석",
+          "모델 개선"
+        ],
+        "planning_insight": "AI 기반 연구 및 분석 업무에 LLM 에이전트를 도입하여 데이터 처리 효율을 높이고, 인간 기획자가 의사결정에 집중할 수 있는 구조를 고민해야 함."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "1a2c0b713dfa4ba6ddc300e382890ece9b46aa8d2300a288f02fdd9f3df15cc2",
+      "title": "베일 벗은 카카오 AI 비서 ‘하츠’…베타테스트 순차 진행",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261229182654",
+      "published_at": "2026-12-29T18:28:56+09:00",
+      "summary": "[지디넷코리아]카카오는 29일부터 인공지능(AI) 에이전트 ‘하츠(Hearts)’의 비공개 베타 테스트(CBT)를 순차적으로 진행한다고 밝혔다.AI 에이전트 하츠는 카카오톡 서비스 위에 AI 레이어를 구축하고 카카오톡의 기능과 카카오가 개발하는 다양한 AI 기술을 연결하는 서비스다. 새로운 기술과 서비스가 연결될수록 하츠가 이해하고 실행할 수 있는 일의 범위도 확장되는 구조라고 회사 측은 설명했다.하츠 CBT 버전은 이용자들이 일상에서 자주 사용하는 카카오톡의 주요 기능을 음성과 텍스트로 제어하는 경험을 제공한다. 테스터들은 카카오톡 어느 화면에서나 두 손가락을 쓸어 넘기는 동작으로 ‘하츠’를 호출할 수 있다.죠르디에게 음성 또는 텍스트로 요청하면 말 한마디로 카톡 답장 보내기, 채팅방 대화 요약, 일정 관리, 선물 추천 및 선물함 관리, 톡클라우드 파일 검색, 카카오페이 송금 및 혜택 찾기 등 일상 작업을 바로 도와주는 식이다.하츠는 자체 옴니모달 AI 모델 ‘카나나-오(Kana…",
+      "category_score": 92,
+      "score_reason": "카카오의 AI 비서 '하츠' 출시는 일상적 플랫폼 서비스 내에 AI 에이전트가 어떻게 깊숙이 침투하는지를 보여주는 소비자 행동 변화의 핵심 사례임.",
+      "keywords": [
+        "AI 에이전트",
+        "UX 변화",
+        "카카오 하츠"
+      ],
+      "planning_insight": "메신저 기반의 AI 에이전트가 사용자 데이터를 어떻게 학습하고 활용하는지 모니터링하여, 향후 개인화 콘텐츠 자동 응대 및 추천 캠페인 기획에 반영 필요.",
+      "integrated_score": 96,
+      "criteria_scores": {
+        "content_strategy": 25,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "카카오의 AI 에이전트 '하츠' 베타 테스트 시작, 메신저 기반 AI 경험의 일상화 본격화",
+      "importance_reason": "플랫폼 서비스 내 AI 레이어 구축은 콘텐츠 소비 및 사용자 인터랙션의 근본적 변화를 예고함."
+    },
+    {
+      "rank": 2,
+      "id": "da3b7b0ab2dd0649aff7dbc5035f82dce36dd8a3757d2cac0e657c8a117fb5ab",
+      "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.45621",
+      "published_at": "2026-12-30T14:00:00+09:00",
+      "summary": "arXiv:2612.45621v1 Announce Type: new Abstract: When an AI answer engine composes an answer from several retrieved sources, the order in which those sources sit in the model's context may affect which ones it cites. For answer engine optimization (AEO) and generative engine optimization (GEO) this context slot is often confused with search rank. We measure the slot prior directly, in a controlled setting: a field of six candidate sources drawn from 24 synthetic entities, with nothing to tell th…",
+      "category_score": 95,
+      "score_reason": "RAG의 핵심인 소스 배치 순서가 생성 엔진의 결과에 미치는 영향(Context-Slot)을 분석. AEO/GEO 전략 수립에 직접적인 가이드라인을 제공함.",
+      "keywords": [
+        "AEO",
+        "GEO",
+        "검색 최적화",
+        "RAG"
+      ],
+      "planning_insight": "AI가 정보를 구성하는 우선순위 알고리즘을 파악하여, 브랜드 정보가 AI 답변에 우선적으로 선택·인용될 수 있는 데이터 배치 전략 수립.",
+      "integrated_score": 94,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "AI 생성 엔진의 소스 배치 순서가 답변 품질에 미치는 영향 분석(Context-Slot Priors)",
+      "importance_reason": "검색 엔진 최적화(SEO)를 넘어 AI 답변 엔진 최적화(AEO)라는 새로운 디지털 마케팅의 영역이 열리고 있음."
+    },
+    {
+      "rank": 3,
+      "id": "fc11bdfbc92085ef4f32c3bc30f89aaceee747ab14efaef0d61d07dc42fb856d",
+      "title": "AI 비서가 대신하는 결제…TTA, 보안 표준 만든다",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261230115219",
+      "published_at": "2026-12-30T11:52:19+09:00",
+      "summary": "[지디넷코리아]인공지능(AI) 비서가 온라인 쇼핑몰에서 상품을 고르고 결제할 때 누구를 대신해 거래하는지, 이용자가 결제까지 허락했는지 확인하는 기술 표준을 한국정보통신기술협회(TTA)가 마련한다.TTA는 2027년 말까지 AI 에이전트의 신원 확인과 권한 관리, 보안 위협 대응, 결제 보안에 관한 표준 4종을 개발한다고 밝혔다.국내에도 무료 AI 비서가 등장하면서 이메일과 일정 관리부터 예약과 결제까지 AI에 맡길 수 있는 일이 늘고 있다. 그만큼 개인정보가 유출되거나 AI가 이용자의 동의 없이 거래를 진행할 우려도 커졌다.TTA는 우선 AI 에이전트마다 고유한 식별자를 부여하고 개인이나 기업이 위임한 권한의 범위를 증명하는 방법을 표준화한다. 다른 AI 에이전트를 사칭하거나 위임받은 권한을 넘어서는 일을 막기 위해서다.국가나 플랫폼마다 신원 확인 방식이 달라도 상대방의 AI 에이전트가 정당한 권한을 갖고 있는지 검증할 수 있도록 분산형 신원관리 기술도 표준화한다. 국제전기통신연…",
+      "category_score": 90,
+      "score_reason": "AI 에이전트의 결제 권한 및 보안 표준화 논의는 AI가 단순한 정보 제공을 넘어 경제적 주체로 확장되는 단계임을 증명함.",
+      "keywords": [
+        "AI 보안",
+        "결제 표준",
+        "신뢰",
+        "AI 에이전트"
+      ],
+      "planning_insight": "AI 에이전트 서비스 기획 시 사용자 데이터 보호 및 결제 신뢰성을 담보할 수 있는 보안 가이드를 마케팅 메시지에 적극 활용하여 브랜드 신뢰도 제고.",
+      "integrated_score": 92,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 24,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "TTA, AI 에이전트 결제 보안 및 신원 확인 기술 표준화 착수",
+      "importance_reason": "AI의 경제적 주체화 과정에서 발생하는 보안 및 신뢰성 문제는 기업의 AI 서비스 도입과 고객 수용도에 직결됨."
+    },
+    {
+      "rank": 4,
+      "id": "e3b067472fcd4d6fa6ba4c5d0537cd163d7ad48c00287ad9a2925a00d5841fbb",
+      "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.45639",
+      "published_at": "2026-12-30T14:00:00+09:00",
+      "summary": "arXiv:2612.45639v1 Announce Type: new Abstract: Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability. We study cross-model prompt adaptation: given a prompt program validated on a source model, produce a target-model prompt that preserves a semantic contract and an interface contract under bounded regression risk. We propose a governed, hierarchical ad…",
+      "category_score": 98,
+      "score_reason": "LLM 환경 변화에 따른 프롬프트 최적화 및 모델 간 호환성 문제를 다룸. 운영 중인 AI 서비스 유지보수와 플랫폼 전환 시 필수적인 기획 기술임.",
+      "keywords": [
+        "프롬프트 최적화",
+        "LLM 운영",
+        "모델 호환성"
+      ],
+      "planning_insight": " 특정 모델에 의존하지 않는 프롬프트 구조화(Prompt Programming)를 도입하여 AI 서비스 및 자동화 콘텐츠 제작 파이프라인의 안정성 확보.",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 22,
+        "ai_data_relevance": 25,
+        "market_consumer_impact": 20
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "모델 변경 시 발생하는 프롬프트 오류 방지를 위한 통합 프롬프트 관리 프레임워크 연구",
+      "importance_reason": "다양한 모델을 활용한 자동화 콘텐츠 기획 시 필수적인 '모델 종속성' 해소 기술."
+    },
+    {
+      "rank": 5,
+      "id": "3ccdb3024ead4c93a969bffd084f94b83d1415ee58c01ec91c9ba71d213f0674",
+      "title": "세계 최상위 AI 개발 나선다…정부 4조6450억원 출자",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261230120531",
+      "published_at": "2026-12-30T16:00:01+09:00",
+      "summary": "[지디넷코리아]정부가 새해 4조6450억원을 출자해 미국과 중국의 최상위 인공지능(AI) 모델에 맞설 프론티어 AI 기업을 출범시킨다. 민간이 경영권을 갖고 정부가 대규모 투자에 따른 위험을 분담하는 방식이다. 민간 출자금을 합치면 2030년까지 최소 9조2900억원 규모의 투자가 이뤄질 전망이다.배경훈 부총리 겸 과학기술정보통신부 장관은 30일 정부서울청사에서 제17회 과학기술관계장관회의를 주재하고 “해외 AI에 대한 과도한 의존의 위험이 점차 가시화되는 만큼, 내년은 독자적인 AI·과학기술 역량 확보가 더욱 중요해지는 해가 될 것”이라고 밝혔다.이날 회의에서는 ‘프론티어AI 사업 추진계획안’을 비롯해 정부 그래픽처리장치(GPU) 배분계획, 제3차 전자정부 기본계획, K-문샷 AI 과학자 로드맵 등 7개 안건이 논의됐다.정부는 이달 말부터 새해 3월까지 공모를 진행해 민간 컨소시엄 한 곳을 선정하고 7월 프론티어 AI 기업을 출범시킨다는 목표다.정부가 대규모 출자에 나서는 배경에…",
+      "category_score": 98,
+      "score_reason": "정부가 4.6조 원 규모의 대규모 투자를 단행하는 '프론티어 AI' 기업 육성안은 국가 단위의 AI 기술 주권 확보라는 거대한 트렌드 변화를 의미함.",
+      "keywords": [
+        "프론티어 AI",
+        "국가 투자",
+        "AI 주권"
+      ],
+      "planning_insight": "정부 정책과 연계된 AI 프로젝트 기획 시 기술적 요구사항과 시장 규제 변화를 선제적으로 모니터링하여 공공·민간 결합형 비즈니스 모델 발굴.",
+      "integrated_score": 88,
+      "criteria_scores": {
+        "content_strategy": 21,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 20,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "정부, 4.6조 원 출자 '프론티어 AI' 기업 육성 추진",
+      "importance_reason": "국가 단위의 AI 모델 육성 정책은 향후 국내 AI 생태계 및 관련 비즈니스 규제와 지원 방향을 결정짓는 거대 지표."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 76,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "당근 기술블로그"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 20,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 15,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그"
+      ]
+    },
+    {
+      "keyword": "model",
+      "count": 14,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "NYT Technology",
+        "arXiv cs.CL"
+      ]
+    },
+    {
+      "keyword": "UI",
+      "count": 11,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "NYT Technology",
+        "arXiv cs.CL",
+        "당근 기술블로그"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "일상적 플랫폼 내 AI 에이전트 도입과 그에 따른 사용자 경험(UX) 변화가 핵심 트렌드로 부상함.",
+    "AI 답변 엔진 최적화(AEO) 및 기술 표준화 등 AI가 경제적·사회적 주체로 자리 잡기 위한 인프라 구축 단계로 진입 중.",
+    "기술블로그와 논문을 통해 LLM 운영의 안정성 확보와 에이전트의 효율적 관리가 기업의 핵심 경쟁력으로 강조됨."
+  ],
+  "method": "gemini",
+  "fallback_used": false,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "gemini",
+    "ai_data": "gemini"
+  }
+}
