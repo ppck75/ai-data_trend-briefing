@@ -1,0 +1,492 @@
+{
+  "briefing_date": "2027-01-01",
+  "generated_at": "2027-01-01T12:02:54.791006+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 178,
+    "tech_blog": 2,
+    "ai_data": 20
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "21460866bcda88ceb1f7db632ea5ae7a971260d313a161dcb6526f0068f49ce6",
+        "title": "챗GPT에 카드번호 못 넘긴다…일반·금융에이전트 분리한 결제 표준 가동",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20270101073504",
+        "published_at": "2027-01-01T07:54:30+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 비서가 소비자를 대신해 상품을 고르고 결제까지 마치는 ‘에이전틱 커머스’ 시대를 앞두고, 국내 금융권이 글로벌 빅테크와 외부 플랫폼의 결제 시장 종속을 막기 위한 구조적 방어선을 꺼내 들었다. 외부 일반 AI 에이전트 역할은 상품 탐색·추천으로 선을 긋고, 실제 결제 지시와 금융정보 처리는 금융회사가 운영하는 ‘금융 에이전트’가 전담하도록 이원화하는 방식이다.1일 금융권에 따르면 금융결제원은 12월 30일 열린 ‘민관합동 금융권 AX 추진단’ 1차 회의에서 이 같은 내용의 ‘K-Agent 결제 프로토콜 운영 방안’을 공개했다. 해외처럼 빅테크나 글로벌 결제사업자가 각자 개별 프로토콜을 주도할 경우, 국내 지급수단과 거래 데이터 통제권이 외부 사업자에 종속되고 금융사별 중복 연동 비용과 분쟁 처리 지연이 발생할 수 있다는 문제의식에서 출발한 공동 대응책이다. K-Agent 프로토콜의 핵심은 거래 주체의 철저한 역할 분리다. 소비자 구매 의사에 맞춰 상품…",
+        "category_score": 98,
+        "score_reason": "AI 에이전트의 실생활 결제 도입에 따른 금융권의 대응 체계 구축은 결제/커머스 시장의 패러다임을 바꿀 핵심 신호임.",
+        "keywords": [
+          "AI 에이전트",
+          "결제 프로토콜",
+          "커머스"
+        ],
+        "planning_insight": "AI가 단순 정보 제공을 넘어 구매 대행자가 되는 시점에 맞춰, 금융-커머스 플랫폼 간의 보안 및 인터페이스 권한 설계 전략이 필수적임."
+      },
+      {
+        "rank": 2,
+        "id": "3a1a92209b5ed593d99de52dfde2a419bada18f1bc2f46a709db60921e3ac7e8",
+        "title": "NIA, 내년 12대 AI·디지털 트렌드 제시…AI 에이전트가 일과 일상 바꾼다",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261231153009",
+        "published_at": "2026-12-31T15:30:18+09:00",
+        "summary": "[지디넷코리아]내년에는 인공지능(AI) 에이전트가 기업과 공공기관 업무부터 소비자 거래, 연구개발까지 맡는 일이 늘면서 사람의 승인과 검토가 필요한 범위와 책임 소재를 정하는 일이 주요 과제로 떠오를 전망이다.한국지능정보사회진흥원(NIA)은 31일 올해 AI·디지털 분야 주요 변화를 분석하고 내년 전망을 담은 'NIA가 전망한 2027년 12대 AI·디지털 트렌드' 보고서를 발간했다.올해 12대 트렌드 중 하나였던 AI 에이전트는 내년에는 AI 활용 성과와 업무 체계, 일자리, 소비, 연구개발, 보안 등 6개 분야에 걸쳐 변화를 이끌 핵심 기술로 꼽혔다.NIA는 AI 에이전트가 직접 업무를 수행하는 과정에서 잘못된 판단이 실제 피해로 이어질 수 있는 만큼 분야별로 신뢰성을 확보하는 일이 중요해질 것으로 내다봤다.기업과 공공기관은 AI가 처리한 업무를 사람이 어느 단계에서 검토하고 승인할지 정해야 한다. 소비자가 상품 검색부터 거래까지 AI에 맡길 경우 상품 추천의 공정성과 거래 안…",
+        "category_score": 95,
+        "score_reason": "범국가적 AI 에이전트 확산에 따른 업무/일상의 구조적 변화를 예측하고 있어 향후 모든 콘텐츠 기획의 기준이 될 정보임.",
+        "keywords": [
+          "AI 에이전트",
+          "디지털 트렌드"
+        ],
+        "planning_insight": "AI 에이전트가 소비자의 일상을 점유함에 따라, 검색 최적화(SEO)에서 에이전트 추천을 위한 '가시성 최적화(AO)' 전략으로의 전환이 시급함."
+      },
+      {
+        "rank": 3,
+        "id": "a409ad6390cea59fee28bdd66c9689d73d42d899dbd266b67c5a6d98b436b986",
+        "title": "'피지컬 AI'로 옮겨붙은 칩 전쟁…온디바이스·로보틱스 반도체 각축전",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261231190353",
+        "published_at": "2027-01-01T08:00:03+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 활용범위가 클라우드 학습·추론에서 물리적 기기로 넓어지면서 반도체 업계 시선이 '피지컬 AI'로 향하고 있다. 휴머노이드 로봇과 스마트 가전, 자율주행차 등 완제품 경쟁 이면에서 실시간 연산과 전력 효율을 책임지는 칩 확보전이 새해 벽두부터 본격화되는 양상이다.1일 업계에 따르면 6일(현지시간) 미국 라스베이거스에서 개막하는 CES 2027을 앞두고 글로벌 칩 제조사들이 로보틱스·온디바이스 플랫폼 공개를 예고하고 있다.주요 반도체 기업은 현장 센서 데이터를 즉시 처리하면서도 발열과 소비전력을 낮추는 데 초점을 맞추고 있다. 퀄컴은 크리스티아노 아몬 최고경영자(CEO) 주도로 최대 700TOPS(초당 테라 연산) 성능을 지원하는 로보틱스 전용 칩 '드래곤윙 IQ10' 등 피지컬 AI 라인업을 전면에 내세웠다. 다중 카메라·라이다·관성측정장치(IMU) 입력을 한 번에 묶어 처리하는 구조가 핵심이다. 데이터센터 서버가 맡던 AI 연산을 개별 기기에서 직접…",
+        "category_score": 92,
+        "score_reason": "소프트웨어 AI를 넘어 물리적 기기(피지컬 AI)로 시장의 무게중심이 이동하는 신호로, 기술/산업의 거시적 변화를 보여줌.",
+        "keywords": [
+          "피지컬 AI",
+          "온디바이스",
+          "반도체"
+        ],
+        "planning_insight": "제조 및 서비스 콘텐츠가 물리적 하드웨어와 연동되어 AI로 제어되는 현상을 추적, 기술적 융합 사례를 콘텐츠화하는 전략 필요."
+      },
+      {
+        "rank": 4,
+        "id": "03581ec8593044e894370f10cddc0c97ff631c4ab15bc43a4e05d764b0c46c11",
+        "title": "美 캘리포니아, 16세 미만 SNS 맞춤 추천·자동재생 금지",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261231121231",
+        "published_at": "2026-12-31T12:12:31+09:00",
+        "summary": "[지디넷코리아]미국 캘리포니아주에서 새해 1월1일부터 16세 미만 청소년을 대상으로 한 SNS 개인 맞춤형 콘텐츠 추천과 동영상 자동재생이 금지된다. 구글과 메타, 틱톡이 법 시행을 막기 위해 제기한 가처분 신청이 기각됐다.30일(현지시간) 로이터통신에 따르면 미국 캘리포니아주 새너제이 연방법원의 에드워드 다빌라 판사는 청소년 SNS 중독 방지를 위한 주법(AB1709)의 일부 조항 시행을 중단해달라는 빅테크 기업들의 신청을 기각했다.개빈 뉴섬 캘리포니아 주지사가 지난 9월10일 서명한 이 법은 이용자의 서비스 체류를 극대화하기 위해 강박적인 이용을 유도하는 기능을 16세 미만 청소년에게 제공하지 못하도록 규정했다.이용자의 시청 이력이나 기기 정보 등을 토대로 콘텐츠를 추천하거나 노출 순서를 결정하는 알고리즘과 동영상 자동재생이 대표적인 규제 대상이다.청소년이 직접 구독한 창작자의 콘텐츠를 다른 개인정보에 기반한 추천 없이 보여주거나 이용자끼리 주고받는 개인 메시지는 규제 대상에서…",
+        "category_score": 89,
+        "score_reason": "글로벌 빅테크 플랫폼의 자동 추천 금지 법안은 사용자 경험(UX)과 데이터 광고 비즈니스 모델 전반에 큰 타격을 주는 중요한 소비자 규제임.",
+        "keywords": [
+          "플랫폼",
+          "소비자 행동",
+          "규제"
+        ],
+        "planning_insight": "알고리즘 기반 자동 콘텐츠 소비가 제한되는 추세를 감안, 사용자가 능동적으로 선택하는 큐레이션 중심의 커뮤니티 콘텐츠로 대응 필요."
+      },
+      {
+        "rank": 5,
+        "id": "bc3aacfb0a2c589dd31f586a336d32a09615980445172f4624313b59fcf63c4a",
+        "title": "요기요 앱 안 켜도 음식 주문…AI 에이전트 '피클'과 맞손",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261231124101",
+        "published_at": "2026-12-31T12:50:27+09:00",
+        "summary": "[지디넷코리아]배달앱을 직접 실행하지 않고 인공지능(AI)과 대화하는 것만으로 음식을 주문할 수 있게 된다. 요기요가 개인용 AI 에이전트와 주문·결제 시스템을 연결해 외부 플랫폼에서도 배달 서비스를 이용할 수 있는 환경을 구축한다.요기요 운영사 위대한상상은 개인용 AI 에이전트 기업 피클과 AI 서비스 구축 및 연계를 위한 업무협약을 체결했다고 31일 밝혔다.피클은 이용자를 대신해 일상 업무를 수행하는 AI 에이전트다. 지난 10월 국내 베타 서비스를 시작한 이후 약 2개월 만에 월간 활성 이용자 수(MAU) 100만명을 넘어섰다.양사는 이용자가 피클에 배달 지역과 예산, 먹고 싶은 음식 등을 입력하면 요기요 입점 매장과 메뉴를 추천받고 주문까지 할 수 있도록 서비스를 개발할 계획이다.주문 정보와 결제수단을 연결하는 방안도 검토한다. AI가 주문을 진행하더라도 최종 주문과 결제에 앞서 이용자가 직접 내용을 확인하고 승인하도록 할 방침이다.요기요는 피클뿐 아니라 피클과 제휴 관계를…",
+        "category_score": 86,
+        "score_reason": "플랫폼의 경계가 무너지는 '에이전틱 커머스'의 실질적 구현 사례로, O2O 서비스의 미래 모델을 제시함.",
+        "keywords": [
+          "AI 에이전트",
+          "커머스",
+          "플랫폼"
+        ],
+        "planning_insight": "자사 앱 외부에서도 결제가 일어나는 AI 에이전트 생태계에 맞춰 API 기반의 서비스 노출 및 브랜드 경험 확장성을 검토해야 함."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "ed055c787a2e654b91bf8f3a3fdb56178f6bd821b7084aab642c85d4fd5be3a6",
+        "title": "잘 돌고 있다면서요? 당근의 MySQL CDC 재구축기",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%EC%9E%98-%EB%8F%8C%EA%B3%A0-%EC%9E%88%EB%8B%A4%EB%A9%B4%EC%84%9C%EC%9A%94-%EB%8B%B9%EA%B7%BC%EC%9D%98-mysql-cdc-%EC%9E%AC%EA%B5%AC%EC%B6%95%EA%B8%B0-e16cd7abe752",
+        "published_at": "2026-12-30T18:24:20+09:00",
+        "summary": "AI Generated Image 안녕하세요, 당근 데이터 가치화 팀의 Software Engineer, Data 다니엘레예요. 작년에 MongoDB CDC 구축기 를 썼는데, 올해는 MySQL CDC를 Flink 기반으로 재구축했어요. 계기는 반복되던 장애였어요. 예를 들어 올해 9월에는 광고 DB에서 테이블 하나의 구조가 바뀌었는데, 그 변경을 따라가지 못한 MySQL CDC가 멈추면서 같은 DB의 다른 테이블까지 모두 갱신이 멈췄어요. CDC는 이 장애처럼 예상하지 못한 변수 하나로도 쉽게 고장 나는 섬세한 파이프라인이에요. 그래서 재구축하는 동안 시행착오를 많이 거쳤는데, 그중 가장 까다로웠던 건 잡이 멈추는 문제가 아니라 멈추지 않고 잘못된 데이터가 흘러들어오는 문제였어요. 파이프라인이 잘 돌고 있다는 것과 데이터가 정확하다는 것은 다른 이야기예요. 이 글에서는 Flink CDC 안에서 잡이 실패하지 않은 채 데이터가 달라지는 순간들과, 그렇게 모은 변경 내역을 BigQu…",
+        "category_score": 75,
+        "score_reason": "플랫폼의 핵심 데이터 파이프라인(CDC) 안정화 과정을 통해 대규모 서비스의 데이터 정합성 관리 전략과 장애 대응 체계를 구체적으로 제시함.",
+        "keywords": [
+          "데이터 파이프라인",
+          "Flink",
+          "MySQL",
+          "플랫폼 운영"
+        ],
+        "planning_insight": "실시간 데이터 가용성이 서비스 기획의 신뢰도와 직결됨을 보여주며, 복잡한 인프라 구조에서도 데이터 정합성을 유지하기 위한 시스템 아키텍처 의사결정 사례로 활용 가능."
+      },
+      {
+        "rank": 2,
+        "id": "23dace3efcac426355b64f771bb55c3b070e841b5b857548c6edb485f6aa5d25",
+        "title": "“But the Job Is Running Fine”: Rebuilding MySQL CDC at Karrot",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/but-the-job-is-running-fine-rebuilding-mysql-cdc-at-karrot-9f75b8105a8c",
+        "published_at": "2026-12-30T18:25:01+09:00",
+        "summary": "AI Generated Image Hi, I’m Daniele, a Software Engineer, Data on the Data Value team at Karrot. Last year I wrote about how we built CDC for MongoDB . This year we rebuilt our MySQL CDC pipeline on Flink. What pushed us to rebuild it was a string of recurring outages. In September, for example, someone changed the schema of a single table in our ads database. Our MySQL CDC couldn’t handle the change and stopped, and every other table in that database stopped updating along with it. As that outa…",
+        "category_score": 40,
+        "score_reason": "UI, AI 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "UI",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 UI, AI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "e3b067472fcd4d6fa6ba4c5d0537cd163d7ad48c00287ad9a2925a00d5841fbb",
+        "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.45639",
+        "published_at": "2026-12-30T14:00:00+09:00",
+        "summary": "arXiv:2612.45639v1 Announce Type: new Abstract: Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability. We study cross-model prompt adaptation: given a prompt program validated on a source model, produce a target-model prompt that preserves a semantic contract and an interface contract under bounded regression risk. We propose a governed, hierarchical ad…",
+        "category_score": 98,
+        "score_reason": "모델 교체 시 프롬프트 시스템의 호환성 문제를 해결하는 프레임워크로, 실무 기획자가 가장 즉각적으로 활용할 수 있는 안정적인 운영 기술임.",
+        "keywords": [
+          "Prompt Optimization",
+          "LLM",
+          "Operations"
+        ],
+        "planning_insight": "모델 업데이트 시 발생하는 프롬프트 깨짐 현상을 자동화된 프레임워크로 관리하여 서비스 안정성을 확보하는 프롬프트 엔지니어링 전략 필요."
+      },
+      {
+        "rank": 2,
+        "id": "20b8a77fc86eddd48330ba33b2b4e7f72abe098902b61f5dc2cb5e03c2951549",
+        "title": "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.47363",
+        "published_at": "2026-12-31T14:00:00+09:00",
+        "summary": "arXiv:2612.47363v1 Announce Type: new Abstract: Practitioners across domains - healthcare, legal, finance, customer analytics - need topic models matched to their vocabulary and granularity, yet unsupervised methods produce generic labels while labeling every document with an LLM is expensive and non-deterministic. We present ATLAS, a system that combines unsupervised clustering with iterative LLM-guided refinement and distills the result into a compact, reusable T5 classifier. Three LLM-based…",
+        "category_score": 95,
+        "score_reason": "비정형 데이터를 LLM으로 분류·추출할 때 발생하는 비용과 비결정성 문제를 해결하는 시스템으로, 콘텐츠 분석 및 자동화 실무에 매우 유용함.",
+        "keywords": [
+          "Topic Modeling",
+          "LLM",
+          "Automation"
+        ],
+        "planning_insight": "도메인별 맞춤형 토픽 모델링을 통해 대규모 콘텐츠 데이터를 비용 효율적으로 구조화하고 실질적인 비즈니스 인사이트로 도출하는 프로세스 구축 가능."
+      },
+      {
+        "rank": 3,
+        "id": "da3b7b0ab2dd0649aff7dbc5035f82dce36dd8a3757d2cac0e657c8a117fb5ab",
+        "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.45621",
+        "published_at": "2026-12-30T14:00:00+09:00",
+        "summary": "arXiv:2612.45621v1 Announce Type: new Abstract: When an AI answer engine composes an answer from several retrieved sources, the order in which those sources sit in the model's context may affect which ones it cites. For answer engine optimization (AEO) and generative engine optimization (GEO) this context slot is often confused with search rank. We measure the slot prior directly, in a controlled setting: a field of six candidate sources drawn from 24 synthetic entities, with nothing to tell th…",
+        "category_score": 92,
+        "score_reason": "검색 증강 생성(RAG) 환경에서 컨텍스트 내 소스 순서가 모델의 선택에 미치는 영향력을 분석하여, GEO/AEO 전략에 직접적인 가이드를 제공함.",
+        "keywords": [
+          "RAG",
+          "GEO",
+          "Search Engine"
+        ],
+        "planning_insight": "생성형 검색 시대에는 단순 SEO를 넘어, LLM의 컨텍스트 슬롯 우선순위를 고려한 콘텐츠 배치 전략(GEO)이 유입률에 직결됨."
+      },
+      {
+        "rank": 4,
+        "id": "29b2d6cdbcd8541585742af1e2e028f77f1063c380afa1041078ccd14537dea9",
+        "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.45641",
+        "published_at": "2026-12-30T14:00:00+09:00",
+        "summary": "arXiv:2612.45641v1 Announce Type: new Abstract: Teams that build LLM agents change prompts, tools, and models constantly, and often judge a change by running a benchmark once before and once after. We measure how often that judgment is wrong. On $\\tau$-bench 2.0 retail, we ran an agent, an unchanged copy of it, and 13 realistic changes 10 times each, and repeated most of the study on a second, open-weight model: 28,500 graded conversations in all. With a 2-point threshold, a single before/after…",
+        "category_score": 88,
+        "score_reason": "LLM 에이전트의 변화 관리에 있어 단일 테스트의 위험성을 지적하며, 에이전트 기반 서비스의 신뢰성 검증 방법론을 제시함.",
+        "keywords": [
+          "LLM Agent",
+          "Testing",
+          "QA"
+        ],
+        "planning_insight": "에이전트 서비스 기획 시 단발성 테스트가 아닌 다회차 검증 프로세스를 도입하여 모델·프롬프트 수정 후의 서비스 품질 저하를 방지해야 함."
+      },
+      {
+        "rank": 5,
+        "id": "7d15add44f7105f35e5ae119b09c790e94e07c37921b19c1b90477c9486c64ad",
+        "title": "Answer Every Label at Once: One-Pass Multi-Label Classification with a Pre-Filled Answer Sheet",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.47496",
+        "published_at": "2026-12-31T14:00:00+09:00",
+        "summary": "arXiv:2612.47496v1 Announce Type: new Abstract: Multi-label classification asks one question with many options: which of K labels apply to a text? Without training data, a language model is usually asked about each option separately, in K forward passes, or it writes out the labels it picks, which gives no scores. We show that one ordinary forward pass suffices: after a prompt that lists the labels, we append one answer line per label, \"label: no\", and read the probability of \"yes\" at every col…",
+        "category_score": 85,
+        "score_reason": "다중 레이블 분류 작업을 단일 패스로 처리하는 효율적인 방법론으로, 대량의 콘텐츠를 태깅하거나 추천 시스템용 메타데이터를 생성할 때 활용도가 높음.",
+        "keywords": [
+          "Classification",
+          "Automation",
+          "Efficiency"
+        ],
+        "planning_insight": "콘텐츠 자동 분류 및 태깅 작업 시 API 호출 횟수를 획기적으로 줄여, 비용 최적화와 실시간 처리 속도를 동시에 확보할 수 있음."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "21460866bcda88ceb1f7db632ea5ae7a971260d313a161dcb6526f0068f49ce6",
+      "title": "챗GPT에 카드번호 못 넘긴다…일반·금융에이전트 분리한 결제 표준 가동",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20270101073504",
+      "published_at": "2027-01-01T07:54:30+09:00",
+      "summary": "[지디넷코리아]인공지능(AI) 비서가 소비자를 대신해 상품을 고르고 결제까지 마치는 ‘에이전틱 커머스’ 시대를 앞두고, 국내 금융권이 글로벌 빅테크와 외부 플랫폼의 결제 시장 종속을 막기 위한 구조적 방어선을 꺼내 들었다. 외부 일반 AI 에이전트 역할은 상품 탐색·추천으로 선을 긋고, 실제 결제 지시와 금융정보 처리는 금융회사가 운영하는 ‘금융 에이전트’가 전담하도록 이원화하는 방식이다.1일 금융권에 따르면 금융결제원은 12월 30일 열린 ‘민관합동 금융권 AX 추진단’ 1차 회의에서 이 같은 내용의 ‘K-Agent 결제 프로토콜 운영 방안’을 공개했다. 해외처럼 빅테크나 글로벌 결제사업자가 각자 개별 프로토콜을 주도할 경우, 국내 지급수단과 거래 데이터 통제권이 외부 사업자에 종속되고 금융사별 중복 연동 비용과 분쟁 처리 지연이 발생할 수 있다는 문제의식에서 출발한 공동 대응책이다. K-Agent 프로토콜의 핵심은 거래 주체의 철저한 역할 분리다. 소비자 구매 의사에 맞춰 상품…",
+      "category_score": 98,
+      "score_reason": "AI 에이전트의 실생활 결제 도입에 따른 금융권의 대응 체계 구축은 결제/커머스 시장의 패러다임을 바꿀 핵심 신호임.",
+      "keywords": [
+        "AI 에이전트",
+        "결제 프로토콜",
+        "에이전틱 커머스"
+      ],
+      "planning_insight": "AI 에이전트가 상품 탐색을 주도하는 환경에서 브랜드는 '에이전트 친화적 정보 구조'를 갖추고, 금융 결제 서비스와의 원활한 연동을 위한 인터페이스 권한 전략을 선제적으로 수립해야 함.",
+      "integrated_score": 96,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "금융권의 ‘K-Agent 결제 프로토콜’ 도입으로 AI 에이전트의 커머스 결제 역할 이원화 본격화",
+      "importance_reason": "AI 에이전트가 단순 정보 추천을 넘어 실질적인 결제 권한을 갖는 시대에 진입함에 따라, 금융 인프라와 콘텐츠 플랫폼 간의 관계 재정의가 시급함."
+    },
+    {
+      "rank": 2,
+      "id": "3a1a92209b5ed593d99de52dfde2a419bada18f1bc2f46a709db60921e3ac7e8",
+      "title": "NIA, 내년 12대 AI·디지털 트렌드 제시…AI 에이전트가 일과 일상 바꾼다",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261231153009",
+      "published_at": "2026-12-31T15:30:18+09:00",
+      "summary": "[지디넷코리아]내년에는 인공지능(AI) 에이전트가 기업과 공공기관 업무부터 소비자 거래, 연구개발까지 맡는 일이 늘면서 사람의 승인과 검토가 필요한 범위와 책임 소재를 정하는 일이 주요 과제로 떠오를 전망이다.한국지능정보사회진흥원(NIA)은 31일 올해 AI·디지털 분야 주요 변화를 분석하고 내년 전망을 담은 'NIA가 전망한 2027년 12대 AI·디지털 트렌드' 보고서를 발간했다.올해 12대 트렌드 중 하나였던 AI 에이전트는 내년에는 AI 활용 성과와 업무 체계, 일자리, 소비, 연구개발, 보안 등 6개 분야에 걸쳐 변화를 이끌 핵심 기술로 꼽혔다.NIA는 AI 에이전트가 직접 업무를 수행하는 과정에서 잘못된 판단이 실제 피해로 이어질 수 있는 만큼 분야별로 신뢰성을 확보하는 일이 중요해질 것으로 내다봤다.기업과 공공기관은 AI가 처리한 업무를 사람이 어느 단계에서 검토하고 승인할지 정해야 한다. 소비자가 상품 검색부터 거래까지 AI에 맡길 경우 상품 추천의 공정성과 거래 안…",
+      "category_score": 95,
+      "score_reason": "범국가적 AI 에이전트 확산에 따른 업무/일상의 구조적 변화를 예측하고 있어 향후 모든 콘텐츠 기획의 기준이 될 정보임.",
+      "keywords": [
+        "AI 에이전트",
+        "2027 디지털 트렌드",
+        "AO(Agent Optimization)"
+      ],
+      "planning_insight": "검색 결과 페이지 상단 노출을 위한 SEO에서 AI 모델의 추천 알고리즘에 선택되기 위한 '에이전트 가시성 최적화(AO)'로 콘텐츠 전략을 즉시 전환해야 함.",
+      "integrated_score": 94,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "NIA가 제시한 2027년 12대 디지털 트렌드 핵심은 'AI 에이전트의 일상 점유와 신뢰성 확보'",
+      "importance_reason": "국가적 차원에서 AI 에이전트가 일상 업무의 중심이 될 것으로 전망함에 따라 기존의 검색 엔진 최적화(SEO)를 넘어서는 새로운 마케팅 프레임워크가 필요함."
+    },
+    {
+      "rank": 3,
+      "id": "da3b7b0ab2dd0649aff7dbc5035f82dce36dd8a3757d2cac0e657c8a117fb5ab",
+      "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.45621",
+      "published_at": "2026-12-30T14:00:00+09:00",
+      "summary": "arXiv:2612.45621v1 Announce Type: new Abstract: When an AI answer engine composes an answer from several retrieved sources, the order in which those sources sit in the model's context may affect which ones it cites. For answer engine optimization (AEO) and generative engine optimization (GEO) this context slot is often confused with search rank. We measure the slot prior directly, in a controlled setting: a field of six candidate sources drawn from 24 synthetic entities, with nothing to tell th…",
+      "category_score": 92,
+      "score_reason": "검색 증강 생성(RAG) 환경에서 컨텍스트 내 소스 순서가 모델의 선택에 미치는 영향력을 분석하여, GEO/AEO 전략에 직접적인 가이드를 제공함.",
+      "keywords": [
+        "RAG",
+        "GEO",
+        "검색엔진최적화"
+      ],
+      "planning_insight": "AI 검색 답변에 우리 콘텐츠를 더 효과적으로 반영시키기 위해, 컨텍스트 슬롯 우선순위를 고려한 구조화된 데이터 제공과 핵심 정보의 선제 배치 전략을 수립해야 함.",
+      "integrated_score": 91,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 22,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "RAG 환경에서 컨텍스트 내 소스 배치 순서가 생성형 검색 결과에 미치는 영향 분석",
+      "importance_reason": "생성형 AI가 답변을 구성할 때 소스의 순서가 인용률에 결정적 영향을 미침을 실증한 연구로, GEO(Generative Engine Optimization)의 구체적인 가이드라인을 제공함."
+    },
+    {
+      "rank": 4,
+      "id": "a409ad6390cea59fee28bdd66c9689d73d42d899dbd266b67c5a6d98b436b986",
+      "title": "'피지컬 AI'로 옮겨붙은 칩 전쟁…온디바이스·로보틱스 반도체 각축전",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261231190353",
+      "published_at": "2027-01-01T08:00:03+09:00",
+      "summary": "[지디넷코리아]인공지능(AI) 활용범위가 클라우드 학습·추론에서 물리적 기기로 넓어지면서 반도체 업계 시선이 '피지컬 AI'로 향하고 있다. 휴머노이드 로봇과 스마트 가전, 자율주행차 등 완제품 경쟁 이면에서 실시간 연산과 전력 효율을 책임지는 칩 확보전이 새해 벽두부터 본격화되는 양상이다.1일 업계에 따르면 6일(현지시간) 미국 라스베이거스에서 개막하는 CES 2027을 앞두고 글로벌 칩 제조사들이 로보틱스·온디바이스 플랫폼 공개를 예고하고 있다.주요 반도체 기업은 현장 센서 데이터를 즉시 처리하면서도 발열과 소비전력을 낮추는 데 초점을 맞추고 있다. 퀄컴은 크리스티아노 아몬 최고경영자(CEO) 주도로 최대 700TOPS(초당 테라 연산) 성능을 지원하는 로보틱스 전용 칩 '드래곤윙 IQ10' 등 피지컬 AI 라인업을 전면에 내세웠다. 다중 카메라·라이다·관성측정장치(IMU) 입력을 한 번에 묶어 처리하는 구조가 핵심이다. 데이터센터 서버가 맡던 AI 연산을 개별 기기에서 직접…",
+      "category_score": 92,
+      "score_reason": "소프트웨어 AI를 넘어 물리적 기기(피지컬 AI)로 시장의 무게중심이 이동하는 신호로, 기술/산업의 거시적 변화를 보여줌.",
+      "keywords": [
+        "피지컬 AI",
+        "온디바이스",
+        "로보틱스"
+      ],
+      "planning_insight": "물리적 공간과 연동되는 서비스 경험을 가상 데이터 기반의 스토리텔링으로 풀어내고, 온디바이스 AI 환경에서 콘텐츠가 실시간으로 사용자에게 최적화되는 경험 설계 필요.",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "CES 2027을 앞두고 '피지컬 AI'와 로보틱스 반도체 시장으로의 기술 무게중심 이동",
+      "importance_reason": "소프트웨어 AI에서 물리적 기기(하드웨어)를 제어하는 AI로의 진화는 가전, 로봇 등 제조 기반 마케팅 콘텐츠의 기획 방향을 완전히 바꿀 중대한 신호임."
+    },
+    {
+      "rank": 5,
+      "id": "bc3aacfb0a2c589dd31f586a336d32a09615980445172f4624313b59fcf63c4a",
+      "title": "요기요 앱 안 켜도 음식 주문…AI 에이전트 '피클'과 맞손",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261231124101",
+      "published_at": "2026-12-31T12:50:27+09:00",
+      "summary": "[지디넷코리아]배달앱을 직접 실행하지 않고 인공지능(AI)과 대화하는 것만으로 음식을 주문할 수 있게 된다. 요기요가 개인용 AI 에이전트와 주문·결제 시스템을 연결해 외부 플랫폼에서도 배달 서비스를 이용할 수 있는 환경을 구축한다.요기요 운영사 위대한상상은 개인용 AI 에이전트 기업 피클과 AI 서비스 구축 및 연계를 위한 업무협약을 체결했다고 31일 밝혔다.피클은 이용자를 대신해 일상 업무를 수행하는 AI 에이전트다. 지난 10월 국내 베타 서비스를 시작한 이후 약 2개월 만에 월간 활성 이용자 수(MAU) 100만명을 넘어섰다.양사는 이용자가 피클에 배달 지역과 예산, 먹고 싶은 음식 등을 입력하면 요기요 입점 매장과 메뉴를 추천받고 주문까지 할 수 있도록 서비스를 개발할 계획이다.주문 정보와 결제수단을 연결하는 방안도 검토한다. AI가 주문을 진행하더라도 최종 주문과 결제에 앞서 이용자가 직접 내용을 확인하고 승인하도록 할 방침이다.요기요는 피클뿐 아니라 피클과 제휴 관계를…",
+      "category_score": 86,
+      "score_reason": "플랫폼의 경계가 무너지는 '에이전틱 커머스'의 실질적 구현 사례로, O2O 서비스의 미래 모델을 제시함.",
+      "keywords": [
+        "AI 에이전트",
+        "커머스",
+        "플랫폼"
+      ],
+      "planning_insight": "이 항목은 AI 에이전트, 커머스, 플랫폼 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 62,
+      "criteria_scores": {
+        "content_strategy": 14,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 7,
+        "market_consumer_impact": 16
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성"
+      ],
+      "one_line_summary": "[지디넷코리아]배달앱을 직접 실행하지 않고 인공지능(AI)과 대화하는 것만으로 음식을 주문할 수 있게 된다. 요기요가 개인용 AI 에이전트와 주문·결제 시스템을 연결해 외부 플랫폼에서도 배달 서비스를 이용할 수 있는…",
+      "importance_reason": "AI 에이전트, 커머스, 플랫폼 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 96,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "당근 기술블로그"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 22,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 21,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "model",
+      "count": 16,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "NYT Technology",
+        "arXiv cs.CL"
+      ]
+    },
+    {
+      "keyword": "UI",
+      "count": 10,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "NYT Technology",
+        "arXiv cs.CL",
+        "당근 기술블로그"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "AI 에이전트의 일상 확산에 따른 인프라(금융 결제), 정책(데이터 플랫폼), 그리고 기업 내부 운영(검증 시스템) 전략이 핵심 의제로 급부상함.",
+    "검색 시장은 SEO에서 GEO(생성형 검색)와 AO(에이전트 최적화) 중심의 정보 배치 전략으로 급격히 재편되고 있음.",
+    "소프트웨어 AI를 넘어 물리적 기기(피지컬 AI)와 데이터의 안정적 처리가 플랫폼 비즈니스의 경쟁력을 결정짓는 신호로 포착됨."
+  ],
+  "method": "gemini",
+  "fallback_used": false,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "gemini",
+    "ai_data": "gemini"
+  }
+}
