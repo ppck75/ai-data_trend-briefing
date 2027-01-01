@@ -1,0 +1,507 @@
+{
+  "briefing_date": "2027-01-02",
+  "generated_at": "2027-01-02T01:52:30.572554+09:00",
+  "source_total": 200,
+  "category_counts": {
+    "news": 178,
+    "tech_blog": 2,
+    "ai_data": 20
+  },
+  "category_top5": {
+    "news": [
+      {
+        "rank": 1,
+        "id": "21460866bcda88ceb1f7db632ea5ae7a971260d313a161dcb6526f0068f49ce6",
+        "title": "챗GPT에 카드번호 못 넘긴다…일반·금융에이전트 분리한 결제 표준 가동",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20270101073504",
+        "published_at": "2027-01-01T07:54:30+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 비서가 소비자를 대신해 상품을 고르고 결제까지 마치는 ‘에이전틱 커머스’ 시대를 앞두고, 국내 금융권이 글로벌 빅테크와 외부 플랫폼의 결제 시장 종속을 막기 위한 구조적 방어선을 꺼내 들었다. 외부 일반 AI 에이전트 역할은 상품 탐색·추천으로 선을 긋고, 실제 결제 지시와 금융정보 처리는 금융회사가 운영하는 ‘금융 에이전트’가 전담하도록 이원화하는 방식이다.1일 금융권에 따르면 금융결제원은 12월 30일 열린 ‘민관합동 금융권 AX 추진단’ 1차 회의에서 이 같은 내용의 ‘K-Agent 결제 프로토콜 운영 방안’을 공개했다. 해외처럼 빅테크나 글로벌 결제사업자가 각자 개별 프로토콜을 주도할 경우, 국내 지급수단과 거래 데이터 통제권이 외부 사업자에 종속되고 금융사별 중복 연동 비용과 분쟁 처리 지연이 발생할 수 있다는 문제의식에서 출발한 공동 대응책이다. K-Agent 프로토콜의 핵심은 거래 주체의 철저한 역할 분리다. 소비자 구매 의사에 맞춰 상품…",
+        "category_score": 98,
+        "score_reason": "AI 에이전트 커머스의 본격화와 이를 방어하기 위한 금융권의 표준 프로토콜 도입은 플랫폼 비즈니스의 구조적 변화를 예고하는 핵심 신호임.",
+        "keywords": [
+          "AI 에이전트",
+          "커머스",
+          "금융",
+          "결제 프로토콜"
+        ],
+        "planning_insight": "AI 에이전트가 소비의 주도권을 갖게 됨에 따라, 결제 데이터 주권을 확보하기 위한 기업 간 합종연횡과 표준 선점 전략이 향후 마케팅/플랫폼 콘텐츠의 핵심이 될 것임."
+      },
+      {
+        "rank": 2,
+        "id": "a409ad6390cea59fee28bdd66c9689d73d42d899dbd266b67c5a6d98b436b986",
+        "title": "'피지컬 AI'로 옮겨붙은 칩 전쟁…온디바이스·로보틱스 반도체 각축전",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261231190353",
+        "published_at": "2027-01-01T08:00:03+09:00",
+        "summary": "[지디넷코리아]인공지능(AI) 활용범위가 클라우드 학습·추론에서 물리적 기기로 넓어지면서 반도체 업계 시선이 '피지컬 AI'로 향하고 있다. 휴머노이드 로봇과 스마트 가전, 자율주행차 등 완제품 경쟁 이면에서 실시간 연산과 전력 효율을 책임지는 칩 확보전이 새해 벽두부터 본격화되는 양상이다.1일 업계에 따르면 6일(현지시간) 미국 라스베이거스에서 개막하는 CES 2027을 앞두고 글로벌 칩 제조사들이 로보틱스·온디바이스 플랫폼 공개를 예고하고 있다.주요 반도체 기업은 현장 센서 데이터를 즉시 처리하면서도 발열과 소비전력을 낮추는 데 초점을 맞추고 있다. 퀄컴은 크리스티아노 아몬 최고경영자(CEO) 주도로 최대 700TOPS(초당 테라 연산) 성능을 지원하는 로보틱스 전용 칩 '드래곤윙 IQ10' 등 피지컬 AI 라인업을 전면에 내세웠다. 다중 카메라·라이다·관성측정장치(IMU) 입력을 한 번에 묶어 처리하는 구조가 핵심이다. 데이터센터 서버가 맡던 AI 연산을 개별 기기에서 직접…",
+        "category_score": 95,
+        "score_reason": "AI가 클라우드를 넘어 '피지컬 AI'로 확장되는 현상은 로보틱스, 온디바이스, 반도체 산업 전체의 판도를 바꾸는 메가 트렌드임.",
+        "keywords": [
+          "피지컬 AI",
+          "온디바이스",
+          "반도체",
+          "로보틱스"
+        ],
+        "planning_insight": "물리적 공간과 데이터를 결합하는 AI 모델의 비중이 커짐에 따라, 하드웨어 제조사가 AI 플랫폼화되는 과정에서의 사용자 경험(UX) 변화에 주목해야 함."
+      },
+      {
+        "rank": 3,
+        "id": "707ae7df140cbc55b912b276d770c25561605570d9745d9e555f0339b6c1d958",
+        "title": "안랩·구글 등 국내외 11대 기업이 본 2027년 보안 전망",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261231193136",
+        "published_at": "2027-01-01T09:15:16+09:00",
+        "summary": "[지디넷코리아]인공지능(AI)이 사이버 공격 조력자를 넘어 공격 과정에 직접 참여하는 주체로 진화하고 있다. 공격 대상 탐색, 취약점 분석, 침투 경로 결정, 정보 탈취를 AI 에이전트가 수행하면서 공격 속도와 규모가 달라지고 있다. 소프트웨어 공급망 공격은 개발 도구와 오픈소스뿐 아니라 클라우드 계정, 외부 서비스 연동, 응용프로그램 인터페이스(API)로 확대될 전망이다. 공격 대상도 디지털 시스템에 머물지 않는다. AI가 생산설비, 물류, 스마트빌딩 등 물리적 자산과 연결되면서 사이버 침해가 산업 현장의 가동 중단과 안전 문제로 이어질 수 있다. 작년에는 앤트로픽이 만든 범용AI 미토스가 등장해 세계 보안판을 흔들었다. 새해는 어떤 AI가 등장하며 그에 따라 보안판이 어떤 영향을 받을까. 특히 새해는 AI가 스스로 오류를 진단하고, 훈련 시스템을 개선하며, 분석까지 진행하는 자동화 모델을 만드는 RSI(Recursive Self-Improvement)가 등장하리라 예상된다. 정…",
+        "category_score": 92,
+        "score_reason": "AI 에이전트가 공격 주체가 되는 사이버 보안의 진화는 기업이 AI를 도입할 때 겪게 될 가장 큰 리스크이자 필수적인 비즈니스 인프라임.",
+        "keywords": [
+          "AI 에이전트",
+          "사이버 보안",
+          "리스크 관리"
+        ],
+        "planning_insight": "AI 도입 시 '안전(Safety)'이 단순한 기술적 과제를 넘어 고객 신뢰를 구축하는 마케팅 커뮤니케이션의 핵심 경쟁력으로 부상할 것임."
+      },
+      {
+        "rank": 4,
+        "id": "1ec352430a8b24f01e0cfc9b633458061a1ef3fd5ba074a85e5abf317d237b64",
+        "title": "AI가 멋대로 결제·계약 못하게…카카오, AI 에이전트 안전 기준 강화",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261231125628",
+        "published_at": "2026-12-31T13:00:19+09:00",
+        "summary": "[지디넷코리아]카카오가 이용자를 대신해 업무를 수행하는 인공지능(AI) 에이전트의 권한과 행동 범위를 제한하는 기준을 마련했다. AI가 결제나 계약, 데이터 삭제 등 실행 이후 되돌리기 어려운 작업을 수행할 때는 반드시 사람의 승인을 거치도록 했다.카카오는 새로운 AI 윤리 원칙과 이행 체계, 계열사별 기술윤리 활동 등을 담은 '2026 카카오 그룹 AI·기술윤리 보고서'를 발간했다고 31일 밝혔다.카카오는 AI 에이전트의 등장으로 AI가 직접 판단하고 행동하는 영역이 넓어지면서 기존 윤리 기준을 구체화할 필요가 있다고 판단했다. 이에 AI 안전과 법률, 아동권리, 국제 정책 분야 외부 전문가 7명과 함께 새로운 AI 윤리 원칙 'SPIRIT'과 이행 체계 'NORMA'를 마련했다.카카오는 지난 11월부터 외부에 출시하는 AI 서비스에 새로운 윤리 기준을 반영한 체크리스트를 적용하고 있다.AI 에이전트를 개발할 때는 해당 에이전트의 개발 목적과 부여된 권한, 자율성 수준, 외부 시…",
+        "category_score": 89,
+        "score_reason": "AI 에이전트가 인간을 대신해 결제/계약까지 수행하는 상황에서의 안전 가이드라인 수립은 'AI 에이전트 사회'로 진입하는 전환점임.",
+        "keywords": [
+          "AI 윤리",
+          "AI 에이전트",
+          "안전 기준",
+          "카카오"
+        ],
+        "planning_insight": "AI 권한 위임의 적정선에 대한 사회적 합의가 도출되는 과정에서 기업은 자체적인 윤리 체계를 구축하고 이를 콘텐츠화하여 브랜드 이미지를 강화할 기회임."
+      },
+      {
+        "rank": 5,
+        "id": "03581ec8593044e894370f10cddc0c97ff631c4ab15bc43a4e05d764b0c46c11",
+        "title": "美 캘리포니아, 16세 미만 SNS 맞춤 추천·자동재생 금지",
+        "source": "ZDNet Korea",
+        "group": "news",
+        "category": "tech_news",
+        "url": "https://zdnet.co.kr/view/?no=20261231121231",
+        "published_at": "2026-12-31T12:12:31+09:00",
+        "summary": "[지디넷코리아]미국 캘리포니아주에서 새해 1월1일부터 16세 미만 청소년을 대상으로 한 SNS 개인 맞춤형 콘텐츠 추천과 동영상 자동재생이 금지된다. 구글과 메타, 틱톡이 법 시행을 막기 위해 제기한 가처분 신청이 기각됐다.30일(현지시간) 로이터통신에 따르면 미국 캘리포니아주 새너제이 연방법원의 에드워드 다빌라 판사는 청소년 SNS 중독 방지를 위한 주법(AB1709)의 일부 조항 시행을 중단해달라는 빅테크 기업들의 신청을 기각했다.개빈 뉴섬 캘리포니아 주지사가 지난 9월10일 서명한 이 법은 이용자의 서비스 체류를 극대화하기 위해 강박적인 이용을 유도하는 기능을 16세 미만 청소년에게 제공하지 못하도록 규정했다.이용자의 시청 이력이나 기기 정보 등을 토대로 콘텐츠를 추천하거나 노출 순서를 결정하는 알고리즘과 동영상 자동재생이 대표적인 규제 대상이다.청소년이 직접 구독한 창작자의 콘텐츠를 다른 개인정보에 기반한 추천 없이 보여주거나 이용자끼리 주고받는 개인 메시지는 규제 대상에서…",
+        "category_score": 86,
+        "score_reason": "청소년 SNS 중독 방지 법안 시행은 빅테크의 콘텐츠 추천/자동재생 알고리즘에 대한 규제의 시작으로, 플랫폼 광고/콘텐츠 전략에 직접적 변화를 야기함.",
+        "keywords": [
+          "SNS",
+          "플랫폼",
+          "알고리즘 규제",
+          "소비자 행동"
+        ],
+        "planning_insight": "알고리즘 기반의 강력한 콘텐츠 푸시 전략이 법적 제약을 받게 됨에 따라, 체류 시간 극대화보다는 '자발적 참여'를 유도하는 질 높은 콘텐츠 중심으로 전략 선회가 필요함."
+      }
+    ],
+    "tech_blog": [
+      {
+        "rank": 1,
+        "id": "ed055c787a2e654b91bf8f3a3fdb56178f6bd821b7084aab642c85d4fd5be3a6",
+        "title": "잘 돌고 있다면서요? 당근의 MySQL CDC 재구축기",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/%EC%9E%98-%EB%8F%8C%EA%B3%A0-%EC%9E%88%EB%8B%A4%EB%A9%B4%EC%84%9C%EC%9A%94-%EB%8B%B9%EA%B7%BC%EC%9D%98-mysql-cdc-%EC%9E%AC%EA%B5%AC%EC%B6%95%EA%B8%B0-e16cd7abe752",
+        "published_at": "2026-12-30T18:24:20+09:00",
+        "summary": "AI Generated Image 안녕하세요, 당근 데이터 가치화 팀의 Software Engineer, Data 다니엘레예요. 작년에 MongoDB CDC 구축기 를 썼는데, 올해는 MySQL CDC를 Flink 기반으로 재구축했어요. 계기는 반복되던 장애였어요. 예를 들어 올해 9월에는 광고 DB에서 테이블 하나의 구조가 바뀌었는데, 그 변경을 따라가지 못한 MySQL CDC가 멈추면서 같은 DB의 다른 테이블까지 모두 갱신이 멈췄어요. CDC는 이 장애처럼 예상하지 못한 변수 하나로도 쉽게 고장 나는 섬세한 파이프라인이에요. 그래서 재구축하는 동안 시행착오를 많이 거쳤는데, 그중 가장 까다로웠던 건 잡이 멈추는 문제가 아니라 멈추지 않고 잘못된 데이터가 흘러들어오는 문제였어요. 파이프라인이 잘 돌고 있다는 것과 데이터가 정확하다는 것은 다른 이야기예요. 이 글에서는 Flink CDC 안에서 잡이 실패하지 않은 채 데이터가 달라지는 순간들과, 그렇게 모은 변경 내역을 BigQu…",
+        "category_score": 75,
+        "score_reason": "플랫폼의 데이터 정합성을 유지하기 위한 인프라 재구축 사례로, 데이터 파이프라인의 안정성이 서비스 데이터 활용 및 추천 시스템의 기반이 됨을 명확히 보여줌. 중복 항목 중 국문 상세 버전임.",
+        "keywords": [
+          "데이터 파이프라인",
+          "CDC",
+          "플랫폼 안정성",
+          "Flink"
+        ],
+        "planning_insight": "실시간 서비스 데이터 파이프라인 구축 시 단일 장애점(SPOF)을 방지하는 아키텍처 설계는 고도화된 콘텐츠 추천 및 데이터 기반 서비스 기획의 필수 전제 조건임."
+      },
+      {
+        "rank": 2,
+        "id": "23dace3efcac426355b64f771bb55c3b070e841b5b857548c6edb485f6aa5d25",
+        "title": "“But the Job Is Running Fine”: Rebuilding MySQL CDC at Karrot",
+        "source": "당근 기술블로그",
+        "group": "tech_blog",
+        "category": "community_platform",
+        "url": "https://medium.com/daangn/but-the-job-is-running-fine-rebuilding-mysql-cdc-at-karrot-9f75b8105a8c",
+        "published_at": "2026-12-30T18:25:01+09:00",
+        "summary": "AI Generated Image Hi, I’m Daniele, a Software Engineer, Data on the Data Value team at Karrot. Last year I wrote about how we built CDC for MongoDB . This year we rebuilt our MySQL CDC pipeline on Flink. What pushed us to rebuild it was a string of recurring outages. In September, for example, someone changed the schema of a single table in our ads database. Our MySQL CDC couldn’t handle the change and stopped, and every other table in that database stopped updating along with it. As that outa…",
+        "category_score": 40,
+        "score_reason": "UI, AI 관련 신호가 있어 tech_blog 관점의 트렌드 후보로 볼 수 있습니다.",
+        "keywords": [
+          "UI",
+          "AI"
+        ],
+        "planning_insight": "이 항목은 UI, AI 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다."
+      }
+    ],
+    "ai_data": [
+      {
+        "rank": 1,
+        "id": "20b8a77fc86eddd48330ba33b2b4e7f72abe098902b61f5dc2cb5e03c2951549",
+        "title": "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.47363",
+        "published_at": "2026-12-31T14:00:00+09:00",
+        "summary": "arXiv:2612.47363v1 Announce Type: new Abstract: Practitioners across domains - healthcare, legal, finance, customer analytics - need topic models matched to their vocabulary and granularity, yet unsupervised methods produce generic labels while labeling every document with an LLM is expensive and non-deterministic. We present ATLAS, a system that combines unsupervised clustering with iterative LLM-guided refinement and distills the result into a compact, reusable T5 classifier. Three LLM-based…",
+        "category_score": 98,
+        "score_reason": "LLM을 활용한 고도화된 토픽 모델링 시스템으로, 콘텐츠 분석 및 인사이트 도출의 자동화를 직접적으로 해결함.",
+        "keywords": [
+          "LLM",
+          "데이터 분석",
+          "자동화",
+          "인사이트"
+        ],
+        "planning_insight": "범용적인 토픽 모델링의 한계를 넘어 특정 도메인에 최적화된 인사이트 추출 시스템을 구축하여 콘텐츠 전략의 효율을 극대화할 수 있음."
+      },
+      {
+        "rank": 2,
+        "id": "5f2d7b08e0c3bc0d74288b5dcb7216651810f026be31f52e5780bb6879ad5121",
+        "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.49230",
+        "published_at": "2027-01-01T14:00:00+09:00",
+        "summary": "arXiv:2612.49230v1 Announce Type: new Abstract: Reducing the number of input tokens a large language model must process is necessary to control inference cost and latency. Leading selective compressors such as LLMLingua-2 rely on a supervised token classifier that costs hundreds of milliseconds and several gigabytes of resident memory at every compression call. We propose TokenDSP, a training-free alternative that treats the contextual-embedding trajectory of a small frozen encoder as a multi-c…",
+        "category_score": 95,
+        "score_reason": "LLM 인프라 운영 비용과 지연 시간을 획기적으로 줄이는 프롬프트 압축 기술로, 실시간 콘텐츠 자동화 서비스 구현에 핵심적인 기술임.",
+        "keywords": [
+          "LLM",
+          "비용 최적화",
+          "프롬프트",
+          "인프라"
+        ],
+        "planning_insight": "실시간 대규모 콘텐츠 생성 서비스에서 토큰 효율성을 최적화하여 운영 비용을 절감하고 사용자 경험을 개선하는 전략적 도입이 필요함."
+      },
+      {
+        "rank": 3,
+        "id": "7d15add44f7105f35e5ae119b09c790e94e07c37921b19c1b90477c9486c64ad",
+        "title": "Answer Every Label at Once: One-Pass Multi-Label Classification with a Pre-Filled Answer Sheet",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.47496",
+        "published_at": "2026-12-31T14:00:00+09:00",
+        "summary": "arXiv:2612.47496v1 Announce Type: new Abstract: Multi-label classification asks one question with many options: which of K labels apply to a text? Without training data, a language model is usually asked about each option separately, in K forward passes, or it writes out the labels it picks, which gives no scores. We show that one ordinary forward pass suffices: after a prompt that lists the labels, we append one answer line per label, \"label: no\", and read the probability of \"yes\" at every col…",
+        "category_score": 92,
+        "score_reason": "단일 추론(One-Pass)으로 다중 라벨 분류를 수행하는 효율적인 방식은 대규모 콘텐츠 태깅 및 분류 시스템 구축 시 속도와 효율성을 대폭 개선함.",
+        "keywords": [
+          "데이터셋",
+          "분류 자동화",
+          "LLM",
+          "효율성"
+        ],
+        "planning_insight": "수천 개의 콘텐츠를 빠르게 태깅하거나 분류해야 하는 데이터 파이프라인에서 비용 대비 성능을 극대화할 수 있는 실무적 모델 구조임."
+      },
+      {
+        "rank": 4,
+        "id": "f0a370e4f53c20339338f74fd29a2c3de1371f167656dd8a4544fb83e323f597",
+        "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.47438",
+        "published_at": "2026-12-31T14:00:00+09:00",
+        "summary": "arXiv:2612.47438v1 Announce Type: new Abstract: Before consequential steps, many LLM agents ask for user approval by showing the pending action alongside a short summary. Does this summary tell the user when to stop? An audit of 19 deployed products shows that approval fields ask what an action does or why it is needed, never for problems encountered. We introduce SignoffBench, 240 paired scenarios with identical tasks, tool traces, and pending actions, differing in one tool output that decides…",
+        "category_score": 89,
+        "score_reason": "LLM 에이전트의 사용자 승인 절차(Signoff)에 대한 실증적 분석으로, 신뢰성 있는 자동화 워크플로우 기획에 필수적인 인사이트를 제공함.",
+        "keywords": [
+          "AI 에이전트",
+          "UX",
+          "사용자 신뢰",
+          "워크플로우"
+        ],
+        "planning_insight": "AI 자동화 프로세스에서 사용자가 의사결정을 내릴 수 있도록 돕는 적절한 정보를 제공하는 '설명 가능한 인터페이스' 설계가 필수적임."
+      },
+      {
+        "rank": 5,
+        "id": "61834c2f6b37ba581039215e660370cc45cfaa48af9de4f8cb60d2228f872ece",
+        "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.47240",
+        "published_at": "2026-12-31T14:00:00+09:00",
+        "summary": "arXiv:2612.47240v1 Announce Type: new Abstract: We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that learns how far each token's hidden st…",
+        "category_score": 86,
+        "score_reason": "연산량을 유연하게 조정 가능한 순환형 모델 구조는 가변적인 서비스 요구사항에 대응할 수 있는 경량화 모델 전략을 제시함.",
+        "keywords": [
+          "경량화 모델",
+          "오픈소스",
+          "인프라",
+          "성능 최적화"
+        ],
+        "planning_insight": "자원의 제약이 있는 환경에서 모델의 성능을 선택적으로 조절함으로써 서비스의 안정성과 확장성을 동시에 확보할 수 있는 기획적 대안임."
+      }
+    ]
+  },
+  "integrated_top5": [
+    {
+      "rank": 1,
+      "id": "21460866bcda88ceb1f7db632ea5ae7a971260d313a161dcb6526f0068f49ce6",
+      "title": "챗GPT에 카드번호 못 넘긴다…일반·금융에이전트 분리한 결제 표준 가동",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20270101073504",
+      "published_at": "2027-01-01T07:54:30+09:00",
+      "summary": "[지디넷코리아]인공지능(AI) 비서가 소비자를 대신해 상품을 고르고 결제까지 마치는 ‘에이전틱 커머스’ 시대를 앞두고, 국내 금융권이 글로벌 빅테크와 외부 플랫폼의 결제 시장 종속을 막기 위한 구조적 방어선을 꺼내 들었다. 외부 일반 AI 에이전트 역할은 상품 탐색·추천으로 선을 긋고, 실제 결제 지시와 금융정보 처리는 금융회사가 운영하는 ‘금융 에이전트’가 전담하도록 이원화하는 방식이다.1일 금융권에 따르면 금융결제원은 12월 30일 열린 ‘민관합동 금융권 AX 추진단’ 1차 회의에서 이 같은 내용의 ‘K-Agent 결제 프로토콜 운영 방안’을 공개했다. 해외처럼 빅테크나 글로벌 결제사업자가 각자 개별 프로토콜을 주도할 경우, 국내 지급수단과 거래 데이터 통제권이 외부 사업자에 종속되고 금융사별 중복 연동 비용과 분쟁 처리 지연이 발생할 수 있다는 문제의식에서 출발한 공동 대응책이다. K-Agent 프로토콜의 핵심은 거래 주체의 철저한 역할 분리다. 소비자 구매 의사에 맞춰 상품…",
+      "category_score": 98,
+      "score_reason": "AI 에이전트 커머스의 본격화와 이를 방어하기 위한 금융권의 표준 프로토콜 도입은 플랫폼 비즈니스의 구조적 변화를 예고하는 핵심 신호임.",
+      "keywords": [
+        "AI 에이전트",
+        "커머스",
+        "데이터 주권",
+        "결제 표준"
+      ],
+      "planning_insight": "AI 에이전트가 소비의 주체로 부상함에 따라, 향후 서비스 기획 시 결제 데이터 통제권과 연동 프로토콜을 고려한 마케팅 전략 수립이 필수적임.",
+      "integrated_score": 96,
+      "criteria_scores": {
+        "content_strategy": 24,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "금융권의 AI 에이전트 결제 표준화 도입을 통한 플랫폼 비즈니스 주도권 경쟁 시작",
+      "importance_reason": "AI 에이전틱 커머스 시대의 핵심인 결제 프로세스에서의 데이터 주권과 안전을 선점하려는 산업계의 실질적 대응이 시작됨."
+    },
+    {
+      "rank": 2,
+      "id": "a409ad6390cea59fee28bdd66c9689d73d42d899dbd266b67c5a6d98b436b986",
+      "title": "'피지컬 AI'로 옮겨붙은 칩 전쟁…온디바이스·로보틱스 반도체 각축전",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261231190353",
+      "published_at": "2027-01-01T08:00:03+09:00",
+      "summary": "[지디넷코리아]인공지능(AI) 활용범위가 클라우드 학습·추론에서 물리적 기기로 넓어지면서 반도체 업계 시선이 '피지컬 AI'로 향하고 있다. 휴머노이드 로봇과 스마트 가전, 자율주행차 등 완제품 경쟁 이면에서 실시간 연산과 전력 효율을 책임지는 칩 확보전이 새해 벽두부터 본격화되는 양상이다.1일 업계에 따르면 6일(현지시간) 미국 라스베이거스에서 개막하는 CES 2027을 앞두고 글로벌 칩 제조사들이 로보틱스·온디바이스 플랫폼 공개를 예고하고 있다.주요 반도체 기업은 현장 센서 데이터를 즉시 처리하면서도 발열과 소비전력을 낮추는 데 초점을 맞추고 있다. 퀄컴은 크리스티아노 아몬 최고경영자(CEO) 주도로 최대 700TOPS(초당 테라 연산) 성능을 지원하는 로보틱스 전용 칩 '드래곤윙 IQ10' 등 피지컬 AI 라인업을 전면에 내세웠다. 다중 카메라·라이다·관성측정장치(IMU) 입력을 한 번에 묶어 처리하는 구조가 핵심이다. 데이터센터 서버가 맡던 AI 연산을 개별 기기에서 직접…",
+      "category_score": 95,
+      "score_reason": "AI가 클라우드를 넘어 '피지컬 AI'로 확장되는 현상은 로보틱스, 온디바이스, 반도체 산업 전체의 판도를 바꾸는 메가 트렌드임.",
+      "keywords": [
+        "피지컬 AI",
+        "온디바이스",
+        "반도체",
+        "로보틱스"
+      ],
+      "planning_insight": "물리적 공간과 데이터를 결합하는 AI UX 설계가 중요해짐에 따라, 기기 간 연결성을 강조한 체험형 콘텐츠 기획이 필요함.",
+      "integrated_score": 93,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 24,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "클라우드에서 물리적 공간으로 이동하는 AI 트렌드: 피지컬 AI 시대의 칩 경쟁",
+      "importance_reason": "AI의 적용 범위가 소프트웨어 기반에서 하드웨어 및 실시간 물리 공간으로 확장되는 거대한 기술 흐름을 보여줌."
+    },
+    {
+      "rank": 3,
+      "id": "03581ec8593044e894370f10cddc0c97ff631c4ab15bc43a4e05d764b0c46c11",
+      "title": "美 캘리포니아, 16세 미만 SNS 맞춤 추천·자동재생 금지",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261231121231",
+      "published_at": "2026-12-31T12:12:31+09:00",
+      "summary": "[지디넷코리아]미국 캘리포니아주에서 새해 1월1일부터 16세 미만 청소년을 대상으로 한 SNS 개인 맞춤형 콘텐츠 추천과 동영상 자동재생이 금지된다. 구글과 메타, 틱톡이 법 시행을 막기 위해 제기한 가처분 신청이 기각됐다.30일(현지시간) 로이터통신에 따르면 미국 캘리포니아주 새너제이 연방법원의 에드워드 다빌라 판사는 청소년 SNS 중독 방지를 위한 주법(AB1709)의 일부 조항 시행을 중단해달라는 빅테크 기업들의 신청을 기각했다.개빈 뉴섬 캘리포니아 주지사가 지난 9월10일 서명한 이 법은 이용자의 서비스 체류를 극대화하기 위해 강박적인 이용을 유도하는 기능을 16세 미만 청소년에게 제공하지 못하도록 규정했다.이용자의 시청 이력이나 기기 정보 등을 토대로 콘텐츠를 추천하거나 노출 순서를 결정하는 알고리즘과 동영상 자동재생이 대표적인 규제 대상이다.청소년이 직접 구독한 창작자의 콘텐츠를 다른 개인정보에 기반한 추천 없이 보여주거나 이용자끼리 주고받는 개인 메시지는 규제 대상에서…",
+      "category_score": 86,
+      "score_reason": "청소년 SNS 중독 방지 법안 시행은 빅테크의 콘텐츠 추천/자동재생 알고리즘에 대한 규제의 시작으로, 플랫폼 광고/콘텐츠 전략에 직접적 변화를 야기함.",
+      "keywords": [
+        "SNS",
+        "알고리즘 규제",
+        "소비자 행동",
+        "콘텐츠 전략"
+      ],
+      "planning_insight": "푸시형 알고리즘 의존도를 낮추고, 사용자 자발성을 유도하는 콘텐츠와 커뮤니티 기반의 브랜드 빌딩 전략으로 전환해야 함.",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 23,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 22,
+        "market_consumer_impact": 22
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "미국 캘리포니아의 청소년 SNS 개인 맞춤형 추천 금지 시행과 플랫폼 광고 전략의 변화",
+      "importance_reason": "플랫폼 성장의 핵심이었던 '알고리즘 기반 개인화'가 법적 제약을 받기 시작하며 콘텐츠 마케팅 환경에 직접적인 타격을 줄 신호임."
+    },
+    {
+      "rank": 4,
+      "id": "5f2d7b08e0c3bc0d74288b5dcb7216651810f026be31f52e5780bb6879ad5121",
+      "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.49230",
+      "published_at": "2027-01-01T14:00:00+09:00",
+      "summary": "arXiv:2612.49230v1 Announce Type: new Abstract: Reducing the number of input tokens a large language model must process is necessary to control inference cost and latency. Leading selective compressors such as LLMLingua-2 rely on a supervised token classifier that costs hundreds of milliseconds and several gigabytes of resident memory at every compression call. We propose TokenDSP, a training-free alternative that treats the contextual-embedding trajectory of a small frozen encoder as a multi-c…",
+      "category_score": 95,
+      "score_reason": "LLM 인프라 운영 비용과 지연 시간을 획기적으로 줄이는 프롬프트 압축 기술로, 실시간 콘텐츠 자동화 서비스 구현에 핵심적인 기술임.",
+      "keywords": [
+        "LLM",
+        "비용 최적화",
+        "프롬프트 압축",
+        "인프라"
+      ],
+      "planning_insight": "실시간성 생성형 AI 콘텐츠 플랫폼 구축 시 도입하여 운영 효율성을 개선하고, 사용자 경험(응답 속도)을 대폭 향상할 수 있음.",
+      "integrated_score": 85,
+      "criteria_scores": {
+        "content_strategy": 21,
+        "trend_signal_timeliness": 21,
+        "ai_data_relevance": 23,
+        "market_consumer_impact": 20
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "실시간 LLM 서비스의 운영 비용과 지연 시간을 획기적으로 줄이는 훈련 불필요 프롬프트 압축 기술",
+      "importance_reason": "AI 콘텐츠 자동화 서비스의 수익성을 결정짓는 인프라 비용 문제를 해결하는 실무적 기술 돌파구임."
+    },
+    {
+      "rank": 5,
+      "id": "20b8a77fc86eddd48330ba33b2b4e7f72abe098902b61f5dc2cb5e03c2951549",
+      "title": "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights",
+      "source": "arXiv cs.CL",
+      "group": "ai_data",
+      "category": "llm_nlp_research",
+      "url": "https://arxiv.org/abs/2612.47363",
+      "published_at": "2026-12-31T14:00:00+09:00",
+      "summary": "arXiv:2612.47363v1 Announce Type: new Abstract: Practitioners across domains - healthcare, legal, finance, customer analytics - need topic models matched to their vocabulary and granularity, yet unsupervised methods produce generic labels while labeling every document with an LLM is expensive and non-deterministic. We present ATLAS, a system that combines unsupervised clustering with iterative LLM-guided refinement and distills the result into a compact, reusable T5 classifier. Three LLM-based…",
+      "category_score": 98,
+      "score_reason": "LLM을 활용한 고도화된 토픽 모델링 시스템으로, 콘텐츠 분석 및 인사이트 도출의 자동화를 직접적으로 해결함.",
+      "keywords": [
+        "LLM",
+        "데이터 분석",
+        "자동화",
+        "인사이트"
+      ],
+      "planning_insight": "이 항목은 LLM, 데이터 분석, 자동화 흐름과 연결되어 콘텐츠 기획 주제로 추가 확인할 가치가 있습니다.",
+      "integrated_score": 56,
+      "criteria_scores": {
+        "content_strategy": 10,
+        "trend_signal_timeliness": 18,
+        "ai_data_relevance": 20,
+        "market_consumer_impact": 8
+      },
+      "applied_criteria": [
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성"
+      ],
+      "one_line_summary": "arXiv:2612.47363v1 Announce Type: new Abstract: Practitioners across domains - healthcare, legal, finance, customer anal…",
+      "importance_reason": "LLM, 데이터 분석, 자동화 키워드를 중심으로 오늘의 콘텐츠·서비스 전략 흐름과 연결됩니다."
+    }
+  ],
+  "hot_keywords": [
+    {
+      "keyword": "AI",
+      "count": 99,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "BBC Technology",
+        "NYT Technology",
+        "ZDNet Korea",
+        "arXiv cs.CL",
+        "당근 기술블로그"
+      ]
+    },
+    {
+      "keyword": "데이터",
+      "count": 23,
+      "groups": [
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "당근 기술블로그",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "model",
+      "count": 16,
+      "groups": [
+        "ai_data",
+        "news"
+      ],
+      "sources": [
+        "NYT Technology",
+        "arXiv cs.CL"
+      ]
+    },
+    {
+      "keyword": "플랫폼",
+      "count": 14,
+      "groups": [
+        "news"
+      ],
+      "sources": [
+        "ZDNet Korea",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "keyword": "UI",
+      "count": 8,
+      "groups": [
+        "ai_data",
+        "news",
+        "tech_blog"
+      ],
+      "sources": [
+        "NYT Technology",
+        "arXiv cs.CL",
+        "당근 기술블로그"
+      ]
+    }
+  ],
+  "overall_summary": [
+    "AI 에이전트와 데이터 주권을 둘러싼 금융·기술 플랫폼 간의 표준 선점 및 통제권 경쟁이 가속화되고 있습니다.",
+    "알고리즘 추천 중심의 플랫폼 전략이 규제 환경에 직면하면서, 사용자 자발성과 안전성을 고려한 콘텐츠 기획으로의 변화가 요구됩니다.",
+    "LLM 인프라를 효율화하는 경량화/압축 기술과 특정 도메인 맞춤형 자동화 모델이 데이터 기반 의사결정의 핵심으로 부상하고 있습니다."
+  ],
+  "method": "gemini",
+  "fallback_used": false,
+  "gemini_call_count": 4,
+  "category_methods": {
+    "news": "gemini",
+    "tech_blog": "gemini",
+    "ai_data": "gemini"
+  }
+}
