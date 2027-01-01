@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:23:24.464614+09:00",
+  "updated_at": "2027-01-02T04:44:41.175415+09:00",
   "total_items": 200,
   "items": [
     {
@@ -2919,6 +2919,24 @@
       "planning_insight": ""
     },
     {
+      "id": "9a696bb5727082d528439221545820b611fe0a26fd03c78c2ceee7d753236e6b",
+      "source": "Hugging Face Blog",
+      "group": "ai_data",
+      "category": "open_source_ai",
+      "icon": "🤗",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "published_at": "2026-12-31T09:00:00+09:00",
+      "entry_updated_at": "2026-12-31T09:00:00+09:00",
+      "fetched_at": "2027-01-02T04:44:40.944705+09:00",
+      "language": "en",
+      "importance_weight": 0.9,
+      "importance_score": null,
+      "keywords": [],
+      "planning_insight": ""
+    },
+    {
       "id": "011d9575324d817e146f722a5e5fdf8e7b681024d89c8af8747c3cf997d2973b",
       "source": "매일경제 기업",
       "group": "news",
@@ -3577,24 +3595,6 @@
       "url": "https://www.mk.co.kr/news/business/12246353",
       "published_at": "2026-12-30T18:02:52+09:00",
       "entry_updated_at": "2026-12-30T18:02:52+09:00",
-      "fetched_at": "2026-12-30T20:31:50.000123+09:00",
-      "language": "ko",
-      "importance_weight": 0.85,
-      "importance_score": null,
-      "keywords": [],
-      "planning_insight": ""
-    },
-    {
-      "id": "46273fedbfd1f78ef7b1b6fa420c06277eda53d4bae271f0c3e513f9b09eb78a",
-      "source": "매일경제 기업",
-      "group": "news",
-      "category": "business",
-      "icon": "🏢",
-      "title": "삼양그룹, 반도체·바이오 소재 키워 화학사업 체질 바꾼다",
-      "summary": "삼양엔씨켐 2026년 3분기 매출 26.2% 증가 차세대 반도체 유리기판 PR 소재 개발 추진 바이오 소재 선박·의료 등 적용 분야 확대 프리미엄 이온교환수지 매출 비중 60% 수..",
-      "url": "https://www.mk.co.kr/news/business/12246352",
-      "published_at": "2026-12-30T17:59:36+09:00",
-      "entry_updated_at": "2026-12-30T17:59:36+09:00",
       "fetched_at": "2026-12-30T20:31:50.000123+09:00",
       "language": "ko",
       "importance_weight": 0.85,
