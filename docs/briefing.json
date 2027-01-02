@@ -1,6 +1,6 @@
 {
-  "briefing_date": "2027-01-02",
-  "generated_at": "2027-01-02T19:42:50.202346+09:00",
+  "briefing_date": "2027-01-03",
+  "generated_at": "2027-01-03T00:40:54.949852+09:00",
   "source_total": 200,
   "category_counts": {
     "news": 179,
@@ -20,13 +20,14 @@
         "published_at": "2027-01-01T07:54:30+09:00",
         "summary": "[지디넷코리아]인공지능(AI) 비서가 소비자를 대신해 상품을 고르고 결제까지 마치는 ‘에이전틱 커머스’ 시대를 앞두고, 국내 금융권이 글로벌 빅테크와 외부 플랫폼의 결제 시장 종속을 막기 위한 구조적 방어선을 꺼내 들었다. 외부 일반 AI 에이전트 역할은 상품 탐색·추천으로 선을 긋고, 실제 결제 지시와 금융정보 처리는 금융회사가 운영하는 ‘금융 에이전트’가 전담하도록 이원화하는 방식이다.1일 금융권에 따르면 금융결제원은 12월 30일 열린 ‘민관합동 금융권 AX 추진단’ 1차 회의에서 이 같은 내용의 ‘K-Agent 결제 프로토콜 운영 방안’을 공개했다. 해외처럼 빅테크나 글로벌 결제사업자가 각자 개별 프로토콜을 주도할 경우, 국내 지급수단과 거래 데이터 통제권이 외부 사업자에 종속되고 금융사별 중복 연동 비용과 분쟁 처리 지연이 발생할 수 있다는 문제의식에서 출발한 공동 대응책이다. K-Agent 프로토콜의 핵심은 거래 주체의 철저한 역할 분리다. 소비자 구매 의사에 맞춰 상품…",
         "category_score": 98,
-        "score_reason": "AI 에이전트와 금융 결제 시스템의 결합이라는 실질적인 시장 표준화 시도를 다룸. 플랫폼/금융/AI가 교차하는 지점으로 향후 모든 커머스 서비스의 표준이 될 핵심 신호임.",
+        "score_reason": "AI 에이전트 커머스의 핵심인 '결제 주도권' 이슈를 다루며, 금융권의 대응 전략을 구체적으로 제시하여 시장의 구조적 변화를 보여줌.",
         "keywords": [
           "AI 에이전트",
-          "결제 프로토콜",
-          "커머스"
+          "커머스",
+          "금융",
+          "플랫폼"
         ],
-        "planning_insight": "향후 AI 에이전틱 커머스 도입 시 필수적으로 고려해야 할 '안전한 결제 레이어' 설계에 대한 콘텐츠 및 전략적 가이드라인이 필요함."
+        "planning_insight": "AI 에이전트가 결제까지 자동화하는 시기에 플랫폼 사업자가 결제 데이터를 어떻게 확보하거나 차단할지에 대한 대응 전략 콘텐츠 기획 필요."
       },
       {
         "rank": 2,
@@ -39,13 +40,13 @@
         "published_at": "2026-12-31T15:30:18+09:00",
         "summary": "[지디넷코리아]내년에는 인공지능(AI) 에이전트가 기업과 공공기관 업무부터 소비자 거래, 연구개발까지 맡는 일이 늘면서 사람의 승인과 검토가 필요한 범위와 책임 소재를 정하는 일이 주요 과제로 떠오를 전망이다.한국지능정보사회진흥원(NIA)은 31일 올해 AI·디지털 분야 주요 변화를 분석하고 내년 전망을 담은 'NIA가 전망한 2027년 12대 AI·디지털 트렌드' 보고서를 발간했다.올해 12대 트렌드 중 하나였던 AI 에이전트는 내년에는 AI 활용 성과와 업무 체계, 일자리, 소비, 연구개발, 보안 등 6개 분야에 걸쳐 변화를 이끌 핵심 기술로 꼽혔다.NIA는 AI 에이전트가 직접 업무를 수행하는 과정에서 잘못된 판단이 실제 피해로 이어질 수 있는 만큼 분야별로 신뢰성을 확보하는 일이 중요해질 것으로 내다봤다.기업과 공공기관은 AI가 처리한 업무를 사람이 어느 단계에서 검토하고 승인할지 정해야 한다. 소비자가 상품 검색부터 거래까지 AI에 맡길 경우 상품 추천의 공정성과 거래 안…",
         "category_score": 95,
-        "score_reason": "AI 에이전트가 업무와 일상을 바꾸는 2027년 핵심 트렌드를 포괄적으로 제시. 단순 뉴스를 넘어 향후 1년간의 콘텐츠 전략 방향성을 설정할 수 있는 지표임.",
+        "score_reason": "NIA가 제시한 2027년 트렌드로서 AI 에이전트가 단순 보조를 넘어 실질적인 업무와 소비를 대체하는 트렌드의 확장성을 가장 잘 요약함.",
         "keywords": [
           "AI 에이전트",
           "디지털 트렌드",
-          "업무 변화"
+          "소비 변화"
         ],
-        "planning_insight": "AI 에이전트 활용 성과 관리 및 업무 프로세스 재설계 등 실무적인 콘텐츠 시리즈 기획이 필요함."
+        "planning_insight": "AI 에이전트 도입이 업무 효율화뿐만 아니라 '책임 소재'와 '판단 범위'로 옮겨가는 흐름에 맞춘 B2B 콘텐츠 수요 증가 예상."
       },
       {
         "rank": 3,
@@ -58,13 +59,14 @@
         "published_at": "2027-01-01T08:00:03+09:00",
         "summary": "[지디넷코리아]인공지능(AI) 활용범위가 클라우드 학습·추론에서 물리적 기기로 넓어지면서 반도체 업계 시선이 '피지컬 AI'로 향하고 있다. 휴머노이드 로봇과 스마트 가전, 자율주행차 등 완제품 경쟁 이면에서 실시간 연산과 전력 효율을 책임지는 칩 확보전이 새해 벽두부터 본격화되는 양상이다.1일 업계에 따르면 6일(현지시간) 미국 라스베이거스에서 개막하는 CES 2027을 앞두고 글로벌 칩 제조사들이 로보틱스·온디바이스 플랫폼 공개를 예고하고 있다.주요 반도체 기업은 현장 센서 데이터를 즉시 처리하면서도 발열과 소비전력을 낮추는 데 초점을 맞추고 있다. 퀄컴은 크리스티아노 아몬 최고경영자(CEO) 주도로 최대 700TOPS(초당 테라 연산) 성능을 지원하는 로보틱스 전용 칩 '드래곤윙 IQ10' 등 피지컬 AI 라인업을 전면에 내세웠다. 다중 카메라·라이다·관성측정장치(IMU) 입력을 한 번에 묶어 처리하는 구조가 핵심이다. 데이터센터 서버가 맡던 AI 연산을 개별 기기에서 직접…",
         "category_score": 92,
-        "score_reason": "AI의 범위가 클라우드에서 '피지컬 AI'로 확장되는 현상을 칩 반도체 경쟁과 연결해 분석. 소비자 경험의 변화(로보틱스, 온디바이스)를 예고하는 중대한 시장 신호임.",
+        "score_reason": "클라우드 중심의 AI가 물리적 기기(피지컬 AI)로 이동하는 거시적 하드웨어 트렌드를 반도체 관점에서 명확히 설명함.",
         "keywords": [
           "피지컬 AI",
+          "로보틱스",
           "온디바이스",
           "반도체"
         ],
-        "planning_insight": "물리적 기기와 AI의 결합이 소비자 일상(홈/모빌리티)에 미칠 영향력을 심층 다루는 콘텐츠 전략 확보 필요."
+        "planning_insight": "AI의 영향력이 디지털 서비스를 넘어 오프라인 경험으로 확장됨에 따라, 가전/자동차 등 하드웨어 마케팅 전략 변화 트렌드 포착 가능."
       },
       {
         "rank": 4,
@@ -77,13 +79,13 @@
         "published_at": "2026-12-31T13:00:19+09:00",
         "summary": "[지디넷코리아]카카오가 이용자를 대신해 업무를 수행하는 인공지능(AI) 에이전트의 권한과 행동 범위를 제한하는 기준을 마련했다. AI가 결제나 계약, 데이터 삭제 등 실행 이후 되돌리기 어려운 작업을 수행할 때는 반드시 사람의 승인을 거치도록 했다.카카오는 새로운 AI 윤리 원칙과 이행 체계, 계열사별 기술윤리 활동 등을 담은 '2026 카카오 그룹 AI·기술윤리 보고서'를 발간했다고 31일 밝혔다.카카오는 AI 에이전트의 등장으로 AI가 직접 판단하고 행동하는 영역이 넓어지면서 기존 윤리 기준을 구체화할 필요가 있다고 판단했다. 이에 AI 안전과 법률, 아동권리, 국제 정책 분야 외부 전문가 7명과 함께 새로운 AI 윤리 원칙 'SPIRIT'과 이행 체계 'NORMA'를 마련했다.카카오는 지난 11월부터 외부에 출시하는 AI 서비스에 새로운 윤리 기준을 반영한 체크리스트를 적용하고 있다.AI 에이전트를 개발할 때는 해당 에이전트의 개발 목적과 부여된 권한, 자율성 수준, 외부 시…",
         "category_score": 89,
-        "score_reason": "AI 에이전트의 권한 범위를 제한하는 카카오의 윤리 기준 마련 소식. 플랫폼 사업자들이 겪을 'AI 안전성' 이슈를 정면으로 다루고 있어 트렌드로 확장 가능성이 높음.",
+        "score_reason": "플랫폼 기업인 카카오가 AI 에이전트의 안전성을 위해 결제/계약 승인 프로세스를 표준화한 것은 실제 서비스 적용 단계의 중요한 변화 신호임.",
         "keywords": [
-          "AI 윤리",
-          "AI 에이전트",
-          "플랫폼 책임"
+          "플랫폼",
+          "AI 안전성",
+          "AI 에이전트"
         ],
-        "planning_insight": "AI가 실제 업무를 대행할 때 발생하는 법적·윤리적 문제와 해결 방안을 다루는 신뢰 기반 콘텐츠 개발."
+        "planning_insight": "AI 에이전트 서비스 기획 시 필수적인 '휴먼 인 더 루프(Human-in-the-loop)' 설계를 위한 UX/UI 가이드라인 콘텐츠로 연결 가능."
       },
       {
         "rank": 5,
@@ -95,14 +97,14 @@
         "url": "https://zdnet.co.kr/view/?no=20261231124101",
         "published_at": "2026-12-31T12:50:27+09:00",
         "summary": "[지디넷코리아]배달앱을 직접 실행하지 않고 인공지능(AI)과 대화하는 것만으로 음식을 주문할 수 있게 된다. 요기요가 개인용 AI 에이전트와 주문·결제 시스템을 연결해 외부 플랫폼에서도 배달 서비스를 이용할 수 있는 환경을 구축한다.요기요 운영사 위대한상상은 개인용 AI 에이전트 기업 피클과 AI 서비스 구축 및 연계를 위한 업무협약을 체결했다고 31일 밝혔다.피클은 이용자를 대신해 일상 업무를 수행하는 AI 에이전트다. 지난 10월 국내 베타 서비스를 시작한 이후 약 2개월 만에 월간 활성 이용자 수(MAU) 100만명을 넘어섰다.양사는 이용자가 피클에 배달 지역과 예산, 먹고 싶은 음식 등을 입력하면 요기요 입점 매장과 메뉴를 추천받고 주문까지 할 수 있도록 서비스를 개발할 계획이다.주문 정보와 결제수단을 연결하는 방안도 검토한다. AI가 주문을 진행하더라도 최종 주문과 결제에 앞서 이용자가 직접 내용을 확인하고 승인하도록 할 방침이다.요기요는 피클뿐 아니라 피클과 제휴 관계를…",
-        "category_score": 86,
-        "score_reason": "요기요와 AI 에이전트의 실제 서비스 연동 사례. '앱 중심'에서 'AI 에이전트 중심'으로 플랫폼 생태계가 이동하는 구체적인 비즈니스 사례임.",
+        "category_score": 85,
+        "score_reason": "특정 플랫폼(요기요)이 AI 에이전트와 연동하여 외부 플랫폼에서 주문이 이뤄지는 구체적인 사례를 제시, 커머스 서비스의 확장 모델을 보여줌.",
         "keywords": [
+          "커머스",
           "AI 에이전트",
-          "배달 플랫폼",
-          "서비스 연결"
+          "플랫폼 연동"
         ],
-        "planning_insight": "외부 에이전트 플랫폼과의 연동을 통해 기존 서비스가 어떻게 확장될 수 있는지에 대한 B2B/B2C 비즈니스 케이스 스터디로 활용."
+        "planning_insight": "자사 앱 생태계를 넘어 외부 에이전트 서비스와 어떻게 접점을 만들 것인지에 대한 커머스 플랫폼의 확장 전략 분석 필요."
       }
     ],
     "tech_blog": [],
@@ -118,13 +120,13 @@
         "published_at": "2026-12-31T09:00:00+09:00",
         "summary": "",
         "category_score": 98,
-        "score_reason": "에이전트가 외부 데이터와 실시간으로 연결되는 기술적 변화는 콘텐츠 제작 및 데이터 기반 자동화 기획의 핵심 토대임.",
+        "score_reason": "에이전트가 외부 데이터를 탐색하고 연결하는 기술은 콘텐츠 데이터셋 구축 및 자동화 파이프라인 구성의 핵심입니다.",
         "keywords": [
           "에이전트",
           "데이터 연결",
-          "오픈데이터"
+          "오픈소스"
         ],
-        "planning_insight": "에이전트 기반의 능동적 콘텐츠 수집 및 데이터 가공 자동화 시스템 구축을 위한 실무적 가이드라인 확보 가능."
+        "planning_insight": "에이전트 기반의 데이터 수집 자동화를 통해 콘텐츠 기획 시 실시간 트렌드 데이터와 외부 정보를 즉각적으로 결합하는 워크플로우를 구축해야 합니다."
       },
       {
         "rank": 2,
@@ -137,13 +139,13 @@
         "published_at": "2026-12-31T14:00:00+09:00",
         "summary": "arXiv:2612.47363v1 Announce Type: new Abstract: Practitioners across domains - healthcare, legal, finance, customer analytics - need topic models matched to their vocabulary and granularity, yet unsupervised methods produce generic labels while labeling every document with an LLM is expensive and non-deterministic. We present ATLAS, a system that combines unsupervised clustering with iterative LLM-guided refinement and distills the result into a compact, reusable T5 classifier. Three LLM-based…",
         "category_score": 95,
-        "score_reason": "LLM을 활용한 고비용/비결정적 분류 문제를 효율적인 인사이트 도출 시스템으로 전환하는 실용적인 접근 방식임.",
+        "score_reason": "비용 효율적인 토픽 모델링과 LLM 통찰력 추출을 다루며, 콘텐츠 전략가에게 가장 실무적인 자동화 방법론을 제시합니다.",
         "keywords": [
           "LLM",
-          "토픽 모델링",
-          "자동화"
+          "자동화",
+          "데이터 분석"
         ],
-        "planning_insight": "대량의 고객 데이터나 콘텐츠를 비용 효율적으로 분류하고 비즈니스 액션으로 연결하는 파이프라인 설계에 직접 활용 가능."
+        "planning_insight": "범용적이지 않은 우리 브랜드/산업 특화 레이블링을 자동화하여 콘텐츠를 체계적으로 분류하고 대규모 데이터에서 인사이트를 도출할 수 있습니다."
       },
       {
         "rank": 3,
@@ -156,35 +158,16 @@
         "published_at": "2026-12-31T14:00:00+09:00",
         "summary": "arXiv:2612.47438v1 Announce Type: new Abstract: Before consequential steps, many LLM agents ask for user approval by showing the pending action alongside a short summary. Does this summary tell the user when to stop? An audit of 19 deployed products shows that approval fields ask what an action does or why it is needed, never for problems encountered. We introduce SignoffBench, 240 paired scenarios with identical tasks, tool traces, and pending actions, differing in one tool output that decides…",
         "category_score": 92,
-        "score_reason": "AI 에이전트의 UX/UI 설계 시 승인 단계(Human-in-the-loop)에서 사용자 경험의 결정적 역할을 다룸.",
+        "score_reason": "AI 에이전트의 승인 과정(User-in-the-loop)에서 사용자 신뢰를 얻기 위한 UX/기획 전략을 다루고 있습니다.",
         "keywords": [
-          "LLM 에이전트",
+          "에이전트",
           "UX",
           "사용자 경험"
         ],
-        "planning_insight": "콘텐츠 자동화 생성 프로세스에서 사용자가 신뢰하고 중단/지속 여부를 판단할 수 있는 인터페이스 기획 지침 제공."
+        "planning_insight": "AI 자동화 프로세스 기획 시, 사용자에게 어떠한 정보를 제공해야 신뢰를 확보할 수 있는지에 대한 가이드라인을 수립하는 데 필수적입니다."
       },
       {
         "rank": 4,
-        "id": "5f2d7b08e0c3bc0d74288b5dcb7216651810f026be31f52e5780bb6879ad5121",
-        "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
-        "source": "arXiv cs.CL",
-        "group": "ai_data",
-        "category": "llm_nlp_research",
-        "url": "https://arxiv.org/abs/2612.49230",
-        "published_at": "2027-01-01T14:00:00+09:00",
-        "summary": "arXiv:2612.49230v1 Announce Type: new Abstract: Reducing the number of input tokens a large language model must process is necessary to control inference cost and latency. Leading selective compressors such as LLMLingua-2 rely on a supervised token classifier that costs hundreds of milliseconds and several gigabytes of resident memory at every compression call. We propose TokenDSP, a training-free alternative that treats the contextual-embedding trajectory of a small frozen encoder as a multi-c…",
-        "category_score": 89,
-        "score_reason": "토큰 압축 기술은 긴 문맥을 처리하는 RAG 모델의 성능과 직결되는 인프라 개선 사항임.",
-        "keywords": [
-          "RAG",
-          "비용 최적화",
-          "토큰 관리"
-        ],
-        "planning_insight": "콘텐츠 분석 시 비용 절감 및 API 응답 속도 개선을 위해 프로덕트 아키텍처에 즉시 반영 가능한 기술."
-      },
-      {
-        "rank": 5,
         "id": "7d15add44f7105f35e5ae119b09c790e94e07c37921b19c1b90477c9486c64ad",
         "title": "Answer Every Label at Once: One-Pass Multi-Label Classification with a Pre-Filled Answer Sheet",
         "source": "arXiv cs.CL",
@@ -193,14 +176,33 @@
         "url": "https://arxiv.org/abs/2612.47496",
         "published_at": "2026-12-31T14:00:00+09:00",
         "summary": "arXiv:2612.47496v1 Announce Type: new Abstract: Multi-label classification asks one question with many options: which of K labels apply to a text? Without training data, a language model is usually asked about each option separately, in K forward passes, or it writes out the labels it picks, which gives no scores. We show that one ordinary forward pass suffices: after a prompt that lists the labels, we append one answer line per label, \"label: no\", and read the probability of \"yes\" at every col…",
-        "category_score": 86,
-        "score_reason": "LLM을 통한 다중 분류 작업을 단일 호출로 처리하여 효율성을 극대화하는 기법 제안.",
+        "category_score": 88,
+        "score_reason": "멀티 라벨 분류를 한 번의 추론으로 처리하는 방식은 콘텐츠 추천 시스템의 속도와 효율성을 획기적으로 개선할 수 있습니다.",
         "keywords": [
-          "멀티라벨 분류",
-          "LLM 최적화",
-          "워크플로우"
+          "추천 알고리즘",
+          "효율화",
+          "분류"
         ],
-        "planning_insight": "콘텐츠 태깅 및 대규모 데이터 분석 자동화 시 API 호출 수를 획기적으로 줄여 프로세스 효율성을 높이는 전략적 도구."
+        "planning_insight": "콘텐츠 태깅 및 개인화 추천 엔진 구현 시 모델 호출 횟수를 줄이고 비용을 절감하는 기술적 최적화 전략으로 활용 가능합니다."
+      },
+      {
+        "rank": 5,
+        "id": "5f2d7b08e0c3bc0d74288b5dcb7216651810f026be31f52e5780bb6879ad5121",
+        "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
+        "source": "arXiv cs.CL",
+        "group": "ai_data",
+        "category": "llm_nlp_research",
+        "url": "https://arxiv.org/abs/2612.49230",
+        "published_at": "2027-01-01T14:00:00+09:00",
+        "summary": "arXiv:2612.49230v1 Announce Type: new Abstract: Reducing the number of input tokens a large language model must process is necessary to control inference cost and latency. Leading selective compressors such as LLMLingua-2 rely on a supervised token classifier that costs hundreds of milliseconds and several gigabytes of resident memory at every compression call. We propose TokenDSP, a training-free alternative that treats the contextual-embedding trajectory of a small frozen encoder as a multi-c…",
+        "category_score": 85,
+        "score_reason": "LLM 입력 토큰 압축은 프롬프트 엔지니어링 비용 절감과 응답 속도 개선이라는 현실적인 비즈니스 과제를 해결합니다.",
+        "keywords": [
+          "LLM",
+          "최적화",
+          "프롬프트"
+        ],
+        "planning_insight": "대규모 콘텐츠 데이터를 LLM으로 처리하거나 자동 생성할 때, 품질 저하를 최소화하면서 추론 비용을 낮추는 프롬프트 전략 수립이 필요합니다."
       }
     ]
   },
@@ -216,13 +218,14 @@
       "published_at": "2027-01-01T07:54:30+09:00",
       "summary": "[지디넷코리아]인공지능(AI) 비서가 소비자를 대신해 상품을 고르고 결제까지 마치는 ‘에이전틱 커머스’ 시대를 앞두고, 국내 금융권이 글로벌 빅테크와 외부 플랫폼의 결제 시장 종속을 막기 위한 구조적 방어선을 꺼내 들었다. 외부 일반 AI 에이전트 역할은 상품 탐색·추천으로 선을 긋고, 실제 결제 지시와 금융정보 처리는 금융회사가 운영하는 ‘금융 에이전트’가 전담하도록 이원화하는 방식이다.1일 금융권에 따르면 금융결제원은 12월 30일 열린 ‘민관합동 금융권 AX 추진단’ 1차 회의에서 이 같은 내용의 ‘K-Agent 결제 프로토콜 운영 방안’을 공개했다. 해외처럼 빅테크나 글로벌 결제사업자가 각자 개별 프로토콜을 주도할 경우, 국내 지급수단과 거래 데이터 통제권이 외부 사업자에 종속되고 금융사별 중복 연동 비용과 분쟁 처리 지연이 발생할 수 있다는 문제의식에서 출발한 공동 대응책이다. K-Agent 프로토콜의 핵심은 거래 주체의 철저한 역할 분리다. 소비자 구매 의사에 맞춰 상품…",
       "category_score": 98,
-      "score_reason": "AI 에이전트와 금융 결제 시스템의 결합이라는 실질적인 시장 표준화 시도를 다룸. 플랫폼/금융/AI가 교차하는 지점으로 향후 모든 커머스 서비스의 표준이 될 핵심 신호임.",
+      "score_reason": "AI 에이전트 커머스의 핵심인 '결제 주도권' 이슈를 다루며, 금융권의 대응 전략을 구체적으로 제시하여 시장의 구조적 변화를 보여줌.",
       "keywords": [
         "AI 에이전트",
-        "결제 프로토콜",
-        "커머스 플랫폼"
+        "커머스",
+        "금융",
+        "데이터 주권"
       ],
-      "planning_insight": "향후 커머스 콘텐츠 기획 시, 사용자에게 추천을 넘어 결제까지 대행하는 UI/UX 설계와 개인정보 보호 전략을 필수 요소로 포함해야 함",
+      "planning_insight": "AI 에이전트 서비스 기획 시, 자사 서비스의 역할 범위를 '추천'으로 한정할지 '결제까지의 리스크 관리'까지 가져갈지 결정하는 전략적 가이드라인 구축 필요.",
       "integrated_score": 96,
       "criteria_scores": {
         "content_strategy": 24,
@@ -236,77 +239,11 @@
         "AI·데이터 관련성",
         "시장·소비자 영향력"
       ],
-      "one_line_summary": "국내 금융권, AI 에이전트의 구매 탐색과 결제 권한을 분리하는 'K-Agent 결제 프로토콜' 표준화 본격화",
-      "importance_reason": "AI 에이전틱 커머스로의 전환 과정에서 발생하는 '결제 권한 및 데이터 종속성' 문제를 정면 돌파하는 시장 표준 마련 시도로, 플랫폼 전략의 핵심 기준점 제시"
+      "one_line_summary": "AI 에이전트 커머스 시대를 대비한 금융권의 결제 데이터 표준화 및 역할 이원화 전략",
+      "importance_reason": "AI가 검색과 결제를 자동화하는 '에이전틱 커머스' 단계에서 데이터와 결제 주도권을 누가 갖는지는 플랫폼 전략의 핵심 이슈임."
     },
     {
       "rank": 2,
-      "id": "3a1a92209b5ed593d99de52dfde2a419bada18f1bc2f46a709db60921e3ac7e8",
-      "title": "NIA, 내년 12대 AI·디지털 트렌드 제시…AI 에이전트가 일과 일상 바꾼다",
-      "source": "ZDNet Korea",
-      "group": "news",
-      "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261231153009",
-      "published_at": "2026-12-31T15:30:18+09:00",
-      "summary": "[지디넷코리아]내년에는 인공지능(AI) 에이전트가 기업과 공공기관 업무부터 소비자 거래, 연구개발까지 맡는 일이 늘면서 사람의 승인과 검토가 필요한 범위와 책임 소재를 정하는 일이 주요 과제로 떠오를 전망이다.한국지능정보사회진흥원(NIA)은 31일 올해 AI·디지털 분야 주요 변화를 분석하고 내년 전망을 담은 'NIA가 전망한 2027년 12대 AI·디지털 트렌드' 보고서를 발간했다.올해 12대 트렌드 중 하나였던 AI 에이전트는 내년에는 AI 활용 성과와 업무 체계, 일자리, 소비, 연구개발, 보안 등 6개 분야에 걸쳐 변화를 이끌 핵심 기술로 꼽혔다.NIA는 AI 에이전트가 직접 업무를 수행하는 과정에서 잘못된 판단이 실제 피해로 이어질 수 있는 만큼 분야별로 신뢰성을 확보하는 일이 중요해질 것으로 내다봤다.기업과 공공기관은 AI가 처리한 업무를 사람이 어느 단계에서 검토하고 승인할지 정해야 한다. 소비자가 상품 검색부터 거래까지 AI에 맡길 경우 상품 추천의 공정성과 거래 안…",
-      "category_score": 95,
-      "score_reason": "AI 에이전트가 업무와 일상을 바꾸는 2027년 핵심 트렌드를 포괄적으로 제시. 단순 뉴스를 넘어 향후 1년간의 콘텐츠 전략 방향성을 설정할 수 있는 지표임.",
-      "keywords": [
-        "AI 에이전트",
-        "디지털 트렌드",
-        "업무 자동화"
-      ],
-      "planning_insight": "AI 에이전트가 업무 생산성을 높이는 콘텐츠 시리즈 기획과 함께, 리스크 관리를 위한 'AI와 사람의 협업 지침' 콘텐츠가 고부가가치를 창출할 것",
-      "integrated_score": 94,
-      "criteria_scores": {
-        "content_strategy": 24,
-        "trend_signal_timeliness": 24,
-        "ai_data_relevance": 23,
-        "market_consumer_impact": 23
-      },
-      "applied_criteria": [
-        "콘텐츠 전략 활용성",
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성"
-      ],
-      "one_line_summary": "NIA가 제시한 2027년 12대 디지털 트렌드, AI 에이전트가 업무·소비·일상의 표준으로 자리매김",
-      "importance_reason": "2027년까지 이어질 AI 에이전트 확산의 거시적 흐름을 파악하고 실무 단계에서의 검토와 승인 절차 등 실질적 거버넌스 준비 필요성을 강조"
-    },
-    {
-      "rank": 3,
-      "id": "a409ad6390cea59fee28bdd66c9689d73d42d899dbd266b67c5a6d98b436b986",
-      "title": "'피지컬 AI'로 옮겨붙은 칩 전쟁…온디바이스·로보틱스 반도체 각축전",
-      "source": "ZDNet Korea",
-      "group": "news",
-      "category": "tech_news",
-      "url": "https://zdnet.co.kr/view/?no=20261231190353",
-      "published_at": "2027-01-01T08:00:03+09:00",
-      "summary": "[지디넷코리아]인공지능(AI) 활용범위가 클라우드 학습·추론에서 물리적 기기로 넓어지면서 반도체 업계 시선이 '피지컬 AI'로 향하고 있다. 휴머노이드 로봇과 스마트 가전, 자율주행차 등 완제품 경쟁 이면에서 실시간 연산과 전력 효율을 책임지는 칩 확보전이 새해 벽두부터 본격화되는 양상이다.1일 업계에 따르면 6일(현지시간) 미국 라스베이거스에서 개막하는 CES 2027을 앞두고 글로벌 칩 제조사들이 로보틱스·온디바이스 플랫폼 공개를 예고하고 있다.주요 반도체 기업은 현장 센서 데이터를 즉시 처리하면서도 발열과 소비전력을 낮추는 데 초점을 맞추고 있다. 퀄컴은 크리스티아노 아몬 최고경영자(CEO) 주도로 최대 700TOPS(초당 테라 연산) 성능을 지원하는 로보틱스 전용 칩 '드래곤윙 IQ10' 등 피지컬 AI 라인업을 전면에 내세웠다. 다중 카메라·라이다·관성측정장치(IMU) 입력을 한 번에 묶어 처리하는 구조가 핵심이다. 데이터센터 서버가 맡던 AI 연산을 개별 기기에서 직접…",
-      "category_score": 92,
-      "score_reason": "AI의 범위가 클라우드에서 '피지컬 AI'로 확장되는 현상을 칩 반도체 경쟁과 연결해 분석. 소비자 경험의 변화(로보틱스, 온디바이스)를 예고하는 중대한 시장 신호임.",
-      "keywords": [
-        "피지컬 AI",
-        "온디바이스",
-        "로보틱스"
-      ],
-      "planning_insight": "모바일/홈 디바이스 환경에서 데이터를 실시간 처리하는 '피지컬 AI' 특화 마케팅 콘텐츠나 로보틱스 기반 서비스 경험 리포트 기획 유효",
-      "integrated_score": 92,
-      "criteria_scores": {
-        "content_strategy": 22,
-        "trend_signal_timeliness": 23,
-        "ai_data_relevance": 23,
-        "market_consumer_impact": 24
-      },
-      "applied_criteria": [
-        "트렌드 신호성·시의성",
-        "AI·데이터 관련성",
-        "시장·소비자 영향력"
-      ],
-      "one_line_summary": "클라우드를 넘어 '피지컬 AI'로 이동, 온디바이스 반도체 중심의 실시간 데이터 처리 경쟁 점화",
-      "importance_reason": "AI의 활동 영역이 가상 공간에서 물리적 기기로 완전히 확장됨에 따라 마케팅 타겟팅과 소비자 경험 접점이 완전히 변화할 것임을 시사"
-    },
-    {
-      "rank": 4,
       "id": "20b8a77fc86eddd48330ba33b2b4e7f72abe098902b61f5dc2cb5e03c2951549",
       "title": "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights",
       "source": "arXiv cs.CL",
@@ -316,26 +253,96 @@
       "published_at": "2026-12-31T14:00:00+09:00",
       "summary": "arXiv:2612.47363v1 Announce Type: new Abstract: Practitioners across domains - healthcare, legal, finance, customer analytics - need topic models matched to their vocabulary and granularity, yet unsupervised methods produce generic labels while labeling every document with an LLM is expensive and non-deterministic. We present ATLAS, a system that combines unsupervised clustering with iterative LLM-guided refinement and distills the result into a compact, reusable T5 classifier. Three LLM-based…",
       "category_score": 95,
-      "score_reason": "LLM을 활용한 고비용/비결정적 분류 문제를 효율적인 인사이트 도출 시스템으로 전환하는 실용적인 접근 방식임.",
+      "score_reason": "비용 효율적인 토픽 모델링과 LLM 통찰력 추출을 다루며, 콘텐츠 전략가에게 가장 실무적인 자동화 방법론을 제시합니다.",
       "keywords": [
         "LLM",
         "토픽 모델링",
-        "자동화 분석"
+        "데이터 자동화"
       ],
-      "planning_insight": "트렌드 분석 및 고객 반응 데이터 분류 파이프라인 자동화에 즉시 적용하여 기획자 본연의 의사결정 속도와 정확도를 높이는 데 활용",
-      "integrated_score": 90,
+      "planning_insight": "대규모 콘텐츠 데이터셋의 수동 라벨링을 대체하고, 산업 특화 카테고리별로 정밀하게 분류하는 자동화 파이프라인 구축 시 적극 활용.",
+      "integrated_score": 93,
       "criteria_scores": {
-        "content_strategy": 23,
+        "content_strategy": 25,
         "trend_signal_timeliness": 22,
         "ai_data_relevance": 23,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "비용 효율적인 토픽 모델링을 위한 LLM 기반 분류 시스템 'ATLAS' 발표",
+      "importance_reason": "범용 분류 모델이 잡아내지 못하는 도메인 특화 인사이트를 LLM을 통해 자동 추출하는 방법론은 콘텐츠 기획의 자동화 수준을 한 단계 높임."
+    },
+    {
+      "rank": 3,
+      "id": "3a1a92209b5ed593d99de52dfde2a419bada18f1bc2f46a709db60921e3ac7e8",
+      "title": "NIA, 내년 12대 AI·디지털 트렌드 제시…AI 에이전트가 일과 일상 바꾼다",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261231153009",
+      "published_at": "2026-12-31T15:30:18+09:00",
+      "summary": "[지디넷코리아]내년에는 인공지능(AI) 에이전트가 기업과 공공기관 업무부터 소비자 거래, 연구개발까지 맡는 일이 늘면서 사람의 승인과 검토가 필요한 범위와 책임 소재를 정하는 일이 주요 과제로 떠오를 전망이다.한국지능정보사회진흥원(NIA)은 31일 올해 AI·디지털 분야 주요 변화를 분석하고 내년 전망을 담은 'NIA가 전망한 2027년 12대 AI·디지털 트렌드' 보고서를 발간했다.올해 12대 트렌드 중 하나였던 AI 에이전트는 내년에는 AI 활용 성과와 업무 체계, 일자리, 소비, 연구개발, 보안 등 6개 분야에 걸쳐 변화를 이끌 핵심 기술로 꼽혔다.NIA는 AI 에이전트가 직접 업무를 수행하는 과정에서 잘못된 판단이 실제 피해로 이어질 수 있는 만큼 분야별로 신뢰성을 확보하는 일이 중요해질 것으로 내다봤다.기업과 공공기관은 AI가 처리한 업무를 사람이 어느 단계에서 검토하고 승인할지 정해야 한다. 소비자가 상품 검색부터 거래까지 AI에 맡길 경우 상품 추천의 공정성과 거래 안…",
+      "category_score": 95,
+      "score_reason": "NIA가 제시한 2027년 트렌드로서 AI 에이전트가 단순 보조를 넘어 실질적인 업무와 소비를 대체하는 트렌드의 확장성을 가장 잘 요약함.",
+      "keywords": [
+        "AI 에이전트",
+        "2027 트렌드",
+        "신뢰성"
+      ],
+      "planning_insight": "AI 기반 콘텐츠 마케팅 시 AI의 자동화된 결과물에 대한 '사람의 검토 단계'를 명시하는 브랜드 신뢰 커뮤니케이션 전략 강화.",
+      "integrated_score": 90,
+      "criteria_scores": {
+        "content_strategy": 22,
+        "trend_signal_timeliness": 25,
+        "ai_data_relevance": 21,
         "market_consumer_impact": 22
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
-        "AI·데이터 관련성"
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
       ],
-      "one_line_summary": "대량의 고객 데이터와 콘텐츠를 비결정적 방식 없이 정교하게 분류하는 'ATLAS' 모델 제시",
-      "importance_reason": "마케팅팀이나 콘텐츠 전략가가 방대한 데이터를 처리할 때 LLM을 사용하여 비용 효율적으로 비즈니스 인사이트를 도출할 수 있는 기술적 돌파구"
+      "one_line_summary": "NIA가 제시한 2027년 핵심 트렌드: AI 에이전트의 일상화와 신뢰성·책임 소재의 정립",
+      "importance_reason": "단순한 기술 도입기를 넘어 AI의 잘못된 판단이 비즈니스 피해로 이어지는 현실적인 책임 구간에 대한 사회적 합의가 시작됨."
+    },
+    {
+      "rank": 4,
+      "id": "a409ad6390cea59fee28bdd66c9689d73d42d899dbd266b67c5a6d98b436b986",
+      "title": "'피지컬 AI'로 옮겨붙은 칩 전쟁…온디바이스·로보틱스 반도체 각축전",
+      "source": "ZDNet Korea",
+      "group": "news",
+      "category": "tech_news",
+      "url": "https://zdnet.co.kr/view/?no=20261231190353",
+      "published_at": "2027-01-01T08:00:03+09:00",
+      "summary": "[지디넷코리아]인공지능(AI) 활용범위가 클라우드 학습·추론에서 물리적 기기로 넓어지면서 반도체 업계 시선이 '피지컬 AI'로 향하고 있다. 휴머노이드 로봇과 스마트 가전, 자율주행차 등 완제품 경쟁 이면에서 실시간 연산과 전력 효율을 책임지는 칩 확보전이 새해 벽두부터 본격화되는 양상이다.1일 업계에 따르면 6일(현지시간) 미국 라스베이거스에서 개막하는 CES 2027을 앞두고 글로벌 칩 제조사들이 로보틱스·온디바이스 플랫폼 공개를 예고하고 있다.주요 반도체 기업은 현장 센서 데이터를 즉시 처리하면서도 발열과 소비전력을 낮추는 데 초점을 맞추고 있다. 퀄컴은 크리스티아노 아몬 최고경영자(CEO) 주도로 최대 700TOPS(초당 테라 연산) 성능을 지원하는 로보틱스 전용 칩 '드래곤윙 IQ10' 등 피지컬 AI 라인업을 전면에 내세웠다. 다중 카메라·라이다·관성측정장치(IMU) 입력을 한 번에 묶어 처리하는 구조가 핵심이다. 데이터센터 서버가 맡던 AI 연산을 개별 기기에서 직접…",
+      "category_score": 92,
+      "score_reason": "클라우드 중심의 AI가 물리적 기기(피지컬 AI)로 이동하는 거시적 하드웨어 트렌드를 반도체 관점에서 명확히 설명함.",
+      "keywords": [
+        "피지컬 AI",
+        "온디바이스",
+        "반도체"
+      ],
+      "planning_insight": "온라인 서비스 중심의 콘텐츠 기획을 넘어 오프라인 하드웨어 기기와 연동된 사용자 경험(UX) 관점의 콘텐츠 시나리오 구상 필요.",
+      "integrated_score": 88,
+      "criteria_scores": {
+        "content_strategy": 20,
+        "trend_signal_timeliness": 23,
+        "ai_data_relevance": 22,
+        "market_consumer_impact": 23
+      },
+      "applied_criteria": [
+        "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
+        "AI·데이터 관련성",
+        "시장·소비자 영향력"
+      ],
+      "one_line_summary": "AI 연산의 물리적 이동: '피지컬 AI'와 로보틱스 반도체 시장의 본격적 개화",
+      "importance_reason": "AI의 영향력이 디지털 서비스를 넘어 가전, 로봇 등 오프라인 경험으로 확장됨에 따라 새로운 마케팅 접점이 창출됨."
     },
     {
       "rank": 5,
@@ -348,32 +355,33 @@
       "published_at": "2026-12-31T14:00:00+09:00",
       "summary": "arXiv:2612.47438v1 Announce Type: new Abstract: Before consequential steps, many LLM agents ask for user approval by showing the pending action alongside a short summary. Does this summary tell the user when to stop? An audit of 19 deployed products shows that approval fields ask what an action does or why it is needed, never for problems encountered. We introduce SignoffBench, 240 paired scenarios with identical tasks, tool traces, and pending actions, differing in one tool output that decides…",
       "category_score": 92,
-      "score_reason": "AI 에이전트의 UX/UI 설계 시 승인 단계(Human-in-the-loop)에서 사용자 경험의 결정적 역할을 다룸.",
+      "score_reason": "AI 에이전트의 승인 과정(User-in-the-loop)에서 사용자 신뢰를 얻기 위한 UX/기획 전략을 다루고 있습니다.",
       "keywords": [
-        "LLM 에이전트",
+        "AI 에이전트",
         "UX",
-        "사용자 경험"
+        "사용자 신뢰"
       ],
-      "planning_insight": "AI 자동화 서비스를 도입하는 브랜드가 사용자에게 어떻게 명확한 승인 단계를 제시하고 신뢰를 줄 것인지에 대한 설계 가이드라인으로 활용",
-      "integrated_score": 88,
+      "planning_insight": "AI 자동화 서비스 및 마케팅 봇 구현 시 사용자 신뢰를 유지하기 위한 승인 프로세스의 UI/UX 커뮤니케이션 설계 표준 마련.",
+      "integrated_score": 85,
       "criteria_scores": {
-        "content_strategy": 22,
-        "trend_signal_timeliness": 22,
-        "ai_data_relevance": 23,
-        "market_consumer_impact": 21
+        "content_strategy": 23,
+        "trend_signal_timeliness": 20,
+        "ai_data_relevance": 22,
+        "market_consumer_impact": 20
       },
       "applied_criteria": [
         "콘텐츠 전략 활용성",
+        "트렌드 신호성·시의성",
         "AI·데이터 관련성"
       ],
-      "one_line_summary": "AI 에이전트와 사용자 사이의 승인 프로세스(Signoff)를 분석하는 SignoffBench 등장",
-      "importance_reason": "AI의 자율적 행동이 늘어날수록 사용자 신뢰 확보를 위한 UX(승인/반려 단계)가 중요해지며, 이는 대화형 AI 서비스 기획의 핵심 표준이 될 것"
+      "one_line_summary": "AI 에이전트의 승인 요청(Signoff) UX 전략과 신뢰도 향상을 위한 연구",
+      "importance_reason": "사용자에게 단순히 확인을 요구하는 것을 넘어, AI가 왜 해당 조치를 취하는지 설명하는 UX가 향후 서비스 이탈률을 결정함."
     }
   ],
   "hot_keywords": [
     {
       "keyword": "AI",
-      "count": 104,
+      "count": 103,
       "groups": [
         "ai_data",
         "news"
@@ -411,7 +419,7 @@
     },
     {
       "keyword": "플랫폼",
-      "count": 13,
+      "count": 14,
       "groups": [
         "news"
       ],
@@ -433,9 +441,9 @@
     }
   ],
   "overall_summary": [
-    "AI 에이전트가 가상(소프트웨어)에서 물리(피지컬 AI) 영역으로 확장되며 일상 전반의 비즈니스 생태계를 재편하고 있습니다.",
-    "금융 및 보안 분야에서는 AI의 편의성과 책임 소재 사이의 '안전 프로토콜(승인 단계/권한 분리)'을 핵심 의제로 다루기 시작했습니다.",
-    "데이터/AI 기획 실무에서는 단순 생성을 넘어, LLM을 활용한 대규모 데이터의 정밀한 분류와 비용 효율적 운영 모델이 본격적으로 논의되고 있습니다."
+    "AI 에이전트가 단순 보조 도구를 넘어 실질적인 결제 및 구매 주체로 진입함에 따라 산업별 대응 전략이 분화되고 있습니다.",
+    "기술적 고도화보다는 '신뢰성', '책임 소재', '데이터 주권' 등 AI 운용의 사회적 안전장치를 마련하는 것이 서비스 기획의 핵심 트렌드입니다.",
+    "콘텐츠 전략가들은 범용 AI 활용을 넘어 도메인 특화 데이터 분류와 효율적인 에이전트 인터페이스(UX) 설계를 통해 기술적 비용과 사용자 경험 사이의 균형을 찾아야 합니다."
   ],
   "method": "gemini",
   "fallback_used": true,
